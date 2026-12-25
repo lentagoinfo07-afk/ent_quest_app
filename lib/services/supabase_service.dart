@@ -21,6 +21,13 @@ class SupabaseService {
   Stream<AuthState>? get authChanges =>
       isConfigured ? Supabase.instance.client.auth.onAuthStateChange : null;
 
+  Future<String?> askBarys(String topic,String lang,String question) async {
+    if(!isSignedIn)return null;
+    final result=await Supabase.instance.client.functions.invoke('barys',
+      body:{'topic':topic,'lang':lang,'question':question}).timeout(const Duration(seconds:25));
+    return result.data['answer'] as String?;
+  }
+
   Future<void> initialize() async {
     if (!isConfigured) return;
     await Supabase.initialize(

@@ -1,3 +1,4 @@
+import '../widgets/tutor_button.dart';
 import 'package:flutter/material.dart';
 import '../data/i18n.dart';
 import '../state/qadam_controller.dart';
@@ -215,6 +216,7 @@ class _ReviewScreenState extends State<ReviewScreen> {
                                       height: 1.45,
                                     ),
                                   ),
+                                  TutorButton.course(c, q, reviewed: true),
                                   const SizedBox(height: 12),
                                   TactileButton(
                                     height: 42,

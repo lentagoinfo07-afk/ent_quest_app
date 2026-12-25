@@ -1,3 +1,6 @@
+import 'barys_screen.dart';
+import '../services/barys_tutor.dart';
+import '../widgets/tutor_button.dart';
 import '../widgets/tactile_widgets.dart';
 import '../widgets/option_button.dart';
 import '../widgets/barys_mascot.dart';
@@ -199,6 +202,24 @@ class _History5ScreenState extends State<History5Screen> {
                 ],
               ),
               const SizedBox(height: 14),
+              if (!c.mockActive)
+                TextButton.icon(
+                  icon: const BarysMascot(
+                    mood: BarysMood.greeting,
+                    size: 32,
+                    interactive: false,
+                  ),
+                  label: Text(kk ? 'Барыстан сұра' : 'Спросить Барыса'),
+                  onPressed: () {
+                    Navigator.pop(sheet);
+                    Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) =>
+                            BarysScreen(controller: c, topic: 'p:$number'),
+                      ),
+                    );
+                  },
+                ),
               TactileButton(
                 lipHeight: 0,
                 backgroundColor: qc.accent,
@@ -337,6 +358,7 @@ class _History5ScreenState extends State<History5Screen> {
                             _Question(
                               t['number'],
                               t['chapter'],
+                              t['answer'],
                               e.$1,
                               (t['quiz'] as List).length,
                               e.$2,
@@ -794,6 +816,7 @@ class _Question {
   _Question(
     this.number,
     this.chapter,
+    this.explanation,
     this.index,
     this.total,
     Map<String, dynamic> data,
@@ -802,7 +825,7 @@ class _Question {
       correct = data['correct'],
       options = List<String>.from(data['options']);
   final int index, total;
-  final String number, chapter, id, prompt, correct;
+  final String number, chapter, id, prompt, correct, explanation;
   final List<String> options;
 }
 
@@ -865,6 +888,7 @@ class _TestState extends State<_Test> {
     final kk = widget.controller.lang == "kk";
     if (index == total) {
       return _Results(
+        controller: widget.controller,
         kk: kk,
         title: widget.title,
         total: total,
@@ -967,7 +991,7 @@ class _TestState extends State<_Test> {
                           fontWeight: FontWeight.w700,
                         ),
                       ),
-                      const SizedBox(height: 22),
+                      const SizedBox(height: 18),
                       for (final (i, option) in q.options.indexed) ...[
                         OptionButton(
                           index: i,
@@ -1023,22 +1047,36 @@ class _TestState extends State<_Test> {
                         ),
                         const SizedBox(height: 12),
                       ],
-                      if (!checked)
-                        _Action(
-                          kk ? 'Тексеру' : 'Проверить',
-                          selected == null ? null : () => answer(q, selected!),
-                        )
-                      else
-                        _Action(
-                          index + 1 == total
-                              ? (kk ? 'Нәтижені көру' : 'Посмотреть результат')
-                              : (kk ? 'Келесі' : 'Дальше'),
-                          () => setState(() {
-                            index++;
-                            selected = null;
-                            choice = null;
-                          }),
+                      TutorButton(
+                        widget.controller,
+                        TutorTask(
+                          subject: 'history',
+                          id: q.id,
+                          lang: kk ? 'kk' : 'ru',
+                          prompt: q.prompt,
+                          correct: checked ? q.correct : null,
+                          picked: checked ? choice : null,
+                          explanation: checked ? q.explanation : null,
                         ),
+                      ).beside(
+                        !checked
+                            ? _Action(
+                                kk ? 'Тексеру' : 'Проверить',
+                                selected == null
+                                    ? null
+                                    : () => answer(q, selected!),
+                              )
+                            : _Action(
+                                index + 1 == total
+                                    ? (kk ? 'Нәтижені көру' : 'Результат')
+                                    : (kk ? 'Келесі' : 'Дальше'),
+                                () => setState(() {
+                                  index++;
+                                  selected = null;
+                                  choice = null;
+                                }),
+                              ),
+                      ),
                     ],
                   ),
                 ),
@@ -1052,7 +1090,9 @@ class _TestState extends State<_Test> {
 }
 
 class _Results extends StatelessWidget {
+  final QadamController controller;
   const _Results({
+    required this.controller,
     required this.kk,
     required this.title,
     required this.total,
@@ -1311,6 +1351,18 @@ class _Results extends StatelessWidget {
                                     ],
                                   ),
                                 ),
+                              TutorButton(
+                                controller,
+                                TutorTask(
+                                  subject: 'history',
+                                  id: error.id,
+                                  lang: kk ? 'kk' : 'ru',
+                                  prompt: error.prompt,
+                                  correct: error.correct,
+                                  picked: picked[error.id],
+                                  explanation: error.explanation,
+                                ),
+                              ),
                             ],
                           ),
                         ),

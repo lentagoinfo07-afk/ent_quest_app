@@ -1,3 +1,4 @@
+import '../widgets/tutor_button.dart';
 import '../widgets/barys_mascot.dart';
 import 'history5_screen.dart';
 import 'dart:async';
@@ -37,6 +38,7 @@ class _ExamScreenState extends State<ExamScreen> {
 
   @override
   void dispose() {
+    widget.controller.mockActive = false;
     _timer?.cancel();
     super.dispose();
   }
@@ -87,6 +89,7 @@ class _ExamScreenState extends State<ExamScreen> {
     }
     if (!mounted) return;
     _loading = false;
+    c.mockActive = mode == _Mode.mock;
     _mode = mode;
     _durationSeconds = mode == _Mode.mock ? 2700 : questions.length * 75;
     _timer?.cancel();
@@ -281,6 +284,7 @@ class _ExamScreenState extends State<ExamScreen> {
       wrongIds: wrongIds,
     );
 
+    widget.controller.mockActive = false;
     widget.controller.finishExam(
       result,
       answered: _answers.keys,
@@ -311,7 +315,12 @@ class _ExamScreenState extends State<ExamScreen> {
     if (!_running && _currentResult == null) {
       return Column(
         children: [
-          QadamTopBar(lang: c.lang, streak: c.streak, xp: c.xp, hearts: c.hearts),
+          QadamTopBar(
+            lang: c.lang,
+            streak: c.streak,
+            xp: c.xp,
+            hearts: c.hearts,
+          ),
           Expanded(
             child: SingleChildScrollView(
               padding: const EdgeInsets.all(16),
@@ -599,13 +608,19 @@ class _ExamScreenState extends State<ExamScreen> {
 
     if (!_running && _currentResult != null) {
       final res = _currentResult!;
-      final wrongQuestions = questions
-          .where((q) => res.wrongIds.contains(q.id))
-          .toList();
+      final reviewQuestions = [
+        ...questions.where((q) => res.wrongIds.contains(q.id)),
+        ...questions.where((q) => !res.wrongIds.contains(q.id)),
+      ];
 
       return Column(
         children: [
-          QadamTopBar(lang: c.lang, streak: c.streak, xp: c.xp, hearts: c.hearts),
+          QadamTopBar(
+            lang: c.lang,
+            streak: c.streak,
+            xp: c.xp,
+            hearts: c.hearts,
+          ),
           Expanded(
             child: SingleChildScrollView(
               padding: const EdgeInsets.all(16),
@@ -660,7 +675,7 @@ class _ExamScreenState extends State<ExamScreen> {
                     ),
                   ),
                   const SizedBox(height: 12),
-                  if (wrongQuestions.isNotEmpty)
+                  if (reviewQuestions.isNotEmpty)
                     TactileButton(
                       backgroundColor: qc.surface,
                       lipColor: qc.borderStrong,
@@ -684,7 +699,7 @@ class _ExamScreenState extends State<ExamScreen> {
                             ),
                           ),
                           Text(
-                            '${wrongQuestions.length}',
+                            '${reviewQuestions.length}',
                             style: monoStyle(size: 13, color: qc.inkMuted),
                           ),
                           Icon(
@@ -702,7 +717,7 @@ class _ExamScreenState extends State<ExamScreen> {
                   ),
                   if (_showReview) ...[
                     const SizedBox(height: 14),
-                    for (final q in wrongQuestions) ...[
+                    for (final q in reviewQuestions) ...[
                       Container(
                         padding: const EdgeInsets.all(14),
                         decoration: BoxDecoration(
@@ -736,19 +751,20 @@ class _ExamScreenState extends State<ExamScreen> {
                               ),
                             ),
                             const SizedBox(height: 6),
-                            Text(
-                              _answers.containsKey(q.id)
-                                  ? '${tr("Сенің жауабың", "Ваш ответ", "Your answer")}: ${q.options[_answers[q.id]!].of(lang)}'
-                                  : tr(
-                                      'Жауап берілмеді',
-                                      'Без ответа',
-                                      'Unanswered',
-                                    ),
-                              style: TextStyle(
-                                color: qc.danger,
-                                fontWeight: FontWeight.w600,
+                            if (_answers[q.id] != q.correctIndex)
+                              Text(
+                                _answers.containsKey(q.id)
+                                    ? '${tr("Сенің жауабың", "Ваш ответ", "Your answer")}: ${q.options[_answers[q.id]!].of(lang)}'
+                                    : tr(
+                                        'Жауап берілмеді',
+                                        'Без ответа',
+                                        'Unanswered',
+                                      ),
+                                style: TextStyle(
+                                  color: qc.danger,
+                                  fontWeight: FontWeight.w600,
+                                ),
                               ),
-                            ),
                             const SizedBox(height: 4),
                             Text(
                               '${AppCopy.tr(lang, kk: 'Дұрыс:', ru: 'Верно:', en: 'Correct:')} ${q.options[q.correctIndex].of(lang)}',
@@ -765,6 +781,12 @@ class _ExamScreenState extends State<ExamScreen> {
                                 color: qc.inkMuted,
                                 fontSize: 13,
                               ),
+                            ),
+                            TutorButton.course(
+                              c,
+                              q,
+                              reviewed: true,
+                              picked: _answers[q.id],
                             ),
                           ],
                         ),
@@ -970,66 +992,72 @@ class _ExamScreenState extends State<ExamScreen> {
             color: qc.canvas,
             border: Border(top: BorderSide(color: qc.border)),
           ),
-          child: Row(
-            children: [
-              Expanded(
-                child: TactileButton(
-                  height: 46,
-                  lipHeight: 3,
-                  backgroundColor: qc.surface,
-                  lipColor: qc.borderStrong,
-                  borderColor: qc.border,
-                  onPressed: _index > 0
-                      ? () => setState(() => _index -= 1)
-                      : null,
-                  child: Text(
-                    AppCopy.tr(lang, kk: 'Артқа', ru: 'Назад', en: 'Prev'),
+          child: TutorButton.course(c, q).beside(
+            Row(
+              children: [
+                Expanded(
+                  child: TactileButton(
+                    padding: const EdgeInsets.symmetric(horizontal: 4),
+                    height: 50,
+                    lipHeight: 3,
+                    backgroundColor: qc.surface,
+                    lipColor: qc.borderStrong,
+                    borderColor: qc.border,
+                    onPressed: _index > 0
+                        ? () => setState(() => _index -= 1)
+                        : null,
+                    child: Text(
+                      AppCopy.tr(lang, kk: 'Артқа', ru: 'Назад', en: 'Prev'),
+                    ),
                   ),
                 ),
-              ),
-              const SizedBox(width: 10),
-              Expanded(
-                child: _index < questions.length - 1
-                    ? TactileButton(
-                        height: 46,
-                        lipHeight: 3,
-                        backgroundColor: qc.accent,
-                        lipColor: qc.accentLip,
-                        onPressed: () => setState(() => _index += 1),
-                        child: Text(
-                          AppCopy.tr(
-                            lang,
-                            kk: 'Келесі',
-                            ru: 'Дальше',
-                            en: 'Next',
+                const SizedBox(width: 10),
+                Expanded(
+                  child: _index < questions.length - 1
+                      ? TactileButton(
+                          padding: const EdgeInsets.symmetric(horizontal: 4),
+                          height: 50,
+                          lipHeight: 3,
+                          backgroundColor: qc.accent,
+                          lipColor: qc.accentLip,
+                          onPressed: () => setState(() => _index += 1),
+                          child: Text(
+                            AppCopy.tr(
+                              lang,
+                              kk: 'Келесі',
+                              ru: 'Дальше',
+                              en: 'Next',
+                            ),
+                            style: const TextStyle(
+                              color: Colors.white,
+                              fontWeight: FontWeight.w700,
+                            ),
                           ),
-                          style: const TextStyle(
-                            color: Colors.white,
-                            fontWeight: FontWeight.w700,
+                        )
+                      : TactileButton(
+                          padding: const EdgeInsets.symmetric(horizontal: 4),
+                          height: 50,
+                          lipHeight: 3,
+                          backgroundColor: qc.accent,
+                          lipColor: qc.accentLip,
+                          onPressed: _confirmSubmit,
+                          child: Text(
+                            AppCopy.tr(
+                              lang,
+                              kk: 'Аяқтау',
+                              ru: 'Завершить',
+                              en: 'Finish',
+                            ),
+                            style: const TextStyle(
+                              color: Colors.white,
+                              fontWeight: FontWeight.w700,
+                            ),
                           ),
                         ),
-                      )
-                    : TactileButton(
-                        height: 46,
-                        lipHeight: 3,
-                        backgroundColor: qc.accent,
-                        lipColor: qc.accentLip,
-                        onPressed: _confirmSubmit,
-                        child: Text(
-                          AppCopy.tr(
-                            lang,
-                            kk: 'Аяқтау',
-                            ru: 'Завершить',
-                            en: 'Finish',
-                          ),
-                          style: const TextStyle(
-                            color: Colors.white,
-                            fontWeight: FontWeight.w700,
-                          ),
-                        ),
-                      ),
-              ),
-            ],
+                ),
+              ],
+            ),
+            iconOnly: true,
           ),
         ),
       ],

@@ -1,3 +1,5 @@
+import 'screens/barys_screen.dart';
+import 'widgets/barys_mascot.dart';
 import 'package:flutter/material.dart';
 import 'data/i18n.dart';
 import 'screens/exam_screen.dart';
@@ -79,6 +81,11 @@ class _MainShell extends StatelessWidget {
       ExamScreen(controller: c),
       ProgressScreen(controller: c),
       ProfileScreen(controller: c),
+      if (c.tabIndex == 4)
+        BarysScreen(
+          controller: c,
+          key: ValueKey((c.lang, c.supabase.currentUser?.id)),
+        ),
     ];
     return Scaffold(
       backgroundColor: qc.canvas,
@@ -148,6 +155,13 @@ class _MainShell extends StatelessWidget {
                       onTap: () => c.setTab(1),
                     ),
                     _BottomItem(
+                      icon: Icons.pets,
+                      mascot: true,
+                      label: 'AI',
+                      active: c.tabIndex == 4,
+                      onTap: () => c.setTab(4),
+                    ),
+                    _BottomItem(
                       icon: Icons.bar_chart_rounded,
                       label: AppCopy.tr(
                         lang,
@@ -182,12 +196,14 @@ class _MainShell extends StatelessWidget {
 
 class _BottomItem extends StatelessWidget {
   const _BottomItem({
+    this.mascot = false,
     required this.icon,
     required this.label,
     required this.active,
     required this.onTap,
   });
 
+  final bool mascot;
   final IconData icon;
   final String label;
   final bool active;
@@ -201,7 +217,7 @@ class _BottomItem extends StatelessWidget {
         onTap: onTap,
         behavior: HitTestBehavior.opaque,
         child: Container(
-          padding: const EdgeInsets.symmetric(vertical: 7),
+          padding: EdgeInsets.symmetric(vertical: mascot ? 1 : 7),
           decoration: BoxDecoration(
             color: active ? (qc.accentSoft) : Colors.transparent,
             borderRadius: BorderRadius.circular(14),
@@ -209,7 +225,18 @@ class _BottomItem extends StatelessWidget {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Icon(icon, size: 22, color: active ? qc.accentInk : qc.inkMuted),
+              if (mascot)
+                const BarysMascot(
+                  mood: BarysMood.greeting,
+                  interactive: false,
+                  size: 34,
+                )
+              else
+                Icon(
+                  icon,
+                  size: 22,
+                  color: active ? qc.accentInk : qc.inkMuted,
+                ),
               const SizedBox(height: 2),
               Text(
                 label,

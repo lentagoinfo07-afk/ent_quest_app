@@ -42,7 +42,11 @@ class QadamController extends ChangeNotifier {
   ExamResult? lastExamResult;
 
   String activeSubject = 'history';
-  int tabIndex = 0; // 0: Path, 1: Test, 2: Progress, 3: Profile
+  bool mockActive = false;
+  String get tutorOwner => supabase.currentUser?.id ?? 'guest';
+  String get tutorKey => 'barys.v1.$tutorOwner.$lang';
+
+  int tabIndex = 0; // 0: Path, 1: Test, 2: Progress, 3: Profile, 4: Barys
 
   StreamSubscription<dynamic>? _authSub;
 
@@ -336,6 +340,11 @@ class QadamController extends ChangeNotifier {
   }
 
   Future<void> resetAllProgress() async {
+    final prefs=await SharedPreferences.getInstance();
+    for(final l in ['kk','ru','en']){
+      await prefs.remove('barys.v1.$tutorOwner.$l');
+      await prefs.remove('barys.v1.$tutorOwner.$l.missed');
+    }
     onboardingDone = true;
     xp = 0;
     hearts = maxHearts;

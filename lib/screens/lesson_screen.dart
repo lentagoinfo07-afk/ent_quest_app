@@ -1,3 +1,4 @@
+import '../widgets/tutor_button.dart';
 import '../widgets/motion.dart';
 import '../widgets/option_button.dart';
 import '../data/repository.dart';
@@ -613,7 +614,10 @@ class _LessonScreenState extends State<LessonScreen>
                     color: qc.canvas,
                     border: Border(top: BorderSide(color: qc.border)),
                   ),
-                  child: !_checked
+                  child: TutorButton.course(
+                    c, q, reviewed: _checked, picked: _selected,
+                  ).beside(
+                    !_checked
                       ? TactileButton(
                           backgroundColor: qc.accent,
                           lipColor: qc.accentLip,
@@ -642,6 +646,7 @@ class _LessonScreenState extends State<LessonScreen>
                             ),
                           ),
                         ),
+                  ),
                 ),
               ],
             ),
