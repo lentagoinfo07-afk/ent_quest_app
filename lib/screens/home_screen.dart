@@ -1,15 +1,13 @@
+import '../widgets/motion.dart';
+import 'history5_screen.dart';
 import 'package:flutter/material.dart';
-
 import '../data/i18n.dart';
-import '../data/models.dart';
-import '../data/repository.dart';
 import '../state/qadam_controller.dart';
 import '../theme/qadam_theme.dart';
 import '../widgets/barys_mascot.dart';
-import '../widgets/motion.dart';
-import '../widgets/tactile_widgets.dart';
 import '../widgets/yurt_widget.dart';
-import 'history5_screen.dart';
+import '../widgets/tactile_widgets.dart';
+
 import 'lesson_screen.dart';
 import 'review_screen.dart';
 import 'yurt_screen.dart';
@@ -23,38 +21,18 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  void _openSections() {
-    final c = widget.controller;
-    final list = c.content!.forSubject(c.activeSubject);
-    showModalBottomSheet<void>(
-      context: context,
-      useSafeArea: true,
-      elevation: 0,
-      showDragHandle: true,
-      backgroundColor: context.qc.surface,
-      builder: (sheet) => ListView.builder(
-        shrinkWrap: true,
-        padding: const EdgeInsets.only(bottom: 16),
-        itemCount: list.length,
-        itemBuilder: (_, index) {
-          final item = list[index];
-          final done = item.lessons
-              .where((l) => c.completedLessons.containsKey(l.id))
-              .length;
-          return ListTile(
-            selected: item == c.section,
-            selectedColor: context.qc.accentInk,
-            leading: Icon(
-              c.complete(item) ? Icons.check_circle : Icons.menu_book_outlined,
-            ),
-            title: Text(item.title.of(c.lang)),
-            trailing: Text('$done/${item.lessons.length}'),
-            onTap: () {
-              c.selectSection(item);
-              Navigator.pop(sheet);
-            },
-          );
-        },
+  void _openMistakes() {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => ReviewScreen(controller: widget.controller),
+      ),
+    );
+  }
+
+  void _openYurt() {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => YurtScreen(controller: widget.controller),
       ),
     );
   }
@@ -74,540 +52,556 @@ class _HomeScreenState extends State<HomeScreen> {
       (l) => !c.completedLessons.containsKey(l.id),
       orElse: () => units.last,
     );
-    final current = units.indexOf(lesson);
-    final parts = c.unlockedYurtParts;
-    final errors = c.mistakes.length;
-    final duration = MediaQuery.disableAnimationsOf(context)
-        ? Duration.zero
-        : const Duration(milliseconds: 220);
-    return FlatControls(
-      child: Column(
-        children: [
-          QadamTopBar(lang: lang, streak: c.streak, xp: c.xp, hearts: c.hearts),
-          Expanded(
-            child: ListView(
-              padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
-              children: [
-                Row(
-                  children: [
-                    for (final subject in bundle.subjects) ...[
-                      if (subject != bundle.subjects.first)
-                        const SizedBox(width: 8),
-                      Expanded(child: _subjectTab(subject)),
-                    ],
-                  ],
-                ),
-                const SizedBox(height: 16),
-                AnimatedSwitcher(
-                  duration: duration,
-                  child: _CurrentLesson(
-                    key: ValueKey(lesson.id),
-                    lesson: lesson,
-                    lang: lang,
-                    repeat: c.completedLessons.containsKey(lesson.id),
-                    onStart: () => openLesson(context, c, lesson),
-                  ),
-                ),
-                const SizedBox(height: 8),
-                if (id == 'history') ...[
-                  _ResourceRow(
-                    icon: Icon(Icons.menu_book_rounded, color: qc.history),
-                    title: tr(
-                      '5-сынып · Параграфтар',
-                      '5 класс · База параграфов',
-                      'Grade 5 · Textbook (RU)',
-                    ),
-                    onTap: () => Navigator.push(
-                      context,
-                      MaterialPageRoute<void>(
-                        builder: (_) => History5Screen(controller: c),
-                      ),
-                    ),
-                  ),
-                  Divider(height: 1, color: qc.border),
-                ],
-                if (errors > 0) ...[
-                  _ResourceRow(
-                    icon: Icon(Icons.replay_rounded, color: qc.danger),
-                    title: tr('Қателер', 'Повторить ошибки', 'Review mistakes'),
-                    detail: tr(
-                      '$errors сұрақ',
-                      '$errors вопр. на разбор',
-                      '$errors to review',
-                    ),
-                    onTap: () => Navigator.push(
-                      context,
-                      MaterialPageRoute<void>(
-                        builder: (_) => ReviewScreen(controller: c),
-                      ),
-                    ),
-                  ),
-                  Divider(height: 1, color: qc.border),
-                ],
-                _ResourceRow(
-                  icon: const BarysMascot(
-                    mood: BarysMood.greeting,
-                    interactive: false,
-                    size: 40,
-                  ),
-                  title: tr('Киіз үйім', 'Моя юрта', 'My yurt'),
-                  detail: tr(
-                    '$parts/4 бөлік ашық',
-                    'Открыто $parts/4 частей',
-                    '$parts/4 unlocked',
-                  ),
-                  trailing: YurtWidget(
-                    unlockedParts: parts,
-                    width: 56,
-                    height: 48,
-                  ),
-                  onTap: () => Navigator.push(
-                    context,
-                    MaterialPageRoute<void>(
-                      builder: (_) => YurtScreen(controller: c),
-                    ),
-                  ),
-                ),
-                Divider(height: 1, color: qc.border),
-                const SizedBox(height: 16),
-                Row(
-                  children: [
-                    Expanded(
-                      child: AnimatedSwitcher(
-                        duration: duration,
-                        child: Align(
-                          key: ValueKey(section.id),
-                          alignment: Alignment.centerLeft,
-                          child: Text(
-                            section.title.of(lang),
-                            style: TextStyle(
-                              fontSize: 19,
-                              height: 1.2,
-                              letterSpacing: -.3,
-                              fontWeight: FontWeight.w700,
-                              color: qc.ink,
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
-                    const SizedBox(width: 8),
-                    TextButton(
-                      onPressed: _openSections,
-                      style: TextButton.styleFrom(
-                        foregroundColor: qc.accentInk,
-                        padding: const EdgeInsets.symmetric(horizontal: 8),
-                      ),
-                      child: Text(
-                        tr('Бөлімдер', 'Все разделы', 'All sections'),
-                      ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 8),
-                for (int i = 0; i < units.length; i++)
-                  _lessonRow(
-                    units[i],
-                    first: i == 0,
-                    last: i == units.length - 1,
-                    unlocked:
-                        i <= current ||
-                        c.completedLessons.containsKey(units[i].id),
-                  ),
-                if (c.complete(section))
-                  OutlinedButton.icon(
-                    onPressed: () => c.setTab(1),
-                    icon: const Icon(Icons.fact_check_outlined),
-                    label: Text(
-                      tr('Тесттерге өту', 'Перейти к тестам', 'Go to tests'),
-                    ),
-                  ),
-              ],
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  Widget _subjectTab(SubjectMeta subject) {
-    final qc = context.qc;
-    final c = widget.controller;
-    final id = subject.id;
-    final active = c.activeSubject == id;
-    final done = c.completedLessonsForSubject(id);
-    final total = c.content!.lessons.where((l) => l.subject == id).length;
-    final shade = qc.subjectColor(id);
-    final radius = BorderRadius.circular(12);
-    return Semantics(
-      button: true,
-      selected: active,
-      child: Material(
-        color: active ? qc.subjectSoft(id) : Colors.transparent,
-        borderRadius: radius,
-        child: InkWell(
-          borderRadius: radius,
-          onTap: () => c.setSubject(id),
-          child: Padding(
-            padding: const EdgeInsets.all(8),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                FittedBox(
-                  alignment: Alignment.centerLeft,
-                  fit: BoxFit.scaleDown,
-                  child: Text(
-                    AppCopy.subjectShort(c.lang, id),
-                    style: TextStyle(
-                      fontSize: 14,
-                      fontWeight: active ? FontWeight.w700 : FontWeight.w500,
-                      color: active ? qc.ink : qc.inkMuted,
-                    ),
-                  ),
-                ),
-                const SizedBox(height: 4),
-                FittedBox(
-                  alignment: Alignment.centerLeft,
-                  fit: BoxFit.scaleDown,
-                  child: Text(
-                    '$done/$total · ${AppCopy.ptsShort(c.lang, subject.entPoints)}',
-                    style: TextStyle(
-                      fontSize: 12,
-                      fontWeight: FontWeight.w500,
-                      color: qc.inkMuted,
-                    ),
-                  ),
-                ),
-                const SizedBox(height: 8),
-                LinearProgressIndicator(
-                  value: total == 0 ? 0 : done / total,
-                  color: shade,
-                  minHeight: 3,
-                  borderRadius: BorderRadius.circular(4),
-                  backgroundColor: active
-                      ? shade.withValues(alpha: .24)
-                      : qc.border,
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-
-  Widget _lessonRow(
-    LessonRef lesson, {
-    required bool first,
-    required bool last,
-    required bool unlocked,
-  }) {
-    final c = widget.controller;
-    final qc = context.qc;
-    final record = c.completedLessons[lesson.id];
-    final line = ColoredBox(color: qc.borderStrong);
-    return Semantics(
-      button: true,
-      enabled: unlocked,
-      child: InkWell(
-        onTap: unlocked ? () => openLesson(context, c, lesson) : null,
-        borderRadius: BorderRadius.circular(12),
-        child: Stack(
-          alignment: Alignment.centerLeft,
-          children: [
-            if (!first || !last)
-              Positioned(
-                left: 19,
-                top: 0,
-                bottom: 0,
-                width: 2,
-                child: Column(
-                  children: [
-                    Expanded(child: first ? const SizedBox() : line),
-                    Expanded(child: last ? const SizedBox() : line),
-                  ],
-                ),
-              ),
-            Row(
-              children: [
-                Container(
-                  width: 40,
-                  height: 40,
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: !unlocked
-                        ? qc.surfaceSoft
-                        : record == null
-                        ? qc.subjectLip(lesson.subject)
-                        : qc.accentLip,
-                  ),
-                  child: LessonGlyph(
-                    key: ValueKey(lesson.id),
-                    open: unlocked,
-                    done: record != null,
-                  ),
-                ),
-                const SizedBox(width: 16),
-                Expanded(
-                  child: Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 16),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Row(
-                          children: [
-                            Expanded(
-                              child: Text(
-                                AppCopy.lessonNum(c.lang, lesson.lessonNumber),
-                                style: TextStyle(
-                                  fontSize: 12,
-                                  color: qc.inkMuted,
-                                ),
-                              ),
-                            ),
-                            if (unlocked)
-                              StarsRow(stars: record?.stars ?? 0)
-                            else
-                              Text(
-                                AppCopy.tr(
-                                  c.lang,
-                                  kk: 'Жабық',
-                                  ru: 'Закрыт',
-                                  en: 'Locked',
-                                ),
-                                style: TextStyle(
-                                  fontSize: 12,
-                                  color: qc.inkMuted,
-                                ),
-                              ),
-                          ],
-                        ),
-                        const SizedBox(height: 4),
-                        Text(
-                          lesson.title.of(c.lang),
-                          style: TextStyle(
-                            fontSize: 16,
-                            height: 1.25,
-                            fontWeight: FontWeight.w600,
-                            color: unlocked ? qc.ink : qc.inkMuted,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-class _CurrentLesson extends StatelessWidget {
-  const _CurrentLesson({
-    super.key,
-    required this.lesson,
-    required this.lang,
-    required this.repeat,
-    required this.onStart,
-  });
-
-  final LessonRef lesson;
-  final String lang;
-  final bool repeat;
-  final VoidCallback onStart;
-
-  @override
-  Widget build(BuildContext context) {
-    final qc = context.qc;
-    final id = lesson.subject;
     final count = lesson.ids.length;
     final minutes = (count * .6).ceil();
-    String tr(String kk, String ru, String en) =>
-        AppCopy.tr(lang, kk: kk, ru: ru, en: en);
-    final day = repeat
-        ? tr('Қайталау', 'Повторение', 'Review')
-        : tr('Бүгін', 'Сегодня', 'Today');
-    final action = repeat
-        ? tr('Қайталау', 'Повторить урок', 'Repeat lesson')
-        : tr('Сабақты бастау', 'Начать урок', 'Start lesson');
-    final details = tr(
-      '$count сұрақ · $minutes мин',
-      'Вопросов: $count · $minutes мин',
-      '$count questions · $minutes min',
-    );
-    final button = FilledButton(
-      style: FilledButton.styleFrom(
-        backgroundColor: qc.ink,
-        foregroundColor: qc.canvas,
-        elevation: 0,
-        shadowColor: Colors.transparent,
-        minimumSize: const Size(0, 48),
-        padding: const EdgeInsets.all(8),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-      ),
-      onPressed: onStart,
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Icon(
-            repeat ? Icons.replay_rounded : Icons.play_arrow_rounded,
-            size: 20,
-          ),
-          const SizedBox(width: 8),
-          Flexible(
-            child: Text(
-              action,
-              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
-            ),
-          ),
-        ],
-      ),
-    );
-    final illustration = Container(
-      width: 96,
-      height: 80,
+    bool unlocked(int i) =>
+        i <= units.indexOf(lesson) ||
+        c.completedLessons.containsKey(units[i].id);
+    final record = c.completedLessons[lesson.id];
+
+    final color = qc.subjectColor(id);
+    final lip = qc.subjectLip(id);
+    final parts = c.unlockedYurtParts;
+    final errors = c.mistakes.length;
+    void start() => openLesson(context, c, lesson);
+    Widget badge(String text) => Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
       decoration: BoxDecoration(
-        color: qc.subjectColor(id),
-        borderRadius: BorderRadius.circular(14),
+        color: Colors.white24,
+        borderRadius: BorderRadius.circular(24),
       ),
-      child: SubjectHeroSvg(subjectId: id),
+      child: Text(text, style: monoStyle(size: 11, color: Colors.white)),
     );
-    return Container(
-      padding: const EdgeInsets.all(16),
-      decoration: BoxDecoration(
-        color: qc.subjectSoft(id),
-        borderRadius: BorderRadius.circular(20),
-      ),
-      child: LayoutBuilder(
-        builder: (context, constraints) {
-          final stacked =
-              constraints.maxWidth < 288 ||
-              MediaQuery.textScalerOf(context).scale(16) > 18;
-          return Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
+    return Column(
+      children: [
+        QadamTopBar(lang: c.lang, streak: c.streak, xp: c.xp, hearts: c.hearts),
+        Expanded(
+          child: ListView(
+            padding: const EdgeInsets.fromLTRB(14, 12, 14, 24),
             children: [
               Row(
                 children: [
-                  Icon(
-                    Icons.calendar_today_rounded,
-                    size: 16,
-                    color: qc.subjectColor(id),
-                  ),
-                  const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      '$day · ${AppCopy.lessonNum(lang, lesson.lessonNumber)}',
-                      style: TextStyle(
-                        fontSize: 14,
-                        fontWeight: FontWeight.w600,
-                        color: qc.ink,
+                  for (final subject in bundle.subjects) ...[
+                    if (subject != bundle.subjects.first)
+                      const SizedBox(width: 8),
+                    Expanded(
+                      child: Builder(
+                        builder: (_) {
+                          final active = id == subject.id;
+                          final done = c.completedLessonsForSubject(subject.id);
+                          final total = bundle.lessons
+                              .where((l) => l.subject == subject.id)
+                              .length;
+                          final shade = qc.subjectColor(subject.id);
+                          final ink = active ? Colors.white : qc.inkMuted;
+                          return TactileButton(
+                            lipHeight: 0,
+                            height: 66,
+                            radius: 16,
+                            padding: const EdgeInsets.symmetric(horizontal: 9),
+                            backgroundColor: active ? shade : qc.surface,
+                            lipColor: active
+                                ? qc.subjectLip(subject.id)
+                                : qc.borderStrong,
+                            borderColor: active ? shade : qc.border,
+                            onPressed: () => c.setSubject(subject.id),
+                            child: Column(
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                Align(
+                                  alignment: Alignment.centerLeft,
+                                  child: FittedBox(
+                                    child: Text(
+                                      AppCopy.subjectShort(lang, subject.id),
+                                      style: TextStyle(
+                                        fontSize: 13,
+                                        fontWeight: FontWeight.w700,
+                                        color: active ? Colors.white : qc.ink,
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                                const SizedBox(height: 5),
+                                Row(
+                                  mainAxisAlignment:
+                                      MainAxisAlignment.spaceBetween,
+                                  children: [
+                                    Text(
+                                      '$done/$total',
+                                      style: monoStyle(size: 11, color: ink),
+                                    ),
+                                    const SizedBox(width: 4),
+                                    Flexible(
+                                      child: FittedBox(
+                                        fit: BoxFit.scaleDown,
+                                        child: Text(
+                                          AppCopy.ptsShort(lang, subject.entPoints),
+                                          style: monoStyle(size: 11, color: ink),
+                                        ),
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                                const SizedBox(height: 5),
+                                LinearProgressIndicator(
+                                  value: done / total,
+                                  color: active ? Colors.white : shade,
+                                  backgroundColor: active
+                                      ? Colors.white30
+                                      : qc.surfaceSoft,
+                                  borderRadius: BorderRadius.circular(4),
+                                ),
+                              ],
+                            ),
+                          );
+                        },
                       ),
                     ),
+                  ],
+                ],
+              ),
+              const SizedBox(height: 14),
+              if (id == 'history') ...[
+                TactileButton(
+                  lipHeight: 0,
+                  backgroundColor: qc.surface,
+                  lipColor: qc.borderStrong,
+                  borderColor: qc.border,
+                  onPressed: () => Navigator.push(
+                    context,
+                    MaterialPageRoute<void>(
+                      builder: (_) => History5Screen(controller: c),
+                    ),
+                  ),
+                  child: Row(
+                    children: [
+                      Icon(Icons.menu_book_rounded, color: qc.history),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Text(
+                          tr(
+                            '5-сынып · Параграфтар',
+                            '5 класс · База параграфов',
+                            'Grade 5 · Textbook (RU)',
+                          ),
+                          style: const TextStyle(fontWeight: FontWeight.w700),
+                        ),
+                      ),
+                      Icon(Icons.chevron_right, color: qc.inkMuted),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 12),
+              ],
+              AnimatedSwitcher(
+                duration: MediaQuery.disableAnimationsOf(context)
+                    ? Duration.zero
+                    : const Duration(milliseconds: 220),
+                child: Container(
+                  key: ValueKey(lesson.id),
+                  padding: const EdgeInsets.fromLTRB(15, 14, 15, 18),
+                  decoration: BoxDecoration(
+                    color: color,
+                    borderRadius: BorderRadius.circular(22),
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Row(
+                        children: [
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Wrap(
+                                  spacing: 6,
+                                  runSpacing: 4,
+                                  children: [
+                                    badge(
+                                      AppCopy.lessonNum(
+                                        lang,
+                                        lesson.lessonNumber,
+                                      ),
+                                    ),
+                                    badge(AppCopy.subjectShort(lang, id)),
+                                  ],
+                                ),
+                                const SizedBox(height: 6),
+                                Text(
+                                  lesson.title.of(lang),
+                                  style: const TextStyle(
+                                    color: Colors.white,
+                                    fontSize: 19,
+                                    height: 1.14,
+                                    fontWeight: FontWeight.w700,
+                                    letterSpacing: -.4,
+                                  ),
+                                ),
+                                const SizedBox(height: 8),
+                                Text(
+                                  tr(
+                                    '$count сұрақ • $minutes мин',
+                                    'Вопросов: $count • $minutes мин',
+                                    '$count questions • $minutes min',
+                                  ),
+                                  style: const TextStyle(
+                                    color: Colors.white,
+                                    fontSize: 13,
+                                    fontWeight: FontWeight.w500,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                          SizedBox(
+                            width: 92,
+                            height: 80,
+                            child: SubjectHeroSvg(subjectId: id),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 14),
+                      TactileButton(
+                        lipHeight: 0,
+                        height: 46,
+                        radius: 14,
+                        onPressed: start,
+                        backgroundColor: Colors.white,
+                        lipColor: lip,
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            Icon(
+                              Icons.play_arrow_rounded,
+                              color: lip,
+                              size: 20,
+                            ),
+                            const SizedBox(width: 6),
+                            Flexible(
+                              child: Text(
+                                record == null
+                                    ? tr(
+                                        'Сабақты бастау',
+                                        'Начать урок',
+                                        'Start lesson',
+                                      )
+                                    : tr(
+                                        'Қайталау',
+                                        'Повторить урок',
+                                        'Repeat lesson',
+                                      ),
+                                style: TextStyle(
+                                  color: lip,
+                                  fontSize: 16,
+                                  fontWeight: FontWeight.w700,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              const SizedBox(height: 12),
+              TactileButton(
+                lipHeight: 0,
+                height: 66,
+                padding: const EdgeInsets.symmetric(horizontal: 12),
+                onPressed: _openYurt,
+                backgroundColor: qc.surface,
+                lipColor: qc.borderStrong,
+                borderColor: qc.border,
+                child: Row(
+                  children: [
+                    const BarysMascot(mood: BarysMood.greeting, interactive: false, size: 44),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            tr('Киіз үйім', 'Моя юрта', 'My yurt'),
+                            style: const TextStyle(
+                              fontSize: 15,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                          Text(
+                            tr(
+                              '$parts/4 бөлік ашық',
+                              'Открыто $parts/4 частей',
+                              '$parts/4 unlocked',
+                            ),
+                            style: monoStyle(size: 11, color: qc.inkMuted),
+                          ),
+                        ],
+                      ),
+                    ),
+                    YurtWidget(unlockedParts: parts, width: 58, height: 48),
+                    Icon(
+                      Icons.chevron_right_rounded,
+                      color: qc.inkSubtle,
+                      size: 20,
+                    ),
+                  ],
+                ),
+              ),
+              if (errors > 0) ...[
+                const SizedBox(height: 12),
+                TactileButton(
+                  lipHeight: 0,
+                  height: 54,
+                  radius: 14,
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  onPressed: _openMistakes,
+                  backgroundColor: qc.dangerSoft,
+                  lipColor: qc.danger.withValues(alpha: .45),
+                  borderColor: qc.danger.withValues(alpha: .4),
+                  child: Row(
+                    children: [
+                      Container(
+                        padding: const EdgeInsets.all(6),
+                        decoration: BoxDecoration(
+                          color: qc.danger,
+                          borderRadius: BorderRadius.circular(11),
+                        ),
+                        child: const Icon(
+                          Icons.replay_rounded,
+                          color: Colors.white,
+                          size: 18,
+                        ),
+                      ),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              tr(
+                                'Қателер',
+                                'Повторить ошибки',
+                                'Review mistakes',
+                              ),
+                              style: TextStyle(
+                                color: qc.danger,
+                                fontWeight: FontWeight.w700,
+                                fontSize: 13,
+                              ),
+                            ),
+                            Text(
+                              tr(
+                                '$errors сұрақ',
+                                '$errors вопр. на разбор',
+                                '$errors to review',
+                              ),
+                              style: monoStyle(size: 11, color: qc.inkMuted),
+                            ),
+                          ],
+                        ),
+                      ),
+                      Text(
+                        tr('Ашу', 'Открыть', 'Open'),
+                        style: TextStyle(
+                          color: qc.danger,
+                          fontWeight: FontWeight.w700,
+                          fontSize: 12,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+              const SizedBox(height: 14),
+              Row(
+                children: [
+                  Expanded(
+                    child: AnimatedSwitcher(
+                      duration: MediaQuery.disableAnimationsOf(context)
+                          ? Duration.zero
+                          : const Duration(milliseconds: 360),
+                      child: Align(
+                        key: ValueKey(section.id),
+                        alignment: Alignment.centerLeft,
+                        child: Text(
+                          section.title.of(lang),
+                          style: TextStyle(
+                            fontWeight: FontWeight.w700,
+                            color: color,
+                            fontSize: 16,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                  TextButton(
+                    onPressed: () {
+                      final list = bundle.forSubject(id);
+                      showModalBottomSheet<void>(
+                        context: context,
+                        useSafeArea: true,
+                        builder: (sheet) => ListView.builder(
+                          padding: const EdgeInsets.symmetric(vertical: 18),
+                          itemCount: list.length,
+                          itemBuilder: (_, index) {
+                            final item = list[index];
+                            final done = item.lessons
+                                .where(
+                                  (l) => c.completedLessons.containsKey(l.id),
+                                )
+                                .length;
+                            return ListTile(
+                              selected: item == section,
+                              leading: Icon(
+                                c.complete(item)
+                                    ? Icons.check_circle
+                                    : Icons.menu_book_outlined,
+                              ),
+                              title: Text(item.title.of(lang)),
+                              trailing: Text('$done/${item.lessons.length}'),
+                              onTap: () {
+                                c.selectSection(item);
+                                Navigator.pop(sheet);
+                              },
+                            );
+                          },
+                        ),
+                      );
+                    },
+                    child: Text(tr('Бөлімдер', 'Все разделы', 'All sections')),
                   ),
                 ],
               ),
               const SizedBox(height: 8),
-              Text(
-                lesson.title.of(lang),
-                style: TextStyle(
-                  fontSize: 24,
-                  height: 1.16,
-                  fontWeight: FontWeight.w700,
-                  letterSpacing: -.55,
-                  color: qc.ink,
-                ),
-              ),
-              const SizedBox(height: 16),
-              Row(
-                children: [
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        Text(
-                          details,
-                          style: TextStyle(
-                            fontSize: 14,
-                            color: qc.inkMuted,
-                            fontWeight: FontWeight.w500,
+              for (int i = 0; i < units.length; i++)
+                Stack(
+                  clipBehavior: Clip.none,
+                  children: [
+                    if (i < units.length - 1)
+                      Positioned(
+                        left: 0,
+                        top: 30,
+                        width: 75,
+                        height: 76,
+                        child: CustomPaint(
+                          painter: ZigzagSegmentPainter(
+                            fromX: i.isEven ? 33 : 55,
+                            toX: i.isEven ? 55 : 33,
+                            color: qc.borderStrong,
                           ),
                         ),
-                        if (!stacked) ...[const SizedBox(height: 8), button],
-                      ],
-                    ),
-                  ),
-                  const SizedBox(width: 16),
-                  illustration,
-                ],
-              ),
-              if (stacked) ...[const SizedBox(height: 16), button],
-            ],
-          );
-        },
-      ),
-    );
-  }
-}
-
-class _ResourceRow extends StatelessWidget {
-  const _ResourceRow({
-    required this.icon,
-    required this.title,
-    required this.onTap,
-    this.detail,
-    this.trailing,
-  });
-
-  final Widget icon;
-  final String title;
-  final String? detail;
-  final Widget? trailing;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final qc = context.qc;
-    return Semantics(
-      button: true,
-      child: InkWell(
-        borderRadius: BorderRadius.circular(12),
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: 8),
-          child: Row(
-            children: [
-              SizedBox.square(dimension: 40, child: Center(child: icon)),
-              const SizedBox(width: 16),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      title,
-                      style: TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.w600,
-                        color: qc.ink,
+                      ),
+                    Padding(
+                      padding: EdgeInsets.only(
+                        left: i.isEven ? 6 : 28,
+                        bottom: 14,
+                      ),
+                      child: Row(
+                        children: [
+                          TactileCircleNode(
+                            size: 54,
+                            color: unlocked(i) ? qc.accent : qc.surfaceSoft,
+                            lipColor: unlocked(i)
+                                ? qc.accentLip
+                                : qc.borderStrong,
+                            icon: LessonGlyph(
+                              key: ValueKey(units[i].id),
+                              open: unlocked(i),
+                              done: c.completedLessons.containsKey(units[i].id),
+                            ),
+                            onTap: unlocked(i)
+                                ? () => openLesson(context, c, units[i])
+                                : null,
+                          ),
+                          const SizedBox(width: 18),
+                          Expanded(
+                            child: TactileButton(
+                              lipHeight: 0,
+                              height: 62,
+                              radius: 18,
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 12,
+                              ),
+                              onPressed: unlocked(i)
+                                  ? () => openLesson(context, c, units[i])
+                                  : null,
+                              backgroundColor: qc.surface,
+                              lipColor: qc.borderStrong,
+                              borderColor: qc.border,
+                              child: Column(
+                                mainAxisSize: MainAxisSize.min,
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Row(
+                                    children: [
+                                      Text(
+                                        AppCopy.lessonNum(lang, i + 1),
+                                        style: monoStyle(
+                                          size: 11,
+                                          color: unlocked(i)
+                                              ? qc.accentInk
+                                              : qc.inkMuted,
+                                        ),
+                                      ),
+                                      const Spacer(),
+                                      if (unlocked(i))
+                                        StarsRow(
+                                          stars:
+                                              c
+                                                  .completedLessons[units[i].id]
+                                                  ?.stars ??
+                                              0,
+                                        )
+                                      else
+                                        Text(
+                                          tr('Жабық', 'Закрыт', 'Locked'),
+                                          style: monoStyle(
+                                            size: 10,
+                                            color: qc.inkMuted,
+                                          ),
+                                        ),
+                                    ],
+                                  ),
+                                  const SizedBox(height: 3),
+                                  Text(
+                                    units[i].title.of(lang),
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: TextStyle(
+                                      fontSize: 15,
+                                      letterSpacing: -0.45,
+                                      fontWeight: FontWeight.w700,
+                                      color: unlocked(i)
+                                          ? qc.ink
+                                          : qc.inkSubtle,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ),
+                        ],
                       ),
                     ),
-                    if (detail != null)
-                      Text(
-                        detail!,
-                        style: TextStyle(fontSize: 13, color: qc.inkMuted),
-                      ),
                   ],
                 ),
-              ),
-              ?trailing,
-              const SizedBox(width: 8),
-              Icon(Icons.chevron_right_rounded, color: qc.inkMuted, size: 20),
+              if (c.complete(section))
+                OutlinedButton.icon(
+                  onPressed: () => c.setTab(1),
+                  icon: const Icon(Icons.fact_check_outlined),
+                  label: Text(
+                    tr('Тесттерге өту', 'Перейти к тестам', 'Go to tests'),
+                  ),
+                ),
             ],
           ),
         ),
-      ),
+      ],
     );
   }
 }

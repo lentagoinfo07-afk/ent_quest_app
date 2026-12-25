@@ -17,7 +17,7 @@ class ProfileScreen extends StatelessWidget {
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
       ),
-      builder: (_) => FlatControls(child: _AuthSheet(controller: controller)),
+      builder: (_) => _AuthSheet(controller: controller),
     );
   }
 
@@ -195,13 +195,13 @@ class ProfileScreen extends StatelessWidget {
               style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 20),
             ),
             for (final entry in options.entries) ...[
-              const SizedBox(height: 8),
+              const SizedBox(height: 10),
               TactileButton(
                 height: 56,
-                lipHeight: 0,
                 backgroundColor: entry.key == selected
                     ? qc.accentSoft
-                    : Colors.transparent,
+                    : qc.surface,
+                borderColor: entry.key == selected ? qc.accent : qc.border,
                 lipColor: entry.key == selected
                     ? qc.accentLip
                     : qc.borderStrong,
@@ -247,405 +247,443 @@ class ProfileScreen extends StatelessWidget {
       c.setDailyGoal,
     );
 
+    Widget panel(Widget child) => Container(
+      decoration: BoxDecoration(
+        color: qc.surface,
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: qc.border, width: 1.5),
+        boxShadow: [
+          BoxShadow(color: qc.borderStrong, offset: const Offset(0, 3)),
+        ],
+      ),
+      child: Material(type: MaterialType.transparency, child: child),
+    );
     Widget row(
       IconData icon,
+      Color color,
+      Color soft,
       String label,
       VoidCallback tap, {
       Widget? trailing,
-      Color? color,
     }) => ListTile(
-      minLeadingWidth: 24,
-      horizontalTitleGap: 16,
-      contentPadding: EdgeInsets.zero,
-      leading: Icon(icon, size: 24, color: color ?? qc.inkMuted),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+      contentPadding: const EdgeInsets.symmetric(horizontal: 12),
+      leading: Container(
+        padding: const EdgeInsets.all(7),
+        decoration: BoxDecoration(
+          color: soft,
+          borderRadius: BorderRadius.circular(11),
+        ),
+        child: Icon(icon, color: color, size: 20),
+      ),
       title: Text(
         label,
         style: TextStyle(
           fontSize: 15,
           fontWeight: FontWeight.w600,
-          color: color ?? qc.ink,
+          color: color == qc.danger ? qc.danger : qc.ink,
         ),
       ),
       onTap: tap,
       trailing:
           trailing ?? Icon(Icons.chevron_right_rounded, color: qc.inkSubtle),
     );
-    final divider = Divider(height: 1, indent: 40, color: qc.border);
-    const heading = TextStyle(fontSize: 18, fontWeight: FontWeight.w700);
+    const divider = Divider(height: 1, indent: 62, endIndent: 14);
+    const heading = TextStyle(fontSize: 19, fontWeight: FontWeight.w700);
     final dark = c.themeMode == ThemeMode.dark;
-    return FlatControls(
-      child: Material(
-        color: qc.canvas,
-        child: Column(
-          children: [
-            QadamTopBar(
-              lang: lang,
-              streak: c.streak,
-              xp: c.xp,
-              hearts: c.hearts,
-            ),
-            Expanded(
-              child: ListView(
-                padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
-                children: [
-                  Row(
-                    children: [
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              name,
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
-                              style: TextStyle(
-                                fontSize: 26,
-                                height: 1.15,
-                                color: qc.ink,
-                                fontWeight: FontWeight.w700,
-                              ),
-                            ),
-                            const SizedBox(height: 8),
-                            Text(
-                              isSignedIn
-                                  ? tr(
-                                      'Аккаунтқа кірдің',
-                                      'Вход выполнен',
-                                      'Signed in',
-                                    )
-                                  : tr(
-                                      'Прогресс осы құрылғыда сақталады',
-                                      'Прогресс сохраняется на этом устройстве',
-                                      'Progress is saved on this device',
-                                    ),
-                              style: TextStyle(
-                                color: qc.inkMuted,
-                                fontSize: 14,
-                                height: 1.3,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                      BarysMascot(
-                        mood: reached
-                            ? BarysMood.celebrating
-                            : BarysMood.greeting,
-                        size: 96,
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 8),
-                  Row(
-                    children: [
-                      for (final stat in [
-                        (
-                          tr('Сабақ', 'Уроки', 'Lessons'),
-                          '$doneCount/${c.content!.lessons.length}',
-                        ),
-                        (
-                          tr('Жетістік', 'Награды', 'Awards'),
-                          '$badges/${achievements.length}',
-                        ),
-                        (
-                          tr('Киіз үй', 'Юрта', 'Yurt'),
-                          '${c.unlockedYurtParts}/4',
-                        ),
-                      ])
+    return Column(
+      children: [
+        QadamTopBar(lang: lang, streak: c.streak, xp: c.xp, hearts: c.hearts),
+        Expanded(
+          child: ListView(
+            padding: const EdgeInsets.fromLTRB(14, 14, 14, 30),
+            children: [
+              Container(
+                padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
+                decoration: BoxDecoration(
+                  color: const Color(0xff147566),
+                  borderRadius: BorderRadius.circular(22),
+                  boxShadow: const [
+                    BoxShadow(color: Color(0xff095044), offset: Offset(0, 5)),
+                  ],
+                ),
+                child: Column(
+                  children: [
+                    Row(
+                      children: [
                         Expanded(
                           child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(
-                                stat.$2,
-                                style: monoStyle(size: 20, color: qc.ink),
-                              ),
-                              const SizedBox(height: 4),
-                              Text(
-                                stat.$1,
-                                style: TextStyle(
-                                  color: qc.inkMuted,
-                                  fontSize: 13,
-                                  fontWeight: FontWeight.w500,
+                                name,
+                                maxLines: 2,
+                                overflow: TextOverflow.ellipsis,
+                                style: const TextStyle(
+                                  fontSize: 24,
+                                  height: 1.1,
+                                  color: Colors.white,
+                                  fontWeight: FontWeight.w700,
                                 ),
-                                textAlign: TextAlign.center,
+                              ),
+                              const SizedBox(height: 7),
+                              Text(
+                                isSignedIn
+                                    ? tr(
+                                        'Аккаунтқа кірдің',
+                                        'Вход выполнен',
+                                        'Signed in',
+                                      )
+                                    : tr(
+                                        'Прогресс осы құрылғыда сақталады',
+                                        'Прогресс сохраняется на этом устройстве',
+                                        'Progress is saved on this device',
+                                      ),
+                                style: const TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 13,
+                                  height: 1.3,
+                                ),
                               ),
                             ],
                           ),
                         ),
-                    ],
-                  ),
-                  const SizedBox(height: 24),
-                  TactileButton(
-                    height: 80,
-                    padding: const EdgeInsets.symmetric(horizontal: 16),
-                    backgroundColor: qc.accentSoft,
-                    lipColor: Colors.transparent,
-                    onPressed: changeGoal,
-                    child: Row(
-                      children: [
-                        Icon(
-                          reached
-                              ? Icons.check_circle_rounded
-                              : Icons.track_changes_rounded,
-                          size: 32,
-                          color: qc.accentInk,
+                        BarysMascot(
+                          mood: reached
+                              ? BarysMood.celebrating
+                              : BarysMood.greeting,
+                          size: 96,
                         ),
-                        const SizedBox(width: 12),
-                        Expanded(
-                          child: Column(
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            children: [
-                              Row(
+                      ],
+                    ),
+                    const SizedBox(height: 10),
+                    Row(
+                      children: [
+                        for (final stat in [
+                          (
+                            tr('Сабақ', 'Уроки', 'Lessons'),
+                            '$doneCount/${c.content!.lessons.length}',
+                          ),
+                          (
+                            tr('Жетістік', 'Награды', 'Awards'),
+                            '$badges/${achievements.length}',
+                          ),
+                          (
+                            tr('Киіз үй', 'Юрта', 'Yurt'),
+                            '${c.unlockedYurtParts}/4',
+                          ),
+                        ])
+                          Expanded(
+                            child: Container(
+                              margin: const EdgeInsets.symmetric(horizontal: 3),
+                              padding: const EdgeInsets.symmetric(
+                                vertical: 9,
+                                horizontal: 4,
+                              ),
+                              decoration: BoxDecoration(
+                                color: Colors.white.withValues(alpha: .14),
+                                borderRadius: BorderRadius.circular(12),
+                              ),
+                              child: Column(
                                 children: [
-                                  Expanded(
-                                    child: Text(
-                                      goalTitle,
-                                      style: const TextStyle(
-                                        fontSize: 15,
-                                        fontWeight: FontWeight.w700,
-                                      ),
+                                  Text(
+                                    stat.$2,
+                                    style: monoStyle(
+                                      size: 17,
+                                      color: Colors.white,
                                     ),
                                   ),
-                                  Text(
-                                    '$today / $goal',
-                                    style: monoStyle(
-                                      size: 13,
-                                      color: qc.accentInk,
+                                  FittedBox(
+                                    child: Text(
+                                      stat.$1,
+                                      style: const TextStyle(
+                                        color: Colors.white,
+                                        fontWeight: FontWeight.w600,
+                                        fontSize: 12,
+                                      ),
                                     ),
                                   ),
                                 ],
                               ),
-                              const SizedBox(height: 8),
-                              TweenAnimationBuilder<double>(
-                                duration:
-                                    MediaQuery.disableAnimationsOf(context)
-                                    ? Duration.zero
-                                    : const Duration(milliseconds: 420),
-                                tween: Tween(
-                                  begin: 0,
-                                  end: (today / goal).clamp(0.0, 1.0),
+                            ),
+                          ),
+                      ],
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 18),
+              TactileButton(
+                height: 82,
+                padding: const EdgeInsets.symmetric(horizontal: 14),
+                backgroundColor: qc.surface,
+                lipColor: qc.borderStrong,
+                borderColor: qc.border,
+                onPressed: changeGoal,
+                child: Row(
+                  children: [
+                    Icon(
+                      reached
+                          ? Icons.check_circle_rounded
+                          : Icons.track_changes_rounded,
+                      size: 34,
+                      color: reached ? qc.accent : qc.history,
+                    ),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Row(
+                            children: [
+                              Expanded(
+                                child: Text(
+                                  goalTitle,
+                                  style: const TextStyle(
+                                    fontSize: 15,
+                                    fontWeight: FontWeight.w700,
+                                  ),
                                 ),
-                                builder: (_, v, child) =>
-                                    LinearProgressIndicator(
-                                      value: v,
-                                      color: qc.accent,
-                                      minHeight: 8,
-                                      backgroundColor: qc.accent.withValues(
-                                        alpha: .16,
-                                      ),
-                                      borderRadius: BorderRadius.circular(8),
-                                    ),
+                              ),
+                              Text(
+                                '$today / $goal',
+                                style: monoStyle(size: 13, color: qc.accentInk),
                               ),
                             ],
                           ),
-                        ),
-                        const SizedBox(width: 12),
-                        Icon(
-                          Icons.edit_outlined,
-                          color: qc.accentInk,
-                          size: 20,
-                        ),
-                      ],
-                    ),
-                  ),
-                  const SizedBox(height: 24),
-                  Text(
-                    tr('Жетістіктер', 'Достижения', 'Achievements'),
-                    style: heading,
-                  ),
-                  const SizedBox(height: 8),
-                  Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      for (final (i, a) in achievements.indexed) ...[
-                        if (i > 0) const SizedBox(width: 8),
-                        Expanded(
-                          child: TactileButton(
-                            height: 104,
-                            radius: 16,
-                            padding: EdgeInsets.zero,
-                            backgroundColor: Colors.transparent,
-                            lipColor: Colors.transparent,
-                            onPressed: () => showModalBottomSheet<void>(
-                              context: context,
-                              showDragHandle: true,
-                              useSafeArea: true,
-                              backgroundColor: qc.canvas,
-                              builder: (_) => SingleChildScrollView(
-                                padding: const EdgeInsets.fromLTRB(
-                                  24,
-                                  0,
-                                  24,
-                                  34,
-                                ),
-                                child: Column(
-                                  mainAxisSize: MainAxisSize.min,
-                                  children: [
-                                    Icon(a.$2, size: 62, color: qc.amber),
-                                    Text(a.$1, style: heading),
-                                    const SizedBox(height: 8),
-                                    Text(hints[i], textAlign: TextAlign.center),
-                                    const SizedBox(height: 12),
-                                    Text(
-                                      a.$3
-                                          ? tr('Ашылды', 'Получено', 'Unlocked')
-                                          : tr(
-                                              'Әлі ашылмады',
-                                              'Пока закрыто',
-                                              'Locked',
-                                            ),
-                                      style: TextStyle(
-                                        color: a.$3
-                                            ? qc.accentInk
-                                            : qc.inkMuted,
-                                        fontWeight: FontWeight.w700,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
+                          const SizedBox(height: 9),
+                          TweenAnimationBuilder<double>(
+                            duration: MediaQuery.disableAnimationsOf(context)
+                                ? Duration.zero
+                                : const Duration(milliseconds: 420),
+                            tween: Tween(
+                              begin: 0,
+                              end: (today / goal).clamp(0.0, 1.0),
                             ),
+                            builder: (_, v, child) => LinearProgressIndicator(
+                              value: v,
+                              color: qc.accent,
+                              minHeight: 8,
+                              backgroundColor: qc.surfaceSoft,
+                              borderRadius: BorderRadius.circular(6),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                    const SizedBox(width: 12),
+                    Icon(Icons.edit_rounded, color: qc.inkMuted, size: 18),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 18),
+              Text(
+                tr('Жетістіктер', 'Достижения', 'Achievements'),
+                style: heading,
+              ),
+              const SizedBox(height: 10),
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  for (final (i, a) in achievements.indexed) ...[
+                    if (i > 0) const SizedBox(width: 7),
+                    Expanded(
+                      child: TactileButton(
+                        height: 105,
+                        radius: 15,
+                        padding: const EdgeInsets.symmetric(horizontal: 3),
+                        backgroundColor: a.$3 ? qc.amberSoft : qc.surface,
+                        borderColor: a.$3 ? qc.amber : qc.border,
+                        lipColor: a.$3 ? qc.amberLip : qc.borderStrong,
+                        onPressed: () => showModalBottomSheet<void>(
+                          context: context,
+                          showDragHandle: true,
+                          useSafeArea: true,
+                          backgroundColor: qc.canvas,
+                          builder: (_) => SingleChildScrollView(
+                            padding: const EdgeInsets.fromLTRB(24, 0, 24, 34),
                             child: Column(
-                              mainAxisAlignment: MainAxisAlignment.center,
+                              mainAxisSize: MainAxisSize.min,
                               children: [
-                                Stack(
-                                  clipBehavior: Clip.none,
-                                  children: [
-                                    CircleAvatar(
-                                      radius: 24,
-                                      backgroundColor: a.$3
-                                          ? qc.accentSoft
-                                          : qc.surfaceSoft,
-                                      child: Icon(
-                                        a.$2,
-                                        color: a.$3
-                                            ? qc.accentInk
-                                            : qc.inkSubtle,
-                                        size: 28,
-                                      ),
-                                    ),
-                                    Positioned(
-                                      right: -4,
-                                      bottom: -2,
-                                      child: Icon(
-                                        a.$3
-                                            ? Icons.check_circle_rounded
-                                            : Icons.lock_rounded,
-                                        size: 16,
-                                        color: a.$3 ? qc.accent : qc.inkMuted,
-                                      ),
-                                    ),
-                                  ],
-                                ),
+                                Icon(a.$2, size: 62, color: qc.amber),
+                                Text(a.$1, style: heading),
                                 const SizedBox(height: 8),
-                                SizedBox(
-                                  height: 40,
-                                  child: Center(
-                                    child: Text(
-                                      a.$1,
-                                      maxLines: 2,
-                                      overflow: TextOverflow.ellipsis,
-                                      textAlign: TextAlign.center,
-                                      style: const TextStyle(
-                                        fontWeight: FontWeight.w600,
-                                        fontSize: 12,
-                                        height: 1.15,
-                                      ),
-                                    ),
+                                Text(hints[i], textAlign: TextAlign.center),
+                                const SizedBox(height: 12),
+                                Text(
+                                  a.$3
+                                      ? tr('Ашылды', 'Получено', 'Unlocked')
+                                      : tr(
+                                          'Әлі ашылмады',
+                                          'Пока закрыто',
+                                          'Locked',
+                                        ),
+                                  style: TextStyle(
+                                    color: a.$3 ? qc.accentInk : qc.inkMuted,
+                                    fontWeight: FontWeight.w700,
                                   ),
                                 ),
                               ],
                             ),
                           ),
                         ),
-                      ],
-                    ],
-                  ),
-                  const SizedBox(height: 24),
-                  Text(
-                    tr('Баптаулар', 'Настройки', 'Settings'),
-                    style: heading,
-                  ),
-                  const SizedBox(height: 8),
-                  row(
-                    Icons.translate_rounded,
-                    languageTitle,
-                    () => choose(languageTitle, languages, lang, c.setLanguage),
-                    trailing: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Text(
-                          languages[lang] ?? lang,
-                          style: TextStyle(color: qc.inkMuted),
+                        child: Column(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            Stack(
+                              clipBehavior: Clip.none,
+                              children: [
+                                CircleAvatar(
+                                  radius: 21,
+                                  backgroundColor: a.$3
+                                      ? qc.amber
+                                      : qc.surfaceSoft,
+                                  child: Icon(
+                                    a.$2,
+                                    color: a.$3 ? Colors.white : qc.inkSubtle,
+                                    size: 28,
+                                  ),
+                                ),
+                                Positioned(
+                                  right: -4,
+                                  bottom: -2,
+                                  child: Icon(
+                                    a.$3
+                                        ? Icons.check_circle_rounded
+                                        : Icons.lock_rounded,
+                                    size: 16,
+                                    color: a.$3 ? qc.accent : qc.inkMuted,
+                                  ),
+                                ),
+                              ],
+                            ),
+                            const SizedBox(height: 7),
+                            SizedBox(
+                              height: 32,
+                              child: Center(
+                                child: Text(
+                                  a.$1,
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                  textAlign: TextAlign.center,
+                                  style: const TextStyle(
+                                    fontWeight: FontWeight.w600,
+                                    fontSize: 12,
+                                    height: 1.15,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ],
                         ),
-                        Icon(Icons.chevron_right_rounded, color: qc.inkMuted),
-                      ],
+                      ),
                     ),
-                  ),
-                  divider,
-                  row(
-                    Icons.dark_mode_rounded,
-                    tr('Қараңғы режим', 'Тёмная тема', 'Dark mode'),
-                    () =>
-                        c.setThemeMode(dark ? ThemeMode.light : ThemeMode.dark),
-                    trailing: Switch(
-                      activeTrackColor: qc.accent,
-                      value: dark,
-                      onChanged: (v) =>
-                          c.setThemeMode(v ? ThemeMode.dark : ThemeMode.light),
-                    ),
-                  ),
-                  divider,
-                  row(
-                    c.soundEnabled
-                        ? Icons.volume_up_rounded
-                        : Icons.volume_off_rounded,
-                    tr('Дыбыс', 'Звук', 'Sound'),
-                    c.toggleSound,
-                    trailing: Switch(
-                      activeTrackColor: qc.accent,
-                      value: c.soundEnabled,
-                      onChanged: (_) => c.toggleSound(),
-                    ),
-                  ),
-                  const SizedBox(height: 24),
-                  Text(tr('Аккаунт', 'Аккаунт', 'Account'), style: heading),
-                  const SizedBox(height: 8),
-                  row(
-                    isSignedIn ? Icons.logout_rounded : Icons.login_rounded,
-                    isSignedIn
-                        ? tr('Шығу', 'Выйти', 'Sign out')
-                        : tr('Кіру', 'Войти', 'Sign in'),
-                    isSignedIn
-                        ? () => c.supabase.signOut()
-                        : () => _openAuthSheet(context),
-                    color: qc.accentInk,
-                  ),
-                  divider,
-                  row(
-                    isSignedIn
-                        ? Icons.delete_outline_rounded
-                        : Icons.restart_alt_rounded,
-                    isSignedIn
-                        ? tr(
-                            'Аккаунтты жою',
-                            'Удалить аккаунт',
-                            'Delete account',
-                          )
-                        : tr(
-                            'Прогресті тазалау',
-                            'Сбросить прогресс',
-                            'Reset progress',
-                          ),
-                    () => _confirmResetOrDelete(context),
-                    color: qc.danger,
-                  ),
+                  ],
                 ],
               ),
-            ),
-          ],
+              const SizedBox(height: 20),
+              Text(tr('Баптаулар', 'Настройки', 'Settings'), style: heading),
+              const SizedBox(height: 10),
+              panel(
+                Column(
+                  children: [
+                    row(
+                      Icons.translate_rounded,
+                      qc.math,
+                      qc.mathSoft,
+                      languageTitle,
+                      () =>
+                          choose(languageTitle, languages, lang, c.setLanguage),
+                      trailing: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Text(
+                            languages[lang] ?? lang,
+                            style: TextStyle(color: qc.inkMuted),
+                          ),
+                          Icon(Icons.chevron_right_rounded, color: qc.inkMuted),
+                        ],
+                      ),
+                    ),
+                    divider,
+                    row(
+                      Icons.dark_mode_rounded,
+                      qc.reading,
+                      qc.readingSoft,
+                      tr('Қараңғы режим', 'Тёмная тема', 'Dark mode'),
+                      () => c.setThemeMode(
+                        dark ? ThemeMode.light : ThemeMode.dark,
+                      ),
+                      trailing: Switch(
+                        activeTrackColor: qc.accent,
+                        value: dark,
+                        onChanged: (v) => c.setThemeMode(
+                          v ? ThemeMode.dark : ThemeMode.light,
+                        ),
+                      ),
+                    ),
+                    divider,
+                    row(
+                      c.soundEnabled
+                          ? Icons.volume_up_rounded
+                          : Icons.volume_off_rounded,
+                      qc.amber,
+                      qc.amberSoft,
+                      tr('Дыбыс', 'Звук', 'Sound'),
+                      c.toggleSound,
+                      trailing: Switch(
+                        activeTrackColor: qc.accent,
+                        value: c.soundEnabled,
+                        onChanged: (_) => c.toggleSound(),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 20),
+              Text(tr('Аккаунт', 'Аккаунт', 'Account'), style: heading),
+              const SizedBox(height: 10),
+              panel(
+                Column(
+                  children: [
+                    row(
+                      isSignedIn ? Icons.logout_rounded : Icons.login_rounded,
+                      qc.accentInk,
+                      qc.accentSoft,
+                      isSignedIn
+                          ? tr('Шығу', 'Выйти', 'Sign out')
+                          : tr('Кіру', 'Войти', 'Sign in'),
+                      isSignedIn
+                          ? () => c.supabase.signOut()
+                          : () => _openAuthSheet(context),
+                    ),
+                    divider,
+                    row(
+                      isSignedIn
+                          ? Icons.delete_outline_rounded
+                          : Icons.restart_alt_rounded,
+                      qc.danger,
+                      qc.dangerSoft,
+                      isSignedIn
+                          ? tr(
+                              'Аккаунтты жою',
+                              'Удалить аккаунт',
+                              'Delete account',
+                            )
+                          : tr(
+                              'Прогресті тазалау',
+                              'Сбросить прогресс',
+                              'Reset progress',
+                            ),
+                      () => _confirmResetOrDelete(context),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
         ),
-      ),
+      ],
     );
   }
 }
@@ -706,11 +744,11 @@ class _AuthSheetState extends State<_AuthSheet> {
     final lang = widget.controller.lang;
     final configured = widget.controller.supabase.isConfigured;
 
-    return SingleChildScrollView(
+    return Padding(
       padding: EdgeInsets.fromLTRB(
-        16,
-        24,
-        16,
+        20,
+        20,
+        20,
         MediaQuery.of(context).viewInsets.bottom + 24,
       ),
       child: Column(
@@ -726,7 +764,7 @@ class _AuthSheetState extends State<_AuthSheet> {
                     en: 'Create account',
                   )
                 : AppCopy.tr(lang, kk: 'Кіру', ru: 'Вход', en: 'Sign in'),
-            style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w700),
+            style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w700),
           ),
           const SizedBox(height: 8),
           if (!configured) ...[
@@ -764,7 +802,7 @@ class _AuthSheetState extends State<_AuthSheet> {
                 ),
               ),
             ),
-            const SizedBox(height: 8),
+            const SizedBox(height: 10),
           ],
           TextField(
             controller: _emailCtrl,
@@ -776,7 +814,7 @@ class _AuthSheetState extends State<_AuthSheet> {
               ),
             ),
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 10),
           TextField(
             controller: _passCtrl,
             obscureText: true,
@@ -821,7 +859,7 @@ class _AuthSheetState extends State<_AuthSheet> {
               ),
             ),
           ),
-          const SizedBox(height: 8),
+          const SizedBox(height: 10),
           TactileButton(
             backgroundColor: qc.surface,
             lipColor: qc.borderStrong,

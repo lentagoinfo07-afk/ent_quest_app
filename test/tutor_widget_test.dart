@@ -1,4 +1,5 @@
 import 'package:ent_quest_app/main.dart';
+import 'package:ent_quest_app/screens/home_screen.dart';
 import 'package:ent_quest_app/services/supabase_service.dart';
 import 'package:ent_quest_app/state/qadam_controller.dart';
 import 'package:ent_quest_app/theme/qadam_theme.dart';
@@ -52,6 +53,36 @@ Future<void> _tap(WidgetTester t, Finder target) async {
 }
 
 void main() {
+  testWidgets('Dark tutor colors stay inside the tutor page', (t) async {
+    final c = await _setup(t);
+    c.themeMode = ThemeMode.dark;
+    await t.pumpWidget(QadamApp(controller: c));
+    await t.pump();
+
+    const appCanvas = Color(0xFF111312);
+    const tutorCanvas = Color(0xFF101716);
+    final home = find.byType(HomeScreen);
+    final tutor = find.byType(TutorScreen);
+    final badge = find.text('AI');
+
+    void expectAppColors(Finder page) {
+      expect(t.element(page).qc.canvas, appCanvas);
+      expect(t.element(badge).qc.canvas, appCanvas);
+      expect(t.element(find.text('Жол')).qc.surface, const Color(0xFF191C1A));
+    }
+
+    expectAppColors(home);
+    await _tap(t, find.ancestor(of: badge, matching: find.byType(InkWell)));
+    expectAppColors(tutor);
+    final input = find.descendant(of: tutor, matching: find.byType(TextField));
+    expect(t.element(input).qc.canvas, tutorCanvas);
+
+    await _tap(t, find.text('Жол'));
+    expectAppColors(home);
+    expect(tutor, findsNothing);
+    await t.pumpWidget(const SizedBox());
+  });
+
   testWidgets(
     'Short screens open long quizzes at the question and restore chats',
     (t) async {

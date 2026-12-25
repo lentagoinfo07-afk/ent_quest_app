@@ -9,6 +9,7 @@ import '../widgets/steppe_landscape.dart';
 import 'tutor_history.dart';
 import 'tutor_models.dart';
 import 'tutor_service.dart';
+import 'tutor_theme.dart';
 
 part 'tutor_widgets.dart';
 part 'tutor_sheets.dart';
@@ -28,7 +29,9 @@ class TutorScreen extends StatelessWidget {
   final bool mistake;
 
   @override
-  Widget build(BuildContext context) => ListenableBuilder(
+  Widget build(BuildContext context) => TutorTheme(child: _body());
+
+  Widget _body() => ListenableBuilder(
     listenable: controller,
     builder: (context, _) {
       final kk = controller.lang == 'kk';

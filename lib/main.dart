@@ -116,7 +116,7 @@ class _MainShell extends StatelessWidget {
       bottomNavigationBar: Container(
         decoration: BoxDecoration(
           color: qc.surface,
-          border: Border(top: BorderSide(color: qc.border, width: 1)),
+          border: Border(top: BorderSide(color: qc.border, width: 1.5)),
         ),
         child: SafeArea(
           top: false,
@@ -199,36 +199,26 @@ class _BarysTab extends StatelessWidget {
         selected: active,
         button: true,
         child: InkWell(
-          onTap: () {
-            FocusManager.instance.primaryFocus?.unfocus();
-            controller.setTab(2);
-          },
+          onTap: () => controller.setTab(2),
           borderRadius: BorderRadius.circular(16),
           child: ExcludeSemantics(
             child: Container(
-              height: 54,
+              height: 52,
               alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: active ? qc.accentSoft : null,
+                borderRadius: BorderRadius.circular(16),
+              ),
               child: Stack(
                 alignment: Alignment.center,
                 children: [
-                  DecoratedBox(
-                    decoration: BoxDecoration(
-                      shape: BoxShape.circle,
-                      color: qc.accentSoft,
-                      border: Border.all(
-                        width: 1.5,
-                        color: active ? qc.accentInk : Colors.transparent,
-                      ),
-                    ),
-                    child: const SizedBox.square(dimension: 52),
-                  ),
                   Padding(
-                    padding: const EdgeInsets.only(right: 6),
+                    padding: const EdgeInsets.only(right: 9),
                     child: Image.asset(
                       BarysMascot.assetFor(
                         locked ? BarysMood.sleeping : BarysMood.greeting,
                       ),
-                      height: 42,
+                      height: 44,
                     ),
                   ),
                   Positioned(
@@ -236,7 +226,7 @@ class _BarysTab extends StatelessWidget {
                     right: 0,
                     child: DecoratedBox(
                       decoration: BoxDecoration(
-                        color: locked ? qc.inkMuted : qc.accentInk,
+                        color: locked ? qc.inkMuted : qc.accent,
                         borderRadius: BorderRadius.circular(7),
                       ),
                       child: Padding(
@@ -245,15 +235,15 @@ class _BarysTab extends StatelessWidget {
                           vertical: 1,
                         ),
                         child: locked
-                            ? Icon(
+                            ? const Icon(
                                 Icons.lock_outline,
-                                color: qc.canvas,
+                                color: Colors.white,
                                 size: 13,
                               )
-                            : Text(
+                            : const Text(
                                 'AI',
                                 style: TextStyle(
-                                  color: qc.canvas,
+                                  color: Colors.white,
                                   fontWeight: FontWeight.w900,
                                   fontSize: 11,
                                 ),
@@ -288,52 +278,37 @@ class _BottomItem extends StatelessWidget {
   Widget build(BuildContext context) {
     final qc = context.qc;
     return Expanded(
-      child: Semantics(
-        selected: active,
-        button: true,
-        child: InkWell(
-          borderRadius: BorderRadius.circular(16),
-          onTap: () {
-            FocusManager.instance.primaryFocus?.unfocus();
-            onTap();
-          },
-          child: Padding(
-            padding: const EdgeInsets.symmetric(vertical: 4),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                AnimatedContainer(
-                  width: 46,
-                  height: 28,
-                  duration: MediaQuery.disableAnimationsOf(context)
-                      ? Duration.zero
-                      : const Duration(milliseconds: 180),
-                  decoration: BoxDecoration(
-                    color: active ? qc.accentSoft : Colors.transparent,
-                    borderRadius: BorderRadius.circular(14),
-                  ),
-                  child: Icon(
-                    icon,
-                    size: 23,
+      child: GestureDetector(
+        onTap: () {
+          FocusManager.instance.primaryFocus?.unfocus();
+          onTap();
+        },
+        behavior: HitTestBehavior.opaque,
+        child: Container(
+          padding: const EdgeInsets.symmetric(vertical: 7),
+          decoration: BoxDecoration(
+            color: active ? (qc.accentSoft) : Colors.transparent,
+            borderRadius: BorderRadius.circular(14),
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Icon(icon, size: 22, color: active ? qc.accentInk : qc.inkMuted),
+              const SizedBox(height: 2),
+              FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  label,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    fontSize: 11,
+                    fontWeight: FontWeight.w600,
                     color: active ? qc.accentInk : qc.inkMuted,
                   ),
                 ),
-                const SizedBox(height: 3),
-                FittedBox(
-                  fit: BoxFit.scaleDown,
-                  child: Text(
-                    label,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: TextStyle(
-                      fontSize: 11,
-                      fontWeight: FontWeight.w600,
-                      color: active ? qc.accentInk : qc.inkMuted,
-                    ),
-                  ),
-                ),
-              ],
-            ),
+              ),
+            ],
           ),
         ),
       ),
