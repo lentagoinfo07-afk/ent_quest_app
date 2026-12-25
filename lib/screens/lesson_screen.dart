@@ -1,3 +1,4 @@
+import '../widgets/motion.dart';
 import '../widgets/option_button.dart';
 import '../data/repository.dart';
 import 'package:flutter/material.dart';
@@ -426,7 +427,7 @@ class _LessonScreenState extends State<LessonScreen>
                       const SizedBox(width: 10),
                       Row(
                         children: [
-                          Icon(Icons.favorite_rounded, size: 17, color: qc.danger),
+                          LifeGlyph(count:c.hearts),
                           const SizedBox(width: 4),
                           Text('${c.hearts}', style: monoStyle(size: 13, color: qc.danger)),
                         ],

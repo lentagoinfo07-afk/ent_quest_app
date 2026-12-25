@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -187,6 +188,9 @@ ThemeData buildQadamTheme(Brightness brightness) {
   final baseText = isDark ? ThemeData.dark().textTheme : ThemeData.light().textTheme;
 
   return ThemeData(
+    pageTransitionsTheme: kIsWeb ? PageTransitionsTheme(
+      builders: {for (final platform in TargetPlatform.values) platform: const FadeForwardsPageTransitionsBuilder()},
+    ) : null,
     useMaterial3: true,
     brightness: brightness,
     scaffoldBackgroundColor: palette.canvas,

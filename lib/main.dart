@@ -86,12 +86,26 @@ class _MainShell extends StatelessWidget {
         child: Center(
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 460),
-            child: IndexedStack(
-              index: c.tabIndex,
-              children: [
-                for (int i = 0; i < pages.length; i++)
-                  TickerMode(enabled: c.tabIndex == i, child: pages[i]),
-              ],
+            child: TweenAnimationBuilder<double>(
+              duration: MediaQuery.disableAnimationsOf(context)
+                  ? Duration.zero
+                  : const Duration(milliseconds: 260),
+              curve: Curves.easeOutCubic,
+              tween: Tween(end: c.tabIndex.toDouble()),
+              builder: (_, v, child) {
+                final d = (v - c.tabIndex).clamp(-1.0, 1.0);
+                return Transform.translate(
+                  offset: Offset(-14 * d, 0),
+                  child: Opacity(opacity: 1 - .24 * d.abs(), child: child),
+                );
+              },
+              child: IndexedStack(
+                index: c.tabIndex,
+                children: [
+                  for (int i = 0; i < pages.length; i++)
+                    TickerMode(enabled: c.tabIndex == i, child: pages[i]),
+                ],
+              ),
             ),
           ),
         ),

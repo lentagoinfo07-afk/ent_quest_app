@@ -197,13 +197,17 @@ class _ProgressScreenState extends State<ProgressScreen> {
                                                         : 4,
                                                   ),
                                                   child: TweenAnimationBuilder<double>(
+                                                    key: ValueKey(
+                                                      c.tabIndex == 2,
+                                                    ),
                                                     duration:
                                                         MediaQuery.disableAnimationsOf(
                                                           context,
                                                         )
                                                         ? Duration.zero
-                                                        : const Duration(
-                                                            milliseconds: 450,
+                                                        : Duration(
+                                                            milliseconds:
+                                                                650 + i * 45,
                                                           ),
                                                     curve: Curves.easeOutCubic,
                                                     tween: Tween(
@@ -397,12 +401,20 @@ class _ProgressScreenState extends State<ProgressScreen> {
                     ],
                   ),
                   const SizedBox(height: 8),
-                  LinearProgressIndicator(
-                    value: c.points(s) / s.entPoints,
-                    color: qc.math,
-                    backgroundColor: qc.border,
-                    minHeight: 7,
-                    borderRadius: BorderRadius.circular(8),
+                  TweenAnimationBuilder<double>(
+                    key: ValueKey((s.id, c.tabIndex == 2)),
+                    duration: MediaQuery.disableAnimationsOf(context)
+                        ? Duration.zero
+                        : const Duration(milliseconds: 680),
+                    tween: Tween(begin: 0, end: c.points(s) / s.entPoints),
+                    curve: Curves.easeOutCubic,
+                    builder: (_, v, child) => LinearProgressIndicator(
+                      value: v,
+                      color: qc.math,
+                      backgroundColor: qc.border,
+                      minHeight: 7,
+                      borderRadius: BorderRadius.circular(8),
+                    ),
                   ),
                 ],
               ],

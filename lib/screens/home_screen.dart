@@ -1,3 +1,4 @@
+import '../widgets/motion.dart';
 import 'history5_screen.dart';
 import 'package:flutter/material.dart';
 import '../data/i18n.dart';
@@ -310,7 +311,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 borderColor: qc.border,
                 child: Row(
                   children: [
-                    const BarysMascot(mood: BarysMood.greeting, size: 44),
+                    const BarysMascot(mood: BarysMood.greeting, interactive: false, size: 44),
                     const SizedBox(width: 10),
                     Expanded(
                       child: Column(
@@ -502,16 +503,10 @@ class _HomeScreenState extends State<HomeScreen> {
                             lipColor: unlocked(i)
                                 ? qc.accentLip
                                 : qc.borderStrong,
-                            icon: Icon(
-                              unlocked(i)
-                                  ? (!c.completedLessons.containsKey(
-                                          units[i].id,
-                                        )
-                                        ? Icons.play_arrow_rounded
-                                        : Icons.check_rounded)
-                                  : Icons.lock_rounded,
-                              color: unlocked(i) ? Colors.white : qc.inkSubtle,
-                              size: 22,
+                            icon: LessonGlyph(
+                              key: ValueKey(units[i].id),
+                              open: unlocked(i),
+                              done: c.completedLessons.containsKey(units[i].id),
                             ),
                             onTap: unlocked(i)
                                 ? () => openLesson(context, c, units[i])

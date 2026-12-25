@@ -7,7 +7,6 @@ import '../state/qadam_controller.dart';
 import '../theme/qadam_theme.dart';
 import '../widgets/barys_mascot.dart';
 import '../widgets/hearth_fire.dart';
-import '../widgets/yurt_widget.dart';
 
 class YurtScreen extends StatefulWidget {
   const YurtScreen({super.key, required this.controller});
@@ -225,40 +224,56 @@ class _YurtScreenState extends State<YurtScreen> {
                   child: ListView(
                     padding: const EdgeInsets.fromLTRB(14, 6, 14, 24),
                     children: [
-                      Row(
-                        children: [
-                          for (final i in [false, true]) ...[
-                            if (i) const SizedBox(width: 10),
-                            Expanded(
-                              child: TactileButton(
-                                height: 46,
-                                backgroundColor: inside == i
-                                    ? qc.accentSoft
-                                    : qc.surface,
-                                borderColor: inside == i
-                                    ? qc.accent
-                                    : qc.border,
-                                lipColor: inside == i
-                                    ? qc.accentLip
-                                    : qc.borderStrong,
-                                onPressed: () => setState(() => inside = i),
-                                child: Text(
-                                  i
-                                      ? tr('Үй іші', 'Внутри', 'Inside')
-                                      : tr(
-                                          'Сыртқы көрініс',
-                                          'Снаружи',
-                                          'Outside',
+                      Container(
+                        padding: const EdgeInsets.all(4),
+                        decoration: BoxDecoration(
+                          color: qc.surfaceSoft,
+                          borderRadius: BorderRadius.circular(16),
+                        ),
+                        child: Row(
+                          children: [
+                            for (final i in [false, true])
+                              Expanded(
+                                child: Semantics(
+                                  selected: inside == i,
+                                  button: true,
+                                  child: InkWell(
+                                    onTap: () => setState(() => inside = i),
+                                    child: AnimatedContainer(
+                                      duration: const Duration(
+                                        milliseconds: 180,
+                                      ),
+                                      alignment: Alignment.center,
+                                      padding: const EdgeInsets.symmetric(
+                                        vertical: 12,
+                                      ),
+                                      decoration: BoxDecoration(
+                                        color: inside == i
+                                            ? const Color(0xff17483d)
+                                            : Colors.transparent,
+                                        borderRadius: BorderRadius.circular(13),
+                                      ),
+                                      child: Text(
+                                        i
+                                            ? tr('Үй іші', 'Внутри', 'Inside')
+                                            : tr(
+                                                'Сыртқы көрініс',
+                                                'Снаружи',
+                                                'Outside',
+                                              ),
+                                        style: TextStyle(
+                                          color: inside == i
+                                              ? Colors.white
+                                              : qc.inkMuted,
+                                          fontWeight: FontWeight.w700,
                                         ),
-                                  style: TextStyle(
-                                    fontWeight: FontWeight.bold,
-                                    color: inside == i ? qc.accentInk : qc.ink,
+                                      ),
+                                    ),
                                   ),
                                 ),
                               ),
-                            ),
                           ],
-                        ],
+                        ),
                       ),
                       const SizedBox(height: 14),
                       ClipRRect(
@@ -279,78 +294,60 @@ class _YurtScreenState extends State<YurtScreen> {
                                   child: LayoutBuilder(
                                     builder: (_, box) {
                                       final w = box.maxWidth;
-                                      return CustomPaint(
-                                        painter: const _SteppeScenePainter(),
-                                        child: Stack(
-                                          children: [
-                                            Positioned(
-                                              right: 0,
-                                              bottom: 7,
-                                              child: TweenAnimationBuilder<double>(
-                                                key: ValueKey(shown),
-                                                duration:
-                                                    MediaQuery.disableAnimationsOf(
-                                                      context,
-                                                    )
-                                                    ? Duration.zero
-                                                    : const Duration(
-                                                        milliseconds: 650,
-                                                      ),
-                                                curve: Curves.easeOutCubic,
-                                                tween: Tween(begin: 0, end: 1),
-                                                builder: (_, v, child) =>
-                                                    YurtWidget(
-                                                      unlockedParts: shown,
-                                                      width: w * .67,
-                                                      height: w * .48,
-                                                      highlightedPart: shown,
-                                                      highlightProgress: v,
-                                                      hearthActive:
-                                                          c.streak > 0,
-                                                    ),
-                                              ),
-                                            ),
-                                            Positioned(
-                                              left: 8,
-                                              bottom: 10,
-                                              child: BarysMascot(
-                                                mood: mood,
-                                                size: w * .32,
-                                              ),
-                                            ),
-                                            if (shown != parts)
-                                              Positioned(
-                                                left: 12,
-                                                top: 12,
-                                                child: Container(
-                                                  padding:
-                                                      const EdgeInsets.symmetric(
-                                                        horizontal: 10,
-                                                        vertical: 5,
-                                                      ),
-                                                  decoration: BoxDecoration(
-                                                    color: qc.surface,
-                                                    borderRadius:
-                                                        BorderRadius.circular(
-                                                          14,
-                                                        ),
+                                      return Stack(
+                                        fit: StackFit.expand,
+                                        children: [
+                                          AnimatedSwitcher(
+                                            duration:
+                                                MediaQuery.disableAnimationsOf(
+                                                  context,
+                                                )
+                                                ? Duration.zero
+                                                : const Duration(
+                                                    milliseconds: 320,
                                                   ),
-                                                  child: Text(
-                                                    tr(
-                                                      'Үлгі',
-                                                      'Предпросмотр',
-                                                      'Preview',
+                                            child: _SteppeFrame(
+                                              key: ValueKey(shown),
+                                              stage: shown,
+                                            ),
+                                          ),
+                                          Positioned(
+                                            left: 3,
+                                            bottom: 8,
+                                            child: BarysMascot(
+                                              mood: mood,
+                                              size: w * .29,
+                                            ),
+                                          ),
+                                          if (shown != parts)
+                                            Positioned(
+                                              left: 12,
+                                              top: 12,
+                                              child: Container(
+                                                padding:
+                                                    const EdgeInsets.symmetric(
+                                                      horizontal: 10,
+                                                      vertical: 5,
                                                     ),
-                                                    style: const TextStyle(
-                                                      fontWeight:
-                                                          FontWeight.bold,
-                                                      fontSize: 12,
-                                                    ),
+                                                decoration: BoxDecoration(
+                                                  color: qc.surface,
+                                                  borderRadius:
+                                                      BorderRadius.circular(14),
+                                                ),
+                                                child: Text(
+                                                  tr(
+                                                    'Үлгі',
+                                                    'Предпросмотр',
+                                                    'Preview',
+                                                  ),
+                                                  style: const TextStyle(
+                                                    fontWeight: FontWeight.bold,
+                                                    fontSize: 12,
                                                   ),
                                                 ),
                                               ),
-                                          ],
-                                        ),
+                                            ),
+                                        ],
                                       );
                                     },
                                   ),
@@ -359,22 +356,48 @@ class _YurtScreenState extends State<YurtScreen> {
                       ),
                       const SizedBox(height: 16),
                       if (inside) ...[
-                        Container(
-                          padding: const EdgeInsets.all(16),
-                          decoration: BoxDecoration(
-                            color: qc.surface,
-                            border: Border.all(color: qc.border),
-                            borderRadius: BorderRadius.circular(18),
-                            boxShadow: [
-                              BoxShadow(
-                                color: qc.borderStrong,
-                                offset: const Offset(0, 4),
-                              ),
-                            ],
-                          ),
+                        Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 5),
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
+                              if (!playing)
+                                Row(
+                                  children: [
+                                    Expanded(
+                                      child: Text(
+                                        tr(
+                                          'Киіз үйдегі заттар',
+                                          'Предметы в юрте',
+                                          'Inside the yurt',
+                                        ),
+                                        style: TextStyle(
+                                          color: qc.ink,
+                                          fontWeight: FontWeight.w600,
+                                        ),
+                                      ),
+                                    ),
+                                    IconButton(
+                                      tooltip: tr(
+                                        'Алдыңғы',
+                                        'Назад',
+                                        'Previous',
+                                      ),
+                                      onPressed: () => choose(
+                                        (selected - 1) % objects.length,
+                                      ),
+                                      icon: const Icon(Icons.chevron_left),
+                                    ),
+                                    Text('${selected + 1} / ${objects.length}'),
+                                    IconButton(
+                                      tooltip: tr('Келесі', 'Далее', 'Next'),
+                                      onPressed: () => choose(
+                                        (selected + 1) % objects.length,
+                                      ),
+                                      icon: const Icon(Icons.chevron_right),
+                                    ),
+                                  ],
+                                ),
                               Text(
                                 playing
                                     ? tr(
@@ -384,7 +407,7 @@ class _YurtScreenState extends State<YurtScreen> {
                                       )
                                     : objects[selected].$1,
                                 style: TextStyle(
-                                  color: qc.history,
+                                  color: qc.ink,
                                   fontWeight: FontWeight.bold,
                                   fontSize: 21,
                                 ),
@@ -409,34 +432,40 @@ class _YurtScreenState extends State<YurtScreen> {
                                   height: 1.4,
                                 ),
                               ),
-                              const SizedBox(height: 12),
-                              Text(
-                                finished
-                                    ? tr(
-                                        'Жарайсың! 8/8',
-                                        'Отлично! 8/8',
-                                        'Well done! 8/8',
-                                      )
-                                    : tr(
-                                        'Табылды: ${found.length}/8',
-                                        'Найдено: ${found.length}/8',
-                                        'Found: ${found.length}/8',
-                                      ),
-                                style: monoStyle(size: 13, color: qc.accentInk),
-                              ),
-                              const SizedBox(height: 8),
-                              LinearProgressIndicator(
-                                value: found.length / 8,
-                                color: qc.accent,
-                                backgroundColor: qc.surfaceSoft,
-                                minHeight: 8,
-                                borderRadius: BorderRadius.circular(8),
-                              ),
+                              if (playing || finished) ...[
+                                const SizedBox(height: 12),
+                                Text(
+                                  finished
+                                      ? tr(
+                                          'Жарайсың! 8/8',
+                                          'Отлично! 8/8',
+                                          'Well done! 8/8',
+                                        )
+                                      : tr(
+                                          'Табылды: ${found.length}/8',
+                                          'Найдено: ${found.length}/8',
+                                          'Found: ${found.length}/8',
+                                        ),
+                                  style: monoStyle(
+                                    size: 13,
+                                    color: qc.accentInk,
+                                  ),
+                                ),
+                                const SizedBox(height: 8),
+                                LinearProgressIndicator(
+                                  value: found.length / 8,
+                                  color: qc.accent,
+                                  backgroundColor: qc.surfaceSoft,
+                                  minHeight: 8,
+                                  borderRadius: BorderRadius.circular(8),
+                                ),
+                              ],
                             ],
                           ),
                         ),
                         const SizedBox(height: 16),
                         TactileButton(
+                          lipHeight: 0,
                           backgroundColor: qc.accent,
                           lipColor: qc.accentLip,
                           onPressed: () => setState(() {
@@ -458,6 +487,18 @@ class _YurtScreenState extends State<YurtScreen> {
                                     'Осмотреть юрту',
                                     'Explore',
                                   )
+                                : finished
+                                ? tr(
+                                    'Қайта ойнау',
+                                    'Играть снова',
+                                    'Play again',
+                                  )
+                                : found.isNotEmpty
+                                ? tr(
+                                    'Ойынды жалғастыру',
+                                    'Продолжить игру',
+                                    'Resume game',
+                                  )
                                 : tr(
                                     'Ойын · 8 затты тап',
                                     'Игра · Найди 8 предметов',
@@ -469,21 +510,6 @@ class _YurtScreenState extends State<YurtScreen> {
                             ),
                           ),
                         ),
-                        if (!playing)
-                          Padding(
-                            padding: const EdgeInsets.only(top: 14),
-                            child: Wrap(
-                              spacing: 7,
-                              children: [
-                                for (final (i, obj) in objects.indexed)
-                                  ChoiceChip(
-                                    label: Text(obj.$1),
-                                    selected: i == selected,
-                                    onSelected: (_) => choose(i),
-                                  ),
-                              ],
-                            ),
-                          ),
                       ] else ...[
                         Row(
                           children: [
@@ -525,71 +551,87 @@ class _YurtScreenState extends State<YurtScreen> {
                           ],
                         ),
                         const SizedBox(height: 14),
-                        for (final stage in yurtStages) ...[
-                          TactileButton(
-                            height: 68,
-                            padding: const EdgeInsets.symmetric(horizontal: 10),
-                            backgroundColor: preview == stage.idx
-                                ? qc.historySoft
-                                : qc.surface,
-                            borderColor: preview == stage.idx
-                                ? qc.history
-                                : qc.border,
-                            lipColor: preview == stage.idx
-                                ? qc.historyLip
-                                : qc.borderStrong,
-                            onPressed: () => setState(
-                              () => preview = preview == stage.idx
-                                  ? null
-                                  : stage.idx,
-                            ),
-                            child: Row(
-                              children: [
-                                YurtWidget(
-                                  unlockedParts: stage.idx,
-                                  width: 60,
-                                  height: 50,
+                        for (final stage in yurtStages)
+                          Semantics(
+                            selected: shown == stage.idx,
+                            button: true,
+                            child: InkWell(
+                              borderRadius: BorderRadius.circular(16),
+                              onTap: () => setState(
+                                () => preview = preview == stage.idx
+                                    ? null
+                                    : stage.idx,
+                              ),
+                              child: AnimatedContainer(
+                                duration: const Duration(milliseconds: 200),
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 10,
+                                  vertical: 9,
                                 ),
-                                const SizedBox(width: 10),
-                                Expanded(
-                                  child: Column(
-                                    mainAxisAlignment: MainAxisAlignment.center,
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                    children: [
-                                      Text(
-                                        stage.name,
-                                        style: const TextStyle(
-                                          fontSize: 16,
-                                          fontWeight: FontWeight.w700,
-                                        ),
+                                decoration: BoxDecoration(
+                                  color: shown == stage.idx
+                                      ? qc.historySoft
+                                      : Colors.transparent,
+                                  borderRadius: BorderRadius.circular(16),
+                                ),
+                                child: Row(
+                                  children: [
+                                    ClipRRect(
+                                      borderRadius: BorderRadius.circular(10),
+                                      child: SizedBox(
+                                        width: 69,
+                                        height: 46,
+                                        child: _SteppeFrame(stage: stage.idx),
                                       ),
-                                      Text(
-                                        stage.desc,
-                                        style: TextStyle(
-                                          fontSize: 12,
-                                          color: qc.inkMuted,
-                                        ),
+                                    ),
+                                    const SizedBox(width: 13),
+                                    Expanded(
+                                      child: Column(
+                                        crossAxisAlignment:
+                                            CrossAxisAlignment.start,
+                                        children: [
+                                          Text(
+                                            stage.name,
+                                            style: TextStyle(
+                                              fontSize: 17,
+                                              fontWeight: FontWeight.w800,
+                                              color: shown == stage.idx
+                                                  ? qc.history
+                                                  : qc.ink,
+                                            ),
+                                          ),
+                                          Text(
+                                            stage.desc,
+                                            style: TextStyle(
+                                              fontSize: 13,
+                                              color: qc.inkMuted,
+                                            ),
+                                          ),
+                                        ],
                                       ),
-                                    ],
-                                  ),
+                                    ),
+                                    Icon(
+                                      stage.idx <= parts
+                                          ? Icons.check_circle_rounded
+                                          : shown == stage.idx
+                                          ? Icons.visibility_rounded
+                                          : Icons.chevron_right_rounded,
+                                      color: stage.idx <= parts
+                                          ? qc.accent
+                                          : shown == stage.idx
+                                          ? qc.history
+                                          : qc.inkMuted,
+                                      size: 21,
+                                    ),
+                                  ],
                                 ),
-                                Icon(
-                                  stage.idx <= parts
-                                      ? Icons.check_circle_rounded
-                                      : Icons.visibility_outlined,
-                                  color: stage.idx <= parts
-                                      ? qc.accent
-                                      : qc.inkMuted,
-                                  size: 20,
-                                ),
-                              ],
+                              ),
                             ),
                           ),
-                          const SizedBox(height: 10),
-                        ],
+                        const SizedBox(height: 16),
                         TactileButton(
-                          backgroundColor: qc.accent,
+                          lipHeight: 0,
+                          backgroundColor: const Color(0xff17483d),
                           lipColor: qc.accentLip,
                           onPressed: task,
                           child: Text(
@@ -626,115 +668,20 @@ class _YurtScreenState extends State<YurtScreen> {
   }
 }
 
-class _SteppeScenePainter extends CustomPainter {
-  const _SteppeScenePainter();
-
+class _SteppeFrame extends StatelessWidget {
+  const _SteppeFrame({super.key, required this.stage});
+  final int stage;
   @override
-  void paint(Canvas canvas, Size size) {
-    final w = size.width;
-    final h = size.height;
-
-    // Soft daylight sky (cool clear sky warming near horizon — zero purple!)
-    final skyRect = Rect.fromLTWH(0, 0, w, h);
-    canvas.drawRect(
-      skyRect,
-      Paint()
-        ..shader = const LinearGradient(
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-          colors: [Color(0xFF94D7DA), Color(0xFFE9F0EA), Color(0xFFF6EFE0)],
-          stops: [0.0, 0.56, 0.85],
-        ).createShader(skyRect),
-    );
-
-    // Warm steppe sun
-    final sunCenter = Offset(w * 0.78, h * 0.25);
-    canvas.drawCircle(
-      sunCenter,
-      w * 0.14,
-      Paint()..color = const Color(0xFFF6C86E).withValues(alpha: 0.25),
-    );
-    canvas.drawCircle(
-      sunCenter,
-      w * 0.075,
-      Paint()..color = const Color(0xFFF8D27A),
-    );
-
-    // Soft calm clouds
-    final cloudPaint = Paint()..color = Colors.white.withValues(alpha: 0.65);
-    canvas.drawRRect(
-      RRect.fromRectAndRadius(
-        Rect.fromLTWH(w * 0.08, h * 0.24, w * 0.22, 12),
-        const Radius.circular(8),
+  Widget build(BuildContext context) => ClipRect(
+    child: FractionallySizedBox(
+      widthFactor: 2,
+      heightFactor: 2,
+      alignment: Alignment(stage.isOdd ? -1 : 1, stage <= 2 ? -1 : 1),
+      child: Image.asset(
+        'assets/steppe.png',
+        fit: BoxFit.fill,
+        excludeFromSemantics: true,
       ),
-      cloudPaint,
-    );
-    canvas.drawRRect(
-      RRect.fromRectAndRadius(
-        Rect.fromLTWH(w * 0.42, h * 0.19, w * 0.18, 10),
-        const Radius.circular(8),
-      ),
-      cloudPaint,
-    );
-
-    // Distant Tien Shan mountain range
-    final ridge = Path()
-      ..moveTo(0, h * 0.64)
-      ..lineTo(w * 0.16, h * 0.48)
-      ..lineTo(w * 0.3, h * 0.57)
-      ..lineTo(w * 0.5, h * 0.44)
-      ..lineTo(w * 0.68, h * 0.56)
-      ..lineTo(w * 0.85, h * 0.49)
-      ..lineTo(w, h * 0.6)
-      ..lineTo(w, h)
-      ..lineTo(0, h)
-      ..close();
-    canvas.drawPath(ridge, Paint()..color = const Color(0xFF549797));
-
-    final snow = Path()
-      ..moveTo(w * .40, h * .505)
-      ..lineTo(w * .50, h * .44)
-      ..lineTo(w * .60, h * .507)
-      ..lineTo(w * .52, h * .485)
-      ..lineTo(w * .49, h * .51)
-      ..lineTo(w * .47, h * .483)
-      ..close();
-    canvas.drawPath(snow, Paint()..color = Colors.white);
-    // Mid-distance warm steppe hill
-    final midHill = Path()
-      ..moveTo(0, h * 0.68)
-      ..quadraticBezierTo(w * 0.28, h * 0.58, w * 0.58, h * 0.66)
-      ..quadraticBezierTo(w * 0.82, h * 0.72, w, h * 0.63)
-      ..lineTo(w, h)
-      ..lineTo(0, h)
-      ..close();
-    canvas.drawPath(midHill, Paint()..color = const Color(0xFFEABA62));
-
-    // Foreground warm meadow steppe ground
-    final foreHill = Path()
-      ..moveTo(0, h * 0.75)
-      ..quadraticBezierTo(w * 0.35, h * 0.69, w * 0.7, h * 0.75)
-      ..quadraticBezierTo(w * 0.88, h * 0.78, w, h * 0.73)
-      ..lineTo(w, h)
-      ..lineTo(0, h)
-      ..close();
-    canvas.drawPath(foreHill, Paint()..color = const Color(0xFF80AD67));
-
-    // Subtle ground tufts
-    final tuft = Paint()
-      ..color = const Color(0xFF417C50)
-      ..strokeWidth = 2.2
-      ..strokeCap = StrokeCap.round;
-    for (final pt in [
-      Offset(w * 0.08, h * 0.88),
-      Offset(w * 0.9, h * 0.86),
-      Offset(w * 0.14, h * 0.92),
-    ]) {
-      canvas.drawLine(pt, pt + const Offset(-4, -8), tuft);
-      canvas.drawLine(pt, pt + const Offset(3, -9), tuft);
-    }
-  }
-
-  @override
-  bool shouldRepaint(covariant _SteppeScenePainter oldDelegate) => false;
+    ),
+  );
 }

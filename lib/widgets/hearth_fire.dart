@@ -1,3 +1,4 @@
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 /// Kazakh hearth fire (`ошақ`) icon with unmistakably clear LIT vs EXTINGUISHED states.
@@ -136,8 +137,8 @@ class _HearthPainter extends CustomPainter {
     }
 
     // Lit state: vibrant outer flame + golden core + rising spark
-    final tipY = h * (0.11 + (0.06 * (1 - t)));
-    final sway = (t - 0.5) * w * 0.07;
+    final tipY = h * (0.11 + (0.1 * (1 - t)));
+    final sway = math.sin(t * math.pi * 3) * w * .075;
     final outer = Path()
       ..moveTo(w * 0.5, h * 0.74)
       ..cubicTo(w * 0.15, h * 0.64, w * 0.22, h * 0.35, w * 0.5 + sway, tipY)
@@ -154,7 +155,7 @@ class _HearthPainter extends CustomPainter {
 
     // Tiny rising spark ember
     canvas.drawCircle(
-      Offset(w * (0.5 + sway * 0.8), h * (0.24 - 0.12 * t)),
+      Offset(w * .5 + sway * .8, h * (0.24 - 0.12 * t)),
       w * 0.045,
       Paint()..color = const Color(0xFFF7C348).withValues(alpha: 0.9 - 0.4 * t),
     );
