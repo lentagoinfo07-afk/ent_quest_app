@@ -40,12 +40,13 @@ class _TactileButtonState extends State<TactileButton> {
   @override
   Widget build(BuildContext context) {
     final disabled = widget.onPressed == null;
+    final lipHeight = FlatControls.of(context) ? 0.0 : widget.lipHeight;
     final lip = disabled ? context.qc.border : widget.lipColor;
     final bg = disabled ? context.qc.surfaceSoft : widget.backgroundColor;
     final shift = _pressed && !disabled
-        ? math.max(0.0, widget.lipHeight - 1)
+        ? math.max(0.0, lipHeight - 1)
         : 0.0;
-    final bottomPad = widget.lipHeight - shift;
+    final bottomPad = lipHeight - shift;
 
     return Material(
       color: Colors.transparent,
@@ -65,11 +66,11 @@ class _TactileButtonState extends State<TactileButton> {
             margin: EdgeInsets.only(top: shift),
             padding: EdgeInsets.only(bottom: bottomPad),
             decoration: BoxDecoration(
-              color: widget.lipHeight == 0 ? Colors.transparent : lip,
+              color: lipHeight == 0 ? Colors.transparent : lip,
               borderRadius: BorderRadius.circular(widget.radius),
             ),
             child: Container(
-              height: widget.height - widget.lipHeight,
+              height: widget.height - lipHeight,
               padding: widget.padding,
               decoration: BoxDecoration(
                 color: bg,
@@ -80,7 +81,7 @@ class _TactileButtonState extends State<TactileButton> {
                         color: disabled
                             ? context.qc.border
                             : widget.borderColor!,
-                        width: widget.lipHeight == 0 ? 1 : 1.5,
+                        width: lipHeight == 0 ? 1 : 1.5,
                       ),
               ),
               alignment: Alignment.center,
@@ -120,8 +121,9 @@ class _TactileCircleNodeState extends State<TactileCircleNode> {
   @override
   Widget build(BuildContext context) {
     final disabled = widget.onTap == null;
-    final shift = _pressed && !disabled ? 3.0 : 0.0;
-    final lip = _pressed && !disabled ? 2.0 : 5.0;
+    final flat = FlatControls.of(context);
+    final shift = !flat && _pressed && !disabled ? 3.0 : 0.0;
+    final lip = flat ? 0.0 : 5.0 - shift;
 
     return GestureDetector(
       onTapDown: disabled ? null : (_) => setState(() => _pressed = true),
@@ -137,9 +139,9 @@ class _TactileCircleNodeState extends State<TactileCircleNode> {
         margin: EdgeInsets.only(top: shift),
         padding: EdgeInsets.only(bottom: lip),
         width: widget.size,
-        height: widget.size - 1 + (5 - shift - lip) + 2,
+        height: widget.size + 1,
         decoration: BoxDecoration(
-          color: widget.lipColor,
+          color: flat ? null : widget.lipColor,
           shape: BoxShape.circle,
         ),
         child: Container(
@@ -261,6 +263,7 @@ class QadamTopBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final qc = context.qc;
+    final flat = FlatControls.of(context);
     return Container(
       height: 58,
       padding: const EdgeInsets.symmetric(horizontal: 14),
@@ -274,10 +277,10 @@ class QadamTopBar extends StatelessWidget {
             width: 32,
             height: 32,
             decoration: BoxDecoration(
-              color: qc.accentLip,
+              color: flat ? null : qc.accentLip,
               borderRadius: BorderRadius.circular(10),
             ),
-            padding: const EdgeInsets.only(bottom: 3),
+            padding: EdgeInsets.only(bottom: flat ? 0 : 3),
             child: Container(
               decoration: BoxDecoration(
                 color: qc.accent,

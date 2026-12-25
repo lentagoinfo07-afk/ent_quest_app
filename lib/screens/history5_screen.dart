@@ -59,14 +59,16 @@ class _History5ScreenState extends State<History5Screen> {
   }
 
   void start(String title, List<_Question> questions) {
+    final flat = FlatControls.of(context);
+    final test = _Test(
+      controller: widget.controller,
+      title: title,
+      questions: questions,
+    );
     Navigator.push(
       context,
       MaterialPageRoute<void>(
-        builder: (_) => _Test(
-          controller: widget.controller,
-          title: title,
-          questions: questions,
-        ),
+        builder: (_) => flat ? FlatControls(child: test) : test,
       ),
     );
   }
@@ -80,6 +82,7 @@ class _History5ScreenState extends State<History5Screen> {
     final score = quiz.where((q) => c.history5Answers[q.id] == true).length;
     showModalBottomSheet<void>(
       context: context,
+      elevation: FlatControls.of(context) ? 0 : null,
       useSafeArea: true,
       isScrollControlled: true,
       backgroundColor: qc.surface,
@@ -240,6 +243,7 @@ class _History5ScreenState extends State<History5Screen> {
   @override
   Widget build(BuildContext context) {
     final c = widget.controller;
+    final flat = FlatControls.of(context);
     final qc = context.qc;
     return Scaffold(
       backgroundColor: qc.canvas,
@@ -304,6 +308,8 @@ class _History5ScreenState extends State<History5Screen> {
                         ),
                         const SizedBox(width: 8),
                         FilterChip(
+                          elevation: flat ? 0 : null,
+                          pressElevation: flat ? 0 : null,
                           label: Text(kk ? 'Қалғаны' : 'Осталось'),
                           selected: remaining,
                           onSelected: (v) => setState(() => remaining = v),
@@ -379,7 +385,7 @@ class _History5ScreenState extends State<History5Screen> {
                                   decoration: BoxDecoration(
                                     color: qc.history,
                                     borderRadius: BorderRadius.circular(22),
-                                    boxShadow: [
+                                    boxShadow: flat ? null : [
                                       BoxShadow(
                                         color: qc.historyLip,
                                         offset: const Offset(0, 5),
@@ -551,6 +557,7 @@ class _History5ScreenState extends State<History5Screen> {
                                       onPressed: () =>
                                           showModalBottomSheet<void>(
                                             context: context,
+                                            elevation: flat ? 0 : null,
                                             showDragHandle: true,
                                             builder: (sheet) => ListView(
                                               shrinkWrap: true,
@@ -744,6 +751,7 @@ class _History5ScreenState extends State<History5Screen> {
                                   if (context.mounted) {
                                     ScaffoldMessenger.of(context).showSnackBar(
                                       SnackBar(
+                                        elevation: flat ? 0 : null,
                                         content: Text(
                                           kk
                                               ? 'Сілтеме көшірілді'
@@ -1072,6 +1080,7 @@ class _Results extends StatelessWidget {
   Widget build(BuildContext context) {
     final qc = context.qc;
     final score = total - wrong.length;
+    final flat = FlatControls.of(context);
     final perfect = wrong.isEmpty;
     final still = MediaQuery.disableAnimationsOf(context);
     void close() => Navigator.pop(context);
@@ -1118,7 +1127,7 @@ class _Results extends StatelessWidget {
                         decoration: BoxDecoration(
                           color: qc.history,
                           borderRadius: BorderRadius.circular(22),
-                          boxShadow: [
+                          boxShadow: flat ? null : [
                             BoxShadow(
                               color: qc.historyLip,
                               offset: const Offset(0, 5),
@@ -1231,7 +1240,7 @@ class _Results extends StatelessWidget {
                             color: qc.surface,
                             borderRadius: BorderRadius.circular(18),
                             border: Border.all(color: qc.border, width: 1.5),
-                            boxShadow: [
+                            boxShadow: flat ? null : [
                               BoxShadow(
                                 color: qc.borderStrong,
                                 offset: const Offset(0, 4),

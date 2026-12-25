@@ -2,6 +2,20 @@ import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
+/// Removes raised edges in this subtree, including modal sheets.
+class FlatControls extends InheritedTheme {
+  const FlatControls({super.key, required super.child});
+
+  static bool of(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<FlatControls>() != null;
+
+  @override
+  Widget wrap(BuildContext context, Widget child) => FlatControls(child: child);
+
+  @override
+  bool updateShouldNotify(FlatControls oldWidget) => false;
+}
+
 @immutable
 class QadamColors extends ThemeExtension<QadamColors> {
   const QadamColors({

@@ -22,6 +22,7 @@ class OptionButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final qc = context.qc;
+    final flat = FlatControls.of(context);
     var bg = qc.surface;
     var border = qc.border;
     var lip = qc.borderStrong;
@@ -51,9 +52,9 @@ class OptionButton extends StatelessWidget {
     return GestureDetector(
       onTap: onTap,
       child: Container(
-        padding: const EdgeInsets.only(bottom: 3),
+        padding: EdgeInsets.only(bottom: flat ? 0 : 3),
         decoration: BoxDecoration(
-          color: lip,
+          color: flat ? null : lip,
           borderRadius: BorderRadius.circular(16),
         ),
         child: Container(

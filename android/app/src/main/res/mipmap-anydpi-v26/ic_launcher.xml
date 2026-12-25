@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@android:color/white" />
+    <foreground>
+        <inset
+            android:insetLeft="24%"
+            android:insetRight="24%"
+            android:insetTop="23%"
+            android:insetBottom="23%">
+            <bitmap
+                android:src="@drawable/barys_greeting"
+                android:gravity="fill"
+                android:filter="true" />
+        </inset>
+    </foreground>
+</adaptive-icon>

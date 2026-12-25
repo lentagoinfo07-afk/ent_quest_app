@@ -10,17 +10,26 @@ import '../widgets/tactile_widgets.dart';
 
 /// Full 40-question mandatory ENT Mock Exam (20 History + 10 Math + 10 Reading)
 /// with countdown timer, question navigator, subject breakdown, and error review.
-class ExamScreen extends StatefulWidget {
+class ExamScreen extends StatelessWidget {
   const ExamScreen({super.key, required this.controller});
   final QadamController controller;
 
   @override
-  State<ExamScreen> createState() => _ExamScreenState();
+  Widget build(BuildContext context) =>
+      FlatControls(child: _ExamBody(controller: controller));
+}
+
+class _ExamBody extends StatefulWidget {
+  const _ExamBody({required this.controller});
+  final QadamController controller;
+
+  @override
+  State<_ExamBody> createState() => _ExamScreenState();
 }
 
 enum _Mode { mock, quick, topic, section, mistakes }
 
-class _ExamScreenState extends State<ExamScreen> {
+class _ExamScreenState extends State<_ExamBody> {
   int _durationSeconds = 45 * 60;
   List<QuestionItem> questions = [];
   bool _loading = false;
@@ -72,6 +81,7 @@ class _ExamScreenState extends State<ExamScreen> {
         setState(() => _loading = false);
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
+            elevation: 0,
             content: Text(
               AppCopy.tr(
                 c.lang,
@@ -123,9 +133,12 @@ class _ExamScreenState extends State<ExamScreen> {
     final qc = context.qc;
     String tr(String kk, String ru, String en) =>
         AppCopy.tr(c.lang, kk: kk, ru: ru, en: en);
+    final navigator = Navigator.of(context, rootNavigator: true);
     final route = DialogRoute<bool>(
       context: context,
+      themes: InheritedTheme.capture(from: context, to: navigator.context),
       builder: (dialog) => Dialog(
+        elevation: 0,
         insetPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
         backgroundColor: qc.canvas,
         surfaceTintColor: Colors.transparent,
@@ -237,10 +250,7 @@ class _ExamScreenState extends State<ExamScreen> {
       ),
     );
     _confirmation = route;
-    final confirmed = await Navigator.of(
-      context,
-      rootNavigator: true,
-    ).push(route);
+    final confirmed = await navigator.push(route);
     _confirmation = null;
     if (mounted && confirmed == true) _submitExam();
   }
@@ -332,7 +342,9 @@ class _ExamScreenState extends State<ExamScreen> {
                     onTap: () => Navigator.push(
                       context,
                       MaterialPageRoute<void>(
-                        builder: (_) => History5Screen(controller: c),
+                        builder: (_) => FlatControls(
+                          child: History5Screen(controller: c),
+                        ),
                       ),
                     ),
                   ),
@@ -353,6 +365,7 @@ class _ExamScreenState extends State<ExamScreen> {
                     borderColor: qc.border,
                     onPressed: () => showModalBottomSheet<void>(
                       context: context,
+                      elevation: 0,
                       showDragHandle: true,
                       isScrollControlled: true,
                       constraints: BoxConstraints(
@@ -930,7 +943,6 @@ class _ExamScreenState extends State<ExamScreen> {
                 for (var i = 0; i < q.options.length; i++) ...[
                   TactileButton(
                     height: 54,
-                    lipHeight: 3,
                     backgroundColor: picked == i ? qc.mathSoft : qc.surface,
                     lipColor: picked == i ? qc.mathLip : qc.borderStrong,
                     borderColor: picked == i ? qc.math : qc.border,
@@ -975,7 +987,6 @@ class _ExamScreenState extends State<ExamScreen> {
               Expanded(
                 child: TactileButton(
                   height: 46,
-                  lipHeight: 3,
                   backgroundColor: qc.surface,
                   lipColor: qc.borderStrong,
                   borderColor: qc.border,
@@ -992,7 +1003,6 @@ class _ExamScreenState extends State<ExamScreen> {
                 child: _index < questions.length - 1
                     ? TactileButton(
                         height: 46,
-                        lipHeight: 3,
                         backgroundColor: qc.accent,
                         lipColor: qc.accentLip,
                         onPressed: () => setState(() => _index += 1),
@@ -1011,7 +1021,6 @@ class _ExamScreenState extends State<ExamScreen> {
                       )
                     : TactileButton(
                         height: 46,
-                        lipHeight: 3,
                         backgroundColor: qc.accent,
                         lipColor: qc.accentLip,
                         onPressed: _confirmSubmit,
@@ -1159,12 +1168,6 @@ class _MockBanner extends StatelessWidget {
       decoration: BoxDecoration(
         color: QadamColors.light.math,
         borderRadius: BorderRadius.circular(22),
-        boxShadow: [
-          BoxShadow(
-            color: QadamColors.light.mathLip,
-            offset: const Offset(0, 5),
-          ),
-        ],
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -1356,12 +1359,6 @@ class _ScorePanel extends StatelessWidget {
           decoration: BoxDecoration(
             color: QadamColors.light.math,
             borderRadius: BorderRadius.circular(22),
-            boxShadow: [
-              BoxShadow(
-                color: QadamColors.light.mathLip,
-                offset: const Offset(0, 5),
-              ),
-            ],
           ),
           child: Column(
             children: [
