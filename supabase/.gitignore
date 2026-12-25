@@ -1,0 +1,7 @@
+functions/barys-ai/materials.json
+.env
+.env.*
+functions/.env
+functions/.env.*
+.temp/
+.branches/

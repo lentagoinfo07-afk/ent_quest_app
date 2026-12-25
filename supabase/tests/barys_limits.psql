@@ -1,0 +1,73 @@
+-- Only run on a throwaway local PostgreSQL cluster. Bootstrap Supabase auth stubs.
+begin;
+create role anon;
+create role authenticated;
+create schema auth;
+create table auth.users(id uuid primary key);
+insert into auth.users values('00000000-0000-4000-8000-000000000001'),('00000000-0000-4000-8000-000000000002');
+create function auth.uid() returns uuid language sql as
+  $$ select current_setting('request.jwt.claim.sub', true)::uuid $$;
+create function auth.jwt() returns jsonb language sql as
+  $$ select coalesce(current_setting('request.jwt.claims', true),'{}')::jsonb $$;
+\ir ../migrations/20261225201326_barys_ai_limits.sql
+
+do $$
+begin
+  assert not has_function_privilege('anon','public.barys_reserve()','EXECUTE');
+  assert not has_function_privilege('anon','public.barys_end_mock()','EXECUTE');
+  assert not has_table_privilege('authenticated','barys_private.limits','UPDATE');
+end;
+$$;
+set role authenticated;
+set request.jwt.claim.sub='00000000-0000-4000-8000-000000000001';
+do $$
+begin
+  for i in 1..5 loop
+    assert public.barys_reserve()='ok';
+  end loop;
+  assert public.barys_reserve()='limited';
+  assert public.barys_begin_mock()='locked';
+  assert public.barys_check()='locked';
+end;
+$$;
+set request.jwt.claim.sub='00000000-0000-4000-8000-000000000002';
+do $$
+begin
+  assert public.barys_end_mock()='ok';
+  assert public.barys_reserve()='ok';
+end;
+$$;
+set request.jwt.claim.sub='00000000-0000-4000-8000-000000000001';
+do $$
+begin
+  assert public.barys_reserve()='locked';
+  assert public.barys_end_mock()='ok';
+  assert public.barys_reserve()='limited';
+end;
+$$;
+reset role;
+update barys_private.limits set minute_start=now()-interval '61 seconds', day_count=19;
+set role authenticated;
+do $$
+begin
+  assert public.barys_reserve()='ok';
+  assert public.barys_reserve()='limited';
+end;
+$$;
+reset role;
+update barys_private.limits set day_utc=day_utc-1, mock_until=now()-interval '1 second';
+set role authenticated;
+do $$
+begin
+  assert public.barys_reserve()='ok';
+  perform set_config('request.jwt.claims','{"is_anonymous":true}',true);
+  begin
+    perform public.barys_reserve();
+    raise exception 'Anonymous access was not blocked';
+  exception when insufficient_privilege then null;
+  end;
+end;
+$$;
+reset role;
+rollback;
+select 'Passed' as barys_limits;

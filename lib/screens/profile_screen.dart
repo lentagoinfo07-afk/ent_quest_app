@@ -76,10 +76,11 @@ class ProfileScreen extends StatelessWidget {
       ),
     );
     if (confirmed != true) return;
+    final owner = c.tutorOwner;
     if (isSignedIn) {
       await c.supabase.deleteAccount();
     }
-    await c.resetAllProgress();
+    await c.resetAllProgress(historyOwner: owner);
   }
 
   @override
@@ -255,7 +256,7 @@ class ProfileScreen extends StatelessWidget {
           BoxShadow(color: qc.borderStrong, offset: const Offset(0, 3)),
         ],
       ),
-      child: child,
+      child: Material(type: MaterialType.transparency, child: child),
     );
     Widget row(
       IconData icon,

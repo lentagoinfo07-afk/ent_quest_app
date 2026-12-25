@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import '../state/qadam_controller.dart';
 import '../theme/qadam_theme.dart';
+import '../tutor/tutor_entry.dart';
 
 class History5Screen extends StatefulWidget {
   const History5Screen({super.key, required this.controller});
@@ -165,6 +166,12 @@ class _History5ScreenState extends State<History5Screen> {
                         height: 1.5,
                         color: qc.inkMuted,
                       ),
+                    ),
+                    const SizedBox(height: 8),
+                    AskBarysButton(
+                      controller: c,
+                      subject: 'history',
+                      contextId: 'h5:$number',
                     ),
                   ],
                 ),
@@ -873,6 +880,7 @@ class _TestState extends State<_Test> {
     final kk = widget.controller.lang == "kk";
     if (index == total) {
       return _Results(
+        controller: widget.controller,
         kk: kk,
         title: widget.title,
         total: total,
@@ -1029,6 +1037,14 @@ class _TestState extends State<_Test> {
                             ),
                           ],
                         ),
+                        if (!right)
+                          AskBarysButton(
+                            controller: widget.controller,
+                            subject: 'history',
+                            contextId: 'h5:${q.id}',
+                            mistake: true,
+                            picked: choice,
+                          ),
                         const SizedBox(height: 12),
                       ],
                       if (!checked)
@@ -1061,6 +1077,7 @@ class _TestState extends State<_Test> {
 
 class _Results extends StatelessWidget {
   const _Results({
+    required this.controller,
     required this.kk,
     required this.title,
     required this.total,
@@ -1069,6 +1086,7 @@ class _Results extends StatelessWidget {
     required this.retry,
     required this.restart,
   });
+  final QadamController controller;
   final bool kk;
   final String title;
   final int total;
@@ -1320,6 +1338,14 @@ class _Results extends StatelessWidget {
                                     ],
                                   ),
                                 ),
+                              const SizedBox(height: 8),
+                              AskBarysButton(
+                                controller: controller,
+                                subject: 'history',
+                                contextId: 'h5:${error.id}',
+                                mistake: true,
+                                picked: picked[error.id],
+                              ),
                             ],
                           ),
                         ),

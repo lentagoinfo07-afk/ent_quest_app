@@ -168,7 +168,7 @@ class _YurtScreenState extends State<YurtScreen> {
 
     void task() async {
       if (parts >= 3) {
-        c.setTab(parts == 3 ? 1 : 2);
+        c.setTab(parts == 3 ? 1 : 3);
         Navigator.pop(context);
         return;
       }

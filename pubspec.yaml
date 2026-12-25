@@ -61,6 +61,7 @@ flutter:
   # the material Icons class.
   uses-material-design: true
   assets:
+    - assets/fonts/
     - assets/yurt.png
     - assets/steppe.png
     - assets/data/course/

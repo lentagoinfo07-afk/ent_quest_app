@@ -131,9 +131,15 @@ class _HomeScreenState extends State<HomeScreen> {
                                       '$done/$total',
                                       style: monoStyle(size: 11, color: ink),
                                     ),
-                                    Text(
-                                      AppCopy.ptsShort(lang, subject.entPoints),
-                                      style: monoStyle(size: 11, color: ink),
+                                    const SizedBox(width: 4),
+                                    Flexible(
+                                      child: FittedBox(
+                                        fit: BoxFit.scaleDown,
+                                        child: Text(
+                                          AppCopy.ptsShort(lang, subject.entPoints),
+                                          style: monoStyle(size: 11, color: ink),
+                                        ),
+                                      ),
                                     ),
                                   ],
                                 ),

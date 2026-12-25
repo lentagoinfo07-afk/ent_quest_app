@@ -1,0 +1,448 @@
+import 'dart:convert';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import '../data/i18n.dart';
+import '../state/qadam_controller.dart';
+import '../theme/qadam_theme.dart';
+import '../widgets/barys_mascot.dart';
+import 'tutor_history.dart';
+import 'tutor_models.dart';
+import 'tutor_service.dart';
+
+part 'tutor_widgets.dart';
+part 'tutor_sheets.dart';
+
+class TutorScreen extends StatelessWidget {
+  const TutorScreen({
+    super.key,
+    required this.controller,
+    this.initialSubject,
+    this.initialContext,
+    this.picked,
+    this.mistake = false,
+  });
+
+  final QadamController controller;
+  final String? initialSubject, initialContext, picked;
+  final bool mistake;
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: controller,
+    builder: (context, _) {
+      final kk = controller.lang == 'kk';
+      if (controller.mockExamActive) {
+        return Center(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.all(24),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                const BarysMascot(
+                  mood: BarysMood.sleeping,
+                  size: 126,
+                  interactive: false,
+                ),
+                const SizedBox(height: 20),
+                Text(
+                  kk ? 'Сынама ҰБТ жүріп жатыр' : 'Идёт пробное ЕНТ',
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    fontSize: 22,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+                const SizedBox(height: 10),
+                Text(
+                  kk
+                      ? 'Тест аяқталғанда сұрақтарыңды бірге талдаймыз.'
+                      : 'Когда закончишь тест, разберём вопросы вместе.',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(color: context.qc.inkMuted, height: 1.4),
+                ),
+                const SizedBox(height: 16),
+                FilledButton.icon(
+                  onPressed: () {
+                    controller.setTab(1);
+                    if (initialContext != null)
+                      Navigator.of(context).popUntil((r) => r.isFirst);
+                  },
+                  icon: const Icon(Icons.assignment_outlined),
+                  label: Text(kk ? 'Тестке оралу' : 'Вернуться к тесту'),
+                ),
+              ],
+            ),
+          ),
+        );
+      }
+      return _Chat(
+        key: ValueKey((controller.tutorOwner, controller.lang)),
+        screen: this,
+        owner: controller.tutorOwner,
+      );
+    },
+  );
+}
+
+class _Chat extends StatefulWidget {
+  const _Chat({super.key, required this.screen, required this.owner});
+  final TutorScreen screen;
+  final String owner;
+  @override
+  State<_Chat> createState() => _ChatState();
+}
+
+class _ChatState extends State<_Chat> {
+  QadamController get c => widget.screen.controller;
+  TutorHistory get history => c.tutorHistory;
+  String get owner => widget.owner;
+  late final service = TutorService(c);
+  final input = TextEditingController();
+  final scroll = ScrollController();
+  late String lang = c.lang == 'kk' ? 'kk' : 'ru';
+  late String subject = widget.screen.initialSubject ?? c.activeSubject;
+  late String? focusId = widget.screen.initialContext;
+  String? topicLabel;
+  String? pending;
+  String? error;
+  bool get kk => lang == 'kk';
+  bool get busy => pending != null;
+  bool get contextual => widget.screen.initialContext != null;
+  bool get valid => mounted && c.tutorOwner == owner && !c.mockExamActive;
+  String thread = DateTime.now().microsecondsSinceEpoch.toString();
+  List<TutorTurn> get turns =>
+      history.turns(owner).where((t) => t.thread == thread).toList();
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
+      if (!valid) return;
+      await history.load(owner);
+      if (!valid) return;
+      if (contextual) {
+        await send(
+          widget.screen.mistake ? TutorAction.mistake : TutorAction.explain,
+          picked: widget.screen.picked,
+        );
+      }
+    });
+  }
+
+  @override
+  void dispose() {
+    input.dispose();
+    scroll.dispose();
+    super.dispose();
+  }
+
+  void start({String? nextSubject, String? topic, String? label}) {
+    if (busy) return;
+    FocusScope.of(context).unfocus();
+    input.clear();
+    setState(() {
+      subject = nextSubject ?? subject;
+      thread = DateTime.now().microsecondsSinceEpoch.toString();
+      focusId = topic;
+      topicLabel = label;
+      error = null;
+    });
+  }
+
+  void revealEnd() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && scroll.hasClients) {
+        scroll.animateTo(
+          scroll.position.maxScrollExtent,
+          duration: const Duration(milliseconds: 230),
+          curve: Curves.easeOut,
+        );
+      }
+    });
+  }
+
+  Future<void> send(
+    TutorAction action, {
+    String? message,
+    String? picked,
+  }) async {
+    if (!valid || busy || !history.loaded(owner)) return;
+    final text = message?.trim() ?? '';
+    if (message != null && text.isEmpty) return;
+    FocusScope.of(context).unfocus();
+    if (message != null) input.clear();
+    final question = text.isNotEmpty ? text : _actionLabel(action, kk);
+    final previous = turns.lastOrNull;
+    final repeat = previous?.action == action && text.isEmpty;
+    final variation =
+        repeat && (action == TutorAction.quiz || action == TutorAction.example)
+        ? 1
+        : 0;
+    setState(() {
+      pending = question;
+      error = null;
+    });
+    revealEnd();
+    try {
+      final turn = await service.ask(
+        owner: owner,
+        thread: thread,
+        subject: subject,
+        lang: lang,
+        action: action,
+        question: question,
+        message: text,
+        contextId: focusId,
+        picked: picked,
+        variation: variation,
+      );
+      if (!valid || turn == null) return;
+      if (!turn.reply.blocked && turn.reply.contextId != null) {
+        focusId = turn.reply.contextId;
+        topicLabel = turn.reply.source;
+      }
+      await history.add(owner, turn);
+    } catch (_) {
+      if (!valid) return;
+      error = kk
+          ? 'Жауапты алу мүмкін болмады. Қайта көр.'
+          : 'Не удалось получить ответ. Попробуй ещё раз.';
+      if (message != null && input.text.isEmpty) input.text = text;
+    } finally {
+      if (mounted) {
+        setState(() => pending = null);
+        revealEnd();
+      }
+    }
+  }
+
+  Future<void> chooseTopic() async {
+    FocusScope.of(context).unfocus();
+    final choice = await _pickTopic(context, c, subject, lang);
+    if (!valid || choice == null) return;
+    start(topic: choice.$1, label: choice.$2);
+    await send(TutorAction.explain);
+  }
+
+  Future<void> showHistory() async {
+    FocusScope.of(context).unfocus();
+    final item = await _pickThread(context, history, owner, kk);
+    if (!valid) return;
+    if (item == null) {
+      if (history.turns(owner).isEmpty && focusId != null) start();
+      return;
+    }
+    input.clear();
+    setState(() {
+      thread = item.thread;
+      lang = item.lang;
+      subject = item.subject;
+      final last = turns.where((t) => t.reply.contextId != null).lastOrNull;
+      focusId = last?.reply.contextId;
+      topicLabel = last?.reply.source;
+      error = null;
+    });
+    revealEnd();
+  }
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: history,
+    builder: (context, _) {
+      final qc = context.qc;
+      final items = turns;
+      final ready = history.loaded(owner) && !busy;
+      final empty = items.isEmpty && !busy;
+      final keyboard = MediaQuery.viewInsetsOf(context).bottom > 0;
+      final compact = keyboard || MediaQuery.sizeOf(context).height < 630;
+      return Column(
+        children: [
+          Padding(
+            padding: EdgeInsets.fromLTRB(contextual ? 0 : 16, 3, 6, 3),
+            child: Row(
+              children: [
+                if (contextual) const BackButton(),
+                Expanded(
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    alignment: Alignment.centerLeft,
+                    child: Text(
+                      'Барыс AI',
+                      style: TextStyle(
+                        fontSize: 22,
+                        letterSpacing: -.6,
+                        fontWeight: FontWeight.w800,
+                        color: qc.ink,
+                      ),
+                    ),
+                  ),
+                ),
+                TextButton(
+                  style: TextButton.styleFrom(
+                    minimumSize: const Size(46, 44),
+                    foregroundColor: qc.accentInk,
+                    padding: const EdgeInsets.symmetric(horizontal: 6),
+                  ),
+                  onPressed: ready
+                      ? () => setState(() {
+                          lang = kk ? 'ru' : 'kk';
+                          topicLabel = null;
+                        })
+                      : null,
+                  child: Text(
+                    kk ? 'ҚАЗ' : 'РУС',
+                    style: const TextStyle(fontWeight: FontWeight.w800),
+                  ),
+                ),
+                IconButton(
+                  tooltip: kk ? 'Диалогтар' : 'История чатов',
+                  onPressed: ready ? showHistory : null,
+                  icon: const Icon(Icons.history_rounded),
+                ),
+                IconButton(
+                  tooltip: kk ? 'Жаңа диалог' : 'Новый чат',
+                  onPressed: ready ? () => start() : null,
+                  icon: const Icon(Icons.add_comment_outlined),
+                ),
+              ],
+            ),
+          ),
+          if (!compact) ...[
+            _Subjects(
+              subject: subject,
+              lang: lang,
+              onChange: ready
+                  ? (id) {
+                      if (id != subject) start(nextSubject: id);
+                    }
+                  : null,
+            ),
+            const SizedBox(height: 10),
+          ],
+          if (!empty && !compact)
+            _TopicRow(
+              label: topicLabel ?? (kk ? 'Тақырыпты таңда' : 'Выбрать тему'),
+              onTap: ready ? chooseTopic : null,
+            ),
+          Expanded(
+            child: !history.loaded(owner)
+                ? const Center(child: CircularProgressIndicator())
+                : empty
+                ? SingleChildScrollView(
+                    padding: const EdgeInsets.fromLTRB(14, 4, 14, 12),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        _Greeting(kk: kk, online: c.supabase.tutorAvailable),
+                        const SizedBox(height: 12),
+                        _TopicRow(
+                          label: kk ? 'Тақырыпты таңда' : 'Выбрать тему',
+                          onTap: chooseTopic,
+                          inset: false,
+                        ),
+                        const SizedBox(height: 20),
+                        Text(
+                          kk ? 'Неден бастаймыз?' : 'С чего начнём?',
+                          style: const TextStyle(
+                            fontSize: 18,
+                            fontWeight: FontWeight.w800,
+                          ),
+                        ),
+                        const SizedBox(height: 10),
+                        _Actions(kk: kk, onTap: send),
+                      ],
+                    ),
+                  )
+                : SingleChildScrollView(
+                    controller: scroll,
+                    keyboardDismissBehavior:
+                        ScrollViewKeyboardDismissBehavior.onDrag,
+                    padding: const EdgeInsets.fromLTRB(14, 10, 14, 12),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        for (final t in items)
+                          _TurnView(
+                            turn: t,
+                            onAnswer: (i) async {
+                              if (!valid || t.selected != null) return;
+                              await history.select(owner, t, i);
+                              if (mounted && t == items.last) revealEnd();
+                            },
+                          ),
+                        if (busy) ...[
+                          _QuestionBubble(text: pending!),
+                          const Align(
+                            alignment: Alignment.centerLeft,
+                            child: Padding(
+                              padding: EdgeInsets.symmetric(vertical: 12),
+                              child: SizedBox.square(
+                                dimension: 20,
+                                child: CircularProgressIndicator(
+                                  strokeWidth: 2,
+                                ),
+                              ),
+                            ),
+                          ),
+                        ],
+                      ],
+                    ),
+                  ),
+          ),
+          if (error != null)
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 14),
+              child: Text(error!, style: TextStyle(color: qc.danger)),
+            ),
+          if (!empty && !compact)
+            _Actions(kk: kk, onTap: ready ? send : null, inline: true),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(12, 7, 12, 10),
+            child: TextField(
+              controller: input,
+              maxLength: 600,
+              minLines: 1,
+              maxLines: 3,
+              enabled: ready,
+              textInputAction: TextInputAction.send,
+              onTap: revealEnd,
+              onSubmitted: (s) => send(TutorAction.explain, message: s),
+              decoration: InputDecoration(
+                filled: true,
+                fillColor: qc.surface,
+                counterText: '',
+                hintText: kk ? 'Сұрағыңды жаз…' : 'Задай вопрос…',
+                hintStyle: TextStyle(color: qc.inkMuted),
+                contentPadding: const EdgeInsets.symmetric(
+                  horizontal: 16,
+                  vertical: 14,
+                ),
+                enabledBorder: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(22),
+                  borderSide: BorderSide(color: qc.border),
+                ),
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(22),
+                ),
+                suffixIcon: Padding(
+                  padding: const EdgeInsets.all(5),
+                  child: IconButton.filled(
+                    tooltip: kk ? 'Жіберу' : 'Отправить',
+                    style: IconButton.styleFrom(
+                      backgroundColor: qc.accent,
+                      foregroundColor: Colors.white,
+                    ),
+                    onPressed: ready
+                        ? () => send(TutorAction.explain, message: input.text)
+                        : null,
+                    icon: const Icon(Icons.arrow_upward_rounded, size: 22),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ],
+      );
+    },
+  );
+}

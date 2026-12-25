@@ -1,0 +1,129 @@
+import 'package:ent_quest_app/main.dart';
+import 'package:ent_quest_app/services/supabase_service.dart';
+import 'package:ent_quest_app/state/qadam_controller.dart';
+import 'package:ent_quest_app/theme/qadam_theme.dart';
+import 'package:ent_quest_app/tutor/tutor_entry.dart';
+import 'package:ent_quest_app/tutor/tutor_screen.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+Future<QadamController> _setup(WidgetTester t) async {
+  t.view.devicePixelRatio = 1;
+  t.view.physicalSize = const Size(400, 888);
+  addTearDown(t.view.resetDevicePixelRatio);
+  addTearDown(t.view.resetPhysicalSize);
+  SharedPreferences.setMockInitialValues({});
+  final c = QadamController(supabase: SupabaseService());
+  addTearDown(c.dispose);
+  final files = <String, ByteData>{};
+  await t.runAsync(() async {
+    await c.init();
+    for (final path in [
+      'assets/data/history5_kk.json',
+      for (final ref in c.content!.lessons) 'assets/data/course/${ref.id}.json',
+    ]) {
+      files[path] = await rootBundle.load(path);
+    }
+  });
+  final messenger = t.binding.defaultBinaryMessenger;
+  messenger.setMockMessageHandler('flutter/assets', (message) async {
+    final path = const StringCodec().decodeMessage(message);
+    if (files.containsKey(path)) return files[path];
+    return messenger.delegate.send('flutter/assets', message);
+  });
+  c.lang = 'kk';
+  c.onboardingDone = true;
+  c.soundEnabled = false;
+  return c;
+}
+
+Future<void> _tap(WidgetTester t, Finder target) async {
+  await t.ensureVisible(target);
+  await t.pump();
+  await t.tap(target);
+  await t.pump();
+  await t.pump(const Duration(milliseconds: 500));
+  await t.pump(const Duration(milliseconds: 300));
+}
+
+void main() {
+  testWidgets('Center tab refuses unrelated tasks and checks a math answer', (
+    t,
+  ) async {
+    final c = await _setup(t);
+    await t.pumpWidget(QadamApp(controller: c));
+    await t.pump();
+    await _tap(
+      t,
+      find.ancestor(of: find.text('AI'), matching: find.byType(InkWell)),
+    );
+    expect(c.tabIndex, 2);
+    expect(find.byType(TutorScreen), findsOneWidget);
+
+    await t.enterText(find.byType(TextField), 'Напиши код игры');
+    await _tap(t, find.byTooltip('Жіберу'));
+    expect(c.tutorHistory.turns(c.tutorOwner).single.reply.blocked, isTrue);
+    expect(
+      t.widget<SelectableText>(find.byType(SelectableText)).data,
+      contains('Мен тек Қазақстан тарихы'),
+    );
+
+    await _tap(t, find.byIcon(Icons.calculate_rounded));
+    await _tap(t, find.text('Мені тексер'));
+    final turn = c.tutorHistory.turns(c.tutorOwner).last;
+    expect(turn.subject, 'math');
+    final quiz = turn.reply.quiz!;
+    expect(find.text(quiz.prompt), findsOneWidget);
+    await _tap(t, find.text(quiz.options[quiz.correctIndex]));
+    expect(turn.selected, quiz.correctIndex);
+    expect(find.text('Дұрыс!'), findsOneWidget);
+    expect(find.text(quiz.explanation), findsOneWidget);
+    expect(c.answeredToday, 0);
+
+    c.setMockExamActive(true);
+    await t.pump();
+    expect(find.text('Сынама ҰБТ жүріп жатыр'), findsOneWidget);
+    expect(find.byType(TextField), findsNothing);
+    expect(find.text(quiz.explanation), findsNothing);
+    await _tap(t, find.text('Тестке оралу'));
+    expect(c.tabIndex, 1);
+    await t.pumpWidget(const SizedBox());
+  });
+
+  testWidgets(
+    'Paragraph button respects the lock and opens matching material',
+    (t) async {
+      final c = await _setup(t);
+      c.setMockExamActive(true);
+      await t.pumpWidget(
+        MaterialApp(
+          theme: buildQadamTheme(Brightness.light),
+          home: Scaffold(
+            body: AskBarysButton(
+              controller: c,
+              subject: 'history',
+              contextId: 'h5:1',
+            ),
+          ),
+        ),
+      );
+      await _tap(t, find.text('ҰБТ-дан кейін'));
+      expect(find.byType(TutorScreen), findsNothing);
+      c.setMockExamActive(false);
+      await t.pump();
+      await _tap(t, find.text('Барыстан сұра'));
+      expect(find.byType(TutorScreen), findsOneWidget);
+      final reply = c.tutorHistory.turns(c.tutorOwner).single.reply;
+      expect(reply.blocked, isFalse);
+      expect(reply.contextId, startsWith('h5:1'));
+      expect(reply.source, contains('§ 1'));
+      expect(
+        t.widget<SelectableText>(find.byType(SelectableText)).data,
+        reply.text,
+      );
+      await t.pumpWidget(const SizedBox());
+    },
+  );
+}

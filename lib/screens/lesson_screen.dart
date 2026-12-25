@@ -7,6 +7,7 @@ import '../data/i18n.dart';
 import '../data/models.dart';
 import '../state/qadam_controller.dart';
 import '../theme/qadam_theme.dart';
+import '../tutor/tutor_entry.dart';
 import '../widgets/barys_mascot.dart';
 import '../widgets/hearth_fire.dart';
 import '../widgets/tactile_widgets.dart';
@@ -600,6 +601,18 @@ class _LessonScreenState extends State<LessonScreen>
                               ],
                             ),
                           ),
+                          if (!isCorrect) ...[
+                            const SizedBox(height: 8),
+                            AskBarysButton(
+                              controller: c,
+                              subject: q.subject,
+                              contextId: q.id,
+                              mistake: true,
+                              picked: q.options[_selected!].of(
+                                lang == 'kk' ? 'kk' : 'ru',
+                              ),
+                            ),
+                          ],
                         ],
                       ],
                     ),
@@ -703,14 +716,39 @@ class _CelebrateCard extends StatelessWidget {
   }
 }
 
-Future<void> openLesson(BuildContext context,QadamController c,LessonRef ref) async {
-  final route=ModalRoute.of(context);
-  try{
-    final lesson=await ref.load();
-    if(context.mounted && route?.isCurrent==true){
-      await Navigator.of(context).push(MaterialPageRoute<void>(builder:(_)=>LessonScreen(controller:c,lesson:lesson)));
+Future<void> openLesson(
+  BuildContext context,
+  QadamController c,
+  LessonRef ref,
+) async {
+  // The first lesson can finish loading after onboarding has been replaced.
+  final route = ModalRoute.of(context);
+  final navigator = Navigator.of(context);
+  final messenger = ScaffoldMessenger.of(context);
+  final LessonItem lesson;
+  try {
+    lesson = await ref.load();
+  } catch (_) {
+    if (messenger.mounted && route?.isCurrent == true) {
+      messenger.showSnackBar(
+        SnackBar(
+          content: Text(
+            AppCopy.tr(
+              c.lang,
+              kk: 'Сабақ жүктелмеді',
+              ru: 'Не удалось загрузить урок',
+              en: 'Lesson unavailable',
+            ),
+          ),
+        ),
+      );
     }
-  }catch(_){
-    if(context.mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content:Text(AppCopy.tr(c.lang,kk:'Сабақ жүктелмеді',ru:'Не удалось загрузить урок',en:'Lesson unavailable'))));
+    return;
   }
+  if (!navigator.mounted || route?.isCurrent != true) return;
+  await navigator.push(
+    MaterialPageRoute<void>(
+      builder: (_) => LessonScreen(controller: c, lesson: lesson),
+    ),
+  );
 }

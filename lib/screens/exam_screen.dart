@@ -6,6 +6,7 @@ import '../data/i18n.dart';
 import '../data/models.dart';
 import '../state/qadam_controller.dart';
 import '../theme/qadam_theme.dart';
+import '../tutor/tutor_entry.dart';
 import '../widgets/tactile_widgets.dart';
 
 /// Full 40-question mandatory ENT Mock Exam (20 History + 10 Math + 10 Reading)
@@ -43,16 +44,24 @@ class _ExamScreenState extends State<_ExamBody> {
   Timer? _timer;
   DialogRoute<bool>? _confirmation;
   ExamResult? _currentResult;
+  QadamController? _mockOwner;
+
+  void _releaseMock() {
+    final owner = _mockOwner;
+    _mockOwner = null;
+    owner?.setMockExamActive(false);
+  }
 
   @override
   void dispose() {
     _timer?.cancel();
+    _releaseMock();
     super.dispose();
   }
 
   Future<void> _startExam([_Mode mode = _Mode.mock]) async {
-    if (_loading || _running) return;
     final c = widget.controller;
+    if (_loading || _running || c.mockExamActive) return;
     final bundle = c.content!;
     final ids = switch (mode) {
       _Mode.mock => bundle.mock(c.seen),
@@ -74,9 +83,15 @@ class _ExamScreenState extends State<_ExamBody> {
       return;
     }
     setState(() => _loading = true);
+    // Close access before the first await, including while navigating tabs.
+    if (mode == _Mode.mock) {
+      _mockOwner = c;
+      c.setMockExamActive(true);
+    }
     try {
       questions = await bundle.questions(ids);
     } catch (_) {
+      _releaseMock();
       if (mounted) {
         setState(() => _loading = false);
         ScaffoldMessenger.of(context).showSnackBar(
@@ -291,16 +306,20 @@ class _ExamScreenState extends State<_ExamBody> {
       wrongIds: wrongIds,
     );
 
-    widget.controller.finishExam(
-      result,
-      answered: _answers.keys,
-      mock: _mode == _Mode.mock,
-    );
     setState(() {
       _running = false;
       _currentResult = result;
       _showReview = false;
     });
+    try {
+      widget.controller.finishExam(
+        result,
+        answered: _answers.keys,
+        mock: _mode == _Mode.mock,
+      );
+    } finally {
+      _releaseMock();
+    }
   }
 
   String _fmtTimer(int seconds) {
@@ -778,6 +797,18 @@ class _ExamScreenState extends State<_ExamBody> {
                                 color: qc.inkMuted,
                                 fontSize: 13,
                               ),
+                            ),
+                            const SizedBox(height: 8),
+                            AskBarysButton(
+                              controller: c,
+                              subject: q.subject,
+                              contextId: q.id,
+                              mistake: true,
+                              picked: _answers.containsKey(q.id)
+                                  ? q.options[_answers[q.id]!].of(
+                                      lang == 'kk' ? 'kk' : 'ru',
+                                    )
+                                  : null,
                             ),
                           ],
                         ),

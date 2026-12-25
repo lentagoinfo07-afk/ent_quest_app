@@ -1,11 +1,13 @@
 import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/material.dart';
+import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../data/models.dart';
 import '../data/repository.dart';
 import '../services/supabase_service.dart';
+import '../tutor/tutor_history.dart';
 
 class QadamController extends ChangeNotifier {
   QadamController({required this.supabase});
@@ -42,7 +44,36 @@ class QadamController extends ChangeNotifier {
   ExamResult? lastExamResult;
 
   String activeSubject = 'history';
-  int tabIndex = 0; // 0: Path, 1: Test, 2: Progress, 3: Profile
+  int tabIndex = 0; // 0: Path, 1: Test, 2: Barys, 3: Progress, 4: Profile
+  bool _disposed = false;
+  bool _mockExamActive = false;
+  bool get mockExamActive => _mockExamActive;
+  Future<void> _lockUpdates = Future.value();
+  final tutorHistory = TutorHistory();
+  String get tutorOwner => supabase.currentUser?.id ?? 'guest';
+
+  void setMockExamActive(bool active) {
+    if (_disposed || active == _mockExamActive) return;
+    _mockExamActive = active;
+    if (supabase.tutorAvailable) {
+      final owner = tutorOwner;
+      _lockUpdates = _lockUpdates
+          .then((_) async {
+            if (owner == tutorOwner) await supabase.syncMockLock(active);
+          })
+          .catchError((_) {
+            // The local lock is effective even without a network connection.
+          });
+    }
+    if (SchedulerBinding.instance.schedulerPhase ==
+        SchedulerPhase.persistentCallbacks) {
+      SchedulerBinding.instance.addPostFrameCallback((_) {
+        if (!_disposed) notifyListeners();
+      });
+    } else {
+      notifyListeners();
+    }
+  }
 
   StreamSubscription<dynamic>? _authSub;
 
@@ -66,7 +97,9 @@ class QadamController extends ChangeNotifier {
 
   @override
   void dispose() {
+    _disposed = true;
     _authSub?.cancel();
+    tutorHistory.dispose();
     super.dispose();
   }
 
@@ -335,7 +368,8 @@ class QadamController extends ChangeNotifier {
     notifyListeners();
   }
 
-  Future<void> resetAllProgress() async {
+  Future<void> resetAllProgress({String? historyOwner}) async {
+    await tutorHistory.clear(historyOwner ?? tutorOwner);
     onboardingDone = true;
     xp = 0;
     hearts = maxHearts;

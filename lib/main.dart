@@ -9,6 +9,8 @@ import 'screens/progress_screen.dart';
 import 'services/supabase_service.dart';
 import 'state/qadam_controller.dart';
 import 'theme/qadam_theme.dart';
+import 'tutor/tutor_screen.dart';
+import 'widgets/barys_mascot.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -77,6 +79,7 @@ class _MainShell extends StatelessWidget {
     final pages = [
       HomeScreen(controller: c),
       ExamScreen(controller: c),
+      TutorScreen(controller: c),
       ProgressScreen(controller: c),
       ProfileScreen(controller: c),
     ];
@@ -147,6 +150,7 @@ class _MainShell extends StatelessWidget {
                       active: c.tabIndex == 1,
                       onTap: () => c.setTab(1),
                     ),
+                    _BarysTab(controller: c),
                     _BottomItem(
                       icon: Icons.bar_chart_rounded,
                       label: AppCopy.tr(
@@ -155,8 +159,8 @@ class _MainShell extends StatelessWidget {
                         ru: 'Прогресс',
                         en: 'Progress',
                       ),
-                      active: c.tabIndex == 2,
-                      onTap: () => c.setTab(2),
+                      active: c.tabIndex == 3,
+                      onTap: () => c.setTab(3),
                     ),
                     _BottomItem(
                       icon: Icons.person_rounded,
@@ -166,11 +170,88 @@ class _MainShell extends StatelessWidget {
                         ru: 'Профиль',
                         en: 'Profile',
                       ),
-                      active: c.tabIndex == 3,
-                      onTap: () => c.setTab(3),
+                      active: c.tabIndex == 4,
+                      onTap: () => c.setTab(4),
                     ),
                   ],
                 ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _BarysTab extends StatelessWidget {
+  const _BarysTab({required this.controller});
+  final QadamController controller;
+
+  @override
+  Widget build(BuildContext context) {
+    final qc = context.qc;
+    final active = controller.tabIndex == 2;
+    final locked = controller.mockExamActive;
+    return Expanded(
+      child: Semantics(
+        label: 'Барыс AI',
+        selected: active,
+        button: true,
+        child: InkWell(
+          onTap: () => controller.setTab(2),
+          borderRadius: BorderRadius.circular(16),
+          child: ExcludeSemantics(
+            child: Container(
+              height: 52,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: active ? qc.accentSoft : null,
+                borderRadius: BorderRadius.circular(16),
+              ),
+              child: Stack(
+                alignment: Alignment.center,
+                children: [
+                  Padding(
+                    padding: const EdgeInsets.only(right: 9),
+                    child: Image.asset(
+                      BarysMascot.assetFor(
+                        locked ? BarysMood.sleeping : BarysMood.greeting,
+                      ),
+                      height: 44,
+                    ),
+                  ),
+                  Positioned(
+                    bottom: 1,
+                    right: 0,
+                    child: DecoratedBox(
+                      decoration: BoxDecoration(
+                        color: locked ? qc.inkMuted : qc.accent,
+                        borderRadius: BorderRadius.circular(7),
+                      ),
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 5,
+                          vertical: 1,
+                        ),
+                        child: locked
+                            ? const Icon(
+                                Icons.lock_outline,
+                                color: Colors.white,
+                                size: 13,
+                              )
+                            : const Text(
+                                'AI',
+                                style: TextStyle(
+                                  color: Colors.white,
+                                  fontWeight: FontWeight.w900,
+                                  fontSize: 11,
+                                ),
+                              ),
+                      ),
+                    ),
+                  ),
+                ],
               ),
             ),
           ),
@@ -198,7 +279,10 @@ class _BottomItem extends StatelessWidget {
     final qc = context.qc;
     return Expanded(
       child: GestureDetector(
-        onTap: onTap,
+        onTap: () {
+          FocusManager.instance.primaryFocus?.unfocus();
+          onTap();
+        },
         behavior: HitTestBehavior.opaque,
         child: Container(
           padding: const EdgeInsets.symmetric(vertical: 7),
@@ -211,14 +295,17 @@ class _BottomItem extends StatelessWidget {
             children: [
               Icon(icon, size: 22, color: active ? qc.accentInk : qc.inkMuted),
               const SizedBox(height: 2),
-              Text(
-                label,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: TextStyle(
-                  fontSize: 11,
-                  fontWeight: FontWeight.w600,
-                  color: active ? qc.accentInk : qc.inkMuted,
+              FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(
+                  label,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    fontSize: 11,
+                    fontWeight: FontWeight.w600,
+                    color: active ? qc.accentInk : qc.inkMuted,
+                  ),
                 ),
               ),
             ],

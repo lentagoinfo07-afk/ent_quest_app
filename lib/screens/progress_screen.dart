@@ -198,7 +198,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
                                                   ),
                                                   child: TweenAnimationBuilder<double>(
                                                     key: ValueKey(
-                                                      c.tabIndex == 2,
+                                                      c.tabIndex == 3,
                                                     ),
                                                     duration:
                                                         MediaQuery.disableAnimationsOf(
@@ -402,7 +402,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
                   ),
                   const SizedBox(height: 8),
                   TweenAnimationBuilder<double>(
-                    key: ValueKey((s.id, c.tabIndex == 2)),
+                    key: ValueKey((s.id, c.tabIndex == 3)),
                     duration: MediaQuery.disableAnimationsOf(context)
                         ? Duration.zero
                         : const Duration(milliseconds: 680),

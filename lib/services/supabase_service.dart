@@ -5,9 +5,30 @@ import '../config/app_config.dart';
 class SupabaseService {
   bool get isConfigured => AppConfig.isSupabaseConfigured;
 
-  bool get isSignedIn => isConfigured && Supabase.instance.client.auth.currentUser != null;
+  bool get isSignedIn =>
+      isConfigured && Supabase.instance.client.auth.currentUser != null;
 
-  User? get currentUser => isConfigured ? Supabase.instance.client.auth.currentUser : null;
+  User? get currentUser =>
+      isConfigured ? Supabase.instance.client.auth.currentUser : null;
+
+  bool get tutorAvailable => AppConfig.enableBarysAI && isSignedIn;
+
+  Future<Map<String, dynamic>?> askBarys(Map<String, dynamic> request) async {
+    if (!tutorAvailable) return null;
+    final result = await Supabase.instance.client.functions
+        .invoke('barys-ai', body: request)
+        .timeout(const Duration(seconds: 14));
+    return result.status == 200 && result.data is Map<String, dynamic>
+        ? result.data as Map<String, dynamic>
+        : null;
+  }
+
+  Future<void> syncMockLock(bool active) async {
+    if (!tutorAvailable) return;
+    await Supabase.instance.client
+        .rpc(active ? 'barys_begin_mock' : 'barys_end_mock')
+        .timeout(const Duration(seconds: 8));
+  }
 
   String? get userDisplayName {
     final user = currentUser;
@@ -39,7 +60,11 @@ class SupabaseService {
     );
   }
 
-  Future<void> signUpWithEmail(String email, String password, String displayName) async {
+  Future<void> signUpWithEmail(
+    String email,
+    String password,
+    String displayName,
+  ) async {
     if (!isConfigured) {
       throw StateError('Supabase keys not configured.');
     }
