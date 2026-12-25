@@ -1,0 +1,247 @@
+[
+  {
+    "id": "read-6",
+    "subject": "reading",
+    "context": {
+      "title": {
+        "kk": "Мәтін 3: Дала желі мен күн энергиясы",
+        "ru": "Текст 3: Солнечная и ветровая энергия степи",
+        "en": "Passage 3: Wind & Solar Power on the Steppe"
+      },
+      "body": {
+        "kk": "Қазақстанның кең даласы күн сәулесі мен тұрақты желге бай, бұл жаңартылатын энергетиканы дамытуға үлкен мүмкіндік береді. Соңғы жылдары бірқатар өңірде күн және жел электр станциялары іске қосылды. Дегенмен, жел мен күннің қуаты ауа райы мен тәулік уақытына қарай өзгеріп отырады. Сондықтан энергия жүйесін тұрақты ұстау үшін жинақтаушы батареялар мен маневрлік станцияларды қатар дамыту қажет.",
+        "ru": "Широкие степи Казахстана богаты солнечными днями и устойчивыми ветрами, что открывает большой потенциал для возобновляемой энергетики. За последние годы в ряде областей запустили новые солнечные и ветровые станции. Однако выработка солнца и ветра меняется в зависимости от погоды и времени суток. Чтобы сеть оставалась стабильной, параллельно развивают системы накопления энергии и маневренные мощности.",
+        "en": "Kazakhstan’s vast steppes offer abundant sunshine and steady winds, creating strong potential for renewable power. Several regions have launched new solar and wind farms in recent years. Still, output fluctuates with weather and time of day. Keeping the power grid reliable therefore requires pairing renewables with battery storage and flexible backup capacity."
+      }
+    },
+    "prompt": {
+      "kk": "Мәтіннің негізгі ойы қандай?",
+      "ru": "Какова главная мысль текста?",
+      "en": "What is the main idea of the passage?"
+    },
+    "options": [
+      {
+        "kk": "Жаңартылатын энергия көздерінде ешқандай шектеу жоқ.",
+        "ru": "У возобновляемой энергетики нет никаких ограничений.",
+        "en": "Renewable energy has zero practical limitations."
+      },
+      {
+        "kk": "Даланың күн мен жел әлеуеті зор, бірақ жүйенің тұрақтылығы үшін энергия сақтау жүйелері қажет.",
+        "ru": "Потенциал солнца и ветра высок, но для стабильной сети нужны накопители и резервные мощности.",
+        "en": "Steppe solar and wind potential is strong, yet grid reliability requires storage and flexible backup."
+      },
+      {
+        "kk": "Жел станциялары тек түнде жұмыс істейді.",
+        "ru": "Ветровые станции работают только ночью.",
+        "en": "Wind farms operate only at night."
+      },
+      {
+        "kk": "Қазақстанда күн электр станциялары әлі салынбаған.",
+        "ru": "В Казахстане ещё нет солнечных электростанций.",
+        "en": "Kazakhstan has no solar power plants yet."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Мәтін жоғары әлеуетті атап өтіп, сонымен бірге ауа райына тәуелділік пен жинақтаушы жүйелердің қажеттілігін көрсетеді.",
+      "ru": "Автор соединяет два тезиса: высокий потенциал и необходимость накопителей из-за колебаний выработки.",
+      "en": "The passage balances high renewable potential with the practical need for storage and flexible backup."
+    }
+  },
+  {
+    "id": "read-7",
+    "subject": "reading",
+    "context": {
+      "title": {
+        "kk": "Мәтін 3: Дала желі мен күн энергиясы",
+        "ru": "Текст 3: Солнечная и ветровая энергия степи",
+        "en": "Passage 3: Wind & Solar Power on the Steppe"
+      },
+      "body": {
+        "kk": "Қазақстанның кең даласы күн сәулесі мен тұрақты желге бай, бұл жаңартылатын энергетиканы дамытуға үлкен мүмкіндік береді. Соңғы жылдары бірқатар өңірде күн және жел электр станциялары іске қосылды. Дегенмен, жел мен күннің қуаты ауа райы мен тәулік уақытына қарай өзгеріп отырады. Сондықтан энергия жүйесін тұрақты ұстау үшін жинақтаушы батареялар мен маневрлік станцияларды қатар дамыту қажет.",
+        "ru": "Широкие степи Казахстана богаты солнечными днями и устойчивыми ветрами, что открывает большой потенциал для возобновляемой энергетики. За последние годы в ряде областей запустили новые солнечные и ветровые станции. Однако выработка солнца и ветра меняется в зависимости от погоды и времени суток. Чтобы сеть оставалась стабильной, параллельно развивают системы накопления энергии и маневренные мощности.",
+        "en": "Kazakhstan’s vast steppes offer abundant sunshine and steady winds, creating strong potential for renewable power. Several regions have launched new solar and wind farms in recent years. Still, output fluctuates with weather and time of day. Keeping the power grid reliable therefore requires pairing renewables with battery storage and flexible backup capacity."
+      }
+    },
+    "prompt": {
+      "kk": "Мәтін бойынша энергия жинақтаушы жүйелер не үшін қажет?",
+      "ru": "Зачем, согласно тексту, нужны системы накопления энергии?",
+      "en": "According to the passage, why is battery storage needed?"
+    },
+    "options": [
+      {
+        "kk": "Ауа райы мен тәулік уақытына байланысты өндіріс ауытқуын теңестіріп, жүйені тұрақты ұстау үшін.",
+        "ru": "Чтобы сглаживать колебания выработки и сохранять стабильность сети.",
+        "en": "To balance output fluctuations and keep the grid reliable."
+      },
+      {
+        "kk": "Желдің бағытын өзгерту үшін.",
+        "ru": "Чтобы менять направление ветра.",
+        "en": "To change wind direction."
+      },
+      {
+        "kk": "Күн сәулесінің қызуын азайту үшін.",
+        "ru": "Чтобы уменьшать яркость солнца.",
+        "en": "To reduce sunlight intensity."
+      },
+      {
+        "kk": "Барлық өндіріс орындарын жабу үшін.",
+        "ru": "Чтобы закрыть все промышленные объекты.",
+        "en": "To shut down all factories."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Мәтіннің соңғы екі сөйлемінде себебі анық жазылған: өндіріс ауытқуынан жүйені тұрақты ұстау үшін.",
+      "ru": "Об этом прямо говорится в последних двух предложениях текста.",
+      "en": "The final two sentences directly state that storage stabilizes the grid against fluctuations."
+    }
+  },
+  {
+    "id": "read-8",
+    "subject": "reading",
+    "context": {
+      "title": {
+        "kk": "Мәтін 3: Дала желі мен күн энергиясы",
+        "ru": "Текст 3: Солнечная и ветровая энергия степи",
+        "en": "Passage 3: Wind & Solar Power on the Steppe"
+      },
+      "body": {
+        "kk": "Қазақстанның кең даласы күн сәулесі мен тұрақты желге бай, бұл жаңартылатын энергетиканы дамытуға үлкен мүмкіндік береді. Соңғы жылдары бірқатар өңірде күн және жел электр станциялары іске қосылды. Дегенмен, жел мен күннің қуаты ауа райы мен тәулік уақытына қарай өзгеріп отырады. Сондықтан энергия жүйесін тұрақты ұстау үшін жинақтаушы батареялар мен маневрлік станцияларды қатар дамыту қажет.",
+        "ru": "Широкие степи Казахстана богаты солнечными днями и устойчивыми ветрами, что открывает большой потенциал для возобновляемой энергетики. За последние годы в ряде областей запустили новые солнечные и ветровые станции. Однако выработка солнца и ветра меняется в зависимости от погоды и времени суток. Чтобы сеть оставалась стабильной, параллельно развивают системы накопления энергии и маневренные мощности.",
+        "en": "Kazakhstan’s vast steppes offer abundant sunshine and steady winds, creating strong potential for renewable power. Several regions have launched new solar and wind farms in recent years. Still, output fluctuates with weather and time of day. Keeping the power grid reliable therefore requires pairing renewables with battery storage and flexible backup capacity."
+      }
+    },
+    "prompt": {
+      "kk": "Мәтіннен қандай қорытынды жасауға болады?",
+      "ru": "Какой вывод можно сделать из текста?",
+      "en": "Which conclusion follows from the passage?"
+    },
+    "options": [
+      {
+        "kk": "Жаңа станцияларды тек жалғыз іске қосу жеткілікті емес — инфрақұрылым кешенді дамуы тиіс.",
+        "ru": "Одного запуска станций недостаточно — инфраструктуру нужно развивать комплексно.",
+        "en": "Building turbines and panels alone is insufficient without supporting grid infrastructure."
+      },
+      {
+        "kk": "Жел электр станциялары күннен қымбатырақ.",
+        "ru": "Ветряки всегда дороже солнечных панелей.",
+        "en": "Wind farms are always more expensive than solar."
+      },
+      {
+        "kk": "Қыста күн электр станциялары толық істен шығады.",
+        "ru": "Зимой солнечные станции полностью ломаются.",
+        "en": "Solar plants stop working permanently in winter."
+      },
+      {
+        "kk": "Электр желісіне ешбір резерв қажет емес.",
+        "ru": "Электросети не нужен никакой резерв.",
+        "en": "Power grids need no backup capacity."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Батарея мен маневрлік станцияларды қатар дамыту туралы сөйлем кешенді тәсіл қажеттігін білдіреді.",
+      "ru": "Необходимость параллельно развивать накопители и маневренные мощности указывает на комплексный подход.",
+      "en": "The call to pair renewables with storage and backup shows a systems approach is required."
+    }
+  },
+  {
+    "id": "read-9",
+    "subject": "reading",
+    "context": {
+      "title": {
+        "kk": "Мәтін 4: Экраннан оқу және қағаз жазбалар",
+        "ru": "Текст 4: Чтение с экрана и бумажные конспекты",
+        "en": "Passage 4: Screen Reading & Paper Notes"
+      },
+      "body": {
+        "kk": "Смартфон мен ноутбуктен ақпарат іздеу өте ыңғайлы: қажетті деректі секунд ішінде табуға, бөлісуге және сақтауға болады. Алайда ұзақ әрі күрделі мәтіндерді зейін қойып оқығанда хабарламалар мен ашық қойындылар назарды жиі бөледі. Көптеген оқушы үшін тиімді тәсіл — екеуін үйлестіру: іздеу мен қайталауға сандық құралдарды қолдану, ал негізгі ойларды қысқаша қағазға түртіп отыру.",
+        "ru": "Искать информацию на смартфоне или ноутбуке удобно: нужный факт легко найти, сохранить и переслать за секунды. Однако при глубоком чтении сложных текстов уведомления и открытые вкладки часто сбивают концентрацию. Для многих учеников лучше работает сочетание: цифровые сервисы для поиска и повторения, а короткие заметки и схемы — от руки на бумаге.",
+        "en": "Searching on a phone or laptop is convenient: facts can be found, saved, and shared in seconds. Yet during deep reading of complex texts, notifications and open tabs frequently break concentration. Many learners benefit from combining both: digital tools for lookup and spaced review, and brief handwritten notes to anchor key ideas."
+      }
+    },
+    "prompt": {
+      "kk": "Мәтінде сандық оқудың қандай басты артықшылығы аталады?",
+      "ru": "Какое главное преимущество цифровых инструментов названо в тексте?",
+      "en": "What main advantage of digital tools is highlighted in the passage?"
+    },
+    "options": [
+      {
+        "kk": "Деректі тез табу, сақтау және бөлісу мүмкіндігі.",
+        "ru": "Быстрый поиск, сохранение и обмен информацией.",
+        "en": "Quickly finding, saving, and sharing information."
+      },
+      {
+        "kk": "Көзді мүлдем шаршатпауы.",
+        "ru": "Они полностью снимают усталость глаз.",
+        "en": "They eliminate eye fatigue completely."
+      },
+      {
+        "kk": "Хабарламалардың зейінді арттыруы.",
+        "ru": "Уведомления усиливают концентрацию.",
+        "en": "Notifications boost focus."
+      },
+      {
+        "kk": "Қағаздың толық пайдасыздығы.",
+        "ru": "Полная бесполезность бумаги.",
+        "en": "Paper is completely obsolete."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Алғашқы сөйлемде тура айтылған: секунд ішінде табуға, сақтауға және бөлісуге болады.",
+      "ru": "Об этом прямо говорится в первом предложении текста.",
+      "en": "The opening sentence explicitly cites quick lookup, saving, and sharing."
+    }
+  },
+  {
+    "id": "read-10",
+    "subject": "reading",
+    "context": {
+      "title": {
+        "kk": "Мәтін 4: Экраннан оқу және қағаз жазбалар",
+        "ru": "Текст 4: Чтение с экрана и бумажные конспекты",
+        "en": "Passage 4: Screen Reading & Paper Notes"
+      },
+      "body": {
+        "kk": "Смартфон мен ноутбуктен ақпарат іздеу өте ыңғайлы: қажетті деректі секунд ішінде табуға, бөлісуге және сақтауға болады. Алайда ұзақ әрі күрделі мәтіндерді зейін қойып оқығанда хабарламалар мен ашық қойындылар назарды жиі бөледі. Көптеген оқушы үшін тиімді тәсіл — екеуін үйлестіру: іздеу мен қайталауға сандық құралдарды қолдану, ал негізгі ойларды қысқаша қағазға түртіп отыру.",
+        "ru": "Искать информацию на смартфоне или ноутбуке удобно: нужный факт легко найти, сохранить и переслать за секунды. Однако при глубоком чтении сложных текстов уведомления и открытые вкладки часто сбивают концентрацию. Для многих учеников лучше работает сочетание: цифровые сервисы для поиска и повторения, а короткие заметки и схемы — от руки на бумаге.",
+        "en": "Searching on a phone or laptop is convenient: facts can be found, saved, and shared in seconds. Yet during deep reading of complex texts, notifications and open tabs frequently break concentration. Many learners benefit from combining both: digital tools for lookup and spaced review, and brief handwritten notes to anchor key ideas."
+      }
+    },
+    "prompt": {
+      "kk": "Оқушыларға қандай практикалық тәсіл ұсынылған?",
+      "ru": "Какой практический подход предлагается ученикам?",
+      "en": "What practical study approach is recommended for learners?"
+    },
+    "options": [
+      {
+        "kk": "Тек смартфонмен оқып, қағаздан бас тарту.",
+        "ru": "Пользоваться только смартфоном.",
+        "en": "Use only a smartphone and abandon paper."
+      },
+      {
+        "kk": "Интернетті мүлдем қолданбау.",
+        "ru": "Полностью отказаться от цифровых сервисов.",
+        "en": "Avoid digital tools entirely."
+      },
+      {
+        "kk": "Іздеу мен қайталауға сандық құралдарды, ал негізгі ойларды бекітуге қағаз жазбаларды қатар қолдану.",
+        "ru": "Сочетать цифровые инструменты для поиска и повторения с короткими заметками на бумаге.",
+        "en": "Combine digital tools for lookup and review with brief handwritten notes."
+      },
+      {
+        "kk": "Сабақ кезінде көп қойынды ашып қою.",
+        "ru": "Держать как можно больше вкладок открытыми.",
+        "en": "Keep as many browser tabs open as possible."
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Соңғы сөйлемде екі тәсілді үйлестірудің нақты артықшылығы көрсетілген.",
+      "ru": "В финальном предложении прямо рекомендуется сочетание обоих форматов.",
+      "en": "The last sentence explicitly recommends blending both formats."
+    }
+  }
+]

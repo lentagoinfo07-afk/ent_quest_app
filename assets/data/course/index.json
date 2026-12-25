@@ -1,0 +1,236 @@
+{
+  "subjects": [
+    {
+      "id": "history",
+      "entPoints": 20,
+      "colorVar": "var(--history)",
+      "lipVar": "var(--history-lip)",
+      "softVar": "var(--history-soft)",
+      "title": {
+        "kk": "Қазақстан тарихы",
+        "ru": "История Казахстана",
+        "en": "History of Kazakhstan"
+      },
+      "shortTitle": {
+        "kk": "Тарих",
+        "ru": "История",
+        "en": "History"
+      },
+      "formatNote": {
+        "kk": "ҰБТ-да: 20 сұрақ (10 + 2 контекст)",
+        "ru": "В ЕНТ: 20 вопросов (10 + 2 контекста)",
+        "en": "In ENT: 20 items (10 single + 2 contexts)"
+      }
+    },
+    {
+      "id": "math",
+      "entPoints": 10,
+      "colorVar": "var(--math)",
+      "lipVar": "var(--math-lip)",
+      "softVar": "var(--math-soft)",
+      "title": {
+        "kk": "Математикалық сауаттылық",
+        "ru": "Математическая грамотность",
+        "en": "Mathematical Literacy"
+      },
+      "shortTitle": {
+        "kk": "Математика",
+        "ru": "Математика",
+        "en": "Math"
+      },
+      "formatNote": {
+        "kk": "ҰБТ-да: 10 логикалық-практикалық сұрақ",
+        "ru": "В ЕНТ: 10 практических задач",
+        "en": "In ENT: 10 applied reasoning items"
+      }
+    },
+    {
+      "id": "reading",
+      "entPoints": 10,
+      "colorVar": "var(--reading)",
+      "lipVar": "var(--reading-lip)",
+      "softVar": "var(--reading-soft)",
+      "title": {
+        "kk": "Оқу сауаттылығы",
+        "ru": "Читательская грамотность",
+        "en": "Reading Literacy"
+      },
+      "shortTitle": {
+        "kk": "Оқу",
+        "ru": "Чтение",
+        "en": "Reading"
+      },
+      "formatNote": {
+        "kk": "ҰБТ-да: 10 мәтінге негізделген сұрақ",
+        "ru": "В ЕНТ: 10 вопросов по текстам",
+        "en": "In ENT: 10 passage-based items"
+      }
+    }
+  ],
+  "sections": [
+    {
+      "subject": "history",
+      "id": "origins",
+      "title": {
+        "ru": "Государственность и общество",
+        "kk": "Мемлекеттілік пен қоғам",
+        "en": "Statehood and society"
+      },
+      "lessons": [
+        {
+          "id": "history-lesson-1",
+          "title": {
+            "kk": "Мемлекеттілік бастауы мен Алаш",
+            "ru": "Истоки государственности и Алаш",
+            "en": "Early Statehood & Alash"
+          },
+          "ids": [
+            "his-1",
+            "his-2",
+            "his-3",
+            "his-4",
+            "his-5"
+          ]
+        },
+        {
+          "id": "history-lesson-2",
+          "title": {
+            "ru": "От Иссыка до Кенесары",
+            "kk": "Есіктен Кенесарыға дейін",
+            "en": "From Issyk to Kenesary"
+          },
+          "ids": [
+            "his-6",
+            "his-7",
+            "his-8",
+            "his-9",
+            "his-10"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "id": "modern",
+      "title": {
+        "ru": "Новая и новейшая история",
+        "kk": "Жаңа және қазіргі тарих",
+        "en": "Modern history"
+      },
+      "lessons": [
+        {
+          "id": "history-lesson-3",
+          "title": {
+            "ru": "Просвещение и перемены",
+            "kk": "Ағарту және өзгерістер",
+            "en": "Education and change"
+          },
+          "ids": [
+            "his-11",
+            "his-12",
+            "his-13",
+            "his-14",
+            "his-15"
+          ]
+        },
+        {
+          "id": "history-lesson-4",
+          "title": {
+            "ru": "Независимый Казахстан",
+            "kk": "Тәуелсіз Қазақстан",
+            "en": "Independent Kazakhstan"
+          },
+          "ids": [
+            "his-16",
+            "his-17",
+            "his-18",
+            "his-19",
+            "his-20"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "math",
+      "id": "applied",
+      "title": {
+        "ru": "Прикладная математика",
+        "kk": "Қолданбалы математика",
+        "en": "Applied maths"
+      },
+      "lessons": [
+        {
+          "id": "math-lesson-1",
+          "title": {
+            "kk": "Пайыздар, қатынас және ықтималдық",
+            "ru": "Проценты, отношения и вероятность",
+            "en": "Percentages, Ratios & Probability"
+          },
+          "ids": [
+            "math-1",
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-5"
+          ]
+        },
+        {
+          "id": "math-lesson-2",
+          "title": {
+            "ru": "Расчёты и статистика",
+            "kk": "Есептеу және статистика",
+            "en": "Calculations and statistics"
+          },
+          "ids": [
+            "math-6",
+            "math-7",
+            "math-8",
+            "math-9",
+            "math-10"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "reading",
+      "id": "texts",
+      "title": {
+        "ru": "Анализ текста",
+        "kk": "Мәтінді талдау",
+        "en": "Text analysis"
+      },
+      "lessons": [
+        {
+          "id": "reading-lesson-1",
+          "title": {
+            "kk": "Негізгі ой, дерек және қорытынды",
+            "ru": "Главная мысль, факты и выводы",
+            "en": "Main Idea, Evidence & Inference"
+          },
+          "ids": [
+            "read-1",
+            "read-2",
+            "read-3",
+            "read-4",
+            "read-5"
+          ]
+        },
+        {
+          "id": "reading-lesson-2",
+          "title": {
+            "ru": "Энергия и технологии",
+            "kk": "Энергия және технологиялар",
+            "en": "Energy and technology"
+          },
+          "ids": [
+            "read-6",
+            "read-7",
+            "read-8",
+            "read-9",
+            "read-10"
+          ]
+        }
+      ]
+    }
+  ]
+}

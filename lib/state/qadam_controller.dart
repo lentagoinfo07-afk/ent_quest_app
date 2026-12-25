@@ -1,0 +1,491 @@
+import 'dart:async';
+import 'dart:convert';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import '../data/models.dart';
+import '../data/repository.dart';
+import '../services/supabase_service.dart';
+
+class QadamController extends ChangeNotifier {
+  QadamController({required this.supabase});
+
+  static const _storageKey = 'qadam_flutter_state_v1';
+
+  final SupabaseService supabase;
+
+  ContentBundle? content;
+  bool ready = false;
+  bool onboardingDone = false;
+
+  String lang = 'ru';
+  ThemeMode themeMode = ThemeMode.light;
+  bool soundEnabled = true;
+  int dailyGoal = 5;
+  int xp = 0;
+  int hearts = 5;
+  static const int maxHearts = 5;
+  int answeredToday = 0;
+  final dailyAnswers = <String, int>{};
+
+  void _countAnswers(int count) {
+    _markTodayActive();
+    answeredToday += count;
+    dailyAnswers[lastActiveDate!] = answeredToday;
+  }
+
+  String? lastActiveDate;
+  List<String> activeDates = [];
+  Map<String, LessonRecord> completedLessons = {};
+  List<String> mistakes = [];
+  List<String> bookmarks = [];
+  ExamResult? lastExamResult;
+
+  String activeSubject = 'history';
+  int tabIndex = 0; // 0: Path, 1: Test, 2: Progress, 3: Profile
+
+  StreamSubscription<dynamic>? _authSub;
+
+  Future<void> init() async {
+    content = await ContentRepository.load();
+    await _loadLocal();
+    if (supabase.isConfigured) {
+      _authSub = supabase.authChanges?.listen((_) async {
+        if (supabase.isSignedIn) {
+          await _syncFromCloud();
+        }
+        notifyListeners();
+      });
+      if (supabase.isSignedIn) {
+        await _syncFromCloud();
+      }
+    }
+    ready = true;
+    notifyListeners();
+  }
+
+  @override
+  void dispose() {
+    _authSub?.cancel();
+    super.dispose();
+  }
+
+  String _todayIso() {
+    final now = DateTime.now();
+    return '${now.year}-${now.month.toString().padLeft(2, '0')}-${now.day.toString().padLeft(2, '0')}';
+  }
+
+  int get streak {
+    if (activeDates.isEmpty) return 0;
+    final set = activeDates.toSet();
+    var cursor = DateTime.now();
+    cursor = DateTime(cursor.year, cursor.month, cursor.day);
+
+    String fmt(DateTime d) =>
+        '${d.year}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
+
+    if (!set.contains(fmt(cursor))) {
+      cursor = cursor.subtract(const Duration(days: 1));
+      if (!set.contains(fmt(cursor))) return 0;
+    }
+    var count = 0;
+    while (set.contains(fmt(cursor))) {
+      count += 1;
+      cursor = cursor.subtract(const Duration(days: 1));
+    }
+    return count;
+  }
+
+  /// True when the user previously practiced before yesterday, but missed both yesterday and today.
+  bool get missedDay {
+    if (activeDates.isEmpty) return false;
+    return streak == 0;
+  }
+
+  /// Progressive yurt milestones (0..4):
+  /// 1: кереге (1 lesson), 2: уыки (2 lessons), 3: киіз (3 lessons), 4: шаңырақ (mock exam completed).
+  int get unlockedYurtParts {
+    var parts = completedLessons.length.clamp(0, 3);
+    if (lastExamResult != null) parts = 4;
+    return parts;
+  }
+
+  final selectedSections = <String, String>{};
+  final history5Answers = <String, bool>{};
+
+  void answerHistory5(String key, bool correct) {
+    history5Answers[key] = correct;
+    _countAnswers(1);
+    _persist();
+    notifyListeners();
+  }
+
+  final studiedHistory5 = <String>{};
+
+  void toggleHistory5(String number) {
+    if (!studiedHistory5.remove(number)) studiedHistory5.add(number);
+    _persist();
+    notifyListeners();
+  }
+
+  final seen = <String>{};
+
+  bool complete(CourseSection section) =>
+      section.lessons.every((l) => completedLessons.containsKey(l.id));
+
+  CourseSection get section {
+    final list = content!.forSubject(activeSubject);
+    return list.firstWhere(
+      (s) => s.id == selectedSections[activeSubject],
+      orElse: () =>
+          list.firstWhere((s) => !complete(s), orElse: () => list.last),
+    );
+  }
+
+  void selectSection(CourseSection next) {
+    activeSubject = next.subject;
+    selectedSections[activeSubject] = next.id;
+    _persist();
+    notifyListeners();
+  }
+
+  int points(SubjectMeta subject) {
+    final records = content!.lessons
+        .where((l) => l.subject == subject.id)
+        .map((l) => completedLessons[l.id])
+        .whereType<LessonRecord>();
+    final total = records.fold<int>(0, (sum, r) => sum + r.total);
+    final correct = records.fold<int>(0, (sum, r) => sum + r.bestCorrect);
+    return total == 0 ? 0 : (correct * subject.entPoints / total).round();
+  }
+
+  int get estimatedBlockScore =>
+      content?.subjects.fold<int>(0, (sum, s) => sum + points(s)) ?? 0;
+  int completedLessonsForSubject(String id) => content!.lessons
+      .where((l) => l.subject == id && completedLessons.containsKey(l.id))
+      .length;
+
+  void _hapticClick() {
+    if (soundEnabled) {
+      HapticFeedback.selectionClick();
+      SystemSound.play(SystemSoundType.click);
+    }
+  }
+
+  void setTab(int index) {
+    _hapticClick();
+    tabIndex = index;
+    notifyListeners();
+  }
+
+  void setSubject(String subjectId) {
+    if (activeSubject == subjectId) return;
+    _hapticClick();
+    activeSubject = subjectId;
+    _persist();
+    notifyListeners();
+  }
+
+  void setLanguage(String nextLang) {
+    _hapticClick();
+    lang = nextLang;
+    _persist();
+    notifyListeners();
+  }
+
+  void setThemeMode(ThemeMode mode) {
+    _hapticClick();
+    themeMode = mode;
+    _persist();
+    notifyListeners();
+  }
+
+  void toggleSound() {
+    soundEnabled = !soundEnabled;
+    if (soundEnabled) HapticFeedback.selectionClick();
+    _persist();
+    notifyListeners();
+  }
+
+  void setDailyGoal(int goal) {
+    _hapticClick();
+    dailyGoal = goal;
+    _persist();
+    notifyListeners();
+  }
+
+  void completeOnboarding() {
+    _hapticClick();
+    onboardingDone = true;
+    _persist();
+    notifyListeners();
+  }
+
+  void _markTodayActive() {
+    final iso = _todayIso();
+    if (lastActiveDate != iso) {
+      answeredToday = 0;
+      lastActiveDate = iso;
+    }
+    if (!activeDates.contains(iso)) {
+      activeDates.add(iso);
+    }
+  }
+
+  void recordAnswer({required String questionId, required bool isCorrect}) {
+    _countAnswers(1);
+    seen.add(questionId);
+    if (isCorrect) {
+      xp += 10;
+      mistakes.remove(questionId);
+    } else {
+      hearts = (hearts - 1).clamp(0, maxHearts);
+      if (!mistakes.contains(questionId)) {
+        mistakes.add(questionId);
+      }
+    }
+    _persist();
+    notifyListeners();
+  }
+
+  void finishLesson({
+    required String lessonId,
+    required int correctCount,
+    required int totalQuestions,
+  }) {
+    final previous = section;
+    final wasComplete = complete(previous);
+    final prev = completedLessons[lessonId];
+    final bonus = correctCount == totalQuestions ? 15 : 5;
+    xp += bonus;
+    completedLessons[lessonId] = LessonRecord(
+      bestCorrect: prev != null && prev.bestCorrect > correctCount
+          ? prev.bestCorrect
+          : correctCount,
+      total: totalQuestions,
+      lastCorrect: correctCount,
+    );
+    if (!wasComplete && complete(previous)) {
+      final list = content!.forSubject(activeSubject);
+      final index = list.indexOf(previous);
+      if (index + 1 < list.length) {
+        selectedSections[activeSubject] = list[index + 1].id;
+      }
+    }
+    _markTodayActive();
+    _persist();
+    notifyListeners();
+  }
+
+  void finishExam(
+    ExamResult result, {
+    required Iterable<String> answered,
+    required bool mock,
+  }) {
+    if (mock) lastExamResult = result;
+    seen.addAll(answered);
+    _countAnswers(answered.length);
+    mistakes.removeWhere(
+      (id) => answered.contains(id) && !result.wrongIds.contains(id),
+    );
+    xp += (mock && answered.isNotEmpty ? 25 : 0) + (result.totalCorrect * 2);
+    for (final qid in result.wrongIds) {
+      if (!mistakes.contains(qid)) mistakes.add(qid);
+    }
+    _persist();
+    notifyListeners();
+  }
+
+  void toggleBookmark(String questionId) {
+    _hapticClick();
+    if (bookmarks.contains(questionId)) {
+      bookmarks.remove(questionId);
+    } else {
+      bookmarks.add(questionId);
+    }
+    _persist();
+    notifyListeners();
+  }
+
+  void clearMistake(String questionId) {
+    _hapticClick();
+    mistakes.remove(questionId);
+    _persist();
+    notifyListeners();
+  }
+
+  void restoreHearts() {
+    _hapticClick();
+    hearts = maxHearts;
+    _persist();
+    notifyListeners();
+  }
+
+  Future<void> resetAllProgress() async {
+    onboardingDone = true;
+    xp = 0;
+    hearts = maxHearts;
+    answeredToday = 0;
+    lastActiveDate = null;
+    activeDates = [];
+    dailyAnswers.clear();
+    completedLessons = {};
+    selectedSections.clear();
+    seen.clear();
+    studiedHistory5.clear();
+    history5Answers.clear();
+    activeSubject = "history";
+    mistakes = [];
+    bookmarks = [];
+    lastExamResult = null;
+    await _persist();
+    notifyListeners();
+  }
+
+  Map<String, dynamic> _toLocalMap() => {
+    'onboardingDone': onboardingDone,
+    'activeSubject': activeSubject,
+    'sections': selectedSections,
+    'history5Answers': history5Answers,
+    'history5': studiedHistory5.toList(),
+    'seen': seen.toList(),
+    'lang': lang,
+    'theme': themeMode == ThemeMode.dark ? 'dark' : 'light',
+    'sound': soundEnabled,
+    'dailyGoal': dailyGoal,
+    'xp': xp,
+    'hearts': hearts,
+    'dailyAnswers': dailyAnswers,
+    'answeredToday': answeredToday,
+    'lastActiveDate': lastActiveDate,
+    'activeDates': activeDates,
+    'completedLessons': completedLessons.map((k, v) => MapEntry(k, v.toJson())),
+    'mistakes': mistakes,
+    'bookmarks': bookmarks,
+    'lastExamResult': lastExamResult?.toJson(),
+  };
+
+  Future<void> _loadLocal() async {
+    final prefs = await SharedPreferences.getInstance();
+    final raw = prefs.getString(_storageKey);
+    if (raw == null || raw.isEmpty) return;
+    try {
+      final data = jsonDecode(raw) as Map<String, dynamic>;
+      onboardingDone = data['onboardingDone'] as bool? ?? false;
+      if (content!.subjects.any((s) => s.id == data['activeSubject'])) {
+        activeSubject = data['activeSubject'];
+      }
+      selectedSections.addAll(Map<String, String>.from(data['sections'] ?? {}));
+      history5Answers.addAll(
+        Map<String, bool>.from(data["history5Answers"] ?? {}),
+      );
+      studiedHistory5.addAll(List<String>.from(data['history5'] ?? []));
+      seen.addAll(List<String>.from(data['seen'] ?? []));
+      lang = data['lang'] as String? ?? 'ru';
+      themeMode = data['theme'] == 'dark' ? ThemeMode.dark : ThemeMode.light;
+      soundEnabled = data['sound'] as bool? ?? true;
+      dailyGoal = (data['dailyGoal'] as num?)?.toInt() ?? 5;
+      xp = (data['xp'] as num?)?.toInt() ?? 0;
+      hearts = (data['hearts'] as num?)?.toInt() ?? maxHearts;
+      answeredToday = (data['answeredToday'] as num?)?.toInt() ?? 0;
+      lastActiveDate = data['lastActiveDate'] as String?;
+      dailyAnswers.addAll(Map<String, int>.from(data['dailyAnswers'] ?? {}));
+      if (lastActiveDate != null) dailyAnswers[lastActiveDate!] = answeredToday;
+      if (lastActiveDate != null && lastActiveDate != _todayIso()) {
+        answeredToday = 0;
+      }
+      activeDates = (data['activeDates'] as List<dynamic>? ?? [])
+          .cast<String>();
+      final comp = data['completedLessons'] as Map<String, dynamic>? ?? {};
+      completedLessons = comp.map(
+        (k, v) => MapEntry(k, LessonRecord.fromJson(v as Map<String, dynamic>)),
+      );
+      mistakes = (data['mistakes'] as List<dynamic>? ?? []).cast<String>();
+      bookmarks = (data['bookmarks'] as List<dynamic>? ?? []).cast<String>();
+      if (data['lastExamResult'] is Map<String, dynamic>) {
+        lastExamResult = ExamResult.fromJson(
+          data['lastExamResult'] as Map<String, dynamic>,
+        );
+      }
+    } catch (_) {
+      // Fall back to fresh guest state if local storage is malformed.
+    }
+  }
+
+  Future<void> _persist() async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(_storageKey, jsonEncode(_toLocalMap()));
+    if (supabase.isSignedIn) {
+      unawaited(
+        supabase
+            .pushProgress({
+              'display_name': supabase.userDisplayName,
+              'lang': lang,
+              'theme': themeMode == ThemeMode.dark ? 'dark' : 'light',
+              'sound': soundEnabled,
+              'daily_goal': dailyGoal,
+              'xp': xp,
+              'hearts': hearts,
+              'answered_today': answeredToday,
+              'last_active_date': lastActiveDate,
+              'active_dates': activeDates,
+              'completed_lessons': completedLessons.map(
+                (k, v) => MapEntry(k, v.toJson()),
+              ),
+              'mistakes': mistakes,
+              'bookmarks': bookmarks,
+              'last_exam_result': lastExamResult?.toJson(),
+            })
+            .catchError((_) {}),
+      );
+    }
+  }
+
+  Future<void> _syncFromCloud() async {
+    try {
+      final remote = await supabase.pullProgress();
+      if (remote == null) {
+        // Seed cloud from guest progress on first sign-in!
+        await _persist();
+        return;
+      }
+      final remoteXp = (remote['xp'] as num?)?.toInt() ?? 0;
+      if (remoteXp >= xp) {
+        xp = remoteXp;
+        lang = remote['lang'] as String? ?? lang;
+        themeMode = remote['theme'] == 'dark'
+            ? ThemeMode.dark
+            : ThemeMode.light;
+        soundEnabled = remote['sound'] as bool? ?? soundEnabled;
+        dailyGoal = (remote['daily_goal'] as num?)?.toInt() ?? dailyGoal;
+        hearts = (remote['hearts'] as num?)?.toInt() ?? hearts;
+        answeredToday =
+            (remote['answered_today'] as num?)?.toInt() ?? answeredToday;
+        lastActiveDate =
+            remote['last_active_date'] as String? ?? lastActiveDate;
+        if (lastActiveDate != _todayIso()) answeredToday = 0;
+        activeDates = (remote['active_dates'] as List<dynamic>? ?? [])
+            .cast<String>();
+        final comp = remote['completed_lessons'] as Map<String, dynamic>? ?? {};
+        completedLessons = comp.map(
+          (k, v) =>
+              MapEntry(k, LessonRecord.fromJson(v as Map<String, dynamic>)),
+        );
+        mistakes = (remote['mistakes'] as List<dynamic>? ?? []).cast<String>();
+        bookmarks = (remote['bookmarks'] as List<dynamic>? ?? [])
+            .cast<String>();
+        if (remote['last_exam_result'] is Map<String, dynamic>) {
+          lastExamResult = ExamResult.fromJson(
+            remote['last_exam_result'] as Map<String, dynamic>,
+          );
+        }
+        final prefs = await SharedPreferences.getInstance();
+        await prefs.setString(_storageKey, jsonEncode(_toLocalMap()));
+      } else {
+        await _persist();
+      }
+    } catch (_) {
+      // Offline / transient network error: keep local progress intact.
+    }
+  }
+}

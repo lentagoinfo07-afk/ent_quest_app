@@ -1,0 +1,306 @@
+[
+  {
+    "id": "read-1",
+    "subject": "reading",
+    "tags": [
+      "арал",
+      "көкарал",
+      "негізгі ой",
+      "main idea"
+    ],
+    "context": {
+      "title": {
+        "kk": "Мәтін 1: Солтүстік Арал және Көкарал бөгеті",
+        "ru": "Текст 1: Северный Арал и плотина Кокарал",
+        "en": "Passage 1: The North Aral Sea & Kokaral Dam"
+      },
+      "body": {
+        "kk": "2005 жылы Қазақстанда Солтүстік (Кіші) Аралды Оңтүстік бассейнінен бөлетін Көкарал бөгеті салынып бітті. Сырдария суының жиналуы арқасында Солтүстік Аралдағы су деңгейі көтеріліп, тұздылық төмендеді. Соның нәтижесінде жергілікті балық түрлері біртіндеп қайтып, маңайдағы ауылдарда балық шаруашылығы қайта жандана бастады. Алайда мамандар бөгеттің Оңтүстік Аралдағы булану мен су тапшылығы мәселесін толық шеше алмайтынын атап өтеді — ол үшін бүкіл өңір деңгейінде суды үнемдеу қажет.",
+        "ru": "В 2005 году в Казахстане завершили строительство плотины Кокарал, отделившей Северный (Малый) Арал от южного бассейна. Благодаря накоплению стока Сырдарьи уровень воды в Северном Арале вырос, а солёность снизилась. Постепенно вернулись местные виды рыб, и в прибрежных посёлках начало восстанавливаться рыболовство. Однако специалисты подчёркивают, что плотина не решает проблему испарения и дефицита воды в Южном Арале — для этого требуется бережное управление водой во всём регионе.",
+        "en": "In 2005, Kazakhstan completed the Kokaral Dam, separating the North (Small) Aral Sea from the southern basin. Retaining inflow from the Syr Darya raised the North Aral’s water level and lowered its salinity. Native fish species gradually returned, reviving fishing in nearby villages. Yet specialists note that the dam alone cannot stop evaporation and water shortages in the South Aral, which requires coordinated water conservation across the entire region."
+      }
+    },
+    "prompt": {
+      "kk": "Мәтіннің негізгі ойы қай нұсқада ең дәл берілген?",
+      "ru": "В каком варианте наиболее точно передана главная мысль текста?",
+      "en": "Which option best captures the main idea of the passage?"
+    },
+    "options": [
+      {
+        "kk": "Көкарал бөгеті бүкіл Арал теңізін бұрынғы қалпына келтірді.",
+        "ru": "Плотина Кокарал полностью восстановила весь Арал.",
+        "en": "The Kokaral Dam completely restored the entire Aral Sea."
+      },
+      {
+        "kk": "Бір инженерлік шара Солтүстік Аралды ішінара қалпына келтірді, бірақ кең өңірлік міндеттер әлі бар.",
+        "ru": "Точечная инженерная мера помогла частично восстановить Северный Арал, но более широкие проблемы остаются.",
+        "en": "A targeted engineering project partially restored the North Aral, while broader regional challenges remain."
+      },
+      {
+        "kk": "Арал маңындағы балық шаруашылығы мүлдем жойылып кеткен.",
+        "ru": "Рыболовство у Арала полностью исчезло без шанса на возврат.",
+        "en": "Fishing near the Aral Sea has disappeared permanently."
+      },
+      {
+        "kk": "Сырдария өзенінің бағыты толығымен өзгертілді.",
+        "ru": "Русло Сырдарьи было полностью перенаправлено.",
+        "en": "The course of the Syr Darya was permanently redirected."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Мәтіннің екі бөлігін біріктірсек: 1) Көкарал бөгеті Солтүстік Аралдағы су деңгейі мен балық шаруашылығына оң әсер етті; 2) алайда Оңтүстік Арал мен өңірлік су үнемдеу мәселесі әлі шешілмеген.",
+      "ru": "Текст строится на двух связанных тезисах: положительный эффект плотины для Северного Арала и оговорка, что для Южного Арала нужна общая региональная экономия воды.",
+      "en": "The passage balances two ideas: measurable recovery in the North Aral after the dam, and the ongoing need for region-wide conservation to address the South Aral."
+    },
+    "lessonId": "reading-lesson-1",
+    "lessonTitle": {
+      "kk": "Негізгі ой, дерек және қорытынды",
+      "ru": "Главная мысль, факты и выводы",
+      "en": "Main Idea, Evidence & Inference"
+    }
+  },
+  {
+    "id": "read-2",
+    "subject": "reading",
+    "tags": [
+      "арал",
+      "тұздылық",
+      "дерек",
+      "detail"
+    ],
+    "context": {
+      "title": {
+        "kk": "Мәтін 1: Солтүстік Арал және Көкарал бөгеті",
+        "ru": "Текст 1: Северный Арал и плотина Кокарал",
+        "en": "Passage 1: The North Aral Sea & Kokaral Dam"
+      },
+      "body": {
+        "kk": "2005 жылы Қазақстанда Солтүстік (Кіші) Аралды Оңтүстік бассейнінен бөлетін Көкарал бөгеті салынып бітті. Сырдария суының жиналуы арқасында Солтүстік Аралдағы су деңгейі көтеріліп, тұздылық төмендеді. Соның нәтижесінде жергілікті балық түрлері біртіндеп қайтып, маңайдағы ауылдарда балық шаруашылығы қайта жандана бастады. Алайда мамандар бөгеттің Оңтүстік Аралдағы булану мен су тапшылығы мәселесін толық шеше алмайтынын атап өтеді — ол үшін бүкіл өңір деңгейінде суды үнемдеу қажет.",
+        "ru": "В 2005 году в Казахстане завершили строительство плотины Кокарал, отделившей Северный (Малый) Арал от южного бассейна. Благодаря накоплению стока Сырдарьи уровень воды в Северном Арале вырос, а солёность снизилась. Постепенно вернулись местные виды рыб, и в прибрежных посёлках начало восстанавливаться рыболовство. Однако специалисты подчёркивают, что плотина не решает проблему испарения и дефицита воды в Южном Арале — для этого требуется бережное управление водой во всём регионе.",
+        "en": "In 2005, Kazakhstan completed the Kokaral Dam, separating the North (Small) Aral Sea from the southern basin. Retaining inflow from the Syr Darya raised the North Aral’s water level and lowered its salinity. Native fish species gradually returned, reviving fishing in nearby villages. Yet specialists note that the dam alone cannot stop evaporation and water shortages in the South Aral, which requires coordinated water conservation across the entire region."
+      }
+    },
+    "prompt": {
+      "kk": "Мәтінге сәйкес, Көкарал бөгеті салынғаннан кейін қандай тікелей өзгеріс болды?",
+      "ru": "Какое прямое изменение, согласно тексту, произошло после завершения плотины Кокарал?",
+      "en": "According to the passage, what direct change followed the completion of the Kokaral Dam?"
+    },
+    "options": [
+      {
+        "kk": "Солтүстік Аралдағы судың тұздылығы артты.",
+        "ru": "Солёность воды в Северном Арале выросла.",
+        "en": "Salinity in the North Aral Sea increased."
+      },
+      {
+        "kk": "Солтүстік Аралда су деңгейі көтеріліп, тұздылық төмендеді.",
+        "ru": "В Северном Арале вырос уровень воды и снизилась солёность.",
+        "en": "Water levels rose and salinity dropped in the North Aral Sea."
+      },
+      {
+        "kk": "Оңтүстік Аралдағы булану толық тоқтады.",
+        "ru": "Испарение в Южном Арале полностью прекратилось.",
+        "en": "Evaporation in the South Aral stopped completely."
+      },
+      {
+        "kk": "Өңірдегі ауыл шаруашылығына су беру доғарылды.",
+        "ru": "Орошение в регионе было полностью прекращено.",
+        "en": "Regional irrigation was halted completely."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Екінші сөйлемде тура жазылған: су деңгейі көтеріліп, тұздылық төмендеді, соның арқасында балық түрлері қайта оралды.",
+      "ru": "Во втором предложении прямо сказано: «уровень воды в Северном Арале вырос, а солёность снизилась».",
+      "en": "Sentence 2 states explicitly that retaining Syr Darya inflow raised water levels and lowered salinity in the North Aral."
+    },
+    "lessonId": "reading-lesson-1",
+    "lessonTitle": {
+      "kk": "Негізгі ой, дерек және қорытынды",
+      "ru": "Главная мысль, факты и выводы",
+      "en": "Main Idea, Evidence & Inference"
+    }
+  },
+  {
+    "id": "read-3",
+    "subject": "reading",
+    "tags": [
+      "арал",
+      "қорытынды",
+      "inference"
+    ],
+    "context": {
+      "title": {
+        "kk": "Мәтін 1: Солтүстік Арал және Көкарал бөгеті",
+        "ru": "Текст 1: Северный Арал и плотина Кокарал",
+        "en": "Passage 1: The North Aral Sea & Kokaral Dam"
+      },
+      "body": {
+        "kk": "2005 жылы Қазақстанда Солтүстік (Кіші) Аралды Оңтүстік бассейнінен бөлетін Көкарал бөгеті салынып бітті. Сырдария суының жиналуы арқасында Солтүстік Аралдағы су деңгейі көтеріліп, тұздылық төмендеді. Соның нәтижесінде жергілікті балық түрлері біртіндеп қайтып, маңайдағы ауылдарда балық шаруашылығы қайта жандана бастады. Алайда мамандар бөгеттің Оңтүстік Аралдағы булану мен су тапшылығы мәселесін толық шеше алмайтынын атап өтеді — ол үшін бүкіл өңір деңгейінде суды үнемдеу қажет.",
+        "ru": "В 2005 году в Казахстане завершили строительство плотины Кокарал, отделившей Северный (Малый) Арал от южного бассейна. Благодаря накоплению стока Сырдарьи уровень воды в Северном Арале вырос, а солёность снизилась. Постепенно вернулись местные виды рыб, и в прибрежных посёлках начало восстанавливаться рыболовство. Однако специалисты подчёркивают, что плотина не решает проблему испарения и дефицита воды в Южном Арале — для этого требуется бережное управление водой во всём регионе.",
+        "en": "In 2005, Kazakhstan completed the Kokaral Dam, separating the North (Small) Aral Sea from the southern basin. Retaining inflow from the Syr Darya raised the North Aral’s water level and lowered its salinity. Native fish species gradually returned, reviving fishing in nearby villages. Yet specialists note that the dam alone cannot stop evaporation and water shortages in the South Aral, which requires coordinated water conservation across the entire region."
+      }
+    },
+    "prompt": {
+      "kk": "Мәтіннен Оңтүстік Арал туралы қандай логикалық қорытынды жасауға болады?",
+      "ru": "Какой логический вывод можно сделать из текста о Южном Арале?",
+      "en": "What can reasonably be inferred about the South Aral Sea?"
+    },
+    "options": [
+      {
+        "kk": "Тек Көкарал бөгетінің өзі оңтүстік бөліктегі су жоғалуын тоқтата алмайды.",
+        "ru": "Одной лишь плотины Кокарал недостаточно, чтобы решить потерю воды в южной части.",
+        "en": "The Kokaral Dam alone does not resolve water loss in the southern basin."
+      },
+      {
+        "kk": "Оңтүстік Арал Солтүстіктен гөрі тезірек толып жатыр.",
+        "ru": "Южный Арал наполняется быстрее Северного.",
+        "en": "The South Aral is filling faster than the North Aral."
+      },
+      {
+        "kk": "Мамандар бөгетті бұзуды ұсынып отыр.",
+        "ru": "Специалисты предлагают снести плотину.",
+        "en": "Specialists recommend demolishing the dam."
+      },
+      {
+        "kk": "Оңтүстік Аралда булану мүлдем байқалмайды.",
+        "ru": "Испарение в Южном Арале практически отсутствует.",
+        "en": "Evaporation rarely occurs in the South Aral."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Соңғы сөйлемнен тікелей қорытынды шығады: Оңтүстік Аралға жалғыз бөгет жеткіліксіз, бүкіл өңір бойынша суды үнемдеу керек.",
+      "ru": "Это следует из последнего предложения: одной плотины недостаточно для Южного Арала, нужна координация в масштабах всего региона.",
+      "en": "This follows directly from the final sentence emphasizing that coordinated region-wide conservation is needed beyond the dam itself."
+    },
+    "lessonId": "reading-lesson-1",
+    "lessonTitle": {
+      "kk": "Негізгі ой, дерек және қорытынды",
+      "ru": "Главная мысль, факты и выводы",
+      "en": "Main Idea, Evidence & Inference"
+    }
+  },
+  {
+    "id": "read-4",
+    "subject": "reading",
+    "tags": [
+      "қала",
+      "жасыл желек",
+      "көзқарас",
+      "tone"
+    ],
+    "context": {
+      "title": {
+        "kk": "Мәтін 2: Қаладағы жасыл желек және ыстық",
+        "ru": "Текст 2: Городские деревья и летняя жара",
+        "en": "Passage 2: Urban Trees & Summer Heat"
+      },
+      "body": {
+        "kk": "Жазғы аптапта ағаштардың көлеңкесі бар көшелер ашық асфальтқа қарағанда әлдеқайда салқын болады. Бұған қоса, тамыр жүйесі жаңбыр суын сіңіріп, нөсер кезінде жолдың суға кетуін азайтады. Дегенмен, Орталық Азияның құрғақ континенттік климатында кез келген ағашты отырғызу тиімсіз: жерсінбейтін түрлер тез қурайды әрі шамадан тыс суаруды талап етеді. Сондықтан қала көгалдандыруында құрғақшылыққа төзімді жергілікті түрлерге басымдық берген жөн.",
+        "ru": "В летний зной улицы в тени деревьев ощутимо прохладнее открытого асфальта. Кроме того, корневая система задерживает дождевую воду и снижает риск подтопления дорог при ливнях. Однако в сухом континентальном климате Центральной Азии высаживать случайные породы невыгодно: неприспособленные деревья быстро вянут и требуют избыточного полива. Поэтому городскому озеленению стоит опираться на засухоустойчивые местные виды.",
+        "en": "During summer heat, tree-shaded streets stay noticeably cooler than bare asphalt. Root systems also absorb rainwater and ease street flooding after heavy showers. Yet in Central Asia’s dry continental climate, planting arbitrary tree species is ineffective: poorly adapted varieties wilt quickly and demand excessive watering. Urban planting should therefore prioritize drought-tolerant native species."
+      }
+    },
+    "prompt": {
+      "kk": "Автордың қаланы көгалдандыруға деген көзқарасын қалай сипаттауға болады?",
+      "ru": "Как можно описать позицию автора по отношению к озеленению городов?",
+      "en": "How would you describe the author’s attitude toward urban tree planting?"
+    },
+    "options": [
+      {
+        "kk": "Мүлдем қарсы — ағаштардың пайдасы жоқ деп санайды.",
+        "ru": "Резко отрицательная — считает деревья бесполезными.",
+        "en": "Strongly opposed — considers trees ineffective."
+      },
+      {
+        "kk": "Қолдайды, бірақ құрғақшылыққа төзімді жергілікті түрлерді таңдауды маңызды деп есептейді.",
+        "ru": "Поддерживает с практической оговоркой: выбирать засухоустойчивые местные виды.",
+        "en": "Supportive and practical, emphasizing drought-tolerant native species."
+      },
+      {
+        "kk": "Бейтарап — ешбір ұсыныс айтпайды.",
+        "ru": "Полностью нейтральная — автор не даёт никаких рекомендаций.",
+        "en": "Neutral — offers no recommendation."
+      },
+      {
+        "kk": "Тек экзотикалық ағаштарды отырғызуға шақырады.",
+        "ru": "Призывает сажать только экзотические породы.",
+        "en": "Urges planting exclusively exotic species."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Автор ағаштардың нақты пайдасын (салқындық, суды сіңіру) атап, сонымен бірге климатқа сай жергілікті түрлерді таңдауды ұсынады.",
+      "ru": "Автор сначала показывает пользу деревьев (тень, дренаж), а затем даёт взвешенную рекомендацию — подбирать местные засухоустойчивые породы.",
+      "en": "The author highlights clear benefits (cooling, runoff control) and pairs them with practical guidance to choose hardy native species."
+    },
+    "lessonId": "reading-lesson-1",
+    "lessonTitle": {
+      "kk": "Негізгі ой, дерек және қорытынды",
+      "ru": "Главная мысль, факты и выводы",
+      "en": "Main Idea, Evidence & Inference"
+    }
+  },
+  {
+    "id": "read-5",
+    "subject": "reading",
+    "tags": [
+      "қала",
+      "климат",
+      "себеп",
+      "conclusion"
+    ],
+    "context": {
+      "title": {
+        "kk": "Мәтін 2: Қаладағы жасыл желек және ыстық",
+        "ru": "Текст 2: Городские деревья и летняя жара",
+        "en": "Passage 2: Urban Trees & Summer Heat"
+      },
+      "body": {
+        "kk": "Жазғы аптапта ағаштардың көлеңкесі бар көшелер ашық асфальтқа қарағанда әлдеқайда салқын болады. Бұған қоса, тамыр жүйесі жаңбыр суын сіңіріп, нөсер кезінде жолдың суға кетуін азайтады. Дегенмен, Орталық Азияның құрғақ континенттік климатында кез келген ағашты отырғызу тиімсіз: жерсінбейтін түрлер тез қурайды әрі шамадан тыс суаруды талап етеді. Сондықтан қала көгалдандыруында құрғақшылыққа төзімді жергілікті түрлерге басымдық берген жөн.",
+        "ru": "В летний зной улицы в тени деревьев ощутимо прохладнее открытого асфальта. Кроме того, корневая система задерживает дождевую воду и снижает риск подтопления дорог при ливнях. Однако в сухом континентальном климате Центральной Азии высаживать случайные породы невыгодно: неприспособленные деревья быстро вянут и требуют избыточного полива. Поэтому городскому озеленению стоит опираться на засухоустойчивые местные виды.",
+        "en": "During summer heat, tree-shaded streets stay noticeably cooler than bare asphalt. Root systems also absorb rainwater and ease street flooding after heavy showers. Yet in Central Asia’s dry continental climate, planting arbitrary tree species is ineffective: poorly adapted varieties wilt quickly and demand excessive watering. Urban planting should therefore prioritize drought-tolerant native species."
+      }
+    },
+    "prompt": {
+      "kk": "Мәтінге сәйкес, кез келген (жерсінбейтін) ағаш түрлерін отырғызудың негізгі қаупі қандай?",
+      "ru": "В чём, согласно тексту, главный недостаток посадки случайных неприспособленных деревьев?",
+      "en": "According to the passage, what is the main drawback of planting arbitrary non-native trees?"
+    },
+    "options": [
+      {
+        "kk": "Олар асфальттың қызуын күшейтеді.",
+        "ru": "Они усиливают нагрев асфальта.",
+        "en": "They make asphalt hotter."
+      },
+      {
+        "kk": "Олар тез қурайды және тым көп суаруды қажет етеді.",
+        "ru": "Они быстро вянут и требуют избыточного полива.",
+        "en": "They wilt quickly and require excessive watering."
+      },
+      {
+        "kk": "Олар жаңбырдың жаууына кедергі жасайды.",
+        "ru": "Они препятствуют выпадению дождя.",
+        "en": "They prevent rainfall from reaching the city."
+      },
+      {
+        "kk": "Оларды қалада мүлдем өсіруге тыйым салынған.",
+        "ru": "Их посадка полностью запрещена в городах.",
+        "en": "They are legally banned in cities."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Мәтіннің үшінші сөйлемінде себебі анық көрсетілген: жерсінбейтін түрлер тез қурайды әрі шамадан тыс суаруды талап етеді.",
+      "ru": "В третьем предложении напрямую указаны обе причины: такие деревья быстро вянут и требуют чрезмерного полива.",
+      "en": "The third sentence states both reasons explicitly: poorly adapted species wilt quickly and require excessive watering."
+    },
+    "lessonId": "reading-lesson-1",
+    "lessonTitle": {
+      "kk": "Негізгі ой, дерек және қорытынды",
+      "ru": "Главная мысль, факты и выводы",
+      "en": "Main Idea, Evidence & Inference"
+    }
+  }
+]
