@@ -15,6 +15,9 @@ Future<QadamController> _setup(WidgetTester t) async {
   addTearDown(t.view.resetDevicePixelRatio);
   addTearDown(t.view.resetPhysicalSize);
   SharedPreferences.setMockInitialValues({});
+  // Each test uses its own fake clock and binary messenger. Do not reuse
+  // futures from the previous widget test's asset bundle.
+  rootBundle.clear();
   final c = QadamController(supabase: SupabaseService());
   addTearDown(c.dispose);
   final files = <String, ByteData>{};
@@ -49,6 +52,38 @@ Future<void> _tap(WidgetTester t, Finder target) async {
 }
 
 void main() {
+  testWidgets(
+    'Short screens open long quizzes at the question and restore chats',
+    (t) async {
+      final c = await _setup(t);
+      t.view.physicalSize = const Size(360, 716);
+      c.tabIndex = 2;
+      c.themeMode = ThemeMode.dark;
+      await t.pumpWidget(QadamApp(controller: c));
+      await t.pump();
+      await _tap(t, find.byIcon(Icons.calculate_rounded));
+      await _tap(t, find.text('Мені тексер'));
+      final quiz = c.tutorHistory.turns(c.tutorOwner).single.reply.quiz!;
+      void expectPromptVisible() {
+        final question = t.getRect(find.text(quiz.prompt));
+        expect(
+          question.top,
+          greaterThan(t.getBottomLeft(find.byIcon(Icons.calculate_rounded)).dy),
+        );
+        expect(question.top, lessThan(t.getTopLeft(find.byType(TextField)).dy));
+      }
+
+      expectPromptVisible();
+      await _tap(t, find.byTooltip('Жаңа диалог'));
+      expect(find.text(quiz.prompt), findsNothing);
+      await _tap(t, find.byTooltip('Диалогтар'));
+      await _tap(t, find.widgetWithText(ListTile, 'Мені тексер'));
+      expectPromptVisible();
+      expect(c.tutorHistory.turns(c.tutorOwner), hasLength(1));
+      await t.pumpWidget(const SizedBox());
+    },
+  );
+
   testWidgets('Center tab refuses unrelated tasks and checks a math answer', (
     t,
   ) async {

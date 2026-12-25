@@ -5,6 +5,7 @@ import '../data/i18n.dart';
 import '../state/qadam_controller.dart';
 import '../theme/qadam_theme.dart';
 import '../widgets/barys_mascot.dart';
+import '../widgets/steppe_landscape.dart';
 import 'tutor_history.dart';
 import 'tutor_models.dart';
 import 'tutor_service.dart';
@@ -64,8 +65,9 @@ class TutorScreen extends StatelessWidget {
                 FilledButton.icon(
                   onPressed: () {
                     controller.setTab(1);
-                    if (initialContext != null)
+                    if (initialContext != null) {
                       Navigator.of(context).popUntil((r) => r.isFirst);
+                    }
                   },
                   icon: const Icon(Icons.assignment_outlined),
                   label: Text(kk ? 'Тестке оралу' : 'Вернуться к тесту'),
@@ -99,6 +101,7 @@ class _ChatState extends State<_Chat> {
   late final service = TutorService(c);
   final input = TextEditingController();
   final scroll = ScrollController();
+  final lastTurnKey = GlobalKey();
   late String lang = c.lang == 'kk' ? 'kk' : 'ru';
   late String subject = widget.screen.initialSubject ?? c.activeSubject;
   late String? focusId = widget.screen.initialContext;
@@ -149,6 +152,21 @@ class _ChatState extends State<_Chat> {
     });
   }
 
+  // Show the question before the answer choices even on short displays.
+  void revealLastTurn() {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final target = lastTurnKey.currentContext;
+      if (!mounted || target == null || !scroll.hasClients) return;
+      Scrollable.ensureVisible(
+        target,
+        duration: MediaQuery.disableAnimationsOf(context)
+            ? Duration.zero
+            : const Duration(milliseconds: 220),
+        curve: Curves.easeOut,
+      );
+    });
+  }
+
   void revealEnd() {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted && scroll.hasClients) {
@@ -182,7 +200,9 @@ class _ChatState extends State<_Chat> {
       pending = question;
       error = null;
     });
-    revealEnd();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && busy) revealEnd();
+    });
     try {
       final turn = await service.ask(
         owner: owner,
@@ -211,7 +231,7 @@ class _ChatState extends State<_Chat> {
     } finally {
       if (mounted) {
         setState(() => pending = null);
-        revealEnd();
+        revealLastTurn();
       }
     }
   }
@@ -242,7 +262,7 @@ class _ChatState extends State<_Chat> {
       topicLabel = last?.reply.source;
       error = null;
     });
-    revealEnd();
+    revealLastTurn();
   }
 
   @override
@@ -258,7 +278,7 @@ class _ChatState extends State<_Chat> {
       return Column(
         children: [
           Padding(
-            padding: EdgeInsets.fromLTRB(contextual ? 0 : 16, 3, 6, 3),
+            padding: EdgeInsets.fromLTRB(contextual ? 0 : 16, 4, 8, 4),
             child: Row(
               children: [
                 if (contextual) const BackButton(),
@@ -269,8 +289,8 @@ class _ChatState extends State<_Chat> {
                     child: Text(
                       'Барыс AI',
                       style: TextStyle(
-                        fontSize: 22,
-                        letterSpacing: -.6,
+                        fontSize: 25,
+                        letterSpacing: -.8,
                         fontWeight: FontWeight.w800,
                         color: qc.ink,
                       ),
@@ -279,7 +299,8 @@ class _ChatState extends State<_Chat> {
                 ),
                 TextButton(
                   style: TextButton.styleFrom(
-                    minimumSize: const Size(46, 44),
+                    minimumSize: const Size(48, 32),
+                    backgroundColor: qc.surfaceSoft,
                     foregroundColor: qc.accentInk,
                     padding: const EdgeInsets.symmetric(horizontal: 6),
                   ),
@@ -302,12 +323,12 @@ class _ChatState extends State<_Chat> {
                 IconButton(
                   tooltip: kk ? 'Жаңа диалог' : 'Новый чат',
                   onPressed: ready ? () => start() : null,
-                  icon: const Icon(Icons.add_comment_outlined),
+                  icon: const Icon(Icons.edit_square),
                 ),
               ],
             ),
           ),
-          if (!compact) ...[
+          if (!compact || (empty && !keyboard)) ...[
             _Subjects(
               subject: subject,
               lang: lang,
@@ -317,7 +338,7 @@ class _ChatState extends State<_Chat> {
                     }
                   : null,
             ),
-            const SizedBox(height: 10),
+            if (empty) const SizedBox(height: 8),
           ],
           if (!empty && !compact)
             _TopicRow(
@@ -329,26 +350,27 @@ class _ChatState extends State<_Chat> {
                 ? const Center(child: CircularProgressIndicator())
                 : empty
                 ? SingleChildScrollView(
-                    padding: const EdgeInsets.fromLTRB(14, 4, 14, 12),
+                    padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        _Greeting(kk: kk, online: c.supabase.tutorAvailable),
-                        const SizedBox(height: 12),
-                        _TopicRow(
-                          label: kk ? 'Тақырыпты таңда' : 'Выбрать тему',
-                          onTap: chooseTopic,
-                          inset: false,
+                        _Greeting(
+                          kk: kk,
+                          online: c.supabase.tutorAvailable,
+                          chooseTopic: chooseTopic,
                         ),
-                        const SizedBox(height: 20),
+                        const SizedBox(height: 24),
                         Text(
-                          kk ? 'Неден бастаймыз?' : 'С чего начнём?',
-                          style: const TextStyle(
+                          kk ? 'Жылдам көмек' : 'Быстрая помощь',
+                          style: TextStyle(
                             fontSize: 18,
-                            fontWeight: FontWeight.w800,
+                            height: 1.25,
+                            letterSpacing: -.4,
+                            fontWeight: FontWeight.w700,
+                            color: qc.ink,
                           ),
                         ),
-                        const SizedBox(height: 10),
+                        const SizedBox(height: 8),
                         _Actions(kk: kk, onTap: send),
                       ],
                     ),
@@ -357,12 +379,13 @@ class _ChatState extends State<_Chat> {
                     controller: scroll,
                     keyboardDismissBehavior:
                         ScrollViewKeyboardDismissBehavior.onDrag,
-                    padding: const EdgeInsets.fromLTRB(14, 10, 14, 12),
+                    padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
                         for (final t in items)
                           _TurnView(
+                            key: t == items.last ? lastTurnKey : ValueKey(t),
                             turn: t,
                             onAnswer: (i) async {
                               if (!valid || t.selected != null) return;
@@ -397,7 +420,7 @@ class _ChatState extends State<_Chat> {
           if (!empty && !compact)
             _Actions(kk: kk, onTap: ready ? send : null, inline: true),
           Padding(
-            padding: const EdgeInsets.fromLTRB(12, 7, 12, 10),
+            padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
             child: TextField(
               controller: input,
               maxLength: 600,
@@ -418,19 +441,19 @@ class _ChatState extends State<_Chat> {
                   vertical: 14,
                 ),
                 enabledBorder: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(22),
-                  borderSide: BorderSide(color: qc.border),
+                  borderRadius: BorderRadius.circular(28),
+                  borderSide: BorderSide(color: qc.borderStrong),
                 ),
                 border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(22),
+                  borderRadius: BorderRadius.circular(28),
                 ),
                 suffixIcon: Padding(
                   padding: const EdgeInsets.all(5),
                   child: IconButton.filled(
                     tooltip: kk ? 'Жіберу' : 'Отправить',
                     style: IconButton.styleFrom(
-                      backgroundColor: qc.accent,
-                      foregroundColor: Colors.white,
+                      backgroundColor: qc.accentInk,
+                      foregroundColor: qc.canvas,
                     ),
                     onPressed: ready
                         ? () => send(TutorAction.explain, message: input.text)

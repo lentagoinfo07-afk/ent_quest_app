@@ -64,8 +64,9 @@ class TutorHistory extends ChangeNotifier {
       for (final line in prefs.getStringList(_key(owner)) ?? const <String>[]) {
         try {
           final turn = TutorTurn.fromJson(jsonDecode(line));
-          if (const {'math', 'history', 'reading'}.contains(turn.subject))
+          if (const {'math', 'history', 'reading'}.contains(turn.subject)) {
             list.add(turn);
+          }
         } on Object {
           // Skip one unreadable turn without dropping the remaining history.
           continue;

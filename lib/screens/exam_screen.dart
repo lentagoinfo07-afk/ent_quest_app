@@ -340,7 +340,12 @@ class _ExamScreenState extends State<_ExamBody> {
     if (!_running && _currentResult == null) {
       return Column(
         children: [
-          QadamTopBar(lang: c.lang, streak: c.streak, xp: c.xp, hearts: c.hearts),
+          QadamTopBar(
+            lang: c.lang,
+            streak: c.streak,
+            xp: c.xp,
+            hearts: c.hearts,
+          ),
           Expanded(
             child: SingleChildScrollView(
               padding: const EdgeInsets.all(16),
@@ -348,7 +353,7 @@ class _ExamScreenState extends State<_ExamBody> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   _MockBanner(controller: c, onStart: _startExam),
-                  const SizedBox(height: 18),
+                  const SizedBox(height: 8),
                   _PracticeRow(
                     title: tr(
                       '5-сынып · Қазақстан тарихы',
@@ -357,31 +362,29 @@ class _ExamScreenState extends State<_ExamBody> {
                     ),
                     icon: Icons.menu_book_rounded,
                     color: qc.history,
-                    soft: qc.historySoft,
                     onTap: () => Navigator.push(
                       context,
                       MaterialPageRoute<void>(
-                        builder: (_) => FlatControls(
-                          child: History5Screen(controller: c),
-                        ),
+                        builder: (_) =>
+                            FlatControls(child: History5Screen(controller: c)),
                       ),
                     ),
                   ),
-                  const SizedBox(height: 20),
+                  Divider(height: 1, color: qc.border),
+                  const SizedBox(height: 24),
                   Text(
                     tr('Жаттығу', 'Тренировка', 'Practice'),
                     style: const TextStyle(
-                      fontSize: 21,
+                      fontSize: 19,
                       fontWeight: FontWeight.w700,
                     ),
                   ),
-                  const SizedBox(height: 10),
+                  const SizedBox(height: 16),
                   TactileButton(
-                    height: 78,
-                    padding: const EdgeInsets.symmetric(horizontal: 14),
-                    backgroundColor: qc.surface,
+                    height: 72,
+                    padding: const EdgeInsets.symmetric(horizontal: 16),
+                    backgroundColor: qc.surfaceSoft,
                     lipColor: qc.borderStrong,
-                    borderColor: qc.border,
                     onPressed: () => showModalBottomSheet<void>(
                       context: context,
                       elevation: 0,
@@ -547,7 +550,7 @@ class _ExamScreenState extends State<_ExamBody> {
                       ],
                     ),
                   ),
-                  const SizedBox(height: 12),
+                  const SizedBox(height: 8),
                   for (final item in [
                     (
                       _Mode.quick,
@@ -559,7 +562,6 @@ class _ExamScreenState extends State<_ExamBody> {
                       5,
                       Icons.bolt_rounded,
                       qc.amber,
-                      qc.amberSoft,
                     ),
                     (
                       _Mode.topic,
@@ -570,7 +572,6 @@ class _ExamScreenState extends State<_ExamBody> {
                           .clamp(0, 10),
                       Icons.school_rounded,
                       qc.math,
-                      qc.mathSoft,
                     ),
                     (
                       _Mode.section,
@@ -582,7 +583,6 @@ class _ExamScreenState extends State<_ExamBody> {
                       c.section.ids.length.clamp(0, 20),
                       Icons.fact_check_rounded,
                       qc.reading,
-                      qc.readingSoft,
                     ),
                     if (c.mistakes.isNotEmpty)
                       (
@@ -595,7 +595,6 @@ class _ExamScreenState extends State<_ExamBody> {
                         c.mistakes.length.clamp(0, 20),
                         Icons.replay_rounded,
                         qc.danger,
-                        qc.dangerSoft,
                       ),
                   ]) ...[
                     _PracticeRow(
@@ -603,10 +602,9 @@ class _ExamScreenState extends State<_ExamBody> {
                       count: item.$3,
                       icon: item.$4,
                       color: item.$5,
-                      soft: item.$6,
                       onTap: () => _startExam(item.$1),
                     ),
-                    const SizedBox(height: 10),
+                    Divider(height: 1, indent: 44, color: qc.border),
                   ],
                   if (c.lastExamResult != null) ...[
                     const SizedBox(height: 14),
@@ -637,7 +635,12 @@ class _ExamScreenState extends State<_ExamBody> {
 
       return Column(
         children: [
-          QadamTopBar(lang: c.lang, streak: c.streak, xp: c.xp, hearts: c.hearts),
+          QadamTopBar(
+            lang: c.lang,
+            streak: c.streak,
+            xp: c.xp,
+            hearts: c.hearts,
+          ),
           Expanded(
             child: SingleChildScrollView(
               padding: const EdgeInsets.all(16),
@@ -1194,11 +1197,12 @@ class _MockBanner extends StatelessWidget {
         AppCopy.tr(lang, kk: kk, ru: ru, en: en);
     final subjects = controller.content!.subjects;
     final total = subjects.fold<int>(0, (sum, s) => sum + s.entPoints);
+    final qc = context.qc;
     return Container(
-      padding: const EdgeInsets.all(15),
+      padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: QadamColors.light.math,
-        borderRadius: BorderRadius.circular(22),
+        color: qc.mathSoft,
+        borderRadius: BorderRadius.circular(24),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -1215,89 +1219,101 @@ class _MockBanner extends StatelessWidget {
                         'Пробный тест ЕНТ',
                         'ENT mock exam',
                       ),
-                      style: const TextStyle(
-                        fontSize: 22,
-                        height: 1.12,
+                      style: TextStyle(
+                        fontSize: 24,
+                        letterSpacing: -.65,
+                        height: 1.15,
                         fontWeight: FontWeight.w700,
-                        color: Colors.white,
+                        color: qc.ink,
                       ),
                     ),
-                    const SizedBox(height: 10),
-                    Text(
-                      tr(
-                        '$total сұрақ  ·  45 мин',
-                        '$total вопросов  ·  45 мин',
-                        '$total questions  ·  45 min',
-                      ),
-                      style: const TextStyle(
-                        fontSize: 14,
-                        color: Colors.white,
-                        fontWeight: FontWeight.w600,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              const BarysMascot(mood: BarysMood.greeting, size: 88),
-            ],
-          ),
-          const SizedBox(height: 8),
-          Row(
-            children: [
-              for (final subject in subjects) ...[
-                if (subject != subjects.first) const SizedBox(width: 6),
-                Expanded(
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(
-                      vertical: 8,
-                      horizontal: 5,
-                    ),
-                    decoration: BoxDecoration(
-                      color: Colors.white.withValues(alpha: .15),
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: Column(
+                    const SizedBox(height: 12),
+                    Row(
                       children: [
-                        Text(
-                          '${subject.entPoints}',
-                          style: monoStyle(size: 16, color: Colors.white),
-                        ),
-                        FittedBox(
+                        Icon(Icons.schedule_rounded, size: 18, color: qc.math),
+                        const SizedBox(width: 6),
+                        Flexible(
                           child: Text(
-                            AppCopy.subjectShort(lang, subject.id),
-                            style: const TextStyle(
-                              fontSize: 12,
-                              color: Colors.white,
-                              fontWeight: FontWeight.w600,
+                            tr(
+                              '$total сұрақ  ·  45 мин',
+                              '$total вопросов  ·  45 мин',
+                              '$total questions  ·  45 min',
+                            ),
+                            style: TextStyle(
+                              fontSize: 14,
+                              color: qc.inkMuted,
+                              fontWeight: FontWeight.w500,
                             ),
                           ),
                         ),
                       ],
                     ),
+                  ],
+                ),
+              ),
+              const SizedBox(width: 8),
+              const BarysMascot(mood: BarysMood.greeting, size: 88),
+            ],
+          ),
+          const SizedBox(height: 12),
+          Row(
+            children: [
+              for (final subject in subjects) ...[
+                if (subject != subjects.first)
+                  SizedBox(
+                    height: 34,
+                    child: VerticalDivider(
+                      width: 1,
+                      color: qc.math.withValues(alpha: .26),
+                    ),
+                  ),
+                Expanded(
+                  child: Column(
+                    children: [
+                      Text(
+                        '${subject.entPoints}',
+                        style: monoStyle(size: 18, color: qc.math),
+                      ),
+                      const SizedBox(height: 2),
+                      Padding(
+                        padding: const EdgeInsets.symmetric(horizontal: 4),
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: Text(
+                            AppCopy.subjectShort(lang, subject.id),
+                            style: TextStyle(
+                              fontSize: 13,
+                              color: qc.ink,
+                              fontWeight: FontWeight.w500,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
                 ),
               ],
             ],
           ),
-          const SizedBox(height: 14),
+          const SizedBox(height: 20),
           TactileButton(
-            backgroundColor: Colors.white,
-            lipColor: QadamColors.light.mathLip,
+            backgroundColor: qc.ink,
+            lipColor: qc.ink,
+            height: 48,
             onPressed: onStart,
             child: Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(
-                  Icons.play_arrow_rounded,
-                  color: QadamColors.light.mathLip,
-                ),
-                const SizedBox(width: 6),
-                Text(
-                  tr('Тестті бастау', 'Начать тест', 'Start test'),
-                  style: TextStyle(
-                    fontWeight: FontWeight.bold,
-                    fontSize: 16,
-                    color: QadamColors.light.mathLip,
+                Icon(Icons.play_arrow_rounded, color: qc.canvas),
+                const SizedBox(width: 8),
+                Flexible(
+                  child: Text(
+                    tr('Тестті бастау', 'Начать тест', 'Start test'),
+                    style: TextStyle(
+                      color: qc.canvas,
+                      fontWeight: FontWeight.w600,
+                      fontSize: 16,
+                    ),
                   ),
                 ),
               ],
@@ -1314,13 +1330,12 @@ class _PracticeRow extends StatelessWidget {
     required this.title,
     required this.icon,
     required this.color,
-    required this.soft,
     required this.onTap,
     this.count,
   });
   final String title;
   final IconData icon;
-  final Color color, soft;
+  final Color color;
   final int? count;
   final VoidCallback onTap;
 
@@ -1328,38 +1343,31 @@ class _PracticeRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final qc = context.qc;
     return TactileButton(
-      height: 64,
-      padding: const EdgeInsets.symmetric(horizontal: 12),
-      backgroundColor: qc.surface,
+      height: 60,
+      padding: const EdgeInsets.symmetric(horizontal: 4),
+      backgroundColor: qc.canvas,
       lipColor: qc.borderStrong,
-      borderColor: qc.border,
       onPressed: onTap,
       child: Row(
         children: [
-          Container(
-            padding: const EdgeInsets.all(8),
-            decoration: BoxDecoration(
-              color: soft,
-              borderRadius: BorderRadius.circular(12),
-            ),
-            child: Icon(icon, color: color, size: 21),
-          ),
-          const SizedBox(width: 10),
+          Icon(icon, color: color, size: 24),
+          const SizedBox(width: 16),
           Expanded(
             child: Text(
               title,
               maxLines: 2,
               overflow: TextOverflow.ellipsis,
               style: const TextStyle(
-                fontSize: 15,
-                height: 1.18,
-                fontWeight: FontWeight.w700,
+                fontSize: 16,
+                height: 1.2,
+                fontWeight: FontWeight.w500,
               ),
             ),
           ),
           if (count != null)
             Text('$count', style: monoStyle(size: 14, color: qc.inkMuted)),
-          Icon(Icons.chevron_right_rounded, color: qc.inkSubtle, size: 20),
+          const SizedBox(width: 8),
+          Icon(Icons.chevron_right_rounded, color: qc.inkSubtle, size: 22),
         ],
       ),
     );
