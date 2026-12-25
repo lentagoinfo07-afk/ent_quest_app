@@ -113,17 +113,31 @@ class QadamController extends ChangeNotifier {
   final selectedSections = <String, String>{};
   final history5Answers = <String, bool>{};
 
-  void answerHistory5(String key, bool correct) {
-    history5Answers[key] = correct;
-    _countAnswers(1);
-    _persist();
-    notifyListeners();
-  }
-
   final studiedHistory5 = <String>{};
 
-  void toggleHistory5(String number) {
-    if (!studiedHistory5.remove(number)) studiedHistory5.add(number);
+  bool _markAnsweredTopic(String number, int total) {
+    if (total <= 0 || studiedHistory5.contains(number)) return false;
+    for (var i = 0; i < total; i++) {
+      if (!history5Answers.containsKey('$number:$i')) return false;
+    }
+    return studiedHistory5.add(number);
+  }
+
+  void restoreHistory5Topics(Map<String, int> totals) {
+    var changed = false;
+    totals.forEach((number, total) {
+      if (_markAnsweredTopic(number, total)) changed = true;
+    });
+    if (changed) {
+      _persist();
+      notifyListeners();
+    }
+  }
+
+  void answerHistory5(String number, int index, int total, bool correct) {
+    history5Answers['$number:$index'] = correct;
+    _markAnsweredTopic(number, total);
+    _countAnswers(1);
     _persist();
     notifyListeners();
   }

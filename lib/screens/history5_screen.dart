@@ -20,7 +20,16 @@ class _History5ScreenState extends State<History5Screen> {
       .loadString(
         kk ? 'assets/data/history5_kk.json' : 'assets/data/history5.json',
       )
-      .then((raw) => jsonDecode(raw) as Map<String, dynamic>);
+      .then((raw) {
+        final data = jsonDecode(raw) as Map<String, dynamic>;
+        if (mounted) {
+          widget.controller.restoreHistory5Topics({
+            for (final item in data['items'] as List)
+              item['number'] as String: (item['quiz'] as List).length,
+          });
+        }
+        return data;
+      });
   String query = '';
   bool remaining = false;
 
@@ -66,66 +75,161 @@ class _History5ScreenState extends State<History5Screen> {
     final c = widget.controller;
     final qc = context.qc;
     final String number = topic['number'];
+
+    final read = c.studiedHistory5.contains(number);
+    final score = quiz.where((q) => c.history5Answers[q.id] == true).length;
     showModalBottomSheet<void>(
       context: context,
       useSafeArea: true,
       isScrollControlled: true,
-      showDragHandle: true,
-      backgroundColor: qc.canvas,
-      builder: (sheet) => SingleChildScrollView(
-        padding: const EdgeInsets.fromLTRB(22, 0, 22, 26),
-        child: SafeArea(
-          top: false,
+      backgroundColor: qc.surface,
+      constraints: const BoxConstraints(maxWidth: 460),
+      shape: const RoundedRectangleBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(26)),
+      ),
+      builder: (sheet) => SafeArea(
+        top: false,
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.fromLTRB(20, 10, 20, 20),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             mainAxisSize: MainAxisSize.min,
             children: [
-              Text(
-                kk
-                    ? '§ $number   ·   ${topic['page']}-бет'
-                    : '§ $number   ·   стр. ${topic['page']}',
-                style: monoStyle(size: 13, color: qc.history),
+              Row(
+                children: [
+                  Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 11,
+                      vertical: 6,
+                    ),
+                    decoration: BoxDecoration(
+                      color: qc.historySoft,
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    child: Text(
+                      '§ $number',
+                      style: monoStyle(size: 14, color: qc.history),
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Text(
+                      kk ? "${topic['page']}-бет" : "Стр. ${topic['page']}",
+                      style: TextStyle(color: qc.inkMuted),
+                    ),
+                  ),
+                  IconButton(
+                    onPressed: () => Navigator.pop(sheet),
+                    tooltip: MaterialLocalizations.of(sheet).closeButtonTooltip,
+                    icon: const Icon(Icons.close_rounded),
+                  ),
+                ],
               ),
               const SizedBox(height: 8),
               Text(
                 topic['title'],
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 23,
-                  fontWeight: FontWeight.w700,
+                  height: 1.2,
+                  fontWeight: FontWeight.w800,
+                  color: qc.ink,
                 ),
               ),
               const SizedBox(height: 18),
-              Text(
-                topic['question'],
-                style: const TextStyle(
-                  fontSize: 16,
-                  fontWeight: FontWeight.w600,
+              Container(
+                padding: const EdgeInsets.all(16),
+                decoration: BoxDecoration(
+                  color: qc.canvas,
+                  borderRadius: BorderRadius.circular(16),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      topic['question'],
+                      style: TextStyle(
+                        color: qc.ink,
+                        fontSize: 16,
+                        height: 1.35,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                    Text(
+                      topic['answer'],
+                      style: TextStyle(
+                        fontSize: 15,
+                        height: 1.5,
+                        color: qc.inkMuted,
+                      ),
+                    ),
+                  ],
                 ),
               ),
-              const SizedBox(height: 10),
-              Text(
-                topic['answer'],
-                style: TextStyle(
-                  fontSize: 16,
-                  height: 1.45,
-                  color: qc.inkMuted,
+              const SizedBox(height: 18),
+              Row(
+                children: [
+                  Icon(
+                    read ? Icons.check_circle_rounded : Icons.quiz_outlined,
+                    size: 19,
+                    color: read ? qc.accent : qc.inkMuted,
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      read
+                          ? (kk ? 'Оқылды' : 'Прочитано')
+                          : (kk
+                                ? 'Тест аяқталғанда «Оқылды» белгісі қойылады'
+                                : 'После теста параграф отметится как прочитанный'),
+                      style: TextStyle(
+                        fontSize: 13,
+                        color: read ? qc.accentInk : qc.inkMuted,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  ),
+                  if (read)
+                    Text(
+                      kk
+                          ? 'Дұрыс: $score/${quiz.length}'
+                          : 'Верно: $score/${quiz.length}',
+                      style: monoStyle(size: 13, color: qc.inkMuted),
+                    ),
+                ],
+              ),
+              const SizedBox(height: 14),
+              TactileButton(
+                lipHeight: 0,
+                backgroundColor: qc.accent,
+                lipColor: qc.accentLip,
+                onPressed: () {
+                  Navigator.pop(sheet);
+                  start('§ $number', quiz);
+                },
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Icon(
+                      read ? Icons.replay_rounded : Icons.play_arrow_rounded,
+                      color: Colors.white,
+                    ),
+                    const SizedBox(width: 6),
+                    Flexible(
+                      child: Text(
+                        read
+                            ? (kk ? 'Қайта тапсыру' : 'Пройти ещё раз')
+                            : (kk ? 'Тестті бастау' : 'Начать тест'),
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontSize: 16,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
               ),
-              ListenableBuilder(
-                listenable: c,
-                builder: (_, child) => CheckboxListTile(
-                  contentPadding: EdgeInsets.zero,
-                  activeColor: qc.accent,
-                  controlAffinity: ListTileControlAffinity.leading,
-                  value: c.studiedHistory5.contains(number),
-                  onChanged: (_) => c.toggleHistory5(number),
-                  title: Text(kk ? 'Оқылды' : 'Прочитано'),
-                ),
-              ),
-              _Action(kk ? 'Тестті бастау' : 'Начать тест', () {
-                Navigator.pop(sheet);
-                start('§ $number', quiz);
-              }),
             ],
           ),
         ),
@@ -230,7 +334,13 @@ class _History5ScreenState extends State<History5Screen> {
                       final bank = [
                         for (final t in all)
                           for (final e in (t['quiz'] as List).indexed)
-                            _Question(t['number'], t['chapter'], e.$1, e.$2),
+                            _Question(
+                              t['number'],
+                              t['chapter'],
+                              e.$1,
+                              (t['quiz'] as List).length,
+                              e.$2,
+                            ),
                       ];
                       final test = bank
                           .where((q) => q.chapter == chapter)
@@ -681,11 +791,17 @@ class _Action extends StatelessWidget {
 }
 
 class _Question {
-  _Question(this.number, this.chapter, int index, Map<String, dynamic> data)
-    : id = '$number:$index',
+  _Question(
+    this.number,
+    this.chapter,
+    this.index,
+    this.total,
+    Map<String, dynamic> data,
+  ) : id = '$number:$index',
       prompt = data['prompt'],
       correct = data['correct'],
       options = List<String>.from(data['options']);
+  final int index, total;
   final String number, chapter, id, prompt, correct;
   final List<String> options;
 }
@@ -739,7 +855,7 @@ class _TestState extends State<_Test> {
         picked[q.id] = value;
       }
     });
-    widget.controller.answerHistory5(q.id, correct);
+    widget.controller.answerHistory5(q.number, q.index, q.total, correct);
   }
 
   @override
