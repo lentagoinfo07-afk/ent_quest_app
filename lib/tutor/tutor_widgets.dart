@@ -369,13 +369,20 @@ class _QuestionBubble extends StatelessWidget {
 }
 
 class _TurnView extends StatelessWidget {
-  const _TurnView({super.key, required this.turn, required this.onAnswer});
+  const _TurnView({
+    super.key,
+    required this.turn,
+    required this.onAnswer,
+    this.onNext,
+  });
   final TutorTurn turn;
   final ValueChanged<int> onAnswer;
+  final ValueChanged<QuizRound>? onNext;
   @override
   Widget build(BuildContext context) {
     final qc = context.qc;
     final quiz = turn.reply.quiz;
+    final round = quiz?.round;
     final selected = turn.selected;
     final isKk = turn.lang == 'kk';
     return Column(
@@ -421,6 +428,11 @@ class _TurnView extends StatelessWidget {
                 style: TextStyle(height: 1.42, fontSize: 16, color: qc.ink),
               ),
               if (quiz != null) ...[
+                if (round != null)
+                  Text(
+                    '${round.index + 1} / ${round.ids.length}',
+                    style: TextStyle(color: qc.accentInk),
+                  ),
                 if (quiz.passage != null) ...[
                   const SizedBox(height: 10),
                   Text(
@@ -514,6 +526,23 @@ class _TurnView extends StatelessWidget {
                   ),
                   const SizedBox(height: 5),
                   Text(quiz.explanation, style: const TextStyle(height: 1.35)),
+                  if (round != null && round.isLast)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 12),
+                      child: Text(
+                        '${isKk ? "Нәтиже" : "Результат"} · ${round.score + (selected == quiz.correctIndex ? 1 : 0)} / ${round.ids.length}',
+                        style: TextStyle(
+                          fontWeight: FontWeight.w700,
+                          color: qc.accentInk,
+                        ),
+                      ),
+                    )
+                  else if (round != null && onNext != null)
+                    TextButton(
+                      onPressed: () =>
+                          onNext!(round.next(selected == quiz.correctIndex)),
+                      child: Text(isKk ? 'Келесі сұрақ' : 'Следующий вопрос'),
+                    ),
                 ],
               ],
               if (turn.reply.source != null) ...[

@@ -19,9 +19,11 @@ class _Entry {
   final TutorQuiz quiz;
   final Set<String> primary, secondary;
   bool get isParagraph => id.startsWith('h5:');
-  bool isMistake(QadamController c) => isParagraph
-      ? c.history5Answers[id.substring(3)] == false
-      : c.mistakes.contains(id);
+  bool isMistake(QadamController c) =>
+      c.tutorHistory.missed(c.tutorOwner, id) ||
+      (isParagraph
+          ? c.history5Answers[id.substring(3)] == false
+          : c.mistakes.contains(id));
 }
 
 Future<List<_Entry>> _loadEntries(

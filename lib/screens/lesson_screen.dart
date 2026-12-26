@@ -11,6 +11,7 @@ import '../tutor/tutor_entry.dart';
 import '../widgets/barys_mascot.dart';
 import '../widgets/hearth_fire.dart';
 import '../widgets/tactile_widgets.dart';
+import '../widgets/tutor_button.dart';
 import '../widgets/yurt_widget.dart';
 
 class LessonScreen extends StatefulWidget {
@@ -601,18 +602,16 @@ class _LessonScreenState extends State<LessonScreen>
                               ],
                             ),
                           ),
-                          if (!isCorrect) ...[
-                            const SizedBox(height: 8),
-                            AskBarysButton(
-                              controller: c,
-                              subject: q.subject,
-                              contextId: q.id,
-                              mistake: true,
-                              picked: q.options[_selected!].of(
-                                lang == 'kk' ? 'kk' : 'ru',
-                              ),
+                          const SizedBox(height: 8),
+                          AskBarysButton(
+                            controller: c,
+                            subject: q.subject,
+                            contextId: q.id,
+                            mistake: !isCorrect,
+                            picked: q.options[_selected!].of(
+                              lang == 'kk' ? 'kk' : 'ru',
                             ),
-                          ],
+                          ),
                         ],
                       ],
                     ),
@@ -627,16 +626,18 @@ class _LessonScreenState extends State<LessonScreen>
                     border: Border(top: BorderSide(color: qc.border)),
                   ),
                   child: !_checked
-                      ? TactileButton(
-                          backgroundColor: qc.accent,
-                          lipColor: qc.accentLip,
-                          onPressed: _selected == null ? null : _check,
-                          child: Text(
-                            AppCopy.tr(lang, kk: 'Тексеру', ru: 'Проверить', en: 'Check'),
-                            style: TextStyle(
-                              color: _selected == null ? qc.inkSubtle : Colors.white,
-                              fontSize: 16,
-                              fontWeight: FontWeight.w700,
+                      ? TutorButton.course(c, q).beside(
+                          TactileButton(
+                            backgroundColor: qc.accent,
+                            lipColor: qc.accentLip,
+                            onPressed: _selected == null ? null : _check,
+                            child: Text(
+                              AppCopy.tr(lang, kk: 'Тексеру', ru: 'Проверить', en: 'Check'),
+                              style: TextStyle(
+                                color: _selected == null ? qc.inkSubtle : Colors.white,
+                                fontSize: 16,
+                                fontWeight: FontWeight.w700,
+                              ),
                             ),
                           ),
                         )

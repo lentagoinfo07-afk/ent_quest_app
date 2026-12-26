@@ -19,6 +19,7 @@ class TutorService {
     String? contextId,
     String? picked,
     int variation = 0,
+    QuizRound? round,
   }) async {
     bool allowed() =>
         !controller.mockExamActive && controller.tutorOwner == owner;
@@ -29,9 +30,10 @@ class TutorService {
       lang: lang,
       action: action,
       message: message,
-      contextId: contextId,
+      contextId: round == null ? contextId : round.ids[round.index],
       picked: picked,
-      variation: variation,
+      variation: round == null ? variation : 0,
+      round: round,
     );
     if (!allowed()) return null;
     var online = false;

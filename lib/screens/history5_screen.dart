@@ -4,9 +4,11 @@ import '../widgets/barys_mascot.dart';
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import '../services/barys_tutor.dart';
 import '../state/qadam_controller.dart';
 import '../theme/qadam_theme.dart';
 import '../tutor/tutor_entry.dart';
+import '../widgets/tutor_button.dart';
 
 class History5Screen extends StatefulWidget {
   const History5Screen({super.key, required this.controller});
@@ -1037,20 +1039,29 @@ class _TestState extends State<_Test> {
                             ),
                           ],
                         ),
-                        if (!right)
-                          AskBarysButton(
-                            controller: widget.controller,
-                            subject: 'history',
-                            contextId: 'h5:${q.id}',
-                            mistake: true,
-                            picked: choice,
-                          ),
+                        AskBarysButton(
+                          controller: widget.controller,
+                          subject: 'history',
+                          contextId: 'h5:${q.id}',
+                          mistake: !right,
+                          picked: choice,
+                        ),
                         const SizedBox(height: 12),
                       ],
                       if (!checked)
-                        _Action(
-                          kk ? 'Тексеру' : 'Проверить',
-                          selected == null ? null : () => answer(q, selected!),
+                        TutorButton(
+                          widget.controller,
+                          TutorTask(
+                            subject: 'history',
+                            id: q.id,
+                            lang: kk ? 'kk' : 'ru',
+                            prompt: q.prompt,
+                          ),
+                        ).beside(
+                          _Action(
+                            kk ? 'Тексеру' : 'Проверить',
+                            selected == null ? null : () => answer(q, selected!),
+                          ),
                         )
                       else
                         _Action(

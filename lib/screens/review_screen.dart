@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../data/i18n.dart';
 import '../state/qadam_controller.dart';
 import '../theme/qadam_theme.dart';
+import '../tutor/tutor_entry.dart';
 import '../widgets/tactile_widgets.dart';
 
 class ReviewScreen extends StatefulWidget {
@@ -214,6 +215,13 @@ class _ReviewScreenState extends State<ReviewScreen> {
                                       color: qc.inkMuted,
                                       height: 1.45,
                                     ),
+                                  ),
+                                  const SizedBox(height: 8),
+                                  AskBarysButton(
+                                    controller: c,
+                                    subject: q.subject,
+                                    contextId: q.id,
+                                    mistake: true,
                                   ),
                                   const SizedBox(height: 12),
                                   TactileButton(

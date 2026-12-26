@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'data/i18n.dart';
+import 'screens/barys_screen.dart';
 import 'screens/exam_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/lesson_screen.dart';
@@ -9,7 +10,6 @@ import 'screens/progress_screen.dart';
 import 'services/supabase_service.dart';
 import 'state/qadam_controller.dart';
 import 'theme/qadam_theme.dart';
-import 'tutor/tutor_screen.dart';
 import 'widgets/barys_mascot.dart';
 
 Future<void> main() async {
@@ -79,7 +79,7 @@ class _MainShell extends StatelessWidget {
     final pages = [
       HomeScreen(controller: c),
       ExamScreen(controller: c),
-      TutorScreen(controller: c),
+      BarysScreen(controller: c),
       ProgressScreen(controller: c),
       ProfileScreen(controller: c),
     ];

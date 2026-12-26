@@ -146,6 +146,20 @@ void main() {
     expect(turn.selected, quiz.correctIndex);
     expect(find.text('Дұрыс!'), findsOneWidget);
     expect(find.text(quiz.explanation), findsOneWidget);
+    final ids = {turn.reply.contextId};
+    for (var i = 1; i < 3; i++) {
+      await _tap(t, find.widgetWithText(TextButton, 'Келесі сұрақ'));
+      final next = c.tutorHistory.turns(c.tutorOwner).last;
+      expect(next.subject, 'math');
+      expect(ids.add(next.reply.contextId), isTrue);
+      final item = next.reply.quiz!;
+      expect(item.round!.index, i);
+      final choice =
+          (item.correctIndex + (i == 1 ? 1 : 0)) % item.options.length;
+      await _tap(t, find.text(item.options[choice]).last);
+    }
+    expect(find.text('Нәтиже · 2 / 3'), findsOneWidget);
+    expect(find.widgetWithText(TextButton, 'Келесі сұрақ'), findsNothing);
     expect(c.answeredToday, 0);
 
     c.setMockExamActive(true);

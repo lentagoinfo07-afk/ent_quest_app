@@ -28,6 +28,7 @@ class TutorEngine {
     String? contextId,
     String? picked,
     int variation = 0,
+    QuizRound? round,
   }) async {
     final kk = lang == 'kk';
     final lock = TutorReply(
@@ -173,9 +174,24 @@ class TutorEngine {
             ))) {
       return refusal;
     }
+    TutorQuiz? exercise;
+    if (intent == TutorAction.quiz) {
+      final others = entries
+          .where((e) => e.group == entry.group && e.id != entry.id)
+          .map((e) => e.id)
+          .toList();
+      if (round == null) {
+        others.shuffle();
+        round = QuizRound([entry.id, ...others.take(2)]);
+      } else if (round.ids[round.index] != entry.id ||
+          round.ids.any((id) => id != entry.id && !others.contains(id))) {
+        return missing;
+      }
+      exercise = q.forRound(round);
+    }
     return TutorReply(
       text: reply,
-      quiz: intent == TutorAction.quiz ? q : null,
+      quiz: exercise,
       source: entry.source,
       contextId: entry.id,
     );

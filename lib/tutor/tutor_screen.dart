@@ -186,13 +186,18 @@ class _ChatState extends State<_Chat> {
     TutorAction action, {
     String? message,
     String? picked,
+    QuizRound? round,
   }) async {
     if (!valid || busy || !history.loaded(owner)) return;
     final text = message?.trim() ?? '';
     if (message != null && text.isEmpty) return;
     FocusScope.of(context).unfocus();
     if (message != null) input.clear();
-    final question = text.isNotEmpty ? text : _actionLabel(action, kk);
+    final question = round != null
+        ? (kk ? 'Келесі сұрақ' : 'Следующий вопрос')
+        : text.isNotEmpty
+        ? text
+        : _actionLabel(action, kk);
     final previous = turns.lastOrNull;
     final repeat = previous?.action == action && text.isEmpty;
     final variation =
@@ -218,6 +223,7 @@ class _ChatState extends State<_Chat> {
         contextId: focusId,
         picked: picked,
         variation: variation,
+        round: round,
       );
       if (!valid || turn == null) return;
       if (!turn.reply.blocked && turn.reply.contextId != null) {
@@ -390,6 +396,10 @@ class _ChatState extends State<_Chat> {
                           _TurnView(
                             key: t == items.last ? lastTurnKey : ValueKey(t),
                             turn: t,
+                            onNext: t == items.last && ready
+                                ? (round) =>
+                                      send(TutorAction.quiz, round: round)
+                                : null,
                             onAnswer: (i) async {
                               if (!valid || t.selected != null) return;
                               await history.select(owner, t, i);
