@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-4-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Общество и наука · 1»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Қоғам және ғылым · 1»",
+      "en": "Which of four exhibit labels is incorrect? Section «Society and science · 1»"
+    },
+    "options": [
+      {
+        "ru": "Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "Ybyrai Altynsarin — educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "Алихан Букейханов — председатель совета Алаш-Орда",
+        "kk": "Әлихан Бөкейхан — Алашорда кеңесінің төрағасы",
+        "en": "Alikhan Bokeikhan — chairman of the Alash Orda council"
+      },
+      {
+        "ru": "Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "Yuri Gagarin — first human in space aboard Vostok 1"
+      },
+      {
+        "ru": "Абай Кунанбаев — шаньюй, объединивший племена хунну",
+        "kk": "Абай Құнанбайұлы — ғұн тайпаларын біріктірген шаньюй",
+        "en": "Abai Kunanbaiuly — chanyu who united Xiongnu tribes"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Абай Кунанбаев — автор «Слов назидания». Модэ — шаньюй, объединивший племена хунну.",
+      "kk": "Абай Құнанбайұлы — «Қара сөздердің» авторы. Мөде — ғұн тайпаларын біріктірген шаньюй.",
+      "en": "Abai Kunanbaiuly — author of the Book of Words. Modu — chanyu who united Xiongnu tribes."
+    }
+  },
+  {
+    "id": "practice-history-4-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Общество и наука · 2»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Қоғам және ғылым · 2»",
+      "en": "Which of four exhibit labels is incorrect? Section «Society and science · 2»"
+    },
+    "options": [
+      {
+        "ru": "Абай Кунанбаев — автор «Слов назидания»",
+        "kk": "Абай Құнанбайұлы — «Қара сөздердің» авторы",
+        "en": "Abai Kunanbaiuly — author of the Book of Words"
+      },
+      {
+        "ru": "Алихан Букейханов — председатель совета Алаш-Орда",
+        "kk": "Әлихан Бөкейхан — Алашорда кеңесінің төрағасы",
+        "en": "Alikhan Bokeikhan — chairman of the Alash Orda council"
+      },
+      {
+        "ru": "Модэ — шаньюй, объединивший племена хунну",
+        "kk": "Мөде — ғұн тайпаларын біріктірген шаньюй",
+        "en": "Modu — chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "Ибрай Алтынсарин — первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "Ыбырай Алтынсарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "Ybyrai Altynsarin — first human in space aboard Vostok 1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году. Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1».",
+      "kk": "Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы. Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер.",
+      "en": "Ybyrai Altynsarin — educator who opened a school in Turgai in 1864. Yuri Gagarin — first human in space aboard Vostok 1."
+    }
+  },
+  {
+    "id": "practice-history-4-10-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Общество и наука · 3»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Қоғам және ғылым · 3»",
+      "en": "Which of four exhibit labels is incorrect? Section «Society and science · 3»"
+    },
+    "options": [
+      {
+        "ru": "Абай Кунанбаев — автор «Слов назидания»",
+        "kk": "Абай Құнанбайұлы — «Қара сөздердің» авторы",
+        "en": "Abai Kunanbaiuly — author of the Book of Words"
+      },
+      {
+        "ru": "Модэ — шаньюй, объединивший племена хунну",
+        "kk": "Мөде — ғұн тайпаларын біріктірген шаньюй",
+        "en": "Modu — chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "Ybyrai Altynsarin — educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "Алихан Букейханов — первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "Әлихан Бөкейхан — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "Alikhan Bokeikhan — first human in space aboard Vostok 1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Алихан Букейханов — председатель совета Алаш-Орда. Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1».",
+      "kk": "Әлихан Бөкейхан — Алашорда кеңесінің төрағасы. Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер.",
+      "en": "Alikhan Bokeikhan — chairman of the Alash Orda council. Yuri Gagarin — first human in space aboard Vostok 1."
+    }
+  },
+  {
+    "id": "practice-history-4-10-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Общество и наука · 4»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Қоғам және ғылым · 4»",
+      "en": "Which of four exhibit labels is incorrect? Section «Society and science · 4»"
+    },
+    "options": [
+      {
+        "ru": "Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "Ybyrai Altynsarin — educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "Абай Кунанбаев — автор «Слов назидания»",
+        "kk": "Абай Құнанбайұлы — «Қара сөздердің» авторы",
+        "en": "Abai Kunanbaiuly — author of the Book of Words"
+      },
+      {
+        "ru": "Модэ — шаньюй, объединивший племена хунну",
+        "kk": "Мөде — ғұн тайпаларын біріктірген шаньюй",
+        "en": "Modu — chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "Юрий Гагарин — председатель совета Алаш-Орда",
+        "kk": "Юрий Гагарин — Алашорда кеңесінің төрағасы",
+        "en": "Yuri Gagarin — chairman of the Alash Orda council"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1». Алихан Букейханов — председатель совета Алаш-Орда.",
+      "kk": "Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер. Әлихан Бөкейхан — Алашорда кеңесінің төрағасы.",
+      "en": "Yuri Gagarin — first human in space aboard Vostok 1. Alikhan Bokeikhan — chairman of the Alash Orda council."
+    }
+  },
+  {
+    "id": "practice-history-4-10-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Общество и наука · 5»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Қоғам және ғылым · 5»",
+      "en": "Which of four exhibit labels is incorrect? Section «Society and science · 5»"
+    },
+    "options": [
+      {
+        "ru": "Модэ — первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "Мөде — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "Modu — first human in space aboard Vostok 1"
+      },
+      {
+        "ru": "Алихан Букейханов — председатель совета Алаш-Орда",
+        "kk": "Әлихан Бөкейхан — Алашорда кеңесінің төрағасы",
+        "en": "Alikhan Bokeikhan — chairman of the Alash Orda council"
+      },
+      {
+        "ru": "Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "Ybyrai Altynsarin — educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "Абай Кунанбаев — автор «Слов назидания»",
+        "kk": "Абай Құнанбайұлы — «Қара сөздердің» авторы",
+        "en": "Abai Kunanbaiuly — author of the Book of Words"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Модэ — шаньюй, объединивший племена хунну. Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1».",
+      "kk": "Мөде — ғұн тайпаларын біріктірген шаньюй. Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер.",
+      "en": "Modu — chanyu who united Xiongnu tribes. Yuri Gagarin — first human in space aboard Vostok 1."
+    }
+  }
+]

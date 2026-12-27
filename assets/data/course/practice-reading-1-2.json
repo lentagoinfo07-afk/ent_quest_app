@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-1-2-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Тыныш кітапхана». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Quiet library». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "цветные метки на столах",
+        "kk": "үстелдегі түрлі түсті белгілер",
+        "en": "colour markers on tables"
+      },
+      {
+        "ru": "наклейки на полках",
+        "kk": "сөрелердегі жапсырмалар",
+        "en": "shelf labels"
+      },
+      {
+        "ru": "корзины с образцами книг",
+        "kk": "кітап үлгілері бар себеттер",
+        "en": "baskets with sample books"
+      },
+      {
+        "ru": "план зала у входа",
+        "kk": "кіреберістегі зал сызбасы",
+        "en": "a floor plan at the entrance"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — цветные метки на столах. Начались каникулы, и свободных мест стало больше.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (үстелдегі түрлі түсті белгілер). Демалыс басталып, бос орын көбейді.",
+      "en": "The writers wanted everyone to adopt colour markers on tables. The holidays began and more seats became available."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека · Письма в редакцию",
+        "kk": "Тыныш кітапхана · Редакцияға хаттар",
+        "en": "Quiet library · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Тихая библиотека», описана такая ситуация. Читатели долго искали тихие места перед экзаменом. Прежнее решение (план зала у входа) заменили новым (цветные метки на столах). В отчёте показатель «поиски дольше пяти минут» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Начались каникулы, и свободных мест стало больше.\n\nВторое письмо пришло из проекта «Обмен книгами». Взрослые романы попадали на полку детских сказок. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (наклейки на полках), во второй опробовали новый (корзины с образцами книг). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки сортировки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Тыныш кітапхана» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұрынғы шешімнің (кіреберістегі зал сызбасы) орнына жаңа тәсіл енгізілді (үстелдегі түрлі түсті белгілер). Есепте «бес минуттан ұзақ іздеу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Демалыс басталып, бос орын көбейді.\n\nЕкінші хат «Кітап алмасу» жобасынан келді. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (сөрелердегі жапсырмалар), ал екінші топ жаңа нұсқаны сынады (кітап үлгілері бар себеттер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «сұрыптау қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Quiet library”, described a problem. Readers spent a long time looking for quiet seats before exams. The club replaced a floor plan at the entrance with colour markers on tables. The reported figure for “searches lasting over five minutes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The holidays began and more seats became available.\n\nThe second letter came from “Book exchange”. Novels for adults ended up on the shelf for children's stories. This team tested things differently. For one week they compared two approaches side by side. One group used shelf labels while the other tried baskets with sample books. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “sorting mistakes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-2-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». О какой проблеме написали во втором письме?",
+      "kk": "«Тыныш кітапхана». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Quiet library». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Дежурные иногда поливали одни и те же грядки дважды.",
+        "kk": "Кезекшілер кейде бір жүйекті екі рет суаратын.",
+        "en": "Monitors sometimes watered the same beds twice."
+      },
+      {
+        "ru": "Взрослые романы попадали на полку детских сказок.",
+        "kk": "Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді.",
+        "en": "Novels for adults ended up on the shelf for children's stories."
+      },
+      {
+        "ru": "После занятия отвёртки оставляли на чужих столах.",
+        "kk": "Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді.",
+        "en": "After class screwdrivers were often left on the wrong workbench."
+      },
+      {
+        "ru": "Читатели долго искали тихие места перед экзаменом.",
+        "kk": "Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.",
+        "en": "Readers spent a long time looking for quiet seats before exams."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Взрослые романы попадали на полку детских сказок.",
+      "kk": "Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді.",
+      "en": "Novels for adults ended up on the shelf for children's stories."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека · Письма в редакцию",
+        "kk": "Тыныш кітапхана · Редакцияға хаттар",
+        "en": "Quiet library · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Тихая библиотека», описана такая ситуация. Читатели долго искали тихие места перед экзаменом. Прежнее решение (план зала у входа) заменили новым (цветные метки на столах). В отчёте показатель «поиски дольше пяти минут» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Начались каникулы, и свободных мест стало больше.\n\nВторое письмо пришло из проекта «Обмен книгами». Взрослые романы попадали на полку детских сказок. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (наклейки на полках), во второй опробовали новый (корзины с образцами книг). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки сортировки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Тыныш кітапхана» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұрынғы шешімнің (кіреберістегі зал сызбасы) орнына жаңа тәсіл енгізілді (үстелдегі түрлі түсті белгілер). Есепте «бес минуттан ұзақ іздеу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Демалыс басталып, бос орын көбейді.\n\nЕкінші хат «Кітап алмасу» жобасынан келді. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (сөрелердегі жапсырмалар), ал екінші топ жаңа нұсқаны сынады (кітап үлгілері бар себеттер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «сұрыптау қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Quiet library”, described a problem. Readers spent a long time looking for quiet seats before exams. The club replaced a floor plan at the entrance with colour markers on tables. The reported figure for “searches lasting over five minutes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The holidays began and more seats became available.\n\nThe second letter came from “Book exchange”. Novels for adults ended up on the shelf for children's stories. This team tested things differently. For one week they compared two approaches side by side. One group used shelf labels while the other tried baskets with sample books. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “sorting mistakes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-2-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Тыныш кітапхана». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Quiet library». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "цветные метки на столах",
+        "kk": "үстелдегі түрлі түсті белгілер",
+        "en": "colour markers on tables"
+      },
+      {
+        "ru": "корзины с образцами книг",
+        "kk": "кітап үлгілері бар себеттер",
+        "en": "baskets with sample books"
+      },
+      {
+        "ru": "план зала у входа",
+        "kk": "кіреберістегі зал сызбасы",
+        "en": "a floor plan at the entrance"
+      },
+      {
+        "ru": "наклейки на полках",
+        "kk": "сөрелердегі жапсырмалар",
+        "en": "shelf labels"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — корзины с образцами книг.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (кітап үлгілері бар себеттер).",
+      "en": "After the exchange group one used baskets with sample books."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека · Письма в редакцию",
+        "kk": "Тыныш кітапхана · Редакцияға хаттар",
+        "en": "Quiet library · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Тихая библиотека», описана такая ситуация. Читатели долго искали тихие места перед экзаменом. Прежнее решение (план зала у входа) заменили новым (цветные метки на столах). В отчёте показатель «поиски дольше пяти минут» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Начались каникулы, и свободных мест стало больше.\n\nВторое письмо пришло из проекта «Обмен книгами». Взрослые романы попадали на полку детских сказок. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (наклейки на полках), во второй опробовали новый (корзины с образцами книг). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки сортировки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Тыныш кітапхана» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұрынғы шешімнің (кіреберістегі зал сызбасы) орнына жаңа тәсіл енгізілді (үстелдегі түрлі түсті белгілер). Есепте «бес минуттан ұзақ іздеу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Демалыс басталып, бос орын көбейді.\n\nЕкінші хат «Кітап алмасу» жобасынан келді. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (сөрелердегі жапсырмалар), ал екінші топ жаңа нұсқаны сынады (кітап үлгілері бар себеттер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «сұрыптау қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Quiet library”, described a problem. Readers spent a long time looking for quiet seats before exams. The club replaced a floor plan at the entrance with colour markers on tables. The reported figure for “searches lasting over five minutes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The holidays began and more seats became available.\n\nThe second letter came from “Book exchange”. Novels for adults ended up on the shelf for children's stories. This team tested things differently. For one week they compared two approaches side by side. One group used shelf labels while the other tried baskets with sample books. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “sorting mistakes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-2-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». Зачем группы поменялись способами?",
+      "kk": "«Тыныш кітапхана». Топтар неліктен әдістерін алмастырды?",
+      "en": "«Quiet library». Why did the groups swap methods?"
+    },
+    "options": [
+      {
+        "ru": "Заменить редактора",
+        "kk": "Редакторды ауыстыру",
+        "en": "To replace the editor"
+      },
+      {
+        "ru": "Проверить влияние опыта",
+        "kk": "Тәжірибе әсерін тексеру",
+        "en": "To check the effect of experience"
+      },
+      {
+        "ru": "Скрыть ошибку",
+        "kk": "Қатені жасыру",
+        "en": "To hide an error"
+      },
+      {
+        "ru": "Сократить число участников",
+        "kk": "Қатысушыларды азайту",
+        "en": "To reduce group sizes"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Сравнивали методы в обеих группах, чтобы отделить эффект метода от опыта группы.",
+      "kk": "Әдіс ықпалын топ тәжірибесінен ажырату үшін екі топта да салыстырды.",
+      "en": "Both groups tried both methods to distinguish experience from the method itself."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека · Письма в редакцию",
+        "kk": "Тыныш кітапхана · Редакцияға хаттар",
+        "en": "Quiet library · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Тихая библиотека», описана такая ситуация. Читатели долго искали тихие места перед экзаменом. Прежнее решение (план зала у входа) заменили новым (цветные метки на столах). В отчёте показатель «поиски дольше пяти минут» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Начались каникулы, и свободных мест стало больше.\n\nВторое письмо пришло из проекта «Обмен книгами». Взрослые романы попадали на полку детских сказок. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (наклейки на полках), во второй опробовали новый (корзины с образцами книг). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки сортировки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Тыныш кітапхана» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұрынғы шешімнің (кіреберістегі зал сызбасы) орнына жаңа тәсіл енгізілді (үстелдегі түрлі түсті белгілер). Есепте «бес минуттан ұзақ іздеу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Демалыс басталып, бос орын көбейді.\n\nЕкінші хат «Кітап алмасу» жобасынан келді. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (сөрелердегі жапсырмалар), ал екінші топ жаңа нұсқаны сынады (кітап үлгілері бар себеттер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «сұрыптау қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Quiet library”, described a problem. Readers spent a long time looking for quiet seats before exams. The club replaced a floor plan at the entrance with colour markers on tables. The reported figure for “searches lasting over five minutes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The holidays began and more seats became available.\n\nThe second letter came from “Book exchange”. Novels for adults ended up on the shelf for children's stories. This team tested things differently. For one week they compared two approaches side by side. One group used shelf labels while the other tried baskets with sample books. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “sorting mistakes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-2-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Тыныш кітапхана». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Quiet library». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "опыт посетителей",
+        "kk": "келушілер тәжірибесі",
+        "en": "visitor experience"
+      },
+      {
+        "ru": "загруженность зала",
+        "kk": "залдың толуы",
+        "en": "room occupancy"
+      },
+      {
+        "ru": "материал упаковки",
+        "kk": "қаптама материалы",
+        "en": "packaging material"
+      },
+      {
+        "ru": "число смен",
+        "kk": "ауысым саны",
+        "en": "number of shifts"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Начались каникулы, и свободных мест стало больше.",
+      "kk": "Демалыс басталып, бос орын көбейді.",
+      "en": "The holidays began and more seats became available."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека · Письма в редакцию",
+        "kk": "Тыныш кітапхана · Редакцияға хаттар",
+        "en": "Quiet library · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Тихая библиотека», описана такая ситуация. Читатели долго искали тихие места перед экзаменом. Прежнее решение (план зала у входа) заменили новым (цветные метки на столах). В отчёте показатель «поиски дольше пяти минут» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Начались каникулы, и свободных мест стало больше.\n\nВторое письмо пришло из проекта «Обмен книгами». Взрослые романы попадали на полку детских сказок. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (наклейки на полках), во второй опробовали новый (корзины с образцами книг). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки сортировки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Тыныш кітапхана» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұрынғы шешімнің (кіреберістегі зал сызбасы) орнына жаңа тәсіл енгізілді (үстелдегі түрлі түсті белгілер). Есепте «бес минуттан ұзақ іздеу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Демалыс басталып, бос орын көбейді.\n\nЕкінші хат «Кітап алмасу» жобасынан келді. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (сөрелердегі жапсырмалар), ал екінші топ жаңа нұсқаны сынады (кітап үлгілері бар себеттер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «сұрыптау қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Quiet library”, described a problem. Readers spent a long time looking for quiet seats before exams. The club replaced a floor plan at the entrance with colour markers on tables. The reported figure for “searches lasting over five minutes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The holidays began and more seats became available.\n\nThe second letter came from “Book exchange”. Novels for adults ended up on the shelf for children's stories. This team tested things differently. For one week they compared two approaches side by side. One group used shelf labels while the other tried baskets with sample books. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “sorting mistakes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

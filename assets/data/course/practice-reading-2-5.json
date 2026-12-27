@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-2-5-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». Из-за какой трудности пригласили помощников?",
+      "kk": "«Жөндеу шеберханасы». Қандай қиындыққа байланысты көмекшілер шақырылды?",
+      "en": "«Repair workshop». Which difficulty prompted the call for volunteers?"
+    },
+    "options": [
+      {
+        "ru": "После занятия отвёртки оставляли на чужих столах.",
+        "kk": "Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді.",
+        "en": "After class screwdrivers were often left on the wrong workbench."
+      },
+      {
+        "ru": "При обмене семенами терялись сведения о годе сбора.",
+        "kk": "Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын.",
+        "en": "During seed swaps the harvest year was often lost."
+      },
+      {
+        "ru": "При голосовании зрители путали номера соседних работ.",
+        "kk": "Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды.",
+        "en": "Voters confused the numbers of neighbouring photographs."
+      },
+      {
+        "ru": "Пассажиры опаздывали на пересадку между двумя платформами.",
+        "kk": "Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін.",
+        "en": "Passengers missed connections between two platforms."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Проблема описана в начале. После занятия отвёртки оставляли на чужих столах. Прежний способ — номера на ящиках. На смену ему предложен новый — одинаковые метки на столе и инструменте.",
+      "kk": "Мәселе басында айтылған. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Бұрынғы амал — жәшік нөмірлері. Жаңа ұсыныс — үстел мен құралдағы бірдей таңбалар.",
+      "en": "The notice starts with the issue. After class screwdrivers were often left on the wrong workbench. The previous approach was numbered drawers. Its proposed replacement is matching marks on tools and benches."
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта · Объявление",
+        "kk": "Жөндеу шеберханасы · Хабарландыру",
+        "en": "Repair workshop · Notice"
+      },
+      "body": {
+        "ru": "После занятия отвёртки оставляли на чужих столах. Поэтому команда «Мастерская ремонта» приглашает помощников. В субботу в 11:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (номера на ящиках). Теперь проверяется новая идея — одинаковые метки на столе и инструменте. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Сол себепті «Жөндеу шеберханасы» тобы көмекшілерді шақырады. Сенбі күні сағат 11:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (жәшік нөмірлері). Енді жаңа ұсыныс сыналады. Ол — үстел мен құралдағы бірдей таңбалар. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "After class screwdrivers were often left on the wrong workbench. That is why the team behind “Repair workshop” is inviting volunteers. On Saturday at 11:00 the coordinator will demonstrate the new approach. Last season the team used numbered drawers. The new proposal is matching marks on tools and benches. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-5-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». Как оставить отзыв без имени?",
+      "kk": "«Жөндеу шеберханасы». Аты-жөнсіз пікірді қалай қалдырады?",
+      "en": "«Repair workshop». How can you leave anonymous feedback?"
+    },
+    "options": [
+      {
+        "ru": "Использовать ящик у выхода",
+        "kk": "Шығаберістегі жәшікке салу",
+        "en": "Use the exit box"
+      },
+      {
+        "ru": "Отправить снимок лица",
+        "kk": "Бет суретін жіберу",
+        "en": "Send a portrait"
+      },
+      {
+        "ru": "Позвонить ведущему",
+        "kk": "Жүргізушіге хабарласу",
+        "en": "Phone the host"
+      },
+      {
+        "ru": "Записаться в журнал",
+        "kk": "Журналға жазылу",
+        "en": "Sign the log"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта · Объявление",
+        "kk": "Жөндеу шеберханасы · Хабарландыру",
+        "en": "Repair workshop · Notice"
+      },
+      "body": {
+        "ru": "После занятия отвёртки оставляли на чужих столах. Поэтому команда «Мастерская ремонта» приглашает помощников. В субботу в 11:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (номера на ящиках). Теперь проверяется новая идея — одинаковые метки на столе и инструменте. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Сол себепті «Жөндеу шеберханасы» тобы көмекшілерді шақырады. Сенбі күні сағат 11:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (жәшік нөмірлері). Енді жаңа ұсыныс сыналады. Ол — үстел мен құралдағы бірдей таңбалар. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "After class screwdrivers were often left on the wrong workbench. That is why the team behind “Repair workshop” is inviting volunteers. On Saturday at 11:00 the coordinator will demonstrate the new approach. Last season the team used numbered drawers. The new proposal is matching marks on tools and benches. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-5-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». Что именно отмечали в журнале?",
+      "kk": "«Жөндеу шеберханасы». Журналда нақты нені белгіледі?",
+      "en": "«Repair workshop». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "ошибки возврата инструмента",
+        "kk": "құралды қайтару қателері",
+        "en": "misplaced tools"
+      },
+      {
+        "ru": "конверты без года сбора",
+        "kk": "жылы жазылмаған қалталар",
+        "en": "envelopes without harvest years"
+      },
+      {
+        "ru": "исправления номера в бюллетене",
+        "kk": "бюллетеньдегі нөмірді түзету",
+        "en": "corrected ballot numbers"
+      },
+      {
+        "ru": "пропущенные пересадки",
+        "kk": "үлгермеген ауысулар",
+        "en": "missed connections"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Для этого выделили строку «ошибки возврата инструмента».",
+      "kk": "Оған «құралды қайтару қателері» деген жол бөлінді.",
+      "en": "The dedicated line was for “misplaced tools”."
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта · Записи группы",
+        "kk": "Жөндеу шеберханасы · Топ жазбалары",
+        "en": "Repair workshop · Team log"
+      },
+      "body": {
+        "ru": "Группа «Мастерская ремонта» решила проверить впечатления с помощью журнала. После занятия отвёртки оставляли на чужих столах. В журнале была отдельная строка «ошибки возврата инструмента». Сначала действовал прежний способ (номера на ящиках). В ста наблюдениях отметку в этой строке поставили 28 раз. Затем появился новый вариант (одинаковые метки на столе и инструменте). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Преподаватель начал проверять столы перед уходом каждой группы. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Жөндеу шеберханасы» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Журналда «құралды қайтару қателері» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (жәшік нөмірлері). Алғашқы жүз бақылаудың ішінде осы жолға 28 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (үстел мен құралдағы бірдей таңбалар). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Repair workshop” team checked its impressions against a log. After class screwdrivers were often left on the wrong workbench. The log had a separate line for “misplaced tools”. The first method was numbered drawers. In a hundred observations that line was marked 28 times. The team then introduced matching marks on tools and benches. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The teacher began checking benches before each group left. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-5-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». Сколько отметок было после изменения?",
+      "kk": "«Жөндеу шеберханасы». Өзгерістен кейін неше белгі болды?",
+      "en": "«Repair workshop». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "35",
+        "kk": "35",
+        "en": "35"
+      },
+      {
+        "ru": "28",
+        "kk": "28",
+        "en": "28"
+      },
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Вторая сотня дала 7 отметок, первая — 28.",
+      "kk": "Екінші жүздікте 7, алғашқы жүздікте 28 белгі болды.",
+      "en": "The second hundred yielded 7 marks compared with 28 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта · Записи группы",
+        "kk": "Жөндеу шеберханасы · Топ жазбалары",
+        "en": "Repair workshop · Team log"
+      },
+      "body": {
+        "ru": "Группа «Мастерская ремонта» решила проверить впечатления с помощью журнала. После занятия отвёртки оставляли на чужих столах. В журнале была отдельная строка «ошибки возврата инструмента». Сначала действовал прежний способ (номера на ящиках). В ста наблюдениях отметку в этой строке поставили 28 раз. Затем появился новый вариант (одинаковые метки на столе и инструменте). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Преподаватель начал проверять столы перед уходом каждой группы. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Жөндеу шеберханасы» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Журналда «құралды қайтару қателері» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (жәшік нөмірлері). Алғашқы жүз бақылаудың ішінде осы жолға 28 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (үстел мен құралдағы бірдей таңбалар). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Repair workshop” team checked its impressions against a log. After class screwdrivers were often left on the wrong workbench. The log had a separate line for “misplaced tools”. The first method was numbered drawers. In a hundred observations that line was marked 28 times. The team then introduced matching marks on tools and benches. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The teacher began checking benches before each group left. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-5-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». Почему первый день оставили?",
+      "kk": "«Жөндеу шеберханасы». Бірінші күнді неге қалдырды?",
+      "en": "«Repair workshop». Why was the first day retained?"
+    },
+    "options": [
+      {
+        "ru": "Других дней не было",
+        "kk": "Басқа күн болмады",
+        "en": "It was the only day"
+      },
+      {
+        "ru": "Журнал потеряли",
+        "kk": "Журнал жоғалды",
+        "en": "The log was lost"
+      },
+      {
+        "ru": "Исключение не согласовали заранее",
+        "kk": "Алып тастау алдын ала келісілмеді",
+        "en": "No exclusion was agreed in advance"
+      },
+      {
+        "ru": "Все результаты равны",
+        "kk": "Нәтиже бірдей",
+        "en": "All results matched"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Редактор отверг изменение правил после сбора данных.",
+      "kk": "Редактор дерек жиналған соң ережені өзгертуді қолдамады.",
+      "en": "The editor opposed changing the rules after collection."
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта · Записи группы",
+        "kk": "Жөндеу шеберханасы · Топ жазбалары",
+        "en": "Repair workshop · Team log"
+      },
+      "body": {
+        "ru": "Группа «Мастерская ремонта» решила проверить впечатления с помощью журнала. После занятия отвёртки оставляли на чужих столах. В журнале была отдельная строка «ошибки возврата инструмента». Сначала действовал прежний способ (номера на ящиках). В ста наблюдениях отметку в этой строке поставили 28 раз. Затем появился новый вариант (одинаковые метки на столе и инструменте). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Преподаватель начал проверять столы перед уходом каждой группы. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Жөндеу шеберханасы» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Журналда «құралды қайтару қателері» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (жәшік нөмірлері). Алғашқы жүз бақылаудың ішінде осы жолға 28 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (үстел мен құралдағы бірдей таңбалар). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Repair workshop” team checked its impressions against a log. After class screwdrivers were often left on the wrong workbench. The log had a separate line for “misplaced tools”. The first method was numbered drawers. In a hundred observations that line was marked 28 times. The team then introduced matching marks on tools and benches. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The teacher began checking benches before each group left. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

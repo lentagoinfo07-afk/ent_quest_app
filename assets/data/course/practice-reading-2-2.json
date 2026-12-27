@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-2-2-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Қалалық мұз айдыны». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Town ice rink». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "список у выхода",
+        "kk": "шығаберістегі тізім",
+        "en": "a list by the exit"
+      },
+      {
+        "ru": "объявление по громкой связи",
+        "kk": "дауыс зорайтқыштағы хабарландыру",
+        "en": "a loudspeaker announcement"
+      },
+      {
+        "ru": "миниатюры на бюллетене",
+        "kk": "бюллетеньдегі шағын суреттер",
+        "en": "thumbnails on the ballot"
+      },
+      {
+        "ru": "отдельная дорожка для возврата",
+        "kk": "қайтаруға арналған бөлек жол",
+        "en": "a separate return lane"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — отдельная дорожка для возврата. Вторая группа состояла в основном из постоянных посетителей.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (қайтаруға арналған бөлек жол). Екінші топта тұрақты келушілер басым болды.",
+      "en": "The writers wanted everyone to adopt a separate return lane. Most members of the second group were regular visitors."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток · Письма в редакцию",
+        "kk": "Қалалық мұз айдыны · Редакцияға хаттар",
+        "en": "Town ice rink · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Городской каток», описана такая ситуация. Новички возвращали коньки на стойку выдачи и задерживали очередь. Прежнее решение (объявление по громкой связи) заменили новым (отдельная дорожка для возврата). В отчёте показатель «возвраты не на ту стойку» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Вторая группа состояла в основном из постоянных посетителей.\n\nВторое письмо пришло из проекта «Выставка фотографий». При голосовании зрители путали номера соседних работ. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (список у выхода), во второй опробовали новый (миниатюры на бюллетене). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «исправления номера в бюллетене» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Қалалық мұз айдыны» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. Бұрынғы шешімнің (дауыс зорайтқыштағы хабарландыру) орнына жаңа тәсіл енгізілді (қайтаруға арналған бөлек жол). Есепте «қате орынға қайтару» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші топта тұрақты келушілер басым болды.\n\nЕкінші хат «Фотокөрме» жобасынан келді. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (шығаберістегі тізім), ал екінші топ жаңа нұсқаны сынады (бюллетеньдегі шағын суреттер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бюллетеньдегі нөмірді түзету» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Town ice rink”, described a problem. Beginners returned skates to the collection desk and held up the queue. The club replaced a loudspeaker announcement with a separate return lane. The reported figure for “returns to the wrong desk” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Most members of the second group were regular visitors.\n\nThe second letter came from “Photo exhibition”. Voters confused the numbers of neighbouring photographs. This team tested things differently. For one week they compared two approaches side by side. One group used a list by the exit while the other tried thumbnails on the ballot. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “corrected ballot numbers” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-2-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». О какой проблеме написали во втором письме?",
+      "kk": "«Қалалық мұз айдыны». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Town ice rink». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "При голосовании зрители путали номера соседних работ.",
+        "kk": "Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды.",
+        "en": "Voters confused the numbers of neighbouring photographs."
+      },
+      {
+        "ru": "Пассажиры опаздывали на пересадку между двумя платформами.",
+        "kk": "Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін.",
+        "en": "Passengers missed connections between two platforms."
+      },
+      {
+        "ru": "Во время записи ведущие иногда начинали говорить одновременно.",
+        "kk": "Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын.",
+        "en": "Presenters sometimes started speaking at the same time during recording."
+      },
+      {
+        "ru": "Новички возвращали коньки на стойку выдачи и задерживали очередь.",
+        "kk": "Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді.",
+        "en": "Beginners returned skates to the collection desk and held up the queue."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "При голосовании зрители путали номера соседних работ.",
+      "kk": "Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды.",
+      "en": "Voters confused the numbers of neighbouring photographs."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток · Письма в редакцию",
+        "kk": "Қалалық мұз айдыны · Редакцияға хаттар",
+        "en": "Town ice rink · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Городской каток», описана такая ситуация. Новички возвращали коньки на стойку выдачи и задерживали очередь. Прежнее решение (объявление по громкой связи) заменили новым (отдельная дорожка для возврата). В отчёте показатель «возвраты не на ту стойку» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Вторая группа состояла в основном из постоянных посетителей.\n\nВторое письмо пришло из проекта «Выставка фотографий». При голосовании зрители путали номера соседних работ. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (список у выхода), во второй опробовали новый (миниатюры на бюллетене). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «исправления номера в бюллетене» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Қалалық мұз айдыны» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. Бұрынғы шешімнің (дауыс зорайтқыштағы хабарландыру) орнына жаңа тәсіл енгізілді (қайтаруға арналған бөлек жол). Есепте «қате орынға қайтару» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші топта тұрақты келушілер басым болды.\n\nЕкінші хат «Фотокөрме» жобасынан келді. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (шығаберістегі тізім), ал екінші топ жаңа нұсқаны сынады (бюллетеньдегі шағын суреттер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бюллетеньдегі нөмірді түзету» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Town ice rink”, described a problem. Beginners returned skates to the collection desk and held up the queue. The club replaced a loudspeaker announcement with a separate return lane. The reported figure for “returns to the wrong desk” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Most members of the second group were regular visitors.\n\nThe second letter came from “Photo exhibition”. Voters confused the numbers of neighbouring photographs. This team tested things differently. For one week they compared two approaches side by side. One group used a list by the exit while the other tried thumbnails on the ballot. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “corrected ballot numbers” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-2-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Қалалық мұз айдыны». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Town ice rink». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "объявление по громкой связи",
+        "kk": "дауыс зорайтқыштағы хабарландыру",
+        "en": "a loudspeaker announcement"
+      },
+      {
+        "ru": "миниатюры на бюллетене",
+        "kk": "бюллетеньдегі шағын суреттер",
+        "en": "thumbnails on the ballot"
+      },
+      {
+        "ru": "отдельная дорожка для возврата",
+        "kk": "қайтаруға арналған бөлек жол",
+        "en": "a separate return lane"
+      },
+      {
+        "ru": "список у выхода",
+        "kk": "шығаберістегі тізім",
+        "en": "a list by the exit"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — миниатюры на бюллетене.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (бюллетеньдегі шағын суреттер).",
+      "en": "After the exchange group one used thumbnails on the ballot."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток · Письма в редакцию",
+        "kk": "Қалалық мұз айдыны · Редакцияға хаттар",
+        "en": "Town ice rink · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Городской каток», описана такая ситуация. Новички возвращали коньки на стойку выдачи и задерживали очередь. Прежнее решение (объявление по громкой связи) заменили новым (отдельная дорожка для возврата). В отчёте показатель «возвраты не на ту стойку» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Вторая группа состояла в основном из постоянных посетителей.\n\nВторое письмо пришло из проекта «Выставка фотографий». При голосовании зрители путали номера соседних работ. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (список у выхода), во второй опробовали новый (миниатюры на бюллетене). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «исправления номера в бюллетене» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Қалалық мұз айдыны» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. Бұрынғы шешімнің (дауыс зорайтқыштағы хабарландыру) орнына жаңа тәсіл енгізілді (қайтаруға арналған бөлек жол). Есепте «қате орынға қайтару» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші топта тұрақты келушілер басым болды.\n\nЕкінші хат «Фотокөрме» жобасынан келді. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (шығаберістегі тізім), ал екінші топ жаңа нұсқаны сынады (бюллетеньдегі шағын суреттер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бюллетеньдегі нөмірді түзету» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Town ice rink”, described a problem. Beginners returned skates to the collection desk and held up the queue. The club replaced a loudspeaker announcement with a separate return lane. The reported figure for “returns to the wrong desk” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Most members of the second group were regular visitors.\n\nThe second letter came from “Photo exhibition”. Voters confused the numbers of neighbouring photographs. This team tested things differently. For one week they compared two approaches side by side. One group used a list by the exit while the other tried thumbnails on the ballot. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “corrected ballot numbers” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-2-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». Зачем группы поменялись способами?",
+      "kk": "«Қалалық мұз айдыны». Топтар неліктен әдістерін алмастырды?",
+      "en": "«Town ice rink». Why did the groups swap methods?"
+    },
+    "options": [
+      {
+        "ru": "Скрыть ошибку",
+        "kk": "Қатені жасыру",
+        "en": "To hide an error"
+      },
+      {
+        "ru": "Проверить влияние опыта",
+        "kk": "Тәжірибе әсерін тексеру",
+        "en": "To check the effect of experience"
+      },
+      {
+        "ru": "Заменить редактора",
+        "kk": "Редакторды ауыстыру",
+        "en": "To replace the editor"
+      },
+      {
+        "ru": "Сократить число участников",
+        "kk": "Қатысушыларды азайту",
+        "en": "To reduce group sizes"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Сравнивали методы в обеих группах, чтобы отделить эффект метода от опыта группы.",
+      "kk": "Әдіс ықпалын топ тәжірибесінен ажырату үшін екі топта да салыстырды.",
+      "en": "Both groups tried both methods to distinguish experience from the method itself."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток · Письма в редакцию",
+        "kk": "Қалалық мұз айдыны · Редакцияға хаттар",
+        "en": "Town ice rink · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Городской каток», описана такая ситуация. Новички возвращали коньки на стойку выдачи и задерживали очередь. Прежнее решение (объявление по громкой связи) заменили новым (отдельная дорожка для возврата). В отчёте показатель «возвраты не на ту стойку» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Вторая группа состояла в основном из постоянных посетителей.\n\nВторое письмо пришло из проекта «Выставка фотографий». При голосовании зрители путали номера соседних работ. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (список у выхода), во второй опробовали новый (миниатюры на бюллетене). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «исправления номера в бюллетене» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Қалалық мұз айдыны» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. Бұрынғы шешімнің (дауыс зорайтқыштағы хабарландыру) орнына жаңа тәсіл енгізілді (қайтаруға арналған бөлек жол). Есепте «қате орынға қайтару» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші топта тұрақты келушілер басым болды.\n\nЕкінші хат «Фотокөрме» жобасынан келді. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (шығаберістегі тізім), ал екінші топ жаңа нұсқаны сынады (бюллетеньдегі шағын суреттер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бюллетеньдегі нөмірді түзету» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Town ice rink”, described a problem. Beginners returned skates to the collection desk and held up the queue. The club replaced a loudspeaker announcement with a separate return lane. The reported figure for “returns to the wrong desk” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Most members of the second group were regular visitors.\n\nThe second letter came from “Photo exhibition”. Voters confused the numbers of neighbouring photographs. This team tested things differently. For one week they compared two approaches side by side. One group used a list by the exit while the other tried thumbnails on the ballot. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “corrected ballot numbers” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-2-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Қалалық мұз айдыны». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Town ice rink». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "число репетиций",
+        "kk": "дайындық саны",
+        "en": "number of rehearsals"
+      },
+      {
+        "ru": "опыт посетителей",
+        "kk": "келушілер тәжірибесі",
+        "en": "visitor experience"
+      },
+      {
+        "ru": "размер стоянки",
+        "kk": "тұрақ көлемі",
+        "en": "parking area size"
+      },
+      {
+        "ru": "число ведущих",
+        "kk": "жүргізушілер саны",
+        "en": "number of presenters"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Вторая группа состояла в основном из постоянных посетителей.",
+      "kk": "Екінші топта тұрақты келушілер басым болды.",
+      "en": "Most members of the second group were regular visitors."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток · Письма в редакцию",
+        "kk": "Қалалық мұз айдыны · Редакцияға хаттар",
+        "en": "Town ice rink · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Городской каток», описана такая ситуация. Новички возвращали коньки на стойку выдачи и задерживали очередь. Прежнее решение (объявление по громкой связи) заменили новым (отдельная дорожка для возврата). В отчёте показатель «возвраты не на ту стойку» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Вторая группа состояла в основном из постоянных посетителей.\n\nВторое письмо пришло из проекта «Выставка фотографий». При голосовании зрители путали номера соседних работ. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (список у выхода), во второй опробовали новый (миниатюры на бюллетене). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «исправления номера в бюллетене» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Қалалық мұз айдыны» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. Бұрынғы шешімнің (дауыс зорайтқыштағы хабарландыру) орнына жаңа тәсіл енгізілді (қайтаруға арналған бөлек жол). Есепте «қате орынға қайтару» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші топта тұрақты келушілер басым болды.\n\nЕкінші хат «Фотокөрме» жобасынан келді. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (шығаберістегі тізім), ал екінші топ жаңа нұсқаны сынады (бюллетеньдегі шағын суреттер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бюллетеньдегі нөмірді түзету» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Town ice rink”, described a problem. Beginners returned skates to the collection desk and held up the queue. The club replaced a loudspeaker announcement with a separate return lane. The reported figure for “returns to the wrong desk” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Most members of the second group were regular visitors.\n\nThe second letter came from “Photo exhibition”. Voters confused the numbers of neighbouring photographs. This team tested things differently. For one week they compared two approaches side by side. One group used a list by the exit while the other tried thumbnails on the ballot. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “corrected ballot numbers” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

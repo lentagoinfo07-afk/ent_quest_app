@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-2-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Абай Кунанбаев»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Абай Құнанбайұлы»",
+      "en": "Which detail belongs on the card «Abai Kunanbaiuly»"
+    },
+    "options": [
+      {
+        "ru": "автор «Слов назидания»",
+        "kk": "«Қара сөздердің» авторы",
+        "en": "author of the Book of Words"
+      },
+      {
+        "ru": "шаньюй, объединивший племена хунну",
+        "kk": "ғұн тайпаларын біріктірген шаньюй",
+        "en": "chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "председатель совета Алаш-Орда",
+        "kk": "Алашорда кеңесінің төрағасы",
+        "en": "chairman of the Alash Orda council"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Абай Кунанбаев — автор «Слов назидания».",
+      "kk": "Абай Құнанбайұлы — «Қара сөздердің» авторы.",
+      "en": "Abai Kunanbaiuly — author of the Book of Words."
+    }
+  },
+  {
+    "id": "practice-history-2-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Ибрай Алтынсарин»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Ыбырай Алтынсарин»",
+      "en": "Which detail belongs on the card «Ybyrai Altynsarin»"
+    },
+    "options": [
+      {
+        "ru": "автор «Слов назидания»",
+        "kk": "«Қара сөздердің» авторы",
+        "en": "author of the Book of Words"
+      },
+      {
+        "ru": "первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "«Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "first human in space aboard Vostok 1"
+      },
+      {
+        "ru": "просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "председатель совета Алаш-Орда",
+        "kk": "Алашорда кеңесінің төрағасы",
+        "en": "chairman of the Alash Orda council"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году.",
+      "kk": "Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы.",
+      "en": "Ybyrai Altynsarin — educator who opened a school in Turgai in 1864."
+    }
+  },
+  {
+    "id": "practice-history-2-10-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Алихан Букейханов»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Әлихан Бөкейхан»",
+      "en": "Which detail belongs on the card «Alikhan Bokeikhan»"
+    },
+    "options": [
+      {
+        "ru": "просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "шаньюй, объединивший племена хунну",
+        "kk": "ғұн тайпаларын біріктірген шаньюй",
+        "en": "chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "председатель совета Алаш-Орда",
+        "kk": "Алашорда кеңесінің төрағасы",
+        "en": "chairman of the Alash Orda council"
+      },
+      {
+        "ru": "первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "«Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "first human in space aboard Vostok 1"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Алихан Букейханов — председатель совета Алаш-Орда.",
+      "kk": "Әлихан Бөкейхан — Алашорда кеңесінің төрағасы.",
+      "en": "Alikhan Bokeikhan — chairman of the Alash Orda council."
+    }
+  },
+  {
+    "id": "practice-history-2-10-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Юрий Гагарин»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Юрий Гагарин»",
+      "en": "Which detail belongs on the card «Yuri Gagarin»"
+    },
+    "options": [
+      {
+        "ru": "председатель совета Алаш-Орда",
+        "kk": "Алашорда кеңесінің төрағасы",
+        "en": "chairman of the Alash Orda council"
+      },
+      {
+        "ru": "шаньюй, объединивший племена хунну",
+        "kk": "ғұн тайпаларын біріктірген шаньюй",
+        "en": "chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "«Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "first human in space aboard Vostok 1"
+      },
+      {
+        "ru": "автор «Слов назидания»",
+        "kk": "«Қара сөздердің» авторы",
+        "en": "author of the Book of Words"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1».",
+      "kk": "Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер.",
+      "en": "Yuri Gagarin — first human in space aboard Vostok 1."
+    }
+  },
+  {
+    "id": "practice-history-2-10-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Модэ»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Мөде»",
+      "en": "Which detail belongs on the card «Modu»"
+    },
+    "options": [
+      {
+        "ru": "председатель совета Алаш-Орда",
+        "kk": "Алашорда кеңесінің төрағасы",
+        "en": "chairman of the Alash Orda council"
+      },
+      {
+        "ru": "шаньюй, объединивший племена хунну",
+        "kk": "ғұн тайпаларын біріктірген шаньюй",
+        "en": "chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "«Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "first human in space aboard Vostok 1"
+      },
+      {
+        "ru": "автор «Слов назидания»",
+        "kk": "«Қара сөздердің» авторы",
+        "en": "author of the Book of Words"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Модэ — шаньюй, объединивший племена хунну.",
+      "kk": "Мөде — ғұн тайпаларын біріктірген шаньюй.",
+      "en": "Modu — chanyu who united Xiongnu tribes."
+    }
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-4-6-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Жұлдыз картасы». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Star chart». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "светящаяся отметка севера",
+        "kk": "солтүстікті көрсететін жарық белгі",
+        "en": "a luminous north marker"
+      },
+      {
+        "ru": "поворотные таблички у грядок",
+        "kk": "жүйек жанындағы бұрылмалы тақтайшалар",
+        "en": "rotating signs beside the beds"
+      },
+      {
+        "ru": "журнал у двери",
+        "kk": "есік жанындағы журнал",
+        "en": "a log by the door"
+      },
+      {
+        "ru": "памятка на обороте",
+        "kk": "артқы беттегі түсіндірме",
+        "en": "instructions on the back"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — светящаяся отметка севера. Вторую серию наблюдений перенесли за город, где было темнее.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (солтүстікті көрсететін жарық белгі). Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.",
+      "en": "The writers wanted everyone to adopt a luminous north marker. The second series took place at a darker site outside town."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд · Письма в редакцию",
+        "kk": "Жұлдыз картасы · Редакцияға хаттар",
+        "en": "Star chart · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Карта звёзд», описана такая ситуация. На вечерних занятиях участники неверно ориентировали карту неба. Прежнее решение (памятка на обороте) заменили новым (светящаяся отметка севера). В отчёте показатель «ошибки ориентации карты» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Вторую серию наблюдений перенесли за город, где было темнее.\n\nВторое письмо пришло из проекта «Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (журнал у двери), во второй опробовали новый (поворотные таблички у грядок). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «повторные поливы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Жұлдыз картасы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Бұрынғы шешімнің (артқы беттегі түсіндірме) орнына жаңа тәсіл енгізілді (солтүстікті көрсететін жарық белгі). Есепте «картаны бағыттау қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\n\nЕкінші хат «Мектеп жылыжайы» жобасынан келді. Кезекшілер кейде бір жүйекті екі рет суаратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (есік жанындағы журнал), ал екінші топ жаңа нұсқаны сынады (жүйек жанындағы бұрылмалы тақтайшалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қайта суару» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Star chart”, described a problem. Participants held their star charts the wrong way round at night. The club replaced instructions on the back with a luminous north marker. The reported figure for “chart orientation errors” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The second series took place at a darker site outside town.\n\nThe second letter came from “School greenhouse”. Monitors sometimes watered the same beds twice. This team tested things differently. For one week they compared two approaches side by side. One group used a log by the door while the other tried rotating signs beside the beds. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “duplicate watering rounds” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-6-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». О какой проблеме написали во втором письме?",
+      "kk": "«Жұлдыз картасы». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Star chart». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Дежурные иногда поливали одни и те же грядки дважды.",
+        "kk": "Кезекшілер кейде бір жүйекті екі рет суаратын.",
+        "en": "Monitors sometimes watered the same beds twice."
+      },
+      {
+        "ru": "При обмене семенами терялись сведения о годе сбора.",
+        "kk": "Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын.",
+        "en": "During seed swaps the harvest year was often lost."
+      },
+      {
+        "ru": "Новички возвращали коньки на стойку выдачи и задерживали очередь.",
+        "kk": "Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді.",
+        "en": "Beginners returned skates to the collection desk and held up the queue."
+      },
+      {
+        "ru": "На вечерних занятиях участники неверно ориентировали карту неба.",
+        "kk": "Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді.",
+        "en": "Participants held their star charts the wrong way round at night."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Дежурные иногда поливали одни и те же грядки дважды.",
+      "kk": "Кезекшілер кейде бір жүйекті екі рет суаратын.",
+      "en": "Monitors sometimes watered the same beds twice."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд · Письма в редакцию",
+        "kk": "Жұлдыз картасы · Редакцияға хаттар",
+        "en": "Star chart · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Карта звёзд», описана такая ситуация. На вечерних занятиях участники неверно ориентировали карту неба. Прежнее решение (памятка на обороте) заменили новым (светящаяся отметка севера). В отчёте показатель «ошибки ориентации карты» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Вторую серию наблюдений перенесли за город, где было темнее.\n\nВторое письмо пришло из проекта «Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (журнал у двери), во второй опробовали новый (поворотные таблички у грядок). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «повторные поливы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Жұлдыз картасы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Бұрынғы шешімнің (артқы беттегі түсіндірме) орнына жаңа тәсіл енгізілді (солтүстікті көрсететін жарық белгі). Есепте «картаны бағыттау қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\n\nЕкінші хат «Мектеп жылыжайы» жобасынан келді. Кезекшілер кейде бір жүйекті екі рет суаратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (есік жанындағы журнал), ал екінші топ жаңа нұсқаны сынады (жүйек жанындағы бұрылмалы тақтайшалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қайта суару» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Star chart”, described a problem. Participants held their star charts the wrong way round at night. The club replaced instructions on the back with a luminous north marker. The reported figure for “chart orientation errors” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The second series took place at a darker site outside town.\n\nThe second letter came from “School greenhouse”. Monitors sometimes watered the same beds twice. This team tested things differently. For one week they compared two approaches side by side. One group used a log by the door while the other tried rotating signs beside the beds. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “duplicate watering rounds” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-6-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Жұлдыз картасы». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Star chart». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "поворотные таблички у грядок",
+        "kk": "жүйек жанындағы бұрылмалы тақтайшалар",
+        "en": "rotating signs beside the beds"
+      },
+      {
+        "ru": "светящаяся отметка севера",
+        "kk": "солтүстікті көрсететін жарық белгі",
+        "en": "a luminous north marker"
+      },
+      {
+        "ru": "памятка на обороте",
+        "kk": "артқы беттегі түсіндірме",
+        "en": "instructions on the back"
+      },
+      {
+        "ru": "журнал у двери",
+        "kk": "есік жанындағы журнал",
+        "en": "a log by the door"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — поворотные таблички у грядок.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (жүйек жанындағы бұрылмалы тақтайшалар).",
+      "en": "After the exchange group one used rotating signs beside the beds."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд · Письма в редакцию",
+        "kk": "Жұлдыз картасы · Редакцияға хаттар",
+        "en": "Star chart · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Карта звёзд», описана такая ситуация. На вечерних занятиях участники неверно ориентировали карту неба. Прежнее решение (памятка на обороте) заменили новым (светящаяся отметка севера). В отчёте показатель «ошибки ориентации карты» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Вторую серию наблюдений перенесли за город, где было темнее.\n\nВторое письмо пришло из проекта «Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (журнал у двери), во второй опробовали новый (поворотные таблички у грядок). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «повторные поливы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Жұлдыз картасы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Бұрынғы шешімнің (артқы беттегі түсіндірме) орнына жаңа тәсіл енгізілді (солтүстікті көрсететін жарық белгі). Есепте «картаны бағыттау қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\n\nЕкінші хат «Мектеп жылыжайы» жобасынан келді. Кезекшілер кейде бір жүйекті екі рет суаратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (есік жанындағы журнал), ал екінші топ жаңа нұсқаны сынады (жүйек жанындағы бұрылмалы тақтайшалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қайта суару» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Star chart”, described a problem. Participants held their star charts the wrong way round at night. The club replaced instructions on the back with a luminous north marker. The reported figure for “chart orientation errors” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The second series took place at a darker site outside town.\n\nThe second letter came from “School greenhouse”. Monitors sometimes watered the same beds twice. This team tested things differently. For one week they compared two approaches side by side. One group used a log by the door while the other tried rotating signs beside the beds. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “duplicate watering rounds” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-6-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». Какую функцию выполняет приписка?",
+      "kk": "«Жұлдыз картасы». Қосымша ескертудің қызметі қандай?",
+      "en": "«Star chart». What is the purpose of the short note?"
+    },
+    "options": [
+      {
+        "ru": "Даёт другое возможное объяснение",
+        "kk": "Басқа ықтимал себеп береді",
+        "en": "It suggests another explanation"
+      },
+      {
+        "ru": "Подтверждает точную причину",
+        "kk": "Нақты себепті растайды",
+        "en": "It proves causation"
+      },
+      {
+        "ru": "Представляет второй проект",
+        "kk": "Екінші жобамен таныстырады",
+        "en": "It introduces the other project"
+      },
+      {
+        "ru": "Называет дату издания",
+        "kk": "Басылым күнін атайды",
+        "en": "It dates the issue"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Одновременно с методом изменились и условия.",
+      "kk": "Әдіспен бірге жағдай да өзгерген.",
+      "en": "Conditions changed alongside the method."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд · Письма в редакцию",
+        "kk": "Жұлдыз картасы · Редакцияға хаттар",
+        "en": "Star chart · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Карта звёзд», описана такая ситуация. На вечерних занятиях участники неверно ориентировали карту неба. Прежнее решение (памятка на обороте) заменили новым (светящаяся отметка севера). В отчёте показатель «ошибки ориентации карты» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Вторую серию наблюдений перенесли за город, где было темнее.\n\nВторое письмо пришло из проекта «Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (журнал у двери), во второй опробовали новый (поворотные таблички у грядок). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «повторные поливы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Жұлдыз картасы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Бұрынғы шешімнің (артқы беттегі түсіндірме) орнына жаңа тәсіл енгізілді (солтүстікті көрсететін жарық белгі). Есепте «картаны бағыттау қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\n\nЕкінші хат «Мектеп жылыжайы» жобасынан келді. Кезекшілер кейде бір жүйекті екі рет суаратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (есік жанындағы журнал), ал екінші топ жаңа нұсқаны сынады (жүйек жанындағы бұрылмалы тақтайшалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қайта суару» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Star chart”, described a problem. Participants held their star charts the wrong way round at night. The club replaced instructions on the back with a luminous north marker. The reported figure for “chart orientation errors” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The second series took place at a darker site outside town.\n\nThe second letter came from “School greenhouse”. Monitors sometimes watered the same beds twice. This team tested things differently. For one week they compared two approaches side by side. One group used a log by the door while the other tried rotating signs beside the beds. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “duplicate watering rounds” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-6-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Жұлдыз картасы». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Star chart». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "число снимков",
+        "kk": "суреттер саны",
+        "en": "number of photographs"
+      },
+      {
+        "ru": "доля новичков",
+        "kk": "жаңа қатысушылар үлесі",
+        "en": "share of newcomers"
+      },
+      {
+        "ru": "освещённость площадки",
+        "kk": "алаңның жарық деңгейі",
+        "en": "ambient light"
+      },
+      {
+        "ru": "присутствие экскурсовода",
+        "kk": "жетекшінің болуы",
+        "en": "presence of a guide"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Вторую серию наблюдений перенесли за город, где было темнее.",
+      "kk": "Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.",
+      "en": "The second series took place at a darker site outside town."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд · Письма в редакцию",
+        "kk": "Жұлдыз картасы · Редакцияға хаттар",
+        "en": "Star chart · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Карта звёзд», описана такая ситуация. На вечерних занятиях участники неверно ориентировали карту неба. Прежнее решение (памятка на обороте) заменили новым (светящаяся отметка севера). В отчёте показатель «ошибки ориентации карты» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Вторую серию наблюдений перенесли за город, где было темнее.\n\nВторое письмо пришло из проекта «Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (журнал у двери), во второй опробовали новый (поворотные таблички у грядок). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «повторные поливы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Жұлдыз картасы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Бұрынғы шешімнің (артқы беттегі түсіндірме) орнына жаңа тәсіл енгізілді (солтүстікті көрсететін жарық белгі). Есепте «картаны бағыттау қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\n\nЕкінші хат «Мектеп жылыжайы» жобасынан келді. Кезекшілер кейде бір жүйекті екі рет суаратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (есік жанындағы журнал), ал екінші топ жаңа нұсқаны сынады (жүйек жанындағы бұрылмалы тақтайшалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қайта суару» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Star chart”, described a problem. Participants held their star charts the wrong way round at night. The club replaced instructions on the back with a luminous north marker. The reported figure for “chart orientation errors” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The second series took place at a darker site outside town.\n\nThe second letter came from “School greenhouse”. Monitors sometimes watered the same beds twice. This team tested things differently. For one week they compared two approaches side by side. One group used a log by the door while the other tried rotating signs beside the beds. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “duplicate watering rounds” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

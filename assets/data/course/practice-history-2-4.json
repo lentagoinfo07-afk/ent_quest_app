@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-2-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Жайлау»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Жайлау»",
+      "en": "Which detail belongs on the card «Jailau»"
+    },
+    "options": [
+      {
+        "ru": "группа путников с вьючными животными",
+        "kk": "жүк артқан көліктері бар жолаушылар тобы",
+        "en": "group of travellers with pack animals"
+      },
+      {
+        "ru": "сбор дикорастущих плодов",
+        "kk": "жабайы жемістерді жинау",
+        "en": "collecting wild fruit"
+      },
+      {
+        "ru": "летнее пастбище скотоводов",
+        "kk": "малшылардың жазғы жайылымы",
+        "en": "summer pasture"
+      },
+      {
+        "ru": "подведение воды к полям по каналам",
+        "kk": "егістікке арнамен су жеткізу",
+        "en": "supplying fields with water through channels"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Жайлау — летнее пастбище скотоводов.",
+      "kk": "Жайлау — малшылардың жазғы жайылымы.",
+      "en": "Jailau — summer pasture."
+    }
+  },
+  {
+    "id": "practice-history-2-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Кыстау»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Қыстау»",
+      "en": "Which detail belongs on the card «Qystau»"
+    },
+    "options": [
+      {
+        "ru": "летнее пастбище скотоводов",
+        "kk": "малшылардың жазғы жайылымы",
+        "en": "summer pasture"
+      },
+      {
+        "ru": "подведение воды к полям по каналам",
+        "kk": "егістікке арнамен су жеткізу",
+        "en": "supplying fields with water through channels"
+      },
+      {
+        "ru": "защищённое место зимовки",
+        "kk": "қыста паналайтын ықтасын мекен",
+        "en": "sheltered winter quarters"
+      },
+      {
+        "ru": "группа путников с вьючными животными",
+        "kk": "жүк артқан көліктері бар жолаушылар тобы",
+        "en": "group of travellers with pack animals"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Кыстау — защищённое место зимовки.",
+      "kk": "Қыстау — қыста паналайтын ықтасын мекен.",
+      "en": "Qystau — sheltered winter quarters."
+    }
+  },
+  {
+    "id": "practice-history-2-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Собирательство»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Терімшілік»",
+      "en": "Which detail belongs on the card «Gathering»"
+    },
+    "options": [
+      {
+        "ru": "группа путников с вьючными животными",
+        "kk": "жүк артқан көліктері бар жолаушылар тобы",
+        "en": "group of travellers with pack animals"
+      },
+      {
+        "ru": "сбор дикорастущих плодов",
+        "kk": "жабайы жемістерді жинау",
+        "en": "collecting wild fruit"
+      },
+      {
+        "ru": "подведение воды к полям по каналам",
+        "kk": "егістікке арнамен су жеткізу",
+        "en": "supplying fields with water through channels"
+      },
+      {
+        "ru": "летнее пастбище скотоводов",
+        "kk": "малшылардың жазғы жайылымы",
+        "en": "summer pasture"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Собирательство — сбор дикорастущих плодов.",
+      "kk": "Терімшілік — жабайы жемістерді жинау.",
+      "en": "Gathering — collecting wild fruit."
+    }
+  },
+  {
+    "id": "practice-history-2-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Орошение»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Суару»",
+      "en": "Which detail belongs on the card «Irrigation»"
+    },
+    "options": [
+      {
+        "ru": "подведение воды к полям по каналам",
+        "kk": "егістікке арнамен су жеткізу",
+        "en": "supplying fields with water through channels"
+      },
+      {
+        "ru": "сбор дикорастущих плодов",
+        "kk": "жабайы жемістерді жинау",
+        "en": "collecting wild fruit"
+      },
+      {
+        "ru": "летнее пастбище скотоводов",
+        "kk": "малшылардың жазғы жайылымы",
+        "en": "summer pasture"
+      },
+      {
+        "ru": "защищённое место зимовки",
+        "kk": "қыста паналайтын ықтасын мекен",
+        "en": "sheltered winter quarters"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Орошение — подведение воды к полям по каналам.",
+      "kk": "Суару — егістікке арнамен су жеткізу.",
+      "en": "Irrigation — supplying fields with water through channels."
+    }
+  },
+  {
+    "id": "practice-history-2-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Караван»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Керуен»",
+      "en": "Which detail belongs on the card «Caravan»"
+    },
+    "options": [
+      {
+        "ru": "группа путников с вьючными животными",
+        "kk": "жүк артқан көліктері бар жолаушылар тобы",
+        "en": "group of travellers with pack animals"
+      },
+      {
+        "ru": "защищённое место зимовки",
+        "kk": "қыста паналайтын ықтасын мекен",
+        "en": "sheltered winter quarters"
+      },
+      {
+        "ru": "летнее пастбище скотоводов",
+        "kk": "малшылардың жазғы жайылымы",
+        "en": "summer pasture"
+      },
+      {
+        "ru": "сбор дикорастущих плодов",
+        "kk": "жабайы жемістерді жинау",
+        "en": "collecting wild fruit"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Караван — группа путников с вьючными животными.",
+      "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы.",
+      "en": "Caravan — group of travellers with pack animals."
+    }
+  }
+]

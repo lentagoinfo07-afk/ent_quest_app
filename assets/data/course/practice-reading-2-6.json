@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-2-6-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Жөндеу шеберханасы». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Repair workshop». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "перечень материалов",
+        "kk": "материалдар тізімі",
+        "en": "a list of materials"
+      },
+      {
+        "ru": "номера на ящиках",
+        "kk": "жәшік нөмірлері",
+        "en": "numbered drawers"
+      },
+      {
+        "ru": "одинаковые метки на столе и инструменте",
+        "kk": "үстел мен құралдағы бірдей таңбалар",
+        "en": "matching marks on tools and benches"
+      },
+      {
+        "ru": "фотографии подходящих отходов",
+        "kk": "жарамды қалдық суреттері",
+        "en": "pictures of accepted items"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — одинаковые метки на столе и инструменте. Преподаватель начал проверять столы перед уходом каждой группы.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (үстел мен құралдағы бірдей таңбалар). Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады.",
+      "en": "The writers wanted everyone to adopt matching marks on tools and benches. The teacher began checking benches before each group left."
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта · Письма в редакцию",
+        "kk": "Жөндеу шеберханасы · Редакцияға хаттар",
+        "en": "Repair workshop · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Мастерская ремонта», описана такая ситуация. После занятия отвёртки оставляли на чужих столах. Прежнее решение (номера на ящиках) заменили новым (одинаковые метки на столе и инструменте). В отчёте показатель «ошибки возврата инструмента» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Преподаватель начал проверять столы перед уходом каждой группы.\n\nВторое письмо пришло из проекта «Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (перечень материалов), во второй опробовали новый (фотографии подходящих отходов). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «примеси пластика» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Жөндеу шеберханасы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Бұрынғы шешімнің (жәшік нөмірлері) орнына жаңа тәсіл енгізілді (үстел мен құралдағы бірдей таңбалар). Есепте «құралды қайтару қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады.\n\nЕкінші хат «Қайта өңдеу орны» жобасынан келді. Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (материалдар тізімі), ал екінші топ жаңа нұсқаны сынады (жарамды қалдық суреттері). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «пластик қоспалары» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Repair workshop”, described a problem. After class screwdrivers were often left on the wrong workbench. The club replaced numbered drawers with matching marks on tools and benches. The reported figure for “misplaced tools” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The teacher began checking benches before each group left.\n\nThe second letter came from “Recycling station”. People put plastic-lined packaging in the paper bin. This team tested things differently. For one week they compared two approaches side by side. One group used a list of materials while the other tried pictures of accepted items. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “plastic contaminants” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-6-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». О какой проблеме написали во втором письме?",
+      "kk": "«Жөндеу шеберханасы». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Repair workshop». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "В аудиозаписях интервью часто отсутствовало название села.",
+        "kk": "Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын.",
+        "en": "Interviews often lacked the village name."
+      },
+      {
+        "ru": "После занятия отвёртки оставляли на чужих столах.",
+        "kk": "Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді.",
+        "en": "After class screwdrivers were often left on the wrong workbench."
+      },
+      {
+        "ru": "В контейнер для бумаги часто бросали упаковку с пластиком.",
+        "kk": "Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын.",
+        "en": "People put plastic-lined packaging in the paper bin."
+      },
+      {
+        "ru": "При голосовании зрители путали номера соседних работ.",
+        "kk": "Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды.",
+        "en": "Voters confused the numbers of neighbouring photographs."
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В контейнер для бумаги часто бросали упаковку с пластиком.",
+      "kk": "Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын.",
+      "en": "People put plastic-lined packaging in the paper bin."
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта · Письма в редакцию",
+        "kk": "Жөндеу шеберханасы · Редакцияға хаттар",
+        "en": "Repair workshop · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Мастерская ремонта», описана такая ситуация. После занятия отвёртки оставляли на чужих столах. Прежнее решение (номера на ящиках) заменили новым (одинаковые метки на столе и инструменте). В отчёте показатель «ошибки возврата инструмента» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Преподаватель начал проверять столы перед уходом каждой группы.\n\nВторое письмо пришло из проекта «Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (перечень материалов), во второй опробовали новый (фотографии подходящих отходов). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «примеси пластика» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Жөндеу шеберханасы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Бұрынғы шешімнің (жәшік нөмірлері) орнына жаңа тәсіл енгізілді (үстел мен құралдағы бірдей таңбалар). Есепте «құралды қайтару қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады.\n\nЕкінші хат «Қайта өңдеу орны» жобасынан келді. Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (материалдар тізімі), ал екінші топ жаңа нұсқаны сынады (жарамды қалдық суреттері). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «пластик қоспалары» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Repair workshop”, described a problem. After class screwdrivers were often left on the wrong workbench. The club replaced numbered drawers with matching marks on tools and benches. The reported figure for “misplaced tools” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The teacher began checking benches before each group left.\n\nThe second letter came from “Recycling station”. People put plastic-lined packaging in the paper bin. This team tested things differently. For one week they compared two approaches side by side. One group used a list of materials while the other tried pictures of accepted items. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “plastic contaminants” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-6-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Жөндеу шеберханасы». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Repair workshop». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "фотографии подходящих отходов",
+        "kk": "жарамды қалдық суреттері",
+        "en": "pictures of accepted items"
+      },
+      {
+        "ru": "перечень материалов",
+        "kk": "материалдар тізімі",
+        "en": "a list of materials"
+      },
+      {
+        "ru": "номера на ящиках",
+        "kk": "жәшік нөмірлері",
+        "en": "numbered drawers"
+      },
+      {
+        "ru": "одинаковые метки на столе и инструменте",
+        "kk": "үстел мен құралдағы бірдей таңбалар",
+        "en": "matching marks on tools and benches"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — фотографии подходящих отходов.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (жарамды қалдық суреттері).",
+      "en": "After the exchange group one used pictures of accepted items."
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта · Письма в редакцию",
+        "kk": "Жөндеу шеберханасы · Редакцияға хаттар",
+        "en": "Repair workshop · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Мастерская ремонта», описана такая ситуация. После занятия отвёртки оставляли на чужих столах. Прежнее решение (номера на ящиках) заменили новым (одинаковые метки на столе и инструменте). В отчёте показатель «ошибки возврата инструмента» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Преподаватель начал проверять столы перед уходом каждой группы.\n\nВторое письмо пришло из проекта «Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (перечень материалов), во второй опробовали новый (фотографии подходящих отходов). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «примеси пластика» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Жөндеу шеберханасы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Бұрынғы шешімнің (жәшік нөмірлері) орнына жаңа тәсіл енгізілді (үстел мен құралдағы бірдей таңбалар). Есепте «құралды қайтару қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады.\n\nЕкінші хат «Қайта өңдеу орны» жобасынан келді. Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (материалдар тізімі), ал екінші топ жаңа нұсқаны сынады (жарамды қалдық суреттері). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «пластик қоспалары» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Repair workshop”, described a problem. After class screwdrivers were often left on the wrong workbench. The club replaced numbered drawers with matching marks on tools and benches. The reported figure for “misplaced tools” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The teacher began checking benches before each group left.\n\nThe second letter came from “Recycling station”. People put plastic-lined packaging in the paper bin. This team tested things differently. For one week they compared two approaches side by side. One group used a list of materials while the other tried pictures of accepted items. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “plastic contaminants” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-6-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». Какую функцию выполняет приписка?",
+      "kk": "«Жөндеу шеберханасы». Қосымша ескертудің қызметі қандай?",
+      "en": "«Repair workshop». What is the purpose of the short note?"
+    },
+    "options": [
+      {
+        "ru": "Называет дату издания",
+        "kk": "Басылым күнін атайды",
+        "en": "It dates the issue"
+      },
+      {
+        "ru": "Даёт другое возможное объяснение",
+        "kk": "Басқа ықтимал себеп береді",
+        "en": "It suggests another explanation"
+      },
+      {
+        "ru": "Представляет второй проект",
+        "kk": "Екінші жобамен таныстырады",
+        "en": "It introduces the other project"
+      },
+      {
+        "ru": "Подтверждает точную причину",
+        "kk": "Нақты себепті растайды",
+        "en": "It proves causation"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Одновременно с методом изменились и условия.",
+      "kk": "Әдіспен бірге жағдай да өзгерген.",
+      "en": "Conditions changed alongside the method."
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта · Письма в редакцию",
+        "kk": "Жөндеу шеберханасы · Редакцияға хаттар",
+        "en": "Repair workshop · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Мастерская ремонта», описана такая ситуация. После занятия отвёртки оставляли на чужих столах. Прежнее решение (номера на ящиках) заменили новым (одинаковые метки на столе и инструменте). В отчёте показатель «ошибки возврата инструмента» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Преподаватель начал проверять столы перед уходом каждой группы.\n\nВторое письмо пришло из проекта «Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (перечень материалов), во второй опробовали новый (фотографии подходящих отходов). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «примеси пластика» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Жөндеу шеберханасы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Бұрынғы шешімнің (жәшік нөмірлері) орнына жаңа тәсіл енгізілді (үстел мен құралдағы бірдей таңбалар). Есепте «құралды қайтару қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады.\n\nЕкінші хат «Қайта өңдеу орны» жобасынан келді. Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (материалдар тізімі), ал екінші топ жаңа нұсқаны сынады (жарамды қалдық суреттері). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «пластик қоспалары» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Repair workshop”, described a problem. After class screwdrivers were often left on the wrong workbench. The club replaced numbered drawers with matching marks on tools and benches. The reported figure for “misplaced tools” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The teacher began checking benches before each group left.\n\nThe second letter came from “Recycling station”. People put plastic-lined packaging in the paper bin. This team tested things differently. For one week they compared two approaches side by side. One group used a list of materials while the other tried pictures of accepted items. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “plastic contaminants” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-6-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Жөндеу шеберханасы». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Repair workshop». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "число снимков",
+        "kk": "суреттер саны",
+        "en": "number of photographs"
+      },
+      {
+        "ru": "контроль преподавателя",
+        "kk": "мұғалім бақылауы",
+        "en": "teacher supervision"
+      },
+      {
+        "ru": "время ожидания автобуса",
+        "kk": "автобустың күту уақыты",
+        "en": "bus waiting time"
+      },
+      {
+        "ru": "доля новичков",
+        "kk": "жаңа қатысушылар үлесі",
+        "en": "share of newcomers"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Преподаватель начал проверять столы перед уходом каждой группы.",
+      "kk": "Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады.",
+      "en": "The teacher began checking benches before each group left."
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта · Письма в редакцию",
+        "kk": "Жөндеу шеберханасы · Редакцияға хаттар",
+        "en": "Repair workshop · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Мастерская ремонта», описана такая ситуация. После занятия отвёртки оставляли на чужих столах. Прежнее решение (номера на ящиках) заменили новым (одинаковые метки на столе и инструменте). В отчёте показатель «ошибки возврата инструмента» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Преподаватель начал проверять столы перед уходом каждой группы.\n\nВторое письмо пришло из проекта «Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (перечень материалов), во второй опробовали новый (фотографии подходящих отходов). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «примеси пластика» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Жөндеу шеберханасы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Бұрынғы шешімнің (жәшік нөмірлері) орнына жаңа тәсіл енгізілді (үстел мен құралдағы бірдей таңбалар). Есепте «құралды қайтару қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады.\n\nЕкінші хат «Қайта өңдеу орны» жобасынан келді. Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (материалдар тізімі), ал екінші топ жаңа нұсқаны сынады (жарамды қалдық суреттері). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «пластик қоспалары» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Repair workshop”, described a problem. After class screwdrivers were often left on the wrong workbench. The club replaced numbered drawers with matching marks on tools and benches. The reported figure for “misplaced tools” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The teacher began checking benches before each group left.\n\nThe second letter came from “Recycling station”. People put plastic-lined packaging in the paper bin. This team tested things differently. For one week they compared two approaches side by side. One group used a list of materials while the other tried pictures of accepted items. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “plastic contaminants” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

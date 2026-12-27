@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-4-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Периоды древности · 1»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Ежелгі дәуір кезеңдері · 1»",
+      "en": "Which of four exhibit labels is incorrect? Section «Ancient periods · 1»"
+    },
+    "options": [
+      {
+        "ru": "Палеолит — медно-каменный век",
+        "kk": "Палеолит — мыс-тас ғасыры",
+        "en": "Palaeolithic — Copper Stone Age"
+      },
+      {
+        "ru": "Бронзовый век — эпоха после энеолита до железного века",
+        "kk": "Қола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "Bronze Age — period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "Неолит — новый каменный век",
+        "kk": "Неолит — жаңа тас ғасыры",
+        "en": "Neolithic — New Stone Age"
+      },
+      {
+        "ru": "Мезолит — средний каменный век",
+        "kk": "Мезолит — орта тас ғасыры",
+        "en": "Mesolithic — Middle Stone Age"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Палеолит — древний каменный век. Энеолит — медно-каменный век.",
+      "kk": "Палеолит — ежелгі тас ғасыры. Энеолит — мыс-тас ғасыры.",
+      "en": "Palaeolithic — Old Stone Age. Eneolithic — Copper Stone Age."
+    }
+  },
+  {
+    "id": "practice-history-4-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Периоды древности · 2»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Ежелгі дәуір кезеңдері · 2»",
+      "en": "Which of four exhibit labels is incorrect? Section «Ancient periods · 2»"
+    },
+    "options": [
+      {
+        "ru": "Неолит — новый каменный век",
+        "kk": "Неолит — жаңа тас ғасыры",
+        "en": "Neolithic — New Stone Age"
+      },
+      {
+        "ru": "Мезолит — эпоха после энеолита до железного века",
+        "kk": "Мезолит — энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "Mesolithic — period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "Энеолит — медно-каменный век",
+        "kk": "Энеолит — мыс-тас ғасыры",
+        "en": "Eneolithic — Copper Stone Age"
+      },
+      {
+        "ru": "Палеолит — древний каменный век",
+        "kk": "Палеолит — ежелгі тас ғасыры",
+        "en": "Palaeolithic — Old Stone Age"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Мезолит — средний каменный век. Бронзовый век — эпоха после энеолита до железного века.",
+      "kk": "Мезолит — орта тас ғасыры. Қола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең.",
+      "en": "Mesolithic — Middle Stone Age. Bronze Age — period between the Copper Stone Age and Iron Age."
+    }
+  },
+  {
+    "id": "practice-history-4-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Периоды древности · 3»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Ежелгі дәуір кезеңдері · 3»",
+      "en": "Which of four exhibit labels is incorrect? Section «Ancient periods · 3»"
+    },
+    "options": [
+      {
+        "ru": "Бронзовый век — эпоха после энеолита до железного века",
+        "kk": "Қола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "Bronze Age — period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "Энеолит — медно-каменный век",
+        "kk": "Энеолит — мыс-тас ғасыры",
+        "en": "Eneolithic — Copper Stone Age"
+      },
+      {
+        "ru": "Неолит — средний каменный век",
+        "kk": "Неолит — орта тас ғасыры",
+        "en": "Neolithic — Middle Stone Age"
+      },
+      {
+        "ru": "Палеолит — древний каменный век",
+        "kk": "Палеолит — ежелгі тас ғасыры",
+        "en": "Palaeolithic — Old Stone Age"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Неолит — новый каменный век. Мезолит — средний каменный век.",
+      "kk": "Неолит — жаңа тас ғасыры. Мезолит — орта тас ғасыры.",
+      "en": "Neolithic — New Stone Age. Mesolithic — Middle Stone Age."
+    }
+  },
+  {
+    "id": "practice-history-4-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Периоды древности · 4»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Ежелгі дәуір кезеңдері · 4»",
+      "en": "Which of four exhibit labels is incorrect? Section «Ancient periods · 4»"
+    },
+    "options": [
+      {
+        "ru": "Палеолит — древний каменный век",
+        "kk": "Палеолит — ежелгі тас ғасыры",
+        "en": "Palaeolithic — Old Stone Age"
+      },
+      {
+        "ru": "Неолит — новый каменный век",
+        "kk": "Неолит — жаңа тас ғасыры",
+        "en": "Neolithic — New Stone Age"
+      },
+      {
+        "ru": "Энеолит — эпоха после энеолита до железного века",
+        "kk": "Энеолит — энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "Eneolithic — period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "Мезолит — средний каменный век",
+        "kk": "Мезолит — орта тас ғасыры",
+        "en": "Mesolithic — Middle Stone Age"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Энеолит — медно-каменный век. Бронзовый век — эпоха после энеолита до железного века.",
+      "kk": "Энеолит — мыс-тас ғасыры. Қола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең.",
+      "en": "Eneolithic — Copper Stone Age. Bronze Age — period between the Copper Stone Age and Iron Age."
+    }
+  },
+  {
+    "id": "practice-history-4-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Периоды древности · 5»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Ежелгі дәуір кезеңдері · 5»",
+      "en": "Which of four exhibit labels is incorrect? Section «Ancient periods · 5»"
+    },
+    "options": [
+      {
+        "ru": "Мезолит — средний каменный век",
+        "kk": "Мезолит — орта тас ғасыры",
+        "en": "Mesolithic — Middle Stone Age"
+      },
+      {
+        "ru": "Палеолит — древний каменный век",
+        "kk": "Палеолит — ежелгі тас ғасыры",
+        "en": "Palaeolithic — Old Stone Age"
+      },
+      {
+        "ru": "Бронзовый век — новый каменный век",
+        "kk": "Қола дәуірі — жаңа тас ғасыры",
+        "en": "Bronze Age — New Stone Age"
+      },
+      {
+        "ru": "Энеолит — медно-каменный век",
+        "kk": "Энеолит — мыс-тас ғасыры",
+        "en": "Eneolithic — Copper Stone Age"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Бронзовый век — эпоха после энеолита до железного века. Неолит — новый каменный век.",
+      "kk": "Қола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең. Неолит — жаңа тас ғасыры.",
+      "en": "Bronze Age — period between the Copper Stone Age and Iron Age. Neolithic — New Stone Age."
+    }
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-4-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Археология · 1»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Археология · 1»",
+      "en": "Which of four exhibit labels is incorrect? Section «Archaeology · 1»"
+    },
+    "options": [
+      {
+        "ru": "Скребок — орудие для обработки шкур",
+        "kk": "Қырғыш — тері өңдейтін құрал",
+        "en": "Scraper — tool for treating hides"
+      },
+      {
+        "ru": "Очаг — место разведения огня в жилище",
+        "kk": "Ошақ — баспанада от жағатын орын",
+        "en": "Hearth — place for a fire inside a dwelling"
+      },
+      {
+        "ru": "Культурный слой — толща отложений со следами жизни людей",
+        "kk": "Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "Cultural layer — deposit containing traces of human activity"
+      },
+      {
+        "ru": "Археолог — отход плавки руды",
+        "kk": "Археолог — кен балқытудан қалған қалдық",
+        "en": "Archaeologist — waste left by ore smelting"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Археолог — исследователь поселений по раскопкам. Шлак — отход плавки руды.",
+      "kk": "Археолог — қоныстарды қазба арқылы зерттейтін маман. Қож — кен балқытудан қалған қалдық.",
+      "en": "Archaeologist — researcher who excavates settlements. Slag — waste left by ore smelting."
+    }
+  },
+  {
+    "id": "practice-history-4-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Археология · 2»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Археология · 2»",
+      "en": "Which of four exhibit labels is incorrect? Section «Archaeology · 2»"
+    },
+    "options": [
+      {
+        "ru": "Археолог — исследователь поселений по раскопкам",
+        "kk": "Археолог — қоныстарды қазба арқылы зерттейтін маман",
+        "en": "Archaeologist — researcher who excavates settlements"
+      },
+      {
+        "ru": "Шлак — отход плавки руды",
+        "kk": "Қож — кен балқытудан қалған қалдық",
+        "en": "Slag — waste left by ore smelting"
+      },
+      {
+        "ru": "Очаг — место разведения огня в жилище",
+        "kk": "Ошақ — баспанада от жағатын орын",
+        "en": "Hearth — place for a fire inside a dwelling"
+      },
+      {
+        "ru": "Культурный слой — орудие для обработки шкур",
+        "kk": "Мәдени қабат — тері өңдейтін құрал",
+        "en": "Cultural layer — tool for treating hides"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Культурный слой — толща отложений со следами жизни людей. Скребок — орудие для обработки шкур.",
+      "kk": "Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты. Қырғыш — тері өңдейтін құрал.",
+      "en": "Cultural layer — deposit containing traces of human activity. Scraper — tool for treating hides."
+    }
+  },
+  {
+    "id": "practice-history-4-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Археология · 3»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Археология · 3»",
+      "en": "Which of four exhibit labels is incorrect? Section «Archaeology · 3»"
+    },
+    "options": [
+      {
+        "ru": "Археолог — исследователь поселений по раскопкам",
+        "kk": "Археолог — қоныстарды қазба арқылы зерттейтін маман",
+        "en": "Archaeologist — researcher who excavates settlements"
+      },
+      {
+        "ru": "Очаг — место разведения огня в жилище",
+        "kk": "Ошақ — баспанада от жағатын орын",
+        "en": "Hearth — place for a fire inside a dwelling"
+      },
+      {
+        "ru": "Шлак — отход плавки руды",
+        "kk": "Қож — кен балқытудан қалған қалдық",
+        "en": "Slag — waste left by ore smelting"
+      },
+      {
+        "ru": "Скребок — толща отложений со следами жизни людей",
+        "kk": "Қырғыш — адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "Scraper — deposit containing traces of human activity"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Скребок — орудие для обработки шкур. Культурный слой — толща отложений со следами жизни людей.",
+      "kk": "Қырғыш — тері өңдейтін құрал. Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты.",
+      "en": "Scraper — tool for treating hides. Cultural layer — deposit containing traces of human activity."
+    }
+  },
+  {
+    "id": "practice-history-4-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Археология · 4»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Археология · 4»",
+      "en": "Which of four exhibit labels is incorrect? Section «Archaeology · 4»"
+    },
+    "options": [
+      {
+        "ru": "Культурный слой — толща отложений со следами жизни людей",
+        "kk": "Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "Cultural layer — deposit containing traces of human activity"
+      },
+      {
+        "ru": "Археолог — исследователь поселений по раскопкам",
+        "kk": "Археолог — қоныстарды қазба арқылы зерттейтін маман",
+        "en": "Archaeologist — researcher who excavates settlements"
+      },
+      {
+        "ru": "Очаг — отход плавки руды",
+        "kk": "Ошақ — кен балқытудан қалған қалдық",
+        "en": "Hearth — waste left by ore smelting"
+      },
+      {
+        "ru": "Скребок — орудие для обработки шкур",
+        "kk": "Қырғыш — тері өңдейтін құрал",
+        "en": "Scraper — tool for treating hides"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Очаг — место разведения огня в жилище. Шлак — отход плавки руды.",
+      "kk": "Ошақ — баспанада от жағатын орын. Қож — кен балқытудан қалған қалдық.",
+      "en": "Hearth — place for a fire inside a dwelling. Slag — waste left by ore smelting."
+    }
+  },
+  {
+    "id": "practice-history-4-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Археология · 5»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Археология · 5»",
+      "en": "Which of four exhibit labels is incorrect? Section «Archaeology · 5»"
+    },
+    "options": [
+      {
+        "ru": "Шлак — место разведения огня в жилище",
+        "kk": "Қож — баспанада от жағатын орын",
+        "en": "Slag — place for a fire inside a dwelling"
+      },
+      {
+        "ru": "Археолог — исследователь поселений по раскопкам",
+        "kk": "Археолог — қоныстарды қазба арқылы зерттейтін маман",
+        "en": "Archaeologist — researcher who excavates settlements"
+      },
+      {
+        "ru": "Культурный слой — толща отложений со следами жизни людей",
+        "kk": "Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "Cultural layer — deposit containing traces of human activity"
+      },
+      {
+        "ru": "Скребок — орудие для обработки шкур",
+        "kk": "Қырғыш — тері өңдейтін құрал",
+        "en": "Scraper — tool for treating hides"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Шлак — отход плавки руды. Очаг — место разведения огня в жилище.",
+      "kk": "Қож — кен балқытудан қалған қалдық. Ошақ — баспанада от жағатын орын.",
+      "en": "Slag — waste left by ore smelting. Hearth — place for a fire inside a dwelling."
+    }
+  }
+]

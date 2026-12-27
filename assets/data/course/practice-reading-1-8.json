@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-1-8-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Кітап алмасу». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Book exchange». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "наклейки на полках",
+        "kk": "сөрелердегі жапсырмалар",
+        "en": "shelf labels"
+      },
+      {
+        "ru": "номера на ящиках",
+        "kk": "жәшік нөмірлері",
+        "en": "numbered drawers"
+      },
+      {
+        "ru": "одинаковые метки на столе и инструменте",
+        "kk": "үстел мен құралдағы бірдей таңбалар",
+        "en": "matching marks on tools and benches"
+      },
+      {
+        "ru": "корзины с образцами книг",
+        "kk": "кітап үлгілері бар себеттер",
+        "en": "baskets with sample books"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — корзины с образцами книг. На этот раз почти все книги принесли уже разобранными по жанрам.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (кітап үлгілері бар себеттер). Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.",
+      "en": "The writers wanted everyone to adopt baskets with sample books. This time most donations arrived sorted by genre."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами · Письма в редакцию",
+        "kk": "Кітап алмасу · Редакцияға хаттар",
+        "en": "Book exchange · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Обмен книгами», описана такая ситуация. Взрослые романы попадали на полку детских сказок. Прежнее решение (наклейки на полках) заменили новым (корзины с образцами книг). В отчёте показатель «ошибки сортировки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. На этот раз почти все книги принесли уже разобранными по жанрам.\n\nВторое письмо пришло из проекта «Мастерская ремонта». После занятия отвёртки оставляли на чужих столах. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (номера на ящиках), во второй опробовали новый (одинаковые метки на столе и инструменте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки возврата инструмента» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Кітап алмасу» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Бұрынғы шешімнің (сөрелердегі жапсырмалар) орнына жаңа тәсіл енгізілді (кітап үлгілері бар себеттер). Есепте «сұрыптау қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\nЕкінші хат «Жөндеу шеберханасы» жобасынан келді. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (жәшік нөмірлері), ал екінші топ жаңа нұсқаны сынады (үстел мен құралдағы бірдей таңбалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «құралды қайтару қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Book exchange”, described a problem. Novels for adults ended up on the shelf for children's stories. The club replaced shelf labels with baskets with sample books. The reported figure for “sorting mistakes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. This time most donations arrived sorted by genre.\n\nThe second letter came from “Repair workshop”. After class screwdrivers were often left on the wrong workbench. This team tested things differently. For one week they compared two approaches side by side. One group used numbered drawers while the other tried matching marks on tools and benches. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “misplaced tools” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-8-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». О какой проблеме написали во втором письме?",
+      "kk": "«Кітап алмасу». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Book exchange». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Взрослые романы попадали на полку детских сказок.",
+        "kk": "Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді.",
+        "en": "Novels for adults ended up on the shelf for children's stories."
+      },
+      {
+        "ru": "В контейнер для бумаги часто бросали упаковку с пластиком.",
+        "kk": "Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын.",
+        "en": "People put plastic-lined packaging in the paper bin."
+      },
+      {
+        "ru": "Новички возвращали коньки на стойку выдачи и задерживали очередь.",
+        "kk": "Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді.",
+        "en": "Beginners returned skates to the collection desk and held up the queue."
+      },
+      {
+        "ru": "После занятия отвёртки оставляли на чужих столах.",
+        "kk": "Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді.",
+        "en": "After class screwdrivers were often left on the wrong workbench."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "После занятия отвёртки оставляли на чужих столах.",
+      "kk": "Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді.",
+      "en": "After class screwdrivers were often left on the wrong workbench."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами · Письма в редакцию",
+        "kk": "Кітап алмасу · Редакцияға хаттар",
+        "en": "Book exchange · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Обмен книгами», описана такая ситуация. Взрослые романы попадали на полку детских сказок. Прежнее решение (наклейки на полках) заменили новым (корзины с образцами книг). В отчёте показатель «ошибки сортировки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. На этот раз почти все книги принесли уже разобранными по жанрам.\n\nВторое письмо пришло из проекта «Мастерская ремонта». После занятия отвёртки оставляли на чужих столах. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (номера на ящиках), во второй опробовали новый (одинаковые метки на столе и инструменте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки возврата инструмента» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Кітап алмасу» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Бұрынғы шешімнің (сөрелердегі жапсырмалар) орнына жаңа тәсіл енгізілді (кітап үлгілері бар себеттер). Есепте «сұрыптау қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\nЕкінші хат «Жөндеу шеберханасы» жобасынан келді. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (жәшік нөмірлері), ал екінші топ жаңа нұсқаны сынады (үстел мен құралдағы бірдей таңбалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «құралды қайтару қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Book exchange”, described a problem. Novels for adults ended up on the shelf for children's stories. The club replaced shelf labels with baskets with sample books. The reported figure for “sorting mistakes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. This time most donations arrived sorted by genre.\n\nThe second letter came from “Repair workshop”. After class screwdrivers were often left on the wrong workbench. This team tested things differently. For one week they compared two approaches side by side. One group used numbered drawers while the other tried matching marks on tools and benches. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “misplaced tools” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-8-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Кітап алмасу». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Book exchange». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "наклейки на полках",
+        "kk": "сөрелердегі жапсырмалар",
+        "en": "shelf labels"
+      },
+      {
+        "ru": "номера на ящиках",
+        "kk": "жәшік нөмірлері",
+        "en": "numbered drawers"
+      },
+      {
+        "ru": "корзины с образцами книг",
+        "kk": "кітап үлгілері бар себеттер",
+        "en": "baskets with sample books"
+      },
+      {
+        "ru": "одинаковые метки на столе и инструменте",
+        "kk": "үстел мен құралдағы бірдей таңбалар",
+        "en": "matching marks on tools and benches"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — одинаковые метки на столе и инструменте.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (үстел мен құралдағы бірдей таңбалар).",
+      "en": "After the exchange group one used matching marks on tools and benches."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами · Письма в редакцию",
+        "kk": "Кітап алмасу · Редакцияға хаттар",
+        "en": "Book exchange · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Обмен книгами», описана такая ситуация. Взрослые романы попадали на полку детских сказок. Прежнее решение (наклейки на полках) заменили новым (корзины с образцами книг). В отчёте показатель «ошибки сортировки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. На этот раз почти все книги принесли уже разобранными по жанрам.\n\nВторое письмо пришло из проекта «Мастерская ремонта». После занятия отвёртки оставляли на чужих столах. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (номера на ящиках), во второй опробовали новый (одинаковые метки на столе и инструменте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки возврата инструмента» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Кітап алмасу» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Бұрынғы шешімнің (сөрелердегі жапсырмалар) орнына жаңа тәсіл енгізілді (кітап үлгілері бар себеттер). Есепте «сұрыптау қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\nЕкінші хат «Жөндеу шеберханасы» жобасынан келді. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (жәшік нөмірлері), ал екінші топ жаңа нұсқаны сынады (үстел мен құралдағы бірдей таңбалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «құралды қайтару қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Book exchange”, described a problem. Novels for adults ended up on the shelf for children's stories. The club replaced shelf labels with baskets with sample books. The reported figure for “sorting mistakes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. This time most donations arrived sorted by genre.\n\nThe second letter came from “Repair workshop”. After class screwdrivers were often left on the wrong workbench. This team tested things differently. For one week they compared two approaches side by side. One group used numbered drawers while the other tried matching marks on tools and benches. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “misplaced tools” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-8-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». Какой признак отличает вторую проверку от первой?",
+      "kk": "«Кітап алмасу». Екінші тексерудің біріншіден айырмасы неде?",
+      "en": "«Book exchange». What distinguishes the second trial?"
+    },
+    "options": [
+      {
+        "ru": "Обещание продолжения",
+        "kk": "Жалғасын уәде ету",
+        "en": "A promised follow-up"
+      },
+      {
+        "ru": "Улучшение показателя",
+        "kk": "Көрсеткіштің жақсаруы",
+        "en": "An improved figure"
+      },
+      {
+        "ru": "Письмо в журнал",
+        "kk": "Журналға хат",
+        "en": "A magazine letter"
+      },
+      {
+        "ru": "Обмен методами между группами",
+        "kk": "Топтардың әдіс алмасуы",
+        "en": "Groups exchanged methods"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Только второе письмо описывает смену методов между группами.",
+      "kk": "Тек екінші хатта топтардың әдіс алмасуы сипатталған.",
+      "en": "Only the second letter describes groups exchanging methods."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами · Письма в редакцию",
+        "kk": "Кітап алмасу · Редакцияға хаттар",
+        "en": "Book exchange · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Обмен книгами», описана такая ситуация. Взрослые романы попадали на полку детских сказок. Прежнее решение (наклейки на полках) заменили новым (корзины с образцами книг). В отчёте показатель «ошибки сортировки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. На этот раз почти все книги принесли уже разобранными по жанрам.\n\nВторое письмо пришло из проекта «Мастерская ремонта». После занятия отвёртки оставляли на чужих столах. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (номера на ящиках), во второй опробовали новый (одинаковые метки на столе и инструменте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки возврата инструмента» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Кітап алмасу» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Бұрынғы шешімнің (сөрелердегі жапсырмалар) орнына жаңа тәсіл енгізілді (кітап үлгілері бар себеттер). Есепте «сұрыптау қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\nЕкінші хат «Жөндеу шеберханасы» жобасынан келді. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (жәшік нөмірлері), ал екінші топ жаңа нұсқаны сынады (үстел мен құралдағы бірдей таңбалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «құралды қайтару қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Book exchange”, described a problem. Novels for adults ended up on the shelf for children's stories. The club replaced shelf labels with baskets with sample books. The reported figure for “sorting mistakes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. This time most donations arrived sorted by genre.\n\nThe second letter came from “Repair workshop”. After class screwdrivers were often left on the wrong workbench. This team tested things differently. For one week they compared two approaches side by side. One group used numbered drawers while the other tried matching marks on tools and benches. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “misplaced tools” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-8-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Кітап алмасу». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Book exchange». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "стаж сотрудников",
+        "kk": "қызметкерлер өтілі",
+        "en": "staff experience"
+      },
+      {
+        "ru": "число снимков",
+        "kk": "суреттер саны",
+        "en": "number of photographs"
+      },
+      {
+        "ru": "опыт посетителей",
+        "kk": "келушілер тәжірибесі",
+        "en": "visitor experience"
+      },
+      {
+        "ru": "предварительная сортировка",
+        "kk": "алдын ала сұрыптау",
+        "en": "advance sorting"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "На этот раз почти все книги принесли уже разобранными по жанрам.",
+      "kk": "Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.",
+      "en": "This time most donations arrived sorted by genre."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами · Письма в редакцию",
+        "kk": "Кітап алмасу · Редакцияға хаттар",
+        "en": "Book exchange · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Обмен книгами», описана такая ситуация. Взрослые романы попадали на полку детских сказок. Прежнее решение (наклейки на полках) заменили новым (корзины с образцами книг). В отчёте показатель «ошибки сортировки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. На этот раз почти все книги принесли уже разобранными по жанрам.\n\nВторое письмо пришло из проекта «Мастерская ремонта». После занятия отвёртки оставляли на чужих столах. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (номера на ящиках), во второй опробовали новый (одинаковые метки на столе и инструменте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки возврата инструмента» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Кітап алмасу» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Бұрынғы шешімнің (сөрелердегі жапсырмалар) орнына жаңа тәсіл енгізілді (кітап үлгілері бар себеттер). Есепте «сұрыптау қателері» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\nЕкінші хат «Жөндеу шеберханасы» жобасынан келді. Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (жәшік нөмірлері), ал екінші топ жаңа нұсқаны сынады (үстел мен құралдағы бірдей таңбалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «құралды қайтару қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Book exchange”, described a problem. Novels for adults ended up on the shelf for children's stories. The club replaced shelf labels with baskets with sample books. The reported figure for “sorting mistakes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. This time most donations arrived sorted by genre.\n\nThe second letter came from “Repair workshop”. After class screwdrivers were often left on the wrong workbench. This team tested things differently. For one week they compared two approaches side by side. One group used numbered drawers while the other tried matching marks on tools and benches. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “misplaced tools” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

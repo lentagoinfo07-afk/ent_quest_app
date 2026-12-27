@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-3-1-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». Что будут проверять в субботу?",
+      "kk": "«Көлеңке театры». Сенбіде нені сынайды?",
+      "en": "«Shadow theatre». What will be tested on Saturday?"
+    },
+    "options": [
+      {
+        "ru": "защитный экран от солнца",
+        "kk": "күннен қорғайтын қалқан",
+        "en": "a sun shield"
+      },
+      {
+        "ru": "устная команда",
+        "kk": "ауызша бұйрық",
+        "en": "a spoken cue"
+      },
+      {
+        "ru": "открытый стеллаж",
+        "kk": "ашық сөре",
+        "en": "an open rack"
+      },
+      {
+        "ru": "метки в музыкальной записи",
+        "kk": "музыка жазбасындағы белгілер",
+        "en": "cues in the soundtrack"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Проблема описана в начале. Актёры за ширмой опаздывали с выходом фигурок. Прежний способ — устная команда. На смену ему предложен новый — метки в музыкальной записи.",
+      "kk": "Мәселе басында айтылған. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Бұрынғы амал — ауызша бұйрық. Жаңа ұсыныс — музыка жазбасындағы белгілер.",
+      "en": "The notice starts with the issue. Performers behind the screen were late moving puppets into view. The previous approach was a spoken cue. Its proposed replacement is cues in the soundtrack."
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней · Объявление",
+        "kk": "Көлеңке театры · Хабарландыру",
+        "en": "Shadow theatre · Notice"
+      },
+      "body": {
+        "ru": "Актёры за ширмой опаздывали с выходом фигурок. Поэтому команда «Театр теней» приглашает помощников. В субботу в 9:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (устная команда). Теперь проверяется новая идея — метки в музыкальной записи. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Сол себепті «Көлеңке театры» тобы көмекшілерді шақырады. Сенбі күні сағат 9:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (ауызша бұйрық). Енді жаңа ұсыныс сыналады. Ол — музыка жазбасындағы белгілер. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Performers behind the screen were late moving puppets into view. That is why the team behind “Shadow theatre” is inviting volunteers. On Saturday at 9:00 the coordinator will demonstrate the new approach. Last season the team used a spoken cue. The new proposal is cues in the soundtrack. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-1-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». Кому разрешено заполнять лист?",
+      "kk": "«Көлеңке театры». Парақты кім толтыра алады?",
+      "en": "«Shadow theatre». Who may fill in a sheet?"
+    },
+    "options": [
+      {
+        "ru": "Только авторам отзывов",
+        "kk": "Тек пікір жазғандар",
+        "en": "Only feedback writers"
+      },
+      {
+        "ru": "Только фотографам",
+        "kk": "Тек фотографтар",
+        "en": "Only photographers"
+      },
+      {
+        "ru": "Всем зрителям",
+        "kk": "Барлық көрермен",
+        "en": "All spectators"
+      },
+      {
+        "ru": "Прошедшим инструктаж",
+        "kk": "Кіріспе сабақтан өткендер",
+        "en": "People who completed the briefing"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней · Объявление",
+        "kk": "Көлеңке театры · Хабарландыру",
+        "en": "Shadow theatre · Notice"
+      },
+      "body": {
+        "ru": "Актёры за ширмой опаздывали с выходом фигурок. Поэтому команда «Театр теней» приглашает помощников. В субботу в 9:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (устная команда). Теперь проверяется новая идея — метки в музыкальной записи. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Сол себепті «Көлеңке театры» тобы көмекшілерді шақырады. Сенбі күні сағат 9:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (ауызша бұйрық). Енді жаңа ұсыныс сыналады. Ол — музыка жазбасындағы белгілер. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Performers behind the screen were late moving puppets into view. That is why the team behind “Shadow theatre” is inviting volunteers. On Saturday at 9:00 the coordinator will demonstrate the new approach. Last season the team used a spoken cue. The new proposal is cues in the soundtrack. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-1-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». Что именно отмечали в журнале?",
+      "kk": "«Көлеңке театры». Журналда нақты нені белгіледі?",
+      "en": "«Shadow theatre». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "повторные поливы",
+        "kk": "қайта суару",
+        "en": "duplicate watering rounds"
+      },
+      {
+        "ru": "пропуски названия села",
+        "kk": "ауыл атауының болмауы",
+        "en": "missing village names"
+      },
+      {
+        "ru": "примеси пластика",
+        "kk": "пластик қоспалары",
+        "en": "plastic contaminants"
+      },
+      {
+        "ru": "запоздалые выходы",
+        "kk": "кеш шыққан көріністер",
+        "en": "late entrances"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Для этого выделили строку «запоздалые выходы».",
+      "kk": "Оған «кеш шыққан көріністер» деген жол бөлінді.",
+      "en": "The dedicated line was for “late entrances”."
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней · Записи группы",
+        "kk": "Көлеңке театры · Топ жазбалары",
+        "en": "Shadow theatre · Team log"
+      },
+      "body": {
+        "ru": "Группа «Театр теней» решила проверить впечатления с помощью журнала. Актёры за ширмой опаздывали с выходом фигурок. В журнале была отдельная строка «запоздалые выходы». Сначала действовал прежний способ (устная команда). В ста наблюдениях отметку в этой строке поставили 30 раз. Затем появился новый вариант (метки в музыкальной записи). На следующую сотню наблюдений пришлось 9 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Перед второй серией показов провели дополнительные репетиции. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Көлеңке театры» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Журналда «кеш шыққан көріністер» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (ауызша бұйрық). Алғашқы жүз бақылаудың ішінде осы жолға 30 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (музыка жазбасындағы белгілер). Келесі жүз бақылауда 9 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екінші көрсетілімдер алдында қосымша дайындық өтті. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Shadow theatre” team checked its impressions against a log. Performers behind the screen were late moving puppets into view. The log had a separate line for “late entrances”. The first method was a spoken cue. In a hundred observations that line was marked 30 times. The team then introduced cues in the soundtrack. In the next hundred observations there were 9 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The cast had extra rehearsals before the second run. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-1-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». Сколько отметок было после изменения?",
+      "kk": "«Көлеңке театры». Өзгерістен кейін неше белгі болды?",
+      "en": "«Shadow theatre». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "39",
+        "kk": "39",
+        "en": "39"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "30",
+        "kk": "30",
+        "en": "30"
+      },
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Вторая сотня дала 9 отметок, первая — 30.",
+      "kk": "Екінші жүздікте 9, алғашқы жүздікте 30 белгі болды.",
+      "en": "The second hundred yielded 9 marks compared with 30 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней · Записи группы",
+        "kk": "Көлеңке театры · Топ жазбалары",
+        "en": "Shadow theatre · Team log"
+      },
+      "body": {
+        "ru": "Группа «Театр теней» решила проверить впечатления с помощью журнала. Актёры за ширмой опаздывали с выходом фигурок. В журнале была отдельная строка «запоздалые выходы». Сначала действовал прежний способ (устная команда). В ста наблюдениях отметку в этой строке поставили 30 раз. Затем появился новый вариант (метки в музыкальной записи). На следующую сотню наблюдений пришлось 9 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Перед второй серией показов провели дополнительные репетиции. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Көлеңке театры» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Журналда «кеш шыққан көріністер» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (ауызша бұйрық). Алғашқы жүз бақылаудың ішінде осы жолға 30 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (музыка жазбасындағы белгілер). Келесі жүз бақылауда 9 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екінші көрсетілімдер алдында қосымша дайындық өтті. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Shadow theatre” team checked its impressions against a log. Performers behind the screen were late moving puppets into view. The log had a separate line for “late entrances”. The first method was a spoken cue. In a hundred observations that line was marked 30 times. The team then introduced cues in the soundtrack. In the next hundred observations there were 9 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The cast had extra rehearsals before the second run. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-1-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». Почему первый день оставили?",
+      "kk": "«Көлеңке театры». Бірінші күнді неге қалдырды?",
+      "en": "«Shadow theatre». Why was the first day retained?"
+    },
+    "options": [
+      {
+        "ru": "Других дней не было",
+        "kk": "Басқа күн болмады",
+        "en": "It was the only day"
+      },
+      {
+        "ru": "Все результаты равны",
+        "kk": "Нәтиже бірдей",
+        "en": "All results matched"
+      },
+      {
+        "ru": "Журнал потеряли",
+        "kk": "Журнал жоғалды",
+        "en": "The log was lost"
+      },
+      {
+        "ru": "Исключение не согласовали заранее",
+        "kk": "Алып тастау алдын ала келісілмеді",
+        "en": "No exclusion was agreed in advance"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Редактор отверг изменение правил после сбора данных.",
+      "kk": "Редактор дерек жиналған соң ережені өзгертуді қолдамады.",
+      "en": "The editor opposed changing the rules after collection."
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней · Записи группы",
+        "kk": "Көлеңке театры · Топ жазбалары",
+        "en": "Shadow theatre · Team log"
+      },
+      "body": {
+        "ru": "Группа «Театр теней» решила проверить впечатления с помощью журнала. Актёры за ширмой опаздывали с выходом фигурок. В журнале была отдельная строка «запоздалые выходы». Сначала действовал прежний способ (устная команда). В ста наблюдениях отметку в этой строке поставили 30 раз. Затем появился новый вариант (метки в музыкальной записи). На следующую сотню наблюдений пришлось 9 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Перед второй серией показов провели дополнительные репетиции. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Көлеңке театры» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Журналда «кеш шыққан көріністер» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (ауызша бұйрық). Алғашқы жүз бақылаудың ішінде осы жолға 30 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (музыка жазбасындағы белгілер). Келесі жүз бақылауда 9 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екінші көрсетілімдер алдында қосымша дайындық өтті. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Shadow theatre” team checked its impressions against a log. Performers behind the screen were late moving puppets into view. The log had a separate line for “late entrances”. The first method was a spoken cue. In a hundred observations that line was marked 30 times. The team then introduced cues in the soundtrack. In the next hundred observations there were 9 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The cast had extra rehearsals before the second run. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

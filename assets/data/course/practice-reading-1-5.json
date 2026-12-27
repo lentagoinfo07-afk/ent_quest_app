@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-1-5-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». Из-за какой трудности пригласили помощников?",
+      "kk": "«Өзен бойындағы бағыт». Қандай қиындыққа байланысты көмекшілер шақырылды?",
+      "en": "«Riverside trail». Which difficulty prompted the call for volunteers?"
+    },
+    "options": [
+      {
+        "ru": "Изделия трескались при сушке у окна.",
+        "kk": "Терезе алдында кепкен бұйымдар жарылып кететін.",
+        "en": "Pieces cracked while drying by the window."
+      },
+      {
+        "ru": "Взрослые романы попадали на полку детских сказок.",
+        "kk": "Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді.",
+        "en": "Novels for adults ended up on the shelf for children's stories."
+      },
+      {
+        "ru": "На развилке гости часто сворачивали к старому мосту по ошибке.",
+        "kk": "Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын.",
+        "en": "Visitors often took the wrong turn towards the old bridge."
+      },
+      {
+        "ru": "После занятия отвёртки оставляли на чужих столах.",
+        "kk": "Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді.",
+        "en": "After class screwdrivers were often left on the wrong workbench."
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Проблема описана в начале. На развилке гости часто сворачивали к старому мосту по ошибке. Прежний способ — карта у старта. На смену ему предложен новый — стрелки на развилке.",
+      "kk": "Мәселе басында айтылған. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Бұрынғы амал — бастапқы нүктедегі карта. Жаңа ұсыныс — жол айрығындағы бағыттауыштар.",
+      "en": "The notice starts with the issue. Visitors often took the wrong turn towards the old bridge. The previous approach was a map at the start. Its proposed replacement is arrows at the fork."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки · Объявление",
+        "kk": "Өзен бойындағы бағыт · Хабарландыру",
+        "en": "Riverside trail · Notice"
+      },
+      "body": {
+        "ru": "На развилке гости часто сворачивали к старому мосту по ошибке. Поэтому команда «Маршрут у реки» приглашает помощников. В субботу в 11:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (карта у старта). Теперь проверяется новая идея — стрелки на развилке. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Сол себепті «Өзен бойындағы бағыт» тобы көмекшілерді шақырады. Сенбі күні сағат 11:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (бастапқы нүктедегі карта). Енді жаңа ұсыныс сыналады. Ол — жол айрығындағы бағыттауыштар. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Visitors often took the wrong turn towards the old bridge. That is why the team behind “Riverside trail” is inviting volunteers. On Saturday at 11:00 the coordinator will demonstrate the new approach. Last season the team used a map at the start. The new proposal is arrows at the fork. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-5-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». Как оставить отзыв без имени?",
+      "kk": "«Өзен бойындағы бағыт». Аты-жөнсіз пікірді қалай қалдырады?",
+      "en": "«Riverside trail». How can you leave anonymous feedback?"
+    },
+    "options": [
+      {
+        "ru": "Отправить снимок лица",
+        "kk": "Бет суретін жіберу",
+        "en": "Send a portrait"
+      },
+      {
+        "ru": "Позвонить ведущему",
+        "kk": "Жүргізушіге хабарласу",
+        "en": "Phone the host"
+      },
+      {
+        "ru": "Использовать ящик у выхода",
+        "kk": "Шығаберістегі жәшікке салу",
+        "en": "Use the exit box"
+      },
+      {
+        "ru": "Записаться в журнал",
+        "kk": "Журналға жазылу",
+        "en": "Sign the log"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки · Объявление",
+        "kk": "Өзен бойындағы бағыт · Хабарландыру",
+        "en": "Riverside trail · Notice"
+      },
+      "body": {
+        "ru": "На развилке гости часто сворачивали к старому мосту по ошибке. Поэтому команда «Маршрут у реки» приглашает помощников. В субботу в 11:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (карта у старта). Теперь проверяется новая идея — стрелки на развилке. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Сол себепті «Өзен бойындағы бағыт» тобы көмекшілерді шақырады. Сенбі күні сағат 11:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (бастапқы нүктедегі карта). Енді жаңа ұсыныс сыналады. Ол — жол айрығындағы бағыттауыштар. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Visitors often took the wrong turn towards the old bridge. That is why the team behind “Riverside trail” is inviting volunteers. On Saturday at 11:00 the coordinator will demonstrate the new approach. Last season the team used a map at the start. The new proposal is arrows at the fork. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-5-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». Что именно отмечали в журнале?",
+      "kk": "«Өзен бойындағы бағыт». Журналда нақты нені белгіледі?",
+      "en": "«Riverside trail». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "трещины при сушке",
+        "kk": "кептіру кезіндегі жарықтар",
+        "en": "drying cracks"
+      },
+      {
+        "ru": "ошибки сортировки",
+        "kk": "сұрыптау қателері",
+        "en": "sorting mistakes"
+      },
+      {
+        "ru": "неверные повороты",
+        "kk": "қате бұрылыстар",
+        "en": "wrong turns"
+      },
+      {
+        "ru": "ошибки возврата инструмента",
+        "kk": "құралды қайтару қателері",
+        "en": "misplaced tools"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Для этого выделили строку «неверные повороты».",
+      "kk": "Оған «қате бұрылыстар» деген жол бөлінді.",
+      "en": "The dedicated line was for “wrong turns”."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки · Записи группы",
+        "kk": "Өзен бойындағы бағыт · Топ жазбалары",
+        "en": "Riverside trail · Team log"
+      },
+      "body": {
+        "ru": "Группа «Маршрут у реки» решила проверить впечатления с помощью журнала. На развилке гости часто сворачивали к старому мосту по ошибке. В журнале была отдельная строка «неверные повороты». Сначала действовал прежний способ (карта у старта). В ста наблюдениях отметку в этой строке поставили 24 раз. Затем появился новый вариант (стрелки на развилке). На следующую сотню наблюдений пришлось 8 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. В выходные на развилке появился экскурсовод. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Өзен бойындағы бағыт» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Журналда «қате бұрылыстар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (бастапқы нүктедегі карта). Алғашқы жүз бақылаудың ішінде осы жолға 24 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жол айрығындағы бағыттауыштар). Келесі жүз бақылауда 8 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Riverside trail” team checked its impressions against a log. Visitors often took the wrong turn towards the old bridge. The log had a separate line for “wrong turns”. The first method was a map at the start. In a hundred observations that line was marked 24 times. The team then introduced arrows at the fork. In the next hundred observations there were 8 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. A guide started helping visitors at the fork on weekends. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-5-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». Сколько отметок было после изменения?",
+      "kk": "«Өзен бойындағы бағыт». Өзгерістен кейін неше белгі болды?",
+      "en": "«Riverside trail». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "24",
+        "kk": "24",
+        "en": "24"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "32",
+        "kk": "32",
+        "en": "32"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Вторая сотня дала 8 отметок, первая — 24.",
+      "kk": "Екінші жүздікте 8, алғашқы жүздікте 24 белгі болды.",
+      "en": "The second hundred yielded 8 marks compared with 24 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки · Записи группы",
+        "kk": "Өзен бойындағы бағыт · Топ жазбалары",
+        "en": "Riverside trail · Team log"
+      },
+      "body": {
+        "ru": "Группа «Маршрут у реки» решила проверить впечатления с помощью журнала. На развилке гости часто сворачивали к старому мосту по ошибке. В журнале была отдельная строка «неверные повороты». Сначала действовал прежний способ (карта у старта). В ста наблюдениях отметку в этой строке поставили 24 раз. Затем появился новый вариант (стрелки на развилке). На следующую сотню наблюдений пришлось 8 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. В выходные на развилке появился экскурсовод. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Өзен бойындағы бағыт» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Журналда «қате бұрылыстар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (бастапқы нүктедегі карта). Алғашқы жүз бақылаудың ішінде осы жолға 24 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жол айрығындағы бағыттауыштар). Келесі жүз бақылауда 8 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Riverside trail” team checked its impressions against a log. Visitors often took the wrong turn towards the old bridge. The log had a separate line for “wrong turns”. The first method was a map at the start. In a hundred observations that line was marked 24 times. The team then introduced arrows at the fork. In the next hundred observations there were 8 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. A guide started helping visitors at the fork on weekends. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-5-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». Почему первый день оставили?",
+      "kk": "«Өзен бойындағы бағыт». Бірінші күнді неге қалдырды?",
+      "en": "«Riverside trail». Why was the first day retained?"
+    },
+    "options": [
+      {
+        "ru": "Исключение не согласовали заранее",
+        "kk": "Алып тастау алдын ала келісілмеді",
+        "en": "No exclusion was agreed in advance"
+      },
+      {
+        "ru": "Журнал потеряли",
+        "kk": "Журнал жоғалды",
+        "en": "The log was lost"
+      },
+      {
+        "ru": "Все результаты равны",
+        "kk": "Нәтиже бірдей",
+        "en": "All results matched"
+      },
+      {
+        "ru": "Других дней не было",
+        "kk": "Басқа күн болмады",
+        "en": "It was the only day"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Редактор отверг изменение правил после сбора данных.",
+      "kk": "Редактор дерек жиналған соң ережені өзгертуді қолдамады.",
+      "en": "The editor opposed changing the rules after collection."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки · Записи группы",
+        "kk": "Өзен бойындағы бағыт · Топ жазбалары",
+        "en": "Riverside trail · Team log"
+      },
+      "body": {
+        "ru": "Группа «Маршрут у реки» решила проверить впечатления с помощью журнала. На развилке гости часто сворачивали к старому мосту по ошибке. В журнале была отдельная строка «неверные повороты». Сначала действовал прежний способ (карта у старта). В ста наблюдениях отметку в этой строке поставили 24 раз. Затем появился новый вариант (стрелки на развилке). На следующую сотню наблюдений пришлось 8 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. В выходные на развилке появился экскурсовод. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Өзен бойындағы бағыт» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Журналда «қате бұрылыстар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (бастапқы нүктедегі карта). Алғашқы жүз бақылаудың ішінде осы жолға 24 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жол айрығындағы бағыттауыштар). Келесі жүз бақылауда 8 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Riverside trail” team checked its impressions against a log. Visitors often took the wrong turn towards the old bridge. The log had a separate line for “wrong turns”. The first method was a map at the start. In a hundred observations that line was marked 24 times. The team then introduced arrows at the fork. In the next hundred observations there were 8 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. A guide started helping visitors at the fork on weekends. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

@@ -254,7 +254,8 @@ _SearchResult _find(List<_Entry> entries, String subject, String text) {
     var count = 0;
     for (final term in terms) {
       if (_matches(entry.primary, term)) {
-        score += 4;
+        // A date in a drill prompt should not outrank a lesson explaining it.
+        score += years.contains(term) ? 2 : 4;
       } else if (_matches(entry.secondary, term)) {
         score += 2;
       } else {

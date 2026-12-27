@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-1-6-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Өзен бойындағы бағыт». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Riverside trail». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "стрелки на развилке",
+        "kk": "жол айрығындағы бағыттауыштар",
+        "en": "arrows at the fork"
+      },
+      {
+        "ru": "карта у старта",
+        "kk": "бастапқы нүктедегі карта",
+        "en": "a map at the start"
+      },
+      {
+        "ru": "световой сигнал",
+        "kk": "жарық белгісі",
+        "en": "a light signal"
+      },
+      {
+        "ru": "порядок имён на бумаге",
+        "kk": "қағаздағы есімдер реті",
+        "en": "a printed speaking order"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — стрелки на развилке. В выходные на развилке появился экскурсовод.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (жол айрығындағы бағыттауыштар). Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.",
+      "en": "The writers wanted everyone to adopt arrows at the fork. A guide started helping visitors at the fork on weekends."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки · Письма в редакцию",
+        "kk": "Өзен бойындағы бағыт · Редакцияға хаттар",
+        "en": "Riverside trail · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Маршрут у реки», описана такая ситуация. На развилке гости часто сворачивали к старому мосту по ошибке. Прежнее решение (карта у старта) заменили новым (стрелки на развилке). В отчёте показатель «неверные повороты» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В выходные на развилке появился экскурсовод.\n\nВторое письмо пришло из проекта «Радиостудия». Во время записи ведущие иногда начинали говорить одновременно. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (порядок имён на бумаге), во второй опробовали новый (световой сигнал). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «наложения голосов» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Өзен бойындағы бағыт» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Бұрынғы шешімнің (бастапқы нүктедегі карта) орнына жаңа тәсіл енгізілді (жол айрығындағы бағыттауыштар). Есепте «қате бұрылыстар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\n\nЕкінші хат «Радиостудия» жобасынан келді. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қағаздағы есімдер реті), ал екінші топ жаңа нұсқаны сынады (жарық белгісі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «дауыстардың қабаттасуы» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Riverside trail”, described a problem. Visitors often took the wrong turn towards the old bridge. The club replaced a map at the start with arrows at the fork. The reported figure for “wrong turns” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. A guide started helping visitors at the fork on weekends.\n\nThe second letter came from “Radio studio”. Presenters sometimes started speaking at the same time during recording. This team tested things differently. For one week they compared two approaches side by side. One group used a printed speaking order while the other tried a light signal. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “overlapping voices” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-6-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». О какой проблеме написали во втором письме?",
+      "kk": "«Өзен бойындағы бағыт». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Riverside trail». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Во время записи ведущие иногда начинали говорить одновременно.",
+        "kk": "Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын.",
+        "en": "Presenters sometimes started speaking at the same time during recording."
+      },
+      {
+        "ru": "На развилке гости часто сворачивали к старому мосту по ошибке.",
+        "kk": "Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын.",
+        "en": "Visitors often took the wrong turn towards the old bridge."
+      },
+      {
+        "ru": "Взрослые романы попадали на полку детских сказок.",
+        "kk": "Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді.",
+        "en": "Novels for adults ended up on the shelf for children's stories."
+      },
+      {
+        "ru": "Актёры за ширмой опаздывали с выходом фигурок.",
+        "kk": "Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді.",
+        "en": "Performers behind the screen were late moving puppets into view."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Во время записи ведущие иногда начинали говорить одновременно.",
+      "kk": "Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын.",
+      "en": "Presenters sometimes started speaking at the same time during recording."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки · Письма в редакцию",
+        "kk": "Өзен бойындағы бағыт · Редакцияға хаттар",
+        "en": "Riverside trail · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Маршрут у реки», описана такая ситуация. На развилке гости часто сворачивали к старому мосту по ошибке. Прежнее решение (карта у старта) заменили новым (стрелки на развилке). В отчёте показатель «неверные повороты» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В выходные на развилке появился экскурсовод.\n\nВторое письмо пришло из проекта «Радиостудия». Во время записи ведущие иногда начинали говорить одновременно. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (порядок имён на бумаге), во второй опробовали новый (световой сигнал). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «наложения голосов» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Өзен бойындағы бағыт» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Бұрынғы шешімнің (бастапқы нүктедегі карта) орнына жаңа тәсіл енгізілді (жол айрығындағы бағыттауыштар). Есепте «қате бұрылыстар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\n\nЕкінші хат «Радиостудия» жобасынан келді. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қағаздағы есімдер реті), ал екінші топ жаңа нұсқаны сынады (жарық белгісі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «дауыстардың қабаттасуы» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Riverside trail”, described a problem. Visitors often took the wrong turn towards the old bridge. The club replaced a map at the start with arrows at the fork. The reported figure for “wrong turns” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. A guide started helping visitors at the fork on weekends.\n\nThe second letter came from “Radio studio”. Presenters sometimes started speaking at the same time during recording. This team tested things differently. For one week they compared two approaches side by side. One group used a printed speaking order while the other tried a light signal. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “overlapping voices” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-6-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Өзен бойындағы бағыт». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Riverside trail». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "стрелки на развилке",
+        "kk": "жол айрығындағы бағыттауыштар",
+        "en": "arrows at the fork"
+      },
+      {
+        "ru": "световой сигнал",
+        "kk": "жарық белгісі",
+        "en": "a light signal"
+      },
+      {
+        "ru": "порядок имён на бумаге",
+        "kk": "қағаздағы есімдер реті",
+        "en": "a printed speaking order"
+      },
+      {
+        "ru": "карта у старта",
+        "kk": "бастапқы нүктедегі карта",
+        "en": "a map at the start"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — световой сигнал.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (жарық белгісі).",
+      "en": "After the exchange group one used a light signal."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки · Письма в редакцию",
+        "kk": "Өзен бойындағы бағыт · Редакцияға хаттар",
+        "en": "Riverside trail · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Маршрут у реки», описана такая ситуация. На развилке гости часто сворачивали к старому мосту по ошибке. Прежнее решение (карта у старта) заменили новым (стрелки на развилке). В отчёте показатель «неверные повороты» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В выходные на развилке появился экскурсовод.\n\nВторое письмо пришло из проекта «Радиостудия». Во время записи ведущие иногда начинали говорить одновременно. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (порядок имён на бумаге), во второй опробовали новый (световой сигнал). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «наложения голосов» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Өзен бойындағы бағыт» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Бұрынғы шешімнің (бастапқы нүктедегі карта) орнына жаңа тәсіл енгізілді (жол айрығындағы бағыттауыштар). Есепте «қате бұрылыстар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\n\nЕкінші хат «Радиостудия» жобасынан келді. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қағаздағы есімдер реті), ал екінші топ жаңа нұсқаны сынады (жарық белгісі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «дауыстардың қабаттасуы» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Riverside trail”, described a problem. Visitors often took the wrong turn towards the old bridge. The club replaced a map at the start with arrows at the fork. The reported figure for “wrong turns” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. A guide started helping visitors at the fork on weekends.\n\nThe second letter came from “Radio studio”. Presenters sometimes started speaking at the same time during recording. This team tested things differently. For one week they compared two approaches side by side. One group used a printed speaking order while the other tried a light signal. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “overlapping voices” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-6-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». Какую функцию выполняет приписка?",
+      "kk": "«Өзен бойындағы бағыт». Қосымша ескертудің қызметі қандай?",
+      "en": "«Riverside trail». What is the purpose of the short note?"
+    },
+    "options": [
+      {
+        "ru": "Подтверждает точную причину",
+        "kk": "Нақты себепті растайды",
+        "en": "It proves causation"
+      },
+      {
+        "ru": "Даёт другое возможное объяснение",
+        "kk": "Басқа ықтимал себеп береді",
+        "en": "It suggests another explanation"
+      },
+      {
+        "ru": "Называет дату издания",
+        "kk": "Басылым күнін атайды",
+        "en": "It dates the issue"
+      },
+      {
+        "ru": "Представляет второй проект",
+        "kk": "Екінші жобамен таныстырады",
+        "en": "It introduces the other project"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Одновременно с методом изменились и условия.",
+      "kk": "Әдіспен бірге жағдай да өзгерген.",
+      "en": "Conditions changed alongside the method."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки · Письма в редакцию",
+        "kk": "Өзен бойындағы бағыт · Редакцияға хаттар",
+        "en": "Riverside trail · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Маршрут у реки», описана такая ситуация. На развилке гости часто сворачивали к старому мосту по ошибке. Прежнее решение (карта у старта) заменили новым (стрелки на развилке). В отчёте показатель «неверные повороты» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В выходные на развилке появился экскурсовод.\n\nВторое письмо пришло из проекта «Радиостудия». Во время записи ведущие иногда начинали говорить одновременно. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (порядок имён на бумаге), во второй опробовали новый (световой сигнал). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «наложения голосов» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Өзен бойындағы бағыт» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Бұрынғы шешімнің (бастапқы нүктедегі карта) орнына жаңа тәсіл енгізілді (жол айрығындағы бағыттауыштар). Есепте «қате бұрылыстар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\n\nЕкінші хат «Радиостудия» жобасынан келді. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қағаздағы есімдер реті), ал екінші топ жаңа нұсқаны сынады (жарық белгісі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «дауыстардың қабаттасуы» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Riverside trail”, described a problem. Visitors often took the wrong turn towards the old bridge. The club replaced a map at the start with arrows at the fork. The reported figure for “wrong turns” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. A guide started helping visitors at the fork on weekends.\n\nThe second letter came from “Radio studio”. Presenters sometimes started speaking at the same time during recording. This team tested things differently. For one week they compared two approaches side by side. One group used a printed speaking order while the other tried a light signal. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “overlapping voices” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-6-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Өзен бойындағы бағыт». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Riverside trail». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "контроль преподавателя",
+        "kk": "мұғалім бақылауы",
+        "en": "teacher supervision"
+      },
+      {
+        "ru": "присутствие экскурсовода",
+        "kk": "жетекшінің болуы",
+        "en": "presence of a guide"
+      },
+      {
+        "ru": "предварительная сортировка",
+        "kk": "алдын ала сұрыптау",
+        "en": "advance sorting"
+      },
+      {
+        "ru": "влажность воздуха",
+        "kk": "ауа ылғалдылығы",
+        "en": "air humidity"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В выходные на развилке появился экскурсовод.",
+      "kk": "Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.",
+      "en": "A guide started helping visitors at the fork on weekends."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки · Письма в редакцию",
+        "kk": "Өзен бойындағы бағыт · Редакцияға хаттар",
+        "en": "Riverside trail · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Маршрут у реки», описана такая ситуация. На развилке гости часто сворачивали к старому мосту по ошибке. Прежнее решение (карта у старта) заменили новым (стрелки на развилке). В отчёте показатель «неверные повороты» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В выходные на развилке появился экскурсовод.\n\nВторое письмо пришло из проекта «Радиостудия». Во время записи ведущие иногда начинали говорить одновременно. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (порядок имён на бумаге), во второй опробовали новый (световой сигнал). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «наложения голосов» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Өзен бойындағы бағыт» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Бұрынғы шешімнің (бастапқы нүктедегі карта) орнына жаңа тәсіл енгізілді (жол айрығындағы бағыттауыштар). Есепте «қате бұрылыстар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\n\nЕкінші хат «Радиостудия» жобасынан келді. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қағаздағы есімдер реті), ал екінші топ жаңа нұсқаны сынады (жарық белгісі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «дауыстардың қабаттасуы» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Riverside trail”, described a problem. Visitors often took the wrong turn towards the old bridge. The club replaced a map at the start with arrows at the fork. The reported figure for “wrong turns” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. A guide started helping visitors at the fork on weekends.\n\nThe second letter came from “Radio studio”. Presenters sometimes started speaking at the same time during recording. This team tested things differently. For one week they compared two approaches side by side. One group used a printed speaking order while the other tried a light signal. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “overlapping voices” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

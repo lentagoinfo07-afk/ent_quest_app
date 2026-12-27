@@ -109,7 +109,7 @@ function call(
 Deno.test("Server packages only bilingual course and grade-five material", () => {
   for (const lang of ["kk", "ru"] as const) {
     const inLanguage = corpus.filter((e) => e.lang === lang);
-    assert(inLanguage.length === 624);
+    assert(inLanguage.length === 1624);
     for (const row of inLanguage) {
       assert(!prohibited(row.explanation) && !prohibited(row.prompt), row.id);
       const q = {

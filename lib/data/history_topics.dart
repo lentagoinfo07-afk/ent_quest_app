@@ -10,7 +10,9 @@ Future<List<Map<String, dynamic>>> courseHistoryTopics(
   final lang = kk ? 'kk' : 'ru';
   final loaded = await Future.wait([
     for (final ref in lessons)
-      if (ref.subject == 'history') ref.load(),
+      if (ref.subject == 'history' &&
+          ref.ids.any((id) => id.startsWith('his-')))
+        ref.load(),
   ]);
   final questions = {
     for (final l in loaded)
@@ -132,6 +134,27 @@ Future<Map<String, dynamic>> historyBook(ContentBundle catalog, bool kk) async {
   );
   final lang = kk ? 'kk' : 'ru';
   final byNumber = {for (final row in data['items']) row['number']: row};
+  for (final topic in byNumber.values) {
+    final patch = catalog.historyEdits[historyMediaId(topic['number'])];
+    if (patch == null) continue;
+    topic['title'] = patch['title']?[lang] ?? topic['title'];
+    final description = patch['media']?[lang]?['description'];
+    if (description is String && description.trim().isNotEmpty) {
+      topic['answer'] = description;
+    }
+    if (patch['questions'] != null) {
+      topic['quiz'] = [
+        for (final q in patch['questions'])
+          <String, dynamic>{
+            'prompt': q['prompt'][lang],
+            'options': [for (final o in q['options']) o[lang]],
+            'correct': q['options'][q['correctIndex']][lang],
+            if ((q['explanation']?[lang] ?? '') != '')
+              'explanation': q['explanation'][lang],
+          },
+      ];
+    }
+  }
   for (final ref in catalog.historyCases) {
     final topic = byNumber[ref.id.substring('history-case-'.length)];
     if (topic == null) continue;

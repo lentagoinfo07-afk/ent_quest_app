@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-3-2-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Көлеңке театры». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Shadow theatre». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "защитный экран от солнца",
+        "kk": "күннен қорғайтын қалқан",
+        "en": "a sun shield"
+      },
+      {
+        "ru": "устная команда",
+        "kk": "ауызша бұйрық",
+        "en": "a spoken cue"
+      },
+      {
+        "ru": "открытый стеллаж",
+        "kk": "ашық сөре",
+        "en": "an open rack"
+      },
+      {
+        "ru": "метки в музыкальной записи",
+        "kk": "музыка жазбасындағы белгілер",
+        "en": "cues in the soundtrack"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — метки в музыкальной записи. Перед второй серией показов провели дополнительные репетиции.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (музыка жазбасындағы белгілер). Екінші көрсетілімдер алдында қосымша дайындық өтті.",
+      "en": "The writers wanted everyone to adopt cues in the soundtrack. The cast had extra rehearsals before the second run."
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней · Письма в редакцию",
+        "kk": "Көлеңке театры · Редакцияға хаттар",
+        "en": "Shadow theatre · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Театр теней», описана такая ситуация. Актёры за ширмой опаздывали с выходом фигурок. Прежнее решение (устная команда) заменили новым (метки в музыкальной записи). В отчёте показатель «запоздалые выходы» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Перед второй серией показов провели дополнительные репетиции.\n\nВторое письмо пришло из проекта «Кружок керамики». Изделия трескались при сушке у окна. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (открытый стеллаж), во второй опробовали новый (защитный экран от солнца). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «трещины при сушке» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Көлеңке театры» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Бұрынғы шешімнің (ауызша бұйрық) орнына жаңа тәсіл енгізілді (музыка жазбасындағы белгілер). Есепте «кеш шыққан көріністер» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші көрсетілімдер алдында қосымша дайындық өтті.\n\nЕкінші хат «Керамика үйірмесі» жобасынан келді. Терезе алдында кепкен бұйымдар жарылып кететін. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ашық сөре), ал екінші топ жаңа нұсқаны сынады (күннен қорғайтын қалқан). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «кептіру кезіндегі жарықтар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Shadow theatre”, described a problem. Performers behind the screen were late moving puppets into view. The club replaced a spoken cue with cues in the soundtrack. The reported figure for “late entrances” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The cast had extra rehearsals before the second run.\n\nThe second letter came from “Pottery club”. Pieces cracked while drying by the window. This team tested things differently. For one week they compared two approaches side by side. One group used an open rack while the other tried a sun shield. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “drying cracks” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-2-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». О какой проблеме написали во втором письме?",
+      "kk": "«Көлеңке театры». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Shadow theatre». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "В контейнер для бумаги часто бросали упаковку с пластиком.",
+        "kk": "Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын.",
+        "en": "People put plastic-lined packaging in the paper bin."
+      },
+      {
+        "ru": "Актёры за ширмой опаздывали с выходом фигурок.",
+        "kk": "Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді.",
+        "en": "Performers behind the screen were late moving puppets into view."
+      },
+      {
+        "ru": "На вечерних занятиях участники неверно ориентировали карту неба.",
+        "kk": "Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді.",
+        "en": "Participants held their star charts the wrong way round at night."
+      },
+      {
+        "ru": "Изделия трескались при сушке у окна.",
+        "kk": "Терезе алдында кепкен бұйымдар жарылып кететін.",
+        "en": "Pieces cracked while drying by the window."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Изделия трескались при сушке у окна.",
+      "kk": "Терезе алдында кепкен бұйымдар жарылып кететін.",
+      "en": "Pieces cracked while drying by the window."
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней · Письма в редакцию",
+        "kk": "Көлеңке театры · Редакцияға хаттар",
+        "en": "Shadow theatre · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Театр теней», описана такая ситуация. Актёры за ширмой опаздывали с выходом фигурок. Прежнее решение (устная команда) заменили новым (метки в музыкальной записи). В отчёте показатель «запоздалые выходы» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Перед второй серией показов провели дополнительные репетиции.\n\nВторое письмо пришло из проекта «Кружок керамики». Изделия трескались при сушке у окна. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (открытый стеллаж), во второй опробовали новый (защитный экран от солнца). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «трещины при сушке» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Көлеңке театры» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Бұрынғы шешімнің (ауызша бұйрық) орнына жаңа тәсіл енгізілді (музыка жазбасындағы белгілер). Есепте «кеш шыққан көріністер» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші көрсетілімдер алдында қосымша дайындық өтті.\n\nЕкінші хат «Керамика үйірмесі» жобасынан келді. Терезе алдында кепкен бұйымдар жарылып кететін. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ашық сөре), ал екінші топ жаңа нұсқаны сынады (күннен қорғайтын қалқан). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «кептіру кезіндегі жарықтар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Shadow theatre”, described a problem. Performers behind the screen were late moving puppets into view. The club replaced a spoken cue with cues in the soundtrack. The reported figure for “late entrances” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The cast had extra rehearsals before the second run.\n\nThe second letter came from “Pottery club”. Pieces cracked while drying by the window. This team tested things differently. For one week they compared two approaches side by side. One group used an open rack while the other tried a sun shield. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “drying cracks” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-2-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Көлеңке театры». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Shadow theatre». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "метки в музыкальной записи",
+        "kk": "музыка жазбасындағы белгілер",
+        "en": "cues in the soundtrack"
+      },
+      {
+        "ru": "открытый стеллаж",
+        "kk": "ашық сөре",
+        "en": "an open rack"
+      },
+      {
+        "ru": "устная команда",
+        "kk": "ауызша бұйрық",
+        "en": "a spoken cue"
+      },
+      {
+        "ru": "защитный экран от солнца",
+        "kk": "күннен қорғайтын қалқан",
+        "en": "a sun shield"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — защитный экран от солнца.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (күннен қорғайтын қалқан).",
+      "en": "After the exchange group one used a sun shield."
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней · Письма в редакцию",
+        "kk": "Көлеңке театры · Редакцияға хаттар",
+        "en": "Shadow theatre · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Театр теней», описана такая ситуация. Актёры за ширмой опаздывали с выходом фигурок. Прежнее решение (устная команда) заменили новым (метки в музыкальной записи). В отчёте показатель «запоздалые выходы» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Перед второй серией показов провели дополнительные репетиции.\n\nВторое письмо пришло из проекта «Кружок керамики». Изделия трескались при сушке у окна. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (открытый стеллаж), во второй опробовали новый (защитный экран от солнца). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «трещины при сушке» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Көлеңке театры» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Бұрынғы шешімнің (ауызша бұйрық) орнына жаңа тәсіл енгізілді (музыка жазбасындағы белгілер). Есепте «кеш шыққан көріністер» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші көрсетілімдер алдында қосымша дайындық өтті.\n\nЕкінші хат «Керамика үйірмесі» жобасынан келді. Терезе алдында кепкен бұйымдар жарылып кететін. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ашық сөре), ал екінші топ жаңа нұсқаны сынады (күннен қорғайтын қалқан). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «кептіру кезіндегі жарықтар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Shadow theatre”, described a problem. Performers behind the screen were late moving puppets into view. The club replaced a spoken cue with cues in the soundtrack. The reported figure for “late entrances” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The cast had extra rehearsals before the second run.\n\nThe second letter came from “Pottery club”. Pieces cracked while drying by the window. This team tested things differently. For one week they compared two approaches side by side. One group used an open rack while the other tried a sun shield. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “drying cracks” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-2-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». Зачем группы поменялись способами?",
+      "kk": "«Көлеңке театры». Топтар неліктен әдістерін алмастырды?",
+      "en": "«Shadow theatre». Why did the groups swap methods?"
+    },
+    "options": [
+      {
+        "ru": "Сократить число участников",
+        "kk": "Қатысушыларды азайту",
+        "en": "To reduce group sizes"
+      },
+      {
+        "ru": "Скрыть ошибку",
+        "kk": "Қатені жасыру",
+        "en": "To hide an error"
+      },
+      {
+        "ru": "Заменить редактора",
+        "kk": "Редакторды ауыстыру",
+        "en": "To replace the editor"
+      },
+      {
+        "ru": "Проверить влияние опыта",
+        "kk": "Тәжірибе әсерін тексеру",
+        "en": "To check the effect of experience"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Сравнивали методы в обеих группах, чтобы отделить эффект метода от опыта группы.",
+      "kk": "Әдіс ықпалын топ тәжірибесінен ажырату үшін екі топта да салыстырды.",
+      "en": "Both groups tried both methods to distinguish experience from the method itself."
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней · Письма в редакцию",
+        "kk": "Көлеңке театры · Редакцияға хаттар",
+        "en": "Shadow theatre · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Театр теней», описана такая ситуация. Актёры за ширмой опаздывали с выходом фигурок. Прежнее решение (устная команда) заменили новым (метки в музыкальной записи). В отчёте показатель «запоздалые выходы» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Перед второй серией показов провели дополнительные репетиции.\n\nВторое письмо пришло из проекта «Кружок керамики». Изделия трескались при сушке у окна. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (открытый стеллаж), во второй опробовали новый (защитный экран от солнца). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «трещины при сушке» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Көлеңке театры» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Бұрынғы шешімнің (ауызша бұйрық) орнына жаңа тәсіл енгізілді (музыка жазбасындағы белгілер). Есепте «кеш шыққан көріністер» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші көрсетілімдер алдында қосымша дайындық өтті.\n\nЕкінші хат «Керамика үйірмесі» жобасынан келді. Терезе алдында кепкен бұйымдар жарылып кететін. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ашық сөре), ал екінші топ жаңа нұсқаны сынады (күннен қорғайтын қалқан). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «кептіру кезіндегі жарықтар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Shadow theatre”, described a problem. Performers behind the screen were late moving puppets into view. The club replaced a spoken cue with cues in the soundtrack. The reported figure for “late entrances” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The cast had extra rehearsals before the second run.\n\nThe second letter came from “Pottery club”. Pieces cracked while drying by the window. This team tested things differently. For one week they compared two approaches side by side. One group used an open rack while the other tried a sun shield. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “drying cracks” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-2-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Көлеңке театры». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Shadow theatre». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "материал упаковки",
+        "kk": "қаптама материалы",
+        "en": "packaging material"
+      },
+      {
+        "ru": "число смен",
+        "kk": "ауысым саны",
+        "en": "number of shifts"
+      },
+      {
+        "ru": "стаж сотрудников",
+        "kk": "қызметкерлер өтілі",
+        "en": "staff experience"
+      },
+      {
+        "ru": "число репетиций",
+        "kk": "дайындық саны",
+        "en": "number of rehearsals"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Перед второй серией показов провели дополнительные репетиции.",
+      "kk": "Екінші көрсетілімдер алдында қосымша дайындық өтті.",
+      "en": "The cast had extra rehearsals before the second run."
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней · Письма в редакцию",
+        "kk": "Көлеңке театры · Редакцияға хаттар",
+        "en": "Shadow theatre · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Театр теней», описана такая ситуация. Актёры за ширмой опаздывали с выходом фигурок. Прежнее решение (устная команда) заменили новым (метки в музыкальной записи). В отчёте показатель «запоздалые выходы» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Перед второй серией показов провели дополнительные репетиции.\n\nВторое письмо пришло из проекта «Кружок керамики». Изделия трескались при сушке у окна. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (открытый стеллаж), во второй опробовали новый (защитный экран от солнца). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «трещины при сушке» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Көлеңке театры» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Бұрынғы шешімнің (ауызша бұйрық) орнына жаңа тәсіл енгізілді (музыка жазбасындағы белгілер). Есепте «кеш шыққан көріністер» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші көрсетілімдер алдында қосымша дайындық өтті.\n\nЕкінші хат «Керамика үйірмесі» жобасынан келді. Терезе алдында кепкен бұйымдар жарылып кететін. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ашық сөре), ал екінші топ жаңа нұсқаны сынады (күннен қорғайтын қалқан). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «кептіру кезіндегі жарықтар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Shadow theatre”, described a problem. Performers behind the screen were late moving puppets into view. The club replaced a spoken cue with cues in the soundtrack. The reported figure for “late entrances” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The cast had extra rehearsals before the second run.\n\nThe second letter came from “Pottery club”. Pieces cracked while drying by the window. This team tested things differently. For one week they compared two approaches side by side. One group used an open rack while the other tried a sun shield. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “drying cracks” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

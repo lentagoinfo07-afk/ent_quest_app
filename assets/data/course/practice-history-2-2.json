@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-2-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Микролит»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Микролит»",
+      "en": "Which detail belongs on the card «Microlith»"
+    },
+    "options": [
+      {
+        "ru": "приспособление для придания расплаву очертаний предмета",
+        "kk": "балқымаға бұйымның пішінін беретін жабдық",
+        "en": "device that shapes molten metal"
+      },
+      {
+        "ru": "изделия из обожжённой глины",
+        "kk": "күйдірілген саздан жасалған бұйымдар",
+        "en": "objects made of fired clay"
+      },
+      {
+        "ru": "миниатюрная каменная вставка в составное орудие",
+        "kk": "құрама құралға салынатын ұсақ тас",
+        "en": "small stone insert in a composite tool"
+      },
+      {
+        "ru": "получение отверстия вращением инструмента",
+        "kk": "құралды айналдырып тесік жасау",
+        "en": "making a hole by rotating a tool"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Микролит — миниатюрная каменная вставка в составное орудие.",
+      "kk": "Микролит — құрама құралға салынатын ұсақ тас.",
+      "en": "Microlith — small stone insert in a composite tool."
+    }
+  },
+  {
+    "id": "practice-history-2-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Керамика»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Керамика»",
+      "en": "Which detail belongs on the card «Ceramics»"
+    },
+    "options": [
+      {
+        "ru": "получение отверстия вращением инструмента",
+        "kk": "құралды айналдырып тесік жасау",
+        "en": "making a hole by rotating a tool"
+      },
+      {
+        "ru": "миниатюрная каменная вставка в составное орудие",
+        "kk": "құрама құралға салынатын ұсақ тас",
+        "en": "small stone insert in a composite tool"
+      },
+      {
+        "ru": "изделия из обожжённой глины",
+        "kk": "күйдірілген саздан жасалған бұйымдар",
+        "en": "objects made of fired clay"
+      },
+      {
+        "ru": "сплав меди с оловом",
+        "kk": "мыс пен қалайы қорытпасы",
+        "en": "alloy of copper and tin"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Керамика — изделия из обожжённой глины.",
+      "kk": "Керамика — күйдірілген саздан жасалған бұйымдар.",
+      "en": "Ceramics — objects made of fired clay."
+    }
+  },
+  {
+    "id": "practice-history-2-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Бронза»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Қола»",
+      "en": "Which detail belongs on the card «Bronze»"
+    },
+    "options": [
+      {
+        "ru": "сплав меди с оловом",
+        "kk": "мыс пен қалайы қорытпасы",
+        "en": "alloy of copper and tin"
+      },
+      {
+        "ru": "получение отверстия вращением инструмента",
+        "kk": "құралды айналдырып тесік жасау",
+        "en": "making a hole by rotating a tool"
+      },
+      {
+        "ru": "миниатюрная каменная вставка в составное орудие",
+        "kk": "құрама құралға салынатын ұсақ тас",
+        "en": "small stone insert in a composite tool"
+      },
+      {
+        "ru": "изделия из обожжённой глины",
+        "kk": "күйдірілген саздан жасалған бұйымдар",
+        "en": "objects made of fired clay"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Бронза — сплав меди с оловом.",
+      "kk": "Қола — мыс пен қалайы қорытпасы.",
+      "en": "Bronze — alloy of copper and tin."
+    }
+  },
+  {
+    "id": "practice-history-2-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Литейная форма»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Құю қалыбы»",
+      "en": "Which detail belongs on the card «Casting mould»"
+    },
+    "options": [
+      {
+        "ru": "получение отверстия вращением инструмента",
+        "kk": "құралды айналдырып тесік жасау",
+        "en": "making a hole by rotating a tool"
+      },
+      {
+        "ru": "приспособление для придания расплаву очертаний предмета",
+        "kk": "балқымаға бұйымның пішінін беретін жабдық",
+        "en": "device that shapes molten metal"
+      },
+      {
+        "ru": "изделия из обожжённой глины",
+        "kk": "күйдірілген саздан жасалған бұйымдар",
+        "en": "objects made of fired clay"
+      },
+      {
+        "ru": "сплав меди с оловом",
+        "kk": "мыс пен қалайы қорытпасы",
+        "en": "alloy of copper and tin"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Литейная форма — приспособление для придания расплаву очертаний предмета.",
+      "kk": "Құю қалыбы — балқымаға бұйымның пішінін беретін жабдық.",
+      "en": "Casting mould — device that shapes molten metal."
+    }
+  },
+  {
+    "id": "practice-history-2-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Сверление»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Бұрғылау»",
+      "en": "Which detail belongs on the card «Drilling»"
+    },
+    "options": [
+      {
+        "ru": "изделия из обожжённой глины",
+        "kk": "күйдірілген саздан жасалған бұйымдар",
+        "en": "objects made of fired clay"
+      },
+      {
+        "ru": "получение отверстия вращением инструмента",
+        "kk": "құралды айналдырып тесік жасау",
+        "en": "making a hole by rotating a tool"
+      },
+      {
+        "ru": "приспособление для придания расплаву очертаний предмета",
+        "kk": "балқымаға бұйымның пішінін беретін жабдық",
+        "en": "device that shapes molten metal"
+      },
+      {
+        "ru": "сплав меди с оловом",
+        "kk": "мыс пен қалайы қорытпасы",
+        "en": "alloy of copper and tin"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Сверление — получение отверстия вращением инструмента.",
+      "kk": "Бұрғылау — құралды айналдырып тесік жасау.",
+      "en": "Drilling — making a hole by rotating a tool."
+    }
+  }
+]

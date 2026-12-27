@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-2-7-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». Что команда хочет изменить по сравнению с прошлым сезоном?",
+      "kk": "«Фотокөрме». Топ өткен маусыммен салыстырғанда нені жаңартқысы келеді?",
+      "en": "«Photo exhibition». What does the team plan to try instead of last season’s approach?"
+    },
+    "options": [
+      {
+        "ru": "расписание на стене",
+        "kk": "қабырғадағы кесте",
+        "en": "a wall timetable"
+      },
+      {
+        "ru": "миниатюры на бюллетене",
+        "kk": "бюллетеньдегі шағын суреттер",
+        "en": "thumbnails on the ballot"
+      },
+      {
+        "ru": "список у выхода",
+        "kk": "шығаберістегі тізім",
+        "en": "a list by the exit"
+      },
+      {
+        "ru": "указатели времени в пути",
+        "kk": "жол уақытын көрсететін белгілер",
+        "en": "walking time signs"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Проблема описана в начале. При голосовании зрители путали номера соседних работ. Прежний способ — список у выхода. На смену ему предложен новый — миниатюры на бюллетене.",
+      "kk": "Мәселе басында айтылған. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Бұрынғы амал — шығаберістегі тізім. Жаңа ұсыныс — бюллетеньдегі шағын суреттер.",
+      "en": "The notice starts with the issue. Voters confused the numbers of neighbouring photographs. The previous approach was a list by the exit. Its proposed replacement is thumbnails on the ballot."
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий · Объявление",
+        "kk": "Фотокөрме · Хабарландыру",
+        "en": "Photo exhibition · Notice"
+      },
+      "body": {
+        "ru": "При голосовании зрители путали номера соседних работ. Поэтому команда «Выставка фотографий» приглашает помощников. В субботу в 12:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (список у выхода). Теперь проверяется новая идея — миниатюры на бюллетене. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Сол себепті «Фотокөрме» тобы көмекшілерді шақырады. Сенбі күні сағат 12:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (шығаберістегі тізім). Енді жаңа ұсыныс сыналады. Ол — бюллетеньдегі шағын суреттер. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Voters confused the numbers of neighbouring photographs. That is why the team behind “Photo exhibition” is inviting volunteers. On Saturday at 12:00 the coordinator will demonstrate the new approach. Last season the team used a list by the exit. The new proposal is thumbnails on the ballot. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-7-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». Какое действие прямо запрещено?",
+      "kk": "«Фотокөрме». Қай әрекетке тікелей тыйым салынған?",
+      "en": "«Photo exhibition». What is explicitly forbidden?"
+    },
+    "options": [
+      {
+        "ru": "Прийти без записи",
+        "kk": "Тіркелмей келу",
+        "en": "Attending without registration"
+      },
+      {
+        "ru": "Снимать лица",
+        "kk": "Адамдардың жүзін түсіру",
+        "en": "Photographing faces"
+      },
+      {
+        "ru": "Оставлять отзыв",
+        "kk": "Пікір қалдыру",
+        "en": "Giving feedback"
+      },
+      {
+        "ru": "Пройти инструктаж",
+        "kk": "Кіріспе сабақтан өту",
+        "en": "Taking the briefing"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий · Объявление",
+        "kk": "Фотокөрме · Хабарландыру",
+        "en": "Photo exhibition · Notice"
+      },
+      "body": {
+        "ru": "При голосовании зрители путали номера соседних работ. Поэтому команда «Выставка фотографий» приглашает помощников. В субботу в 12:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (список у выхода). Теперь проверяется новая идея — миниатюры на бюллетене. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Сол себепті «Фотокөрме» тобы көмекшілерді шақырады. Сенбі күні сағат 12:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (шығаберістегі тізім). Енді жаңа ұсыныс сыналады. Ол — бюллетеньдегі шағын суреттер. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Voters confused the numbers of neighbouring photographs. That is why the team behind “Photo exhibition” is inviting volunteers. On Saturday at 12:00 the coordinator will demonstrate the new approach. Last season the team used a list by the exit. The new proposal is thumbnails on the ballot. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-7-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». Что именно отмечали в журнале?",
+      "kk": "«Фотокөрме». Журналда нақты нені белгіледі?",
+      "en": "«Photo exhibition». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "трещины при сушке",
+        "kk": "кептіру кезіндегі жарықтар",
+        "en": "drying cracks"
+      },
+      {
+        "ru": "исправления номера в бюллетене",
+        "kk": "бюллетеньдегі нөмірді түзету",
+        "en": "corrected ballot numbers"
+      },
+      {
+        "ru": "запоздалые выходы",
+        "kk": "кеш шыққан көріністер",
+        "en": "late entrances"
+      },
+      {
+        "ru": "поиски дольше пяти минут",
+        "kk": "бес минуттан ұзақ іздеу",
+        "en": "searches lasting over five minutes"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Для этого выделили строку «исправления номера в бюллетене».",
+      "kk": "Оған «бюллетеньдегі нөмірді түзету» деген жол бөлінді.",
+      "en": "The dedicated line was for “corrected ballot numbers”."
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий · Записи группы",
+        "kk": "Фотокөрме · Топ жазбалары",
+        "en": "Photo exhibition · Team log"
+      },
+      "body": {
+        "ru": "Группа «Выставка фотографий» решила проверить впечатления с помощью журнала. При голосовании зрители путали номера соседних работ. В журнале была отдельная строка «исправления номера в бюллетене». Сначала действовал прежний способ (список у выхода). В ста наблюдениях отметку в этой строке поставили 29 раз. Затем появился новый вариант (миниатюры на бюллетене). На следующую сотню наблюдений пришлось 8 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Часть снимков отправили на другую выставку, и выбор сократился. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Фотокөрме» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Журналда «бюллетеньдегі нөмірді түзету» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (шығаберістегі тізім). Алғашқы жүз бақылаудың ішінде осы жолға 29 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (бюллетеньдегі шағын суреттер). Келесі жүз бақылауда 8 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Кей суреттер басқа көрмеге жіберіліп, таңдау азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Photo exhibition” team checked its impressions against a log. Voters confused the numbers of neighbouring photographs. The log had a separate line for “corrected ballot numbers”. The first method was a list by the exit. In a hundred observations that line was marked 29 times. The team then introduced thumbnails on the ballot. In the next hundred observations there were 8 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Some pictures went to another exhibition, leaving fewer choices. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-7-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». Сколько отметок было после изменения?",
+      "kk": "«Фотокөрме». Өзгерістен кейін неше белгі болды?",
+      "en": "«Photo exhibition». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "29",
+        "kk": "29",
+        "en": "29"
+      },
+      {
+        "ru": "37",
+        "kk": "37",
+        "en": "37"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Вторая сотня дала 8 отметок, первая — 29.",
+      "kk": "Екінші жүздікте 8, алғашқы жүздікте 29 белгі болды.",
+      "en": "The second hundred yielded 8 marks compared with 29 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий · Записи группы",
+        "kk": "Фотокөрме · Топ жазбалары",
+        "en": "Photo exhibition · Team log"
+      },
+      "body": {
+        "ru": "Группа «Выставка фотографий» решила проверить впечатления с помощью журнала. При голосовании зрители путали номера соседних работ. В журнале была отдельная строка «исправления номера в бюллетене». Сначала действовал прежний способ (список у выхода). В ста наблюдениях отметку в этой строке поставили 29 раз. Затем появился новый вариант (миниатюры на бюллетене). На следующую сотню наблюдений пришлось 8 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Часть снимков отправили на другую выставку, и выбор сократился. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Фотокөрме» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Журналда «бюллетеньдегі нөмірді түзету» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (шығаберістегі тізім). Алғашқы жүз бақылаудың ішінде осы жолға 29 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (бюллетеньдегі шағын суреттер). Келесі жүз бақылауда 8 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Кей суреттер басқа көрмеге жіберіліп, таңдау азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Photo exhibition” team checked its impressions against a log. Voters confused the numbers of neighbouring photographs. The log had a separate line for “corrected ballot numbers”. The first method was a list by the exit. In a hundred observations that line was marked 29 times. The team then introduced thumbnails on the ballot. In the next hundred observations there were 8 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Some pictures went to another exhibition, leaving fewer choices. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-7-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». Что помешало доказать причину изменения?",
+      "kk": "«Фотокөрме». Өзгерістің себебін дәлелдеуге не кедергі болды?",
+      "en": "«Photo exhibition». What prevented a causal conclusion?"
+    },
+    "options": [
+      {
+        "ru": "число репетиций",
+        "kk": "дайындық саны",
+        "en": "number of rehearsals"
+      },
+      {
+        "ru": "влажность воздуха",
+        "kk": "ауа ылғалдылығы",
+        "en": "air humidity"
+      },
+      {
+        "ru": "число снимков",
+        "kk": "суреттер саны",
+        "en": "number of photographs"
+      },
+      {
+        "ru": "загруженность зала",
+        "kk": "залдың толуы",
+        "en": "room occupancy"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Часть снимков отправили на другую выставку, и выбор сократился.",
+      "kk": "Кей суреттер басқа көрмеге жіберіліп, таңдау азайды.",
+      "en": "Some pictures went to another exhibition, leaving fewer choices."
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий · Записи группы",
+        "kk": "Фотокөрме · Топ жазбалары",
+        "en": "Photo exhibition · Team log"
+      },
+      "body": {
+        "ru": "Группа «Выставка фотографий» решила проверить впечатления с помощью журнала. При голосовании зрители путали номера соседних работ. В журнале была отдельная строка «исправления номера в бюллетене». Сначала действовал прежний способ (список у выхода). В ста наблюдениях отметку в этой строке поставили 29 раз. Затем появился новый вариант (миниатюры на бюллетене). На следующую сотню наблюдений пришлось 8 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Часть снимков отправили на другую выставку, и выбор сократился. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Фотокөрме» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Журналда «бюллетеньдегі нөмірді түзету» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (шығаберістегі тізім). Алғашқы жүз бақылаудың ішінде осы жолға 29 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (бюллетеньдегі шағын суреттер). Келесі жүз бақылауда 8 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Кей суреттер басқа көрмеге жіберіліп, таңдау азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Photo exhibition” team checked its impressions against a log. Voters confused the numbers of neighbouring photographs. The log had a separate line for “corrected ballot numbers”. The first method was a list by the exit. In a hundred observations that line was marked 29 times. The team then introduced thumbnails on the ballot. In the next hundred observations there were 8 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Some pictures went to another exhibition, leaving fewer choices. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

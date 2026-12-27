@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-4-1-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». Что будут проверять в субботу?",
+      "kk": "«Естеліктер мұрағаты». Сенбіде нені сынайды?",
+      "en": "«Memory archive». What will be tested on Saturday?"
+    },
+    "options": [
+      {
+        "ru": "обязательное поле в форме",
+        "kk": "нысандағы міндетті жол",
+        "en": "a mandatory form field"
+      },
+      {
+        "ru": "памятка в блокноте",
+        "kk": "дәптердегі еске салу",
+        "en": "a notebook reminder"
+      },
+      {
+        "ru": "общая тетрадь",
+        "kk": "ортақ дәптер",
+        "en": "a shared notebook"
+      },
+      {
+        "ru": "штамп на каждом конверте",
+        "kk": "әр қалтадағы мөр",
+        "en": "a stamp on each envelope"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Проблема описана в начале. В аудиозаписях интервью часто отсутствовало название села. Прежний способ — памятка в блокноте. На смену ему предложен новый — обязательное поле в форме.",
+      "kk": "Мәселе басында айтылған. Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Бұрынғы амал — дәптердегі еске салу. Жаңа ұсыныс — нысандағы міндетті жол.",
+      "en": "The notice starts with the issue. Interviews often lacked the village name. The previous approach was a notebook reminder. Its proposed replacement is a mandatory form field."
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний · Объявление",
+        "kk": "Естеліктер мұрағаты · Хабарландыру",
+        "en": "Memory archive · Notice"
+      },
+      "body": {
+        "ru": "В аудиозаписях интервью часто отсутствовало название села. Поэтому команда «Архив воспоминаний» приглашает помощников. В субботу в 9:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (памятка в блокноте). Теперь проверяется новая идея — обязательное поле в форме. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Сол себепті «Естеліктер мұрағаты» тобы көмекшілерді шақырады. Сенбі күні сағат 9:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (дәптердегі еске салу). Енді жаңа ұсыныс сыналады. Ол — нысандағы міндетті жол. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Interviews often lacked the village name. That is why the team behind “Memory archive” is inviting volunteers. On Saturday at 9:00 the coordinator will demonstrate the new approach. Last season the team used a notebook reminder. The new proposal is a mandatory form field. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-1-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». Кому разрешено заполнять лист?",
+      "kk": "«Естеліктер мұрағаты». Парақты кім толтыра алады?",
+      "en": "«Memory archive». Who may fill in a sheet?"
+    },
+    "options": [
+      {
+        "ru": "Прошедшим инструктаж",
+        "kk": "Кіріспе сабақтан өткендер",
+        "en": "People who completed the briefing"
+      },
+      {
+        "ru": "Всем зрителям",
+        "kk": "Барлық көрермен",
+        "en": "All spectators"
+      },
+      {
+        "ru": "Только фотографам",
+        "kk": "Тек фотографтар",
+        "en": "Only photographers"
+      },
+      {
+        "ru": "Только авторам отзывов",
+        "kk": "Тек пікір жазғандар",
+        "en": "Only feedback writers"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний · Объявление",
+        "kk": "Естеліктер мұрағаты · Хабарландыру",
+        "en": "Memory archive · Notice"
+      },
+      "body": {
+        "ru": "В аудиозаписях интервью часто отсутствовало название села. Поэтому команда «Архив воспоминаний» приглашает помощников. В субботу в 9:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (памятка в блокноте). Теперь проверяется новая идея — обязательное поле в форме. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Сол себепті «Естеліктер мұрағаты» тобы көмекшілерді шақырады. Сенбі күні сағат 9:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (дәптердегі еске салу). Енді жаңа ұсыныс сыналады. Ол — нысандағы міндетті жол. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Interviews often lacked the village name. That is why the team behind “Memory archive” is inviting volunteers. On Saturday at 9:00 the coordinator will demonstrate the new approach. Last season the team used a notebook reminder. The new proposal is a mandatory form field. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-1-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». Что именно отмечали в журнале?",
+      "kk": "«Естеліктер мұрағаты». Журналда нақты нені белгіледі?",
+      "en": "«Memory archive». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "пропуски названия села",
+        "kk": "ауыл атауының болмауы",
+        "en": "missing village names"
+      },
+      {
+        "ru": "нарушения границ стоянки",
+        "kk": "тұрақ шегінен шығу",
+        "en": "parking boundary violations"
+      },
+      {
+        "ru": "поиски дольше пяти минут",
+        "kk": "бес минуттан ұзақ іздеу",
+        "en": "searches lasting over five minutes"
+      },
+      {
+        "ru": "наложения голосов",
+        "kk": "дауыстардың қабаттасуы",
+        "en": "overlapping voices"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Для этого выделили строку «пропуски названия села».",
+      "kk": "Оған «ауыл атауының болмауы» деген жол бөлінді.",
+      "en": "The dedicated line was for “missing village names”."
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний · Записи группы",
+        "kk": "Естеліктер мұрағаты · Топ жазбалары",
+        "en": "Memory archive · Team log"
+      },
+      "body": {
+        "ru": "Группа «Архив воспоминаний» решила проверить впечатления с помощью журнала. В аудиозаписях интервью часто отсутствовало название села. В журнале была отдельная строка «пропуски названия села». Сначала действовал прежний способ (памятка в блокноте). В ста наблюдениях отметку в этой строке поставили 34 раз. Затем появился новый вариант (обязательное поле в форме). На следующую сотню наблюдений пришлось 8 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Новые интервью записывали только опытные сотрудники. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Естеліктер мұрағаты» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Журналда «ауыл атауының болмауы» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (дәптердегі еске салу). Алғашқы жүз бақылаудың ішінде осы жолға 34 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (нысандағы міндетті жол). Келесі жүз бақылауда 8 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Memory archive” team checked its impressions against a log. Interviews often lacked the village name. The log had a separate line for “missing village names”. The first method was a notebook reminder. In a hundred observations that line was marked 34 times. The team then introduced a mandatory form field. In the next hundred observations there were 8 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Only experienced staff recorded the new interviews. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-1-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». Сколько отметок было после изменения?",
+      "kk": "«Естеліктер мұрағаты». Өзгерістен кейін неше белгі болды?",
+      "en": "«Memory archive». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "34",
+        "kk": "34",
+        "en": "34"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "42",
+        "kk": "42",
+        "en": "42"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Вторая сотня дала 8 отметок, первая — 34.",
+      "kk": "Екінші жүздікте 8, алғашқы жүздікте 34 белгі болды.",
+      "en": "The second hundred yielded 8 marks compared with 34 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний · Записи группы",
+        "kk": "Естеліктер мұрағаты · Топ жазбалары",
+        "en": "Memory archive · Team log"
+      },
+      "body": {
+        "ru": "Группа «Архив воспоминаний» решила проверить впечатления с помощью журнала. В аудиозаписях интервью часто отсутствовало название села. В журнале была отдельная строка «пропуски названия села». Сначала действовал прежний способ (памятка в блокноте). В ста наблюдениях отметку в этой строке поставили 34 раз. Затем появился новый вариант (обязательное поле в форме). На следующую сотню наблюдений пришлось 8 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Новые интервью записывали только опытные сотрудники. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Естеліктер мұрағаты» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Журналда «ауыл атауының болмауы» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (дәптердегі еске салу). Алғашқы жүз бақылаудың ішінде осы жолға 34 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (нысандағы міндетті жол). Келесі жүз бақылауда 8 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Memory archive” team checked its impressions against a log. Interviews often lacked the village name. The log had a separate line for “missing village names”. The first method was a notebook reminder. In a hundred observations that line was marked 34 times. The team then introduced a mandatory form field. In the next hundred observations there were 8 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Only experienced staff recorded the new interviews. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-1-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». Почему первый день оставили?",
+      "kk": "«Естеліктер мұрағаты». Бірінші күнді неге қалдырды?",
+      "en": "«Memory archive». Why was the first day retained?"
+    },
+    "options": [
+      {
+        "ru": "Исключение не согласовали заранее",
+        "kk": "Алып тастау алдын ала келісілмеді",
+        "en": "No exclusion was agreed in advance"
+      },
+      {
+        "ru": "Все результаты равны",
+        "kk": "Нәтиже бірдей",
+        "en": "All results matched"
+      },
+      {
+        "ru": "Журнал потеряли",
+        "kk": "Журнал жоғалды",
+        "en": "The log was lost"
+      },
+      {
+        "ru": "Других дней не было",
+        "kk": "Басқа күн болмады",
+        "en": "It was the only day"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Редактор отверг изменение правил после сбора данных.",
+      "kk": "Редактор дерек жиналған соң ережені өзгертуді қолдамады.",
+      "en": "The editor opposed changing the rules after collection."
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний · Записи группы",
+        "kk": "Естеліктер мұрағаты · Топ жазбалары",
+        "en": "Memory archive · Team log"
+      },
+      "body": {
+        "ru": "Группа «Архив воспоминаний» решила проверить впечатления с помощью журнала. В аудиозаписях интервью часто отсутствовало название села. В журнале была отдельная строка «пропуски названия села». Сначала действовал прежний способ (памятка в блокноте). В ста наблюдениях отметку в этой строке поставили 34 раз. Затем появился новый вариант (обязательное поле в форме). На следующую сотню наблюдений пришлось 8 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Новые интервью записывали только опытные сотрудники. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Естеліктер мұрағаты» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Журналда «ауыл атауының болмауы» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (дәптердегі еске салу). Алғашқы жүз бақылаудың ішінде осы жолға 34 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (нысандағы міндетті жол). Келесі жүз бақылауда 8 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Memory archive” team checked its impressions against a log. Interviews often lacked the village name. The log had a separate line for “missing village names”. The first method was a notebook reminder. In a hundred observations that line was marked 34 times. The team then introduced a mandatory form field. In the next hundred observations there were 8 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Only experienced staff recorded the new interviews. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

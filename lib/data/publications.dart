@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'package:flutter/foundation.dart' show listEquals;
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -54,6 +55,7 @@ class Publications {
       for (final e in entries.entries) {
         final patch = e.value;
         if (e.key == 'notice' || patch['section'] != s['id']) continue;
+        final original = list.where((l) => l['id'] == e.key).firstOrNull;
         list.removeWhere((l) => l['id'] == e.key);
         if (patch['hidden'] == true) continue;
         final questions = patch['questions'] as List;
@@ -66,10 +68,18 @@ class Publications {
             )) {
           throw const FormatException('Invalid quiz');
         }
+        // A title, translation or video edit must not change exam selection.
+        // Positional metadata is only valid for the same question sequence.
+        final ids = [for (final q in questions) q['id']];
+        final unchanged =
+            original != null && listEquals(original['ids'] as List, ids);
         list.add(<String, dynamic>{
           ...patch,
+          for (final key in ['levels', 'domains', 'passages', 'skills'])
+            if (unchanged && !patch.containsKey(key) && original[key] != null)
+              key: original[key],
           'id': e.key,
-          'ids': [for (final q in questions) q['id']],
+          'ids': ids,
         });
       }
       list.sort(
@@ -82,6 +92,12 @@ class Publications {
         throw const FormatException('Missing subject');
       }
     }
+    data['historyEdits'] = <String, dynamic>{
+      for (final e in entries.entries)
+        if (e.key.startsWith('history-media-') ||
+            e.key.startsWith('history-case-'))
+          e.key: e.value,
+    };
     return data;
   }
 

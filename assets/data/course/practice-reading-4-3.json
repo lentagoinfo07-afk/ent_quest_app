@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-4-3-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов». Какой способ упомянут как прежний?",
+      "kk": "«Велосипед жалдау». Бұрынғы тәсіл қайсы?",
+      "en": "«Bicycle hire». Which approach was used before?"
+    },
+    "options": [
+      {
+        "ru": "яркая разметка на асфальте",
+        "kk": "асфальттағы ашық түсті сызықтар",
+        "en": "bright pavement markings"
+      },
+      {
+        "ru": "план зала у входа",
+        "kk": "кіреберістегі зал сызбасы",
+        "en": "a floor plan at the entrance"
+      },
+      {
+        "ru": "цветные метки на столах",
+        "kk": "үстелдегі түрлі түсті белгілер",
+        "en": "colour markers on tables"
+      },
+      {
+        "ru": "схема в приложении",
+        "kk": "қосымшадағы сызба",
+        "en": "an in-app diagram"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Проблема описана в начале. Прокатные велосипеды оставляли за пределами стоянки. Прежний способ — схема в приложении. На смену ему предложен новый — яркая разметка на асфальте.",
+      "kk": "Мәселе басында айтылған. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Бұрынғы амал — қосымшадағы сызба. Жаңа ұсыныс — асфальттағы ашық түсті сызықтар.",
+      "en": "The notice starts with the issue. Rental bicycles were left outside the parking area. The previous approach was an in-app diagram. Its proposed replacement is bright pavement markings."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов · Объявление",
+        "kk": "Велосипед жалдау · Хабарландыру",
+        "en": "Bicycle hire · Notice"
+      },
+      "body": {
+        "ru": "Прокатные велосипеды оставляли за пределами стоянки. Поэтому команда «Прокат велосипедов» приглашает помощников. В субботу в 10:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (схема в приложении). Теперь проверяется новая идея — яркая разметка на асфальте. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Сол себепті «Велосипед жалдау» тобы көмекшілерді шақырады. Сенбі күні сағат 10:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (қосымшадағы сызба). Енді жаңа ұсыныс сыналады. Ол — асфальттағы ашық түсті сызықтар. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Rental bicycles were left outside the parking area. That is why the team behind “Bicycle hire” is inviting volunteers. On Saturday at 10:00 the coordinator will demonstrate the new approach. Last season the team used an in-app diagram. The new proposal is bright pavement markings. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-3-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов». Что можно сделать без регистрации?",
+      "kk": "«Велосипед жалдау». Тіркелмей не істеуге болады?",
+      "en": "«Bicycle hire». What can you do without registering?"
+    },
+    "options": [
+      {
+        "ru": "Снять лица крупным планом",
+        "kk": "Адамның жүзін жақыннан түсіру",
+        "en": "Photograph faces"
+      },
+      {
+        "ru": "Получить удостоверение",
+        "kk": "Куәлік алу",
+        "en": "Receive a certificate"
+      },
+      {
+        "ru": "Заполнить лист без инструктажа",
+        "kk": "Кіріспе сабақсыз парақ толтыру",
+        "en": "Record data without a briefing"
+      },
+      {
+        "ru": "Прийти на встречу",
+        "kk": "Кездесуге келу",
+        "en": "Attend the meeting"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов · Объявление",
+        "kk": "Велосипед жалдау · Хабарландыру",
+        "en": "Bicycle hire · Notice"
+      },
+      "body": {
+        "ru": "Прокатные велосипеды оставляли за пределами стоянки. Поэтому команда «Прокат велосипедов» приглашает помощников. В субботу в 10:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (схема в приложении). Теперь проверяется новая идея — яркая разметка на асфальте. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Сол себепті «Велосипед жалдау» тобы көмекшілерді шақырады. Сенбі күні сағат 10:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (қосымшадағы сызба). Енді жаңа ұсыныс сыналады. Ол — асфальттағы ашық түсті сызықтар. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Rental bicycles were left outside the parking area. That is why the team behind “Bicycle hire” is inviting volunteers. On Saturday at 10:00 the coordinator will demonstrate the new approach. Last season the team used an in-app diagram. The new proposal is bright pavement markings. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-3-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов». Что именно отмечали в журнале?",
+      "kk": "«Велосипед жалдау». Журналда нақты нені белгіледі?",
+      "en": "«Bicycle hire». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "ошибки ориентации карты",
+        "kk": "картаны бағыттау қателері",
+        "en": "chart orientation errors"
+      },
+      {
+        "ru": "ошибки возврата инструмента",
+        "kk": "құралды қайтару қателері",
+        "en": "misplaced tools"
+      },
+      {
+        "ru": "повторные поливы",
+        "kk": "қайта суару",
+        "en": "duplicate watering rounds"
+      },
+      {
+        "ru": "нарушения границ стоянки",
+        "kk": "тұрақ шегінен шығу",
+        "en": "parking boundary violations"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Для этого выделили строку «нарушения границ стоянки».",
+      "kk": "Оған «тұрақ шегінен шығу» деген жол бөлінді.",
+      "en": "The dedicated line was for “parking boundary violations”."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов · Записи группы",
+        "kk": "Велосипед жалдау · Топ жазбалары",
+        "en": "Bicycle hire · Team log"
+      },
+      "body": {
+        "ru": "Группа «Прокат велосипедов» решила проверить впечатления с помощью журнала. Прокатные велосипеды оставляли за пределами стоянки. В журнале была отдельная строка «нарушения границ стоянки». Сначала действовал прежний способ (схема в приложении). В ста наблюдениях отметку в этой строке поставили 35 раз. Затем появился новый вариант (яркая разметка на асфальте). На следующую сотню наблюдений пришлось 9 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Площадку расширили за счёт пустующей полосы. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Велосипед жалдау» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Журналда «тұрақ шегінен шығу» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (қосымшадағы сызба). Алғашқы жүз бақылаудың ішінде осы жолға 35 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (асфальттағы ашық түсті сызықтар). Келесі жүз бақылауда 9 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Бос жолақ есебінен тұрақ кеңейді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Bicycle hire” team checked its impressions against a log. Rental bicycles were left outside the parking area. The log had a separate line for “parking boundary violations”. The first method was an in-app diagram. In a hundred observations that line was marked 35 times. The team then introduced bright pavement markings. In the next hundred observations there were 9 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. An unused strip was added to the parking area. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-3-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов». Сколько отметок было после изменения?",
+      "kk": "«Велосипед жалдау». Өзгерістен кейін неше белгі болды?",
+      "en": "«Bicycle hire». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "35",
+        "kk": "35",
+        "en": "35"
+      },
+      {
+        "ru": "44",
+        "kk": "44",
+        "en": "44"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Вторая сотня дала 9 отметок, первая — 35.",
+      "kk": "Екінші жүздікте 9, алғашқы жүздікте 35 белгі болды.",
+      "en": "The second hundred yielded 9 marks compared with 35 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов · Записи группы",
+        "kk": "Велосипед жалдау · Топ жазбалары",
+        "en": "Bicycle hire · Team log"
+      },
+      "body": {
+        "ru": "Группа «Прокат велосипедов» решила проверить впечатления с помощью журнала. Прокатные велосипеды оставляли за пределами стоянки. В журнале была отдельная строка «нарушения границ стоянки». Сначала действовал прежний способ (схема в приложении). В ста наблюдениях отметку в этой строке поставили 35 раз. Затем появился новый вариант (яркая разметка на асфальте). На следующую сотню наблюдений пришлось 9 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Площадку расширили за счёт пустующей полосы. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Велосипед жалдау» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Журналда «тұрақ шегінен шығу» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (қосымшадағы сызба). Алғашқы жүз бақылаудың ішінде осы жолға 35 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (асфальттағы ашық түсті сызықтар). Келесі жүз бақылауда 9 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Бос жолақ есебінен тұрақ кеңейді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Bicycle hire” team checked its impressions against a log. Rental bicycles were left outside the parking area. The log had a separate line for “parking boundary violations”. The first method was an in-app diagram. In a hundred observations that line was marked 35 times. The team then introduced bright pavement markings. In the next hundred observations there were 9 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. An unused strip was added to the parking area. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-3-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов». Что помешало доказать причину изменения?",
+      "kk": "«Велосипед жалдау». Өзгерістің себебін дәлелдеуге не кедергі болды?",
+      "en": "«Bicycle hire». What prevented a causal conclusion?"
+    },
+    "options": [
+      {
+        "ru": "число смен",
+        "kk": "ауысым саны",
+        "en": "number of shifts"
+      },
+      {
+        "ru": "контроль преподавателя",
+        "kk": "мұғалім бақылауы",
+        "en": "teacher supervision"
+      },
+      {
+        "ru": "освещённость площадки",
+        "kk": "алаңның жарық деңгейі",
+        "en": "ambient light"
+      },
+      {
+        "ru": "размер стоянки",
+        "kk": "тұрақ көлемі",
+        "en": "parking area size"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Площадку расширили за счёт пустующей полосы.",
+      "kk": "Бос жолақ есебінен тұрақ кеңейді.",
+      "en": "An unused strip was added to the parking area."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов · Записи группы",
+        "kk": "Велосипед жалдау · Топ жазбалары",
+        "en": "Bicycle hire · Team log"
+      },
+      "body": {
+        "ru": "Группа «Прокат велосипедов» решила проверить впечатления с помощью журнала. Прокатные велосипеды оставляли за пределами стоянки. В журнале была отдельная строка «нарушения границ стоянки». Сначала действовал прежний способ (схема в приложении). В ста наблюдениях отметку в этой строке поставили 35 раз. Затем появился новый вариант (яркая разметка на асфальте). На следующую сотню наблюдений пришлось 9 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Площадку расширили за счёт пустующей полосы. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Велосипед жалдау» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Журналда «тұрақ шегінен шығу» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (қосымшадағы сызба). Алғашқы жүз бақылаудың ішінде осы жолға 35 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (асфальттағы ашық түсті сызықтар). Келесі жүз бақылауда 9 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Бос жолақ есебінен тұрақ кеңейді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Bicycle hire” team checked its impressions against a log. Rental bicycles were left outside the parking area. The log had a separate line for “parking boundary violations”. The first method was an in-app diagram. In a hundred observations that line was marked 35 times. The team then introduced bright pavement markings. In the next hundred observations there were 9 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. An unused strip was added to the parking area. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

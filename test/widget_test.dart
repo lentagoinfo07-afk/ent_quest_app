@@ -186,12 +186,12 @@ void main() {
       final bundle = await ContentRepository.load();
 
       expect(bundle.subjects.length, 3);
-      expect(bundle.lessons.where((l) => l.subject == 'math'), hasLength(24));
+      expect(bundle.lessons.where((l) => l.subject == 'math'), hasLength(144));
       expect(
         bundle.lessons.where((l) => l.subject == 'reading'),
-        hasLength(16),
+        hasLength(48),
       );
-      expect(bundle.byQuestion, hasLength(488));
+      expect(bundle.byQuestion, hasLength(1488));
       for (final lesson in bundle.questionSources) {
         final loaded = await lesson.load();
         expect(loaded.questions.map((q) => q.id), lesson.ids);

@@ -49,9 +49,9 @@ void main() {
     expect(levels.join(), 'AAAAABBBCC');
   }
 
-  test('Math uses all 120 items before recycling a completed question', () {
+  test('Math uses all 720 items before recycling a completed question', () {
     final seen = <String>{};
-    for (var attempt = 0; attempt < 12; attempt++) {
+    for (var attempt = 0; attempt < 72; attempt++) {
       final ids = course.mock(seen, {'math'});
       expect(ids.toSet(), hasLength(10));
       checkDifficulty(ids);
@@ -69,11 +69,11 @@ void main() {
   });
 
   test(
-    'Four complete reading exams cover 12 original texts in each language',
+    'Twenty complete reading exams cover 60 texts in each language',
     () async {
       final seen = <String>{};
       final texts = <String>{};
-      for (var attempt = 0; attempt < 4; attempt++) {
+      for (var attempt = 0; attempt < 20; attempt++) {
         final ids = course.mock(seen, {'reading'});
         checkDifficulty(ids);
         expect(ids.where(seen.contains), isEmpty);
@@ -103,8 +103,8 @@ void main() {
           }
         }
       }
-      expect(texts, hasLength(36));
-      expect(seen, hasLength(40));
+      expect(texts, hasLength(180));
+      expect(seen, hasLength(200));
     },
   );
 

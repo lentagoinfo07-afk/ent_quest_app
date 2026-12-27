@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-1-1-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». Что будут проверять в субботу?",
+      "kk": "«Тыныш кітапхана». Сенбіде нені сынайды?",
+      "en": "«Quiet library». What will be tested on Saturday?"
+    },
+    "options": [
+      {
+        "ru": "наклейки на полках",
+        "kk": "сөрелердегі жапсырмалар",
+        "en": "shelf labels"
+      },
+      {
+        "ru": "корзины с образцами книг",
+        "kk": "кітап үлгілері бар себеттер",
+        "en": "baskets with sample books"
+      },
+      {
+        "ru": "цветные метки на столах",
+        "kk": "үстелдегі түрлі түсті белгілер",
+        "en": "colour markers on tables"
+      },
+      {
+        "ru": "план зала у входа",
+        "kk": "кіреберістегі зал сызбасы",
+        "en": "a floor plan at the entrance"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Проблема описана в начале. Читатели долго искали тихие места перед экзаменом. Прежний способ — план зала у входа. На смену ему предложен новый — цветные метки на столах.",
+      "kk": "Мәселе басында айтылған. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұрынғы амал — кіреберістегі зал сызбасы. Жаңа ұсыныс — үстелдегі түрлі түсті белгілер.",
+      "en": "The notice starts with the issue. Readers spent a long time looking for quiet seats before exams. The previous approach was a floor plan at the entrance. Its proposed replacement is colour markers on tables."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека · Объявление",
+        "kk": "Тыныш кітапхана · Хабарландыру",
+        "en": "Quiet library · Notice"
+      },
+      "body": {
+        "ru": "Читатели долго искали тихие места перед экзаменом. Поэтому команда «Тихая библиотека» приглашает помощников. В субботу в 9:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (план зала у входа). Теперь проверяется новая идея — цветные метки на столах. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Сол себепті «Тыныш кітапхана» тобы көмекшілерді шақырады. Сенбі күні сағат 9:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (кіреберістегі зал сызбасы). Енді жаңа ұсыныс сыналады. Ол — үстелдегі түрлі түсті белгілер. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Readers spent a long time looking for quiet seats before exams. That is why the team behind “Quiet library” is inviting volunteers. On Saturday at 9:00 the coordinator will demonstrate the new approach. Last season the team used a floor plan at the entrance. The new proposal is colour markers on tables. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-1-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». Кому разрешено заполнять лист?",
+      "kk": "«Тыныш кітапхана». Парақты кім толтыра алады?",
+      "en": "«Quiet library». Who may fill in a sheet?"
+    },
+    "options": [
+      {
+        "ru": "Только фотографам",
+        "kk": "Тек фотографтар",
+        "en": "Only photographers"
+      },
+      {
+        "ru": "Только авторам отзывов",
+        "kk": "Тек пікір жазғандар",
+        "en": "Only feedback writers"
+      },
+      {
+        "ru": "Прошедшим инструктаж",
+        "kk": "Кіріспе сабақтан өткендер",
+        "en": "People who completed the briefing"
+      },
+      {
+        "ru": "Всем зрителям",
+        "kk": "Барлық көрермен",
+        "en": "All spectators"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека · Объявление",
+        "kk": "Тыныш кітапхана · Хабарландыру",
+        "en": "Quiet library · Notice"
+      },
+      "body": {
+        "ru": "Читатели долго искали тихие места перед экзаменом. Поэтому команда «Тихая библиотека» приглашает помощников. В субботу в 9:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (план зала у входа). Теперь проверяется новая идея — цветные метки на столах. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Сол себепті «Тыныш кітапхана» тобы көмекшілерді шақырады. Сенбі күні сағат 9:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (кіреберістегі зал сызбасы). Енді жаңа ұсыныс сыналады. Ол — үстелдегі түрлі түсті белгілер. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Readers spent a long time looking for quiet seats before exams. That is why the team behind “Quiet library” is inviting volunteers. On Saturday at 9:00 the coordinator will demonstrate the new approach. Last season the team used a floor plan at the entrance. The new proposal is colour markers on tables. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-1-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». Что именно отмечали в журнале?",
+      "kk": "«Тыныш кітапхана». Журналда нақты нені белгіледі?",
+      "en": "«Quiet library». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "поиски дольше пяти минут",
+        "kk": "бес минуттан ұзақ іздеу",
+        "en": "searches lasting over five minutes"
+      },
+      {
+        "ru": "примеси пластика",
+        "kk": "пластик қоспалары",
+        "en": "plastic contaminants"
+      },
+      {
+        "ru": "возвраты не на ту стойку",
+        "kk": "қате орынға қайтару",
+        "en": "returns to the wrong desk"
+      },
+      {
+        "ru": "повторные поливы",
+        "kk": "қайта суару",
+        "en": "duplicate watering rounds"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Для этого выделили строку «поиски дольше пяти минут».",
+      "kk": "Оған «бес минуттан ұзақ іздеу» деген жол бөлінді.",
+      "en": "The dedicated line was for “searches lasting over five minutes”."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека · Записи группы",
+        "kk": "Тыныш кітапхана · Топ жазбалары",
+        "en": "Quiet library · Team log"
+      },
+      "body": {
+        "ru": "Группа «Тихая библиотека» решила проверить впечатления с помощью журнала. Читатели долго искали тихие места перед экзаменом. В журнале была отдельная строка «поиски дольше пяти минут». Сначала действовал прежний способ (план зала у входа). В ста наблюдениях отметку в этой строке поставили 22 раз. Затем появился новый вариант (цветные метки на столах). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Начались каникулы, и свободных мест стало больше. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Тыныш кітапхана» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Журналда «бес минуттан ұзақ іздеу» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (кіреберістегі зал сызбасы). Алғашқы жүз бақылаудың ішінде осы жолға 22 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (үстелдегі түрлі түсті белгілер). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Демалыс басталып, бос орын көбейді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Quiet library” team checked its impressions against a log. Readers spent a long time looking for quiet seats before exams. The log had a separate line for “searches lasting over five minutes”. The first method was a floor plan at the entrance. In a hundred observations that line was marked 22 times. The team then introduced colour markers on tables. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The holidays began and more seats became available. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-1-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». Сколько отметок было после изменения?",
+      "kk": "«Тыныш кітапхана». Өзгерістен кейін неше белгі болды?",
+      "en": "«Quiet library». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      },
+      {
+        "ru": "28",
+        "kk": "28",
+        "en": "28"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "22",
+        "kk": "22",
+        "en": "22"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Вторая сотня дала 6 отметок, первая — 22.",
+      "kk": "Екінші жүздікте 6, алғашқы жүздікте 22 белгі болды.",
+      "en": "The second hundred yielded 6 marks compared with 22 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека · Записи группы",
+        "kk": "Тыныш кітапхана · Топ жазбалары",
+        "en": "Quiet library · Team log"
+      },
+      "body": {
+        "ru": "Группа «Тихая библиотека» решила проверить впечатления с помощью журнала. Читатели долго искали тихие места перед экзаменом. В журнале была отдельная строка «поиски дольше пяти минут». Сначала действовал прежний способ (план зала у входа). В ста наблюдениях отметку в этой строке поставили 22 раз. Затем появился новый вариант (цветные метки на столах). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Начались каникулы, и свободных мест стало больше. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Тыныш кітапхана» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Журналда «бес минуттан ұзақ іздеу» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (кіреберістегі зал сызбасы). Алғашқы жүз бақылаудың ішінде осы жолға 22 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (үстелдегі түрлі түсті белгілер). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Демалыс басталып, бос орын көбейді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Quiet library” team checked its impressions against a log. Readers spent a long time looking for quiet seats before exams. The log had a separate line for “searches lasting over five minutes”. The first method was a floor plan at the entrance. In a hundred observations that line was marked 22 times. The team then introduced colour markers on tables. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The holidays began and more seats became available. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-1-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». Почему первый день оставили?",
+      "kk": "«Тыныш кітапхана». Бірінші күнді неге қалдырды?",
+      "en": "«Quiet library». Why was the first day retained?"
+    },
+    "options": [
+      {
+        "ru": "Исключение не согласовали заранее",
+        "kk": "Алып тастау алдын ала келісілмеді",
+        "en": "No exclusion was agreed in advance"
+      },
+      {
+        "ru": "Других дней не было",
+        "kk": "Басқа күн болмады",
+        "en": "It was the only day"
+      },
+      {
+        "ru": "Все результаты равны",
+        "kk": "Нәтиже бірдей",
+        "en": "All results matched"
+      },
+      {
+        "ru": "Журнал потеряли",
+        "kk": "Журнал жоғалды",
+        "en": "The log was lost"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Редактор отверг изменение правил после сбора данных.",
+      "kk": "Редактор дерек жиналған соң ережені өзгертуді қолдамады.",
+      "en": "The editor opposed changing the rules after collection."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека · Записи группы",
+        "kk": "Тыныш кітапхана · Топ жазбалары",
+        "en": "Quiet library · Team log"
+      },
+      "body": {
+        "ru": "Группа «Тихая библиотека» решила проверить впечатления с помощью журнала. Читатели долго искали тихие места перед экзаменом. В журнале была отдельная строка «поиски дольше пяти минут». Сначала действовал прежний способ (план зала у входа). В ста наблюдениях отметку в этой строке поставили 22 раз. Затем появился новый вариант (цветные метки на столах). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Начались каникулы, и свободных мест стало больше. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Тыныш кітапхана» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Журналда «бес минуттан ұзақ іздеу» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (кіреберістегі зал сызбасы). Алғашқы жүз бақылаудың ішінде осы жолға 22 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (үстелдегі түрлі түсті белгілер). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Демалыс басталып, бос орын көбейді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Quiet library” team checked its impressions against a log. Readers spent a long time looking for quiet seats before exams. The log had a separate line for “searches lasting over five minutes”. The first method was a floor plan at the entrance. In a hundred observations that line was marked 22 times. The team then introduced colour markers on tables. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The holidays began and more seats became available. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

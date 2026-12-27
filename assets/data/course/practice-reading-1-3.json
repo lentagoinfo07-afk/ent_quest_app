@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-1-3-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица». Какой способ упомянут как прежний?",
+      "kk": "«Мектеп жылыжайы». Бұрынғы тәсіл қайсы?",
+      "en": "«School greenhouse». Which approach was used before?"
+    },
+    "options": [
+      {
+        "ru": "отдельная дорожка для возврата",
+        "kk": "қайтаруға арналған бөлек жол",
+        "en": "a separate return lane"
+      },
+      {
+        "ru": "объявление по громкой связи",
+        "kk": "дауыс зорайтқыштағы хабарландыру",
+        "en": "a loudspeaker announcement"
+      },
+      {
+        "ru": "журнал у двери",
+        "kk": "есік жанындағы журнал",
+        "en": "a log by the door"
+      },
+      {
+        "ru": "поворотные таблички у грядок",
+        "kk": "жүйек жанындағы бұрылмалы тақтайшалар",
+        "en": "rotating signs beside the beds"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Проблема описана в начале. Дежурные иногда поливали одни и те же грядки дважды. Прежний способ — журнал у двери. На смену ему предложен новый — поворотные таблички у грядок.",
+      "kk": "Мәселе басында айтылған. Кезекшілер кейде бір жүйекті екі рет суаратын. Бұрынғы амал — есік жанындағы журнал. Жаңа ұсыныс — жүйек жанындағы бұрылмалы тақтайшалар.",
+      "en": "The notice starts with the issue. Monitors sometimes watered the same beds twice. The previous approach was a log by the door. Its proposed replacement is rotating signs beside the beds."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица · Объявление",
+        "kk": "Мектеп жылыжайы · Хабарландыру",
+        "en": "School greenhouse · Notice"
+      },
+      "body": {
+        "ru": "Дежурные иногда поливали одни и те же грядки дважды. Поэтому команда «Школьная теплица» приглашает помощников. В субботу в 10:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (журнал у двери). Теперь проверяется новая идея — поворотные таблички у грядок. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Кезекшілер кейде бір жүйекті екі рет суаратын. Сол себепті «Мектеп жылыжайы» тобы көмекшілерді шақырады. Сенбі күні сағат 10:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (есік жанындағы журнал). Енді жаңа ұсыныс сыналады. Ол — жүйек жанындағы бұрылмалы тақтайшалар. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Monitors sometimes watered the same beds twice. That is why the team behind “School greenhouse” is inviting volunteers. On Saturday at 10:00 the coordinator will demonstrate the new approach. Last season the team used a log by the door. The new proposal is rotating signs beside the beds. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-3-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица». Что можно сделать без регистрации?",
+      "kk": "«Мектеп жылыжайы». Тіркелмей не істеуге болады?",
+      "en": "«School greenhouse». What can you do without registering?"
+    },
+    "options": [
+      {
+        "ru": "Получить удостоверение",
+        "kk": "Куәлік алу",
+        "en": "Receive a certificate"
+      },
+      {
+        "ru": "Заполнить лист без инструктажа",
+        "kk": "Кіріспе сабақсыз парақ толтыру",
+        "en": "Record data without a briefing"
+      },
+      {
+        "ru": "Прийти на встречу",
+        "kk": "Кездесуге келу",
+        "en": "Attend the meeting"
+      },
+      {
+        "ru": "Снять лица крупным планом",
+        "kk": "Адамның жүзін жақыннан түсіру",
+        "en": "Photograph faces"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица · Объявление",
+        "kk": "Мектеп жылыжайы · Хабарландыру",
+        "en": "School greenhouse · Notice"
+      },
+      "body": {
+        "ru": "Дежурные иногда поливали одни и те же грядки дважды. Поэтому команда «Школьная теплица» приглашает помощников. В субботу в 10:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (журнал у двери). Теперь проверяется новая идея — поворотные таблички у грядок. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Кезекшілер кейде бір жүйекті екі рет суаратын. Сол себепті «Мектеп жылыжайы» тобы көмекшілерді шақырады. Сенбі күні сағат 10:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (есік жанындағы журнал). Енді жаңа ұсыныс сыналады. Ол — жүйек жанындағы бұрылмалы тақтайшалар. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Monitors sometimes watered the same beds twice. That is why the team behind “School greenhouse” is inviting volunteers. On Saturday at 10:00 the coordinator will demonstrate the new approach. Last season the team used a log by the door. The new proposal is rotating signs beside the beds. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-3-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица». Что именно отмечали в журнале?",
+      "kk": "«Мектеп жылыжайы». Журналда нақты нені белгіледі?",
+      "en": "«School greenhouse». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "неверные повороты",
+        "kk": "қате бұрылыстар",
+        "en": "wrong turns"
+      },
+      {
+        "ru": "пропущенные пересадки",
+        "kk": "үлгермеген ауысулар",
+        "en": "missed connections"
+      },
+      {
+        "ru": "повторные поливы",
+        "kk": "қайта суару",
+        "en": "duplicate watering rounds"
+      },
+      {
+        "ru": "наложения голосов",
+        "kk": "дауыстардың қабаттасуы",
+        "en": "overlapping voices"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Для этого выделили строку «повторные поливы».",
+      "kk": "Оған «қайта суару» деген жол бөлінді.",
+      "en": "The dedicated line was for “duplicate watering rounds”."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица · Записи группы",
+        "kk": "Мектеп жылыжайы · Топ жазбалары",
+        "en": "School greenhouse · Team log"
+      },
+      "body": {
+        "ru": "Группа «Школьная теплица» решила проверить впечатления с помощью журнала. Дежурные иногда поливали одни и те же грядки дважды. В журнале была отдельная строка «повторные поливы». Сначала действовал прежний способ (журнал у двери). В ста наблюдениях отметку в этой строке поставили 23 раз. Затем появился новый вариант (поворотные таблички у грядок). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Два класса уехали на практику, смен стало меньше. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Мектеп жылыжайы» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Кезекшілер кейде бір жүйекті екі рет суаратын. Журналда «қайта суару» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (есік жанындағы журнал). Алғашқы жүз бақылаудың ішінде осы жолға 23 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жүйек жанындағы бұрылмалы тақтайшалар). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екі сынып тәжірибеге кетіп, ауысым азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “School greenhouse” team checked its impressions against a log. Monitors sometimes watered the same beds twice. The log had a separate line for “duplicate watering rounds”. The first method was a log by the door. In a hundred observations that line was marked 23 times. The team then introduced rotating signs beside the beds. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Two classes left for fieldwork, reducing the number of shifts. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-3-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица». Сколько отметок было после изменения?",
+      "kk": "«Мектеп жылыжайы». Өзгерістен кейін неше белгі болды?",
+      "en": "«School greenhouse». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "23",
+        "kk": "23",
+        "en": "23"
+      },
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "30",
+        "kk": "30",
+        "en": "30"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Вторая сотня дала 7 отметок, первая — 23.",
+      "kk": "Екінші жүздікте 7, алғашқы жүздікте 23 белгі болды.",
+      "en": "The second hundred yielded 7 marks compared with 23 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица · Записи группы",
+        "kk": "Мектеп жылыжайы · Топ жазбалары",
+        "en": "School greenhouse · Team log"
+      },
+      "body": {
+        "ru": "Группа «Школьная теплица» решила проверить впечатления с помощью журнала. Дежурные иногда поливали одни и те же грядки дважды. В журнале была отдельная строка «повторные поливы». Сначала действовал прежний способ (журнал у двери). В ста наблюдениях отметку в этой строке поставили 23 раз. Затем появился новый вариант (поворотные таблички у грядок). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Два класса уехали на практику, смен стало меньше. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Мектеп жылыжайы» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Кезекшілер кейде бір жүйекті екі рет суаратын. Журналда «қайта суару» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (есік жанындағы журнал). Алғашқы жүз бақылаудың ішінде осы жолға 23 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жүйек жанындағы бұрылмалы тақтайшалар). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екі сынып тәжірибеге кетіп, ауысым азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “School greenhouse” team checked its impressions against a log. Monitors sometimes watered the same beds twice. The log had a separate line for “duplicate watering rounds”. The first method was a log by the door. In a hundred observations that line was marked 23 times. The team then introduced rotating signs beside the beds. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Two classes left for fieldwork, reducing the number of shifts. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-3-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица». Что помешало доказать причину изменения?",
+      "kk": "«Мектеп жылыжайы». Өзгерістің себебін дәлелдеуге не кедергі болды?",
+      "en": "«School greenhouse». What prevented a causal conclusion?"
+    },
+    "options": [
+      {
+        "ru": "присутствие экскурсовода",
+        "kk": "жетекшінің болуы",
+        "en": "presence of a guide"
+      },
+      {
+        "ru": "число смен",
+        "kk": "ауысым саны",
+        "en": "number of shifts"
+      },
+      {
+        "ru": "время ожидания автобуса",
+        "kk": "автобустың күту уақыты",
+        "en": "bus waiting time"
+      },
+      {
+        "ru": "число ведущих",
+        "kk": "жүргізушілер саны",
+        "en": "number of presenters"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Два класса уехали на практику, смен стало меньше.",
+      "kk": "Екі сынып тәжірибеге кетіп, ауысым азайды.",
+      "en": "Two classes left for fieldwork, reducing the number of shifts."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица · Записи группы",
+        "kk": "Мектеп жылыжайы · Топ жазбалары",
+        "en": "School greenhouse · Team log"
+      },
+      "body": {
+        "ru": "Группа «Школьная теплица» решила проверить впечатления с помощью журнала. Дежурные иногда поливали одни и те же грядки дважды. В журнале была отдельная строка «повторные поливы». Сначала действовал прежний способ (журнал у двери). В ста наблюдениях отметку в этой строке поставили 23 раз. Затем появился новый вариант (поворотные таблички у грядок). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Два класса уехали на практику, смен стало меньше. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Мектеп жылыжайы» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Кезекшілер кейде бір жүйекті екі рет суаратын. Журналда «қайта суару» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (есік жанындағы журнал). Алғашқы жүз бақылаудың ішінде осы жолға 23 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жүйек жанындағы бұрылмалы тақтайшалар). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екі сынып тәжірибеге кетіп, ауысым азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “School greenhouse” team checked its impressions against a log. Monitors sometimes watered the same beds twice. The log had a separate line for “duplicate watering rounds”. The first method was a log by the door. In a hundred observations that line was marked 23 times. The team then introduced rotating signs beside the beds. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Two classes left for fieldwork, reducing the number of shifts. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

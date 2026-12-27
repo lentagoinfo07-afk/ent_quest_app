@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-2-4-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Радиостудия». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Radio studio». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "устная команда",
+        "kk": "ауызша бұйрық",
+        "en": "a spoken cue"
+      },
+      {
+        "ru": "метки в музыкальной записи",
+        "kk": "музыка жазбасындағы белгілер",
+        "en": "cues in the soundtrack"
+      },
+      {
+        "ru": "световой сигнал",
+        "kk": "жарық белгісі",
+        "en": "a light signal"
+      },
+      {
+        "ru": "порядок имён на бумаге",
+        "kk": "қағаздағы есімдер реті",
+        "en": "a printed speaking order"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — световой сигнал. В новых выпусках было меньше ведущих.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (жарық белгісі). Жаңа шығарылымдарда жүргізуші саны азайды.",
+      "en": "The writers wanted everyone to adopt a light signal. The new episodes featured fewer presenters."
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия · Письма в редакцию",
+        "kk": "Радиостудия · Редакцияға хаттар",
+        "en": "Radio studio · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Радиостудия», описана такая ситуация. Во время записи ведущие иногда начинали говорить одновременно. Прежнее решение (порядок имён на бумаге) заменили новым (световой сигнал). В отчёте показатель «наложения голосов» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В новых выпусках было меньше ведущих.\n\nВторое письмо пришло из проекта «Театр теней». Актёры за ширмой опаздывали с выходом фигурок. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (устная команда), во второй опробовали новый (метки в музыкальной записи). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «запоздалые выходы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Радиостудия» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Бұрынғы шешімнің (қағаздағы есімдер реті) орнына жаңа тәсіл енгізілді (жарық белгісі). Есепте «дауыстардың қабаттасуы» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа шығарылымдарда жүргізуші саны азайды.\n\nЕкінші хат «Көлеңке театры» жобасынан келді. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ауызша бұйрық), ал екінші топ жаңа нұсқаны сынады (музыка жазбасындағы белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «кеш шыққан көріністер» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Radio studio”, described a problem. Presenters sometimes started speaking at the same time during recording. The club replaced a printed speaking order with a light signal. The reported figure for “overlapping voices” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The new episodes featured fewer presenters.\n\nThe second letter came from “Shadow theatre”. Performers behind the screen were late moving puppets into view. This team tested things differently. For one week they compared two approaches side by side. One group used a spoken cue while the other tried cues in the soundtrack. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “late entrances” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-4-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». О какой проблеме написали во втором письме?",
+      "kk": "«Радиостудия». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Radio studio». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Изделия трескались при сушке у окна.",
+        "kk": "Терезе алдында кепкен бұйымдар жарылып кететін.",
+        "en": "Pieces cracked while drying by the window."
+      },
+      {
+        "ru": "Актёры за ширмой опаздывали с выходом фигурок.",
+        "kk": "Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді.",
+        "en": "Performers behind the screen were late moving puppets into view."
+      },
+      {
+        "ru": "После занятия отвёртки оставляли на чужих столах.",
+        "kk": "Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді.",
+        "en": "After class screwdrivers were often left on the wrong workbench."
+      },
+      {
+        "ru": "Во время записи ведущие иногда начинали говорить одновременно.",
+        "kk": "Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын.",
+        "en": "Presenters sometimes started speaking at the same time during recording."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Актёры за ширмой опаздывали с выходом фигурок.",
+      "kk": "Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді.",
+      "en": "Performers behind the screen were late moving puppets into view."
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия · Письма в редакцию",
+        "kk": "Радиостудия · Редакцияға хаттар",
+        "en": "Radio studio · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Радиостудия», описана такая ситуация. Во время записи ведущие иногда начинали говорить одновременно. Прежнее решение (порядок имён на бумаге) заменили новым (световой сигнал). В отчёте показатель «наложения голосов» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В новых выпусках было меньше ведущих.\n\nВторое письмо пришло из проекта «Театр теней». Актёры за ширмой опаздывали с выходом фигурок. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (устная команда), во второй опробовали новый (метки в музыкальной записи). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «запоздалые выходы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Радиостудия» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Бұрынғы шешімнің (қағаздағы есімдер реті) орнына жаңа тәсіл енгізілді (жарық белгісі). Есепте «дауыстардың қабаттасуы» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа шығарылымдарда жүргізуші саны азайды.\n\nЕкінші хат «Көлеңке театры» жобасынан келді. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ауызша бұйрық), ал екінші топ жаңа нұсқаны сынады (музыка жазбасындағы белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «кеш шыққан көріністер» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Radio studio”, described a problem. Presenters sometimes started speaking at the same time during recording. The club replaced a printed speaking order with a light signal. The reported figure for “overlapping voices” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The new episodes featured fewer presenters.\n\nThe second letter came from “Shadow theatre”. Performers behind the screen were late moving puppets into view. This team tested things differently. For one week they compared two approaches side by side. One group used a spoken cue while the other tried cues in the soundtrack. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “late entrances” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-4-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Радиостудия». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Radio studio». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "метки в музыкальной записи",
+        "kk": "музыка жазбасындағы белгілер",
+        "en": "cues in the soundtrack"
+      },
+      {
+        "ru": "устная команда",
+        "kk": "ауызша бұйрық",
+        "en": "a spoken cue"
+      },
+      {
+        "ru": "порядок имён на бумаге",
+        "kk": "қағаздағы есімдер реті",
+        "en": "a printed speaking order"
+      },
+      {
+        "ru": "световой сигнал",
+        "kk": "жарық белгісі",
+        "en": "a light signal"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — метки в музыкальной записи.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (музыка жазбасындағы белгілер).",
+      "en": "After the exchange group one used cues in the soundtrack."
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия · Письма в редакцию",
+        "kk": "Радиостудия · Редакцияға хаттар",
+        "en": "Radio studio · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Радиостудия», описана такая ситуация. Во время записи ведущие иногда начинали говорить одновременно. Прежнее решение (порядок имён на бумаге) заменили новым (световой сигнал). В отчёте показатель «наложения голосов» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В новых выпусках было меньше ведущих.\n\nВторое письмо пришло из проекта «Театр теней». Актёры за ширмой опаздывали с выходом фигурок. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (устная команда), во второй опробовали новый (метки в музыкальной записи). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «запоздалые выходы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Радиостудия» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Бұрынғы шешімнің (қағаздағы есімдер реті) орнына жаңа тәсіл енгізілді (жарық белгісі). Есепте «дауыстардың қабаттасуы» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа шығарылымдарда жүргізуші саны азайды.\n\nЕкінші хат «Көлеңке театры» жобасынан келді. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ауызша бұйрық), ал екінші топ жаңа нұсқаны сынады (музыка жазбасындағы белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «кеш шыққан көріністер» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Radio studio”, described a problem. Presenters sometimes started speaking at the same time during recording. The club replaced a printed speaking order with a light signal. The reported figure for “overlapping voices” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The new episodes featured fewer presenters.\n\nThe second letter came from “Shadow theatre”. Performers behind the screen were late moving puppets into view. This team tested things differently. For one week they compared two approaches side by side. One group used a spoken cue while the other tried cues in the soundtrack. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “late entrances” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-4-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». Что ограничивает вывод из второго письма?",
+      "kk": "«Радиостудия». Екінші хаттың қорытындысын не шектейді?",
+      "en": "«Radio studio». What limits the conclusion of the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Короткий период проверки",
+        "kk": "Сынақтың қысқа мерзімі",
+        "en": "Short observation period"
+      },
+      {
+        "ru": "Отсутствие сравнения",
+        "kk": "Салыстыру жоқ",
+        "en": "No comparison"
+      },
+      {
+        "ru": "Отказ публиковать",
+        "kk": "Жариялаудан бас тарту",
+        "en": "Refusal to publish"
+      },
+      {
+        "ru": "Пропажа данных",
+        "kk": "Деректер жоғалды",
+        "en": "Missing records"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Две недели не показывают, сохранится ли результат через месяц.",
+      "kk": "Екі аптадан бір айдан кейінгі нәтиже анықталмайды.",
+      "en": "Two weeks do not establish whether the effect will last a month."
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия · Письма в редакцию",
+        "kk": "Радиостудия · Редакцияға хаттар",
+        "en": "Radio studio · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Радиостудия», описана такая ситуация. Во время записи ведущие иногда начинали говорить одновременно. Прежнее решение (порядок имён на бумаге) заменили новым (световой сигнал). В отчёте показатель «наложения голосов» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В новых выпусках было меньше ведущих.\n\nВторое письмо пришло из проекта «Театр теней». Актёры за ширмой опаздывали с выходом фигурок. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (устная команда), во второй опробовали новый (метки в музыкальной записи). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «запоздалые выходы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Радиостудия» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Бұрынғы шешімнің (қағаздағы есімдер реті) орнына жаңа тәсіл енгізілді (жарық белгісі). Есепте «дауыстардың қабаттасуы» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа шығарылымдарда жүргізуші саны азайды.\n\nЕкінші хат «Көлеңке театры» жобасынан келді. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ауызша бұйрық), ал екінші топ жаңа нұсқаны сынады (музыка жазбасындағы белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «кеш шыққан көріністер» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Radio studio”, described a problem. Presenters sometimes started speaking at the same time during recording. The club replaced a printed speaking order with a light signal. The reported figure for “overlapping voices” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The new episodes featured fewer presenters.\n\nThe second letter came from “Shadow theatre”. Performers behind the screen were late moving puppets into view. This team tested things differently. For one week they compared two approaches side by side. One group used a spoken cue while the other tried cues in the soundtrack. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “late entrances” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-4-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Радиостудия». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Radio studio». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "число ведущих",
+        "kk": "жүргізушілер саны",
+        "en": "number of presenters"
+      },
+      {
+        "ru": "контроль преподавателя",
+        "kk": "мұғалім бақылауы",
+        "en": "teacher supervision"
+      },
+      {
+        "ru": "освещённость площадки",
+        "kk": "алаңның жарық деңгейі",
+        "en": "ambient light"
+      },
+      {
+        "ru": "материал упаковки",
+        "kk": "қаптама материалы",
+        "en": "packaging material"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В новых выпусках было меньше ведущих.",
+      "kk": "Жаңа шығарылымдарда жүргізуші саны азайды.",
+      "en": "The new episodes featured fewer presenters."
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия · Письма в редакцию",
+        "kk": "Радиостудия · Редакцияға хаттар",
+        "en": "Radio studio · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Радиостудия», описана такая ситуация. Во время записи ведущие иногда начинали говорить одновременно. Прежнее решение (порядок имён на бумаге) заменили новым (световой сигнал). В отчёте показатель «наложения голосов» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В новых выпусках было меньше ведущих.\n\nВторое письмо пришло из проекта «Театр теней». Актёры за ширмой опаздывали с выходом фигурок. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (устная команда), во второй опробовали новый (метки в музыкальной записи). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «запоздалые выходы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Радиостудия» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Бұрынғы шешімнің (қағаздағы есімдер реті) орнына жаңа тәсіл енгізілді (жарық белгісі). Есепте «дауыстардың қабаттасуы» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа шығарылымдарда жүргізуші саны азайды.\n\nЕкінші хат «Көлеңке театры» жобасынан келді. Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ауызша бұйрық), ал екінші топ жаңа нұсқаны сынады (музыка жазбасындағы белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «кеш шыққан көріністер» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Radio studio”, described a problem. Presenters sometimes started speaking at the same time during recording. The club replaced a printed speaking order with a light signal. The reported figure for “overlapping voices” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The new episodes featured fewer presenters.\n\nThe second letter came from “Shadow theatre”. Performers behind the screen were late moving puppets into view. This team tested things differently. For one week they compared two approaches side by side. One group used a spoken cue while the other tried cues in the soundtrack. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “late entrances” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

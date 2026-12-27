@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-4-5-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». Из-за какой трудности пригласили помощников?",
+      "kk": "«Жұлдыз картасы». Қандай қиындыққа байланысты көмекшілер шақырылды?",
+      "en": "«Star chart». Which difficulty prompted the call for volunteers?"
+    },
+    "options": [
+      {
+        "ru": "На развилке гости часто сворачивали к старому мосту по ошибке.",
+        "kk": "Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын.",
+        "en": "Visitors often took the wrong turn towards the old bridge."
+      },
+      {
+        "ru": "При голосовании зрители путали номера соседних работ.",
+        "kk": "Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды.",
+        "en": "Voters confused the numbers of neighbouring photographs."
+      },
+      {
+        "ru": "На вечерних занятиях участники неверно ориентировали карту неба.",
+        "kk": "Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді.",
+        "en": "Participants held their star charts the wrong way round at night."
+      },
+      {
+        "ru": "При обмене семенами терялись сведения о годе сбора.",
+        "kk": "Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын.",
+        "en": "During seed swaps the harvest year was often lost."
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Проблема описана в начале. На вечерних занятиях участники неверно ориентировали карту неба. Прежний способ — памятка на обороте. На смену ему предложен новый — светящаяся отметка севера.",
+      "kk": "Мәселе басында айтылған. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Бұрынғы амал — артқы беттегі түсіндірме. Жаңа ұсыныс — солтүстікті көрсететін жарық белгі.",
+      "en": "The notice starts with the issue. Participants held their star charts the wrong way round at night. The previous approach was instructions on the back. Its proposed replacement is a luminous north marker."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд · Объявление",
+        "kk": "Жұлдыз картасы · Хабарландыру",
+        "en": "Star chart · Notice"
+      },
+      "body": {
+        "ru": "На вечерних занятиях участники неверно ориентировали карту неба. Поэтому команда «Карта звёзд» приглашает помощников. В субботу в 11:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (памятка на обороте). Теперь проверяется новая идея — светящаяся отметка севера. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Сол себепті «Жұлдыз картасы» тобы көмекшілерді шақырады. Сенбі күні сағат 11:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (артқы беттегі түсіндірме). Енді жаңа ұсыныс сыналады. Ол — солтүстікті көрсететін жарық белгі. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Participants held their star charts the wrong way round at night. That is why the team behind “Star chart” is inviting volunteers. On Saturday at 11:00 the coordinator will demonstrate the new approach. Last season the team used instructions on the back. The new proposal is a luminous north marker. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-5-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». Как оставить отзыв без имени?",
+      "kk": "«Жұлдыз картасы». Аты-жөнсіз пікірді қалай қалдырады?",
+      "en": "«Star chart». How can you leave anonymous feedback?"
+    },
+    "options": [
+      {
+        "ru": "Записаться в журнал",
+        "kk": "Журналға жазылу",
+        "en": "Sign the log"
+      },
+      {
+        "ru": "Отправить снимок лица",
+        "kk": "Бет суретін жіберу",
+        "en": "Send a portrait"
+      },
+      {
+        "ru": "Использовать ящик у выхода",
+        "kk": "Шығаберістегі жәшікке салу",
+        "en": "Use the exit box"
+      },
+      {
+        "ru": "Позвонить ведущему",
+        "kk": "Жүргізушіге хабарласу",
+        "en": "Phone the host"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд · Объявление",
+        "kk": "Жұлдыз картасы · Хабарландыру",
+        "en": "Star chart · Notice"
+      },
+      "body": {
+        "ru": "На вечерних занятиях участники неверно ориентировали карту неба. Поэтому команда «Карта звёзд» приглашает помощников. В субботу в 11:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (памятка на обороте). Теперь проверяется новая идея — светящаяся отметка севера. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Сол себепті «Жұлдыз картасы» тобы көмекшілерді шақырады. Сенбі күні сағат 11:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (артқы беттегі түсіндірме). Енді жаңа ұсыныс сыналады. Ол — солтүстікті көрсететін жарық белгі. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Participants held their star charts the wrong way round at night. That is why the team behind “Star chart” is inviting volunteers. On Saturday at 11:00 the coordinator will demonstrate the new approach. Last season the team used instructions on the back. The new proposal is a luminous north marker. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-5-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». Что именно отмечали в журнале?",
+      "kk": "«Жұлдыз картасы». Журналда нақты нені белгіледі?",
+      "en": "«Star chart». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "ошибки ориентации карты",
+        "kk": "картаны бағыттау қателері",
+        "en": "chart orientation errors"
+      },
+      {
+        "ru": "исправления номера в бюллетене",
+        "kk": "бюллетеньдегі нөмірді түзету",
+        "en": "corrected ballot numbers"
+      },
+      {
+        "ru": "неверные повороты",
+        "kk": "қате бұрылыстар",
+        "en": "wrong turns"
+      },
+      {
+        "ru": "конверты без года сбора",
+        "kk": "жылы жазылмаған қалталар",
+        "en": "envelopes without harvest years"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Для этого выделили строку «ошибки ориентации карты».",
+      "kk": "Оған «картаны бағыттау қателері» деген жол бөлінді.",
+      "en": "The dedicated line was for “chart orientation errors”."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд · Записи группы",
+        "kk": "Жұлдыз картасы · Топ жазбалары",
+        "en": "Star chart · Team log"
+      },
+      "body": {
+        "ru": "Группа «Карта звёзд» решила проверить впечатления с помощью журнала. На вечерних занятиях участники неверно ориентировали карту неба. В журнале была отдельная строка «ошибки ориентации карты». Сначала действовал прежний способ (памятка на обороте). В ста наблюдениях отметку в этой строке поставили 36 раз. Затем появился новый вариант (светящаяся отметка севера). На следующую сотню наблюдений пришлось 10 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Вторую серию наблюдений перенесли за город, где было темнее. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Жұлдыз картасы» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Журналда «картаны бағыттау қателері» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (артқы беттегі түсіндірме). Алғашқы жүз бақылаудың ішінде осы жолға 36 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (солтүстікті көрсететін жарық белгі). Келесі жүз бақылауда 10 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Star chart” team checked its impressions against a log. Participants held their star charts the wrong way round at night. The log had a separate line for “chart orientation errors”. The first method was instructions on the back. In a hundred observations that line was marked 36 times. The team then introduced a luminous north marker. In the next hundred observations there were 10 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The second series took place at a darker site outside town. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-5-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». Сколько отметок было после изменения?",
+      "kk": "«Жұлдыз картасы». Өзгерістен кейін неше белгі болды?",
+      "en": "«Star chart». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "10",
+        "kk": "10",
+        "en": "10"
+      },
+      {
+        "ru": "46",
+        "kk": "46",
+        "en": "46"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "36",
+        "kk": "36",
+        "en": "36"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Вторая сотня дала 10 отметок, первая — 36.",
+      "kk": "Екінші жүздікте 10, алғашқы жүздікте 36 белгі болды.",
+      "en": "The second hundred yielded 10 marks compared with 36 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд · Записи группы",
+        "kk": "Жұлдыз картасы · Топ жазбалары",
+        "en": "Star chart · Team log"
+      },
+      "body": {
+        "ru": "Группа «Карта звёзд» решила проверить впечатления с помощью журнала. На вечерних занятиях участники неверно ориентировали карту неба. В журнале была отдельная строка «ошибки ориентации карты». Сначала действовал прежний способ (памятка на обороте). В ста наблюдениях отметку в этой строке поставили 36 раз. Затем появился новый вариант (светящаяся отметка севера). На следующую сотню наблюдений пришлось 10 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Вторую серию наблюдений перенесли за город, где было темнее. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Жұлдыз картасы» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Журналда «картаны бағыттау қателері» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (артқы беттегі түсіндірме). Алғашқы жүз бақылаудың ішінде осы жолға 36 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (солтүстікті көрсететін жарық белгі). Келесі жүз бақылауда 10 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Star chart” team checked its impressions against a log. Participants held their star charts the wrong way round at night. The log had a separate line for “chart orientation errors”. The first method was instructions on the back. In a hundred observations that line was marked 36 times. The team then introduced a luminous north marker. In the next hundred observations there were 10 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The second series took place at a darker site outside town. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-5-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». Почему первый день оставили?",
+      "kk": "«Жұлдыз картасы». Бірінші күнді неге қалдырды?",
+      "en": "«Star chart». Why was the first day retained?"
+    },
+    "options": [
+      {
+        "ru": "Исключение не согласовали заранее",
+        "kk": "Алып тастау алдын ала келісілмеді",
+        "en": "No exclusion was agreed in advance"
+      },
+      {
+        "ru": "Других дней не было",
+        "kk": "Басқа күн болмады",
+        "en": "It was the only day"
+      },
+      {
+        "ru": "Все результаты равны",
+        "kk": "Нәтиже бірдей",
+        "en": "All results matched"
+      },
+      {
+        "ru": "Журнал потеряли",
+        "kk": "Журнал жоғалды",
+        "en": "The log was lost"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Редактор отверг изменение правил после сбора данных.",
+      "kk": "Редактор дерек жиналған соң ережені өзгертуді қолдамады.",
+      "en": "The editor opposed changing the rules after collection."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд · Записи группы",
+        "kk": "Жұлдыз картасы · Топ жазбалары",
+        "en": "Star chart · Team log"
+      },
+      "body": {
+        "ru": "Группа «Карта звёзд» решила проверить впечатления с помощью журнала. На вечерних занятиях участники неверно ориентировали карту неба. В журнале была отдельная строка «ошибки ориентации карты». Сначала действовал прежний способ (памятка на обороте). В ста наблюдениях отметку в этой строке поставили 36 раз. Затем появился новый вариант (светящаяся отметка севера). На следующую сотню наблюдений пришлось 10 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Вторую серию наблюдений перенесли за город, где было темнее. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Жұлдыз картасы» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Журналда «картаны бағыттау қателері» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (артқы беттегі түсіндірме). Алғашқы жүз бақылаудың ішінде осы жолға 36 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (солтүстікті көрсететін жарық белгі). Келесі жүз бақылауда 10 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Star chart” team checked its impressions against a log. Participants held their star charts the wrong way round at night. The log had a separate line for “chart orientation errors”. The first method was instructions on the back. In a hundred observations that line was marked 36 times. The team then introduced a luminous north marker. In the next hundred observations there were 10 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The second series took place at a darker site outside town. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

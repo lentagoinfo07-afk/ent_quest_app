@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-2-3-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». Какой способ упомянут как прежний?",
+      "kk": "«Радиостудия». Бұрынғы тәсіл қайсы?",
+      "en": "«Radio studio». Which approach was used before?"
+    },
+    "options": [
+      {
+        "ru": "устная команда",
+        "kk": "ауызша бұйрық",
+        "en": "a spoken cue"
+      },
+      {
+        "ru": "порядок имён на бумаге",
+        "kk": "қағаздағы есімдер реті",
+        "en": "a printed speaking order"
+      },
+      {
+        "ru": "метки в музыкальной записи",
+        "kk": "музыка жазбасындағы белгілер",
+        "en": "cues in the soundtrack"
+      },
+      {
+        "ru": "световой сигнал",
+        "kk": "жарық белгісі",
+        "en": "a light signal"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Проблема описана в начале. Во время записи ведущие иногда начинали говорить одновременно. Прежний способ — порядок имён на бумаге. На смену ему предложен новый — световой сигнал.",
+      "kk": "Мәселе басында айтылған. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Бұрынғы амал — қағаздағы есімдер реті. Жаңа ұсыныс — жарық белгісі.",
+      "en": "The notice starts with the issue. Presenters sometimes started speaking at the same time during recording. The previous approach was a printed speaking order. Its proposed replacement is a light signal."
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия · Объявление",
+        "kk": "Радиостудия · Хабарландыру",
+        "en": "Radio studio · Notice"
+      },
+      "body": {
+        "ru": "Во время записи ведущие иногда начинали говорить одновременно. Поэтому команда «Радиостудия» приглашает помощников. В субботу в 10:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (порядок имён на бумаге). Теперь проверяется новая идея — световой сигнал. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Сол себепті «Радиостудия» тобы көмекшілерді шақырады. Сенбі күні сағат 10:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (қағаздағы есімдер реті). Енді жаңа ұсыныс сыналады. Ол — жарық белгісі. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Presenters sometimes started speaking at the same time during recording. That is why the team behind “Radio studio” is inviting volunteers. On Saturday at 10:00 the coordinator will demonstrate the new approach. Last season the team used a printed speaking order. The new proposal is a light signal. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-3-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». Что можно сделать без регистрации?",
+      "kk": "«Радиостудия». Тіркелмей не істеуге болады?",
+      "en": "«Radio studio». What can you do without registering?"
+    },
+    "options": [
+      {
+        "ru": "Заполнить лист без инструктажа",
+        "kk": "Кіріспе сабақсыз парақ толтыру",
+        "en": "Record data without a briefing"
+      },
+      {
+        "ru": "Прийти на встречу",
+        "kk": "Кездесуге келу",
+        "en": "Attend the meeting"
+      },
+      {
+        "ru": "Получить удостоверение",
+        "kk": "Куәлік алу",
+        "en": "Receive a certificate"
+      },
+      {
+        "ru": "Снять лица крупным планом",
+        "kk": "Адамның жүзін жақыннан түсіру",
+        "en": "Photograph faces"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия · Объявление",
+        "kk": "Радиостудия · Хабарландыру",
+        "en": "Radio studio · Notice"
+      },
+      "body": {
+        "ru": "Во время записи ведущие иногда начинали говорить одновременно. Поэтому команда «Радиостудия» приглашает помощников. В субботу в 10:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (порядок имён на бумаге). Теперь проверяется новая идея — световой сигнал. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Сол себепті «Радиостудия» тобы көмекшілерді шақырады. Сенбі күні сағат 10:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (қағаздағы есімдер реті). Енді жаңа ұсыныс сыналады. Ол — жарық белгісі. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Presenters sometimes started speaking at the same time during recording. That is why the team behind “Radio studio” is inviting volunteers. On Saturday at 10:00 the coordinator will demonstrate the new approach. Last season the team used a printed speaking order. The new proposal is a light signal. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-3-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». Что именно отмечали в журнале?",
+      "kk": "«Радиостудия». Журналда нақты нені белгіледі?",
+      "en": "«Radio studio». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "ошибки ориентации карты",
+        "kk": "картаны бағыттау қателері",
+        "en": "chart orientation errors"
+      },
+      {
+        "ru": "примеси пластика",
+        "kk": "пластик қоспалары",
+        "en": "plastic contaminants"
+      },
+      {
+        "ru": "наложения голосов",
+        "kk": "дауыстардың қабаттасуы",
+        "en": "overlapping voices"
+      },
+      {
+        "ru": "ошибки возврата инструмента",
+        "kk": "құралды қайтару қателері",
+        "en": "misplaced tools"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Для этого выделили строку «наложения голосов».",
+      "kk": "Оған «дауыстардың қабаттасуы» деген жол бөлінді.",
+      "en": "The dedicated line was for “overlapping voices”."
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия · Записи группы",
+        "kk": "Радиостудия · Топ жазбалары",
+        "en": "Radio studio · Team log"
+      },
+      "body": {
+        "ru": "Группа «Радиостудия» решила проверить впечатления с помощью журнала. Во время записи ведущие иногда начинали говорить одновременно. В журнале была отдельная строка «наложения голосов». Сначала действовал прежний способ (порядок имён на бумаге). В ста наблюдениях отметку в этой строке поставили 27 раз. Затем появился новый вариант (световой сигнал). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. В новых выпусках было меньше ведущих. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Радиостудия» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Журналда «дауыстардың қабаттасуы» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (қағаздағы есімдер реті). Алғашқы жүз бақылаудың ішінде осы жолға 27 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жарық белгісі). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жаңа шығарылымдарда жүргізуші саны азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Radio studio” team checked its impressions against a log. Presenters sometimes started speaking at the same time during recording. The log had a separate line for “overlapping voices”. The first method was a printed speaking order. In a hundred observations that line was marked 27 times. The team then introduced a light signal. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The new episodes featured fewer presenters. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-3-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». Сколько отметок было после изменения?",
+      "kk": "«Радиостудия». Өзгерістен кейін неше белгі болды?",
+      "en": "«Radio studio». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "33",
+        "kk": "33",
+        "en": "33"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      },
+      {
+        "ru": "27",
+        "kk": "27",
+        "en": "27"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Вторая сотня дала 6 отметок, первая — 27.",
+      "kk": "Екінші жүздікте 6, алғашқы жүздікте 27 белгі болды.",
+      "en": "The second hundred yielded 6 marks compared with 27 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия · Записи группы",
+        "kk": "Радиостудия · Топ жазбалары",
+        "en": "Radio studio · Team log"
+      },
+      "body": {
+        "ru": "Группа «Радиостудия» решила проверить впечатления с помощью журнала. Во время записи ведущие иногда начинали говорить одновременно. В журнале была отдельная строка «наложения голосов». Сначала действовал прежний способ (порядок имён на бумаге). В ста наблюдениях отметку в этой строке поставили 27 раз. Затем появился новый вариант (световой сигнал). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. В новых выпусках было меньше ведущих. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Радиостудия» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Журналда «дауыстардың қабаттасуы» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (қағаздағы есімдер реті). Алғашқы жүз бақылаудың ішінде осы жолға 27 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жарық белгісі). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жаңа шығарылымдарда жүргізуші саны азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Radio studio” team checked its impressions against a log. Presenters sometimes started speaking at the same time during recording. The log had a separate line for “overlapping voices”. The first method was a printed speaking order. In a hundred observations that line was marked 27 times. The team then introduced a light signal. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The new episodes featured fewer presenters. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-3-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». Что помешало доказать причину изменения?",
+      "kk": "«Радиостудия». Өзгерістің себебін дәлелдеуге не кедергі болды?",
+      "en": "«Radio studio». What prevented a causal conclusion?"
+    },
+    "options": [
+      {
+        "ru": "освещённость площадки",
+        "kk": "алаңның жарық деңгейі",
+        "en": "ambient light"
+      },
+      {
+        "ru": "материал упаковки",
+        "kk": "қаптама материалы",
+        "en": "packaging material"
+      },
+      {
+        "ru": "число ведущих",
+        "kk": "жүргізушілер саны",
+        "en": "number of presenters"
+      },
+      {
+        "ru": "контроль преподавателя",
+        "kk": "мұғалім бақылауы",
+        "en": "teacher supervision"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В новых выпусках было меньше ведущих.",
+      "kk": "Жаңа шығарылымдарда жүргізуші саны азайды.",
+      "en": "The new episodes featured fewer presenters."
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия · Записи группы",
+        "kk": "Радиостудия · Топ жазбалары",
+        "en": "Radio studio · Team log"
+      },
+      "body": {
+        "ru": "Группа «Радиостудия» решила проверить впечатления с помощью журнала. Во время записи ведущие иногда начинали говорить одновременно. В журнале была отдельная строка «наложения голосов». Сначала действовал прежний способ (порядок имён на бумаге). В ста наблюдениях отметку в этой строке поставили 27 раз. Затем появился новый вариант (световой сигнал). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. В новых выпусках было меньше ведущих. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Радиостудия» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Журналда «дауыстардың қабаттасуы» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (қағаздағы есімдер реті). Алғашқы жүз бақылаудың ішінде осы жолға 27 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жарық белгісі). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жаңа шығарылымдарда жүргізуші саны азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Radio studio” team checked its impressions against a log. Presenters sometimes started speaking at the same time during recording. The log had a separate line for “overlapping voices”. The first method was a printed speaking order. In a hundred observations that line was marked 27 times. The team then introduced a light signal. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The new episodes featured fewer presenters. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

@@ -1,4 +1,4 @@
-import 'admin_web.dart';
+import 'admin/app.dart';
 import 'package:flutter/foundation.dart';
 import 'screens/access.dart';
 import 'package:flutter/material.dart';
@@ -19,17 +19,14 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final supabase = SupabaseService();
   await supabase.initialize();
-  final studio = kIsWeb && Uri.base.queryParameters['admin'] == '1';
-  if (studio &&
-      !supabase.isConfigured &&
-      const bool.fromEnvironment('QADAM_DEMO')) {
-    runApp(const AdminWeb());
+  if (kIsWeb && Uri.base.queryParameters['admin'] == '1') {
+    runApp(AdminApp(service: supabase));
     return;
   }
   runApp(
     Access(
       service: supabase,
-      app: (c) => studio ? const AdminWeb() : QadamApp(controller: c),
+      app: (c) => QadamApp(controller: c),
     ),
   );
 }

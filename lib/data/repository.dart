@@ -4,7 +4,8 @@ import 'models.dart';
 
 class LessonRef {
   LessonRef(this.subject, this.lessonNumber, Map<String, dynamic> data)
-    : levels = data['levels'] ?? '',
+    : skills = List<String>.from(data['skills'] ?? const []),
+      levels = data['levels'] ?? '',
       domains = data['domains'] ?? '',
       passages = List<int>.from(data['passages'] ?? const []),
       contextIds = data['questions'] == null
@@ -18,6 +19,7 @@ class LessonRef {
       id = data['id'],
       title = LocalizedText.fromJson(data['title']),
       ids = List<String>.from(data['ids']);
+  final List<String> skills;
   final String levels, domains;
   final List<int> passages;
   final Set<String> contextIds;
@@ -67,7 +69,13 @@ class CourseSection {
 }
 
 class ContentBundle {
-  ContentBundle(this.subjects, this.sections, this.historyCases);
+  ContentBundle(
+    this.subjects,
+    this.sections,
+    this.historyCases, [
+    this.historyEdits = const {},
+  ]);
+  final Map<String, dynamic> historyEdits;
   final List<LessonRef> historyCases;
   late final questionSources = [...lessons, ...historyCases];
   final List<SubjectMeta> subjects;
@@ -111,7 +119,25 @@ class ContentBundle {
     final groups = [...historyCases]..shuffle();
     int used(LessonRef group) => group.ids.where(seen.contains).length;
     groups.sort((a, b) => used(a).compareTo(used(b)));
-    final direct = sample(standalone, 10, seen);
+    // Spread matching exercises across themes before reusing a theme.
+    final themes = <String>{};
+    final direct = <String>[];
+    final ordered = sample(standalone, standalone.length, seen);
+    for (final used in [false, true]) {
+      final deferred = <String>[];
+      for (final id in ordered) {
+        if (seen.contains(id) != used) continue;
+        final theme = byQuestion[id]!.title.ru;
+        if (themes.add(theme)) {
+          direct.add(id);
+        } else {
+          deferred.add(id);
+        }
+        if (direct.length == 10) break;
+      }
+      direct.addAll(deferred.take(10 - direct.length));
+      if (direct.length == 10) break;
+    }
     // A published course can hide the original lessons.
     if (direct.length < 10) {
       direct.addAll(
@@ -132,7 +158,12 @@ class ContentBundle {
       for (final l in lessons.where((l) => l.subject == 'math'))
         if (l.ids.length == l.levels.length && l.ids.length == l.domains.length)
           for (final (i, id) in l.ids.indexed)
-            (id: id, level: l.levels[i], domain: l.domains[i], lesson: l.id),
+            (
+              id: id,
+              level: l.levels[i],
+              domain: l.domains[i],
+              lesson: l.skills.length == l.ids.length ? l.skills[i] : l.id,
+            ),
     ]..shuffle();
     final chosen = <String>{}, domains = <String>{}, skills = <String>{};
     for (final level in 'AAAAABBBCC'.split('')) {
@@ -190,7 +221,14 @@ class ContentBundle {
       if (choices.isEmpty) return sample(subjectIds('reading'), 10, seen);
       choices.shuffle();
       int attempted(List<String> ids) => ids.where(seen.contains).length;
-      choices.sort((a, b) => attempted(a).compareTo(attempted(b)));
+      final themes = {for (final id in result) ...byQuestion[id]!.skills};
+      bool related(List<String> group) =>
+          byQuestion[group.first]!.skills.any(themes.contains);
+      choices.sort((a, b) {
+        final diff = attempted(a).compareTo(attempted(b));
+        if (diff != 0 || related(a) == related(b)) return diff;
+        return related(a) ? 1 : -1;
+      });
       result.addAll(choices.first);
     }
     return result;
@@ -222,6 +260,24 @@ class ContentRepository {
               await rootBundle.loadString('assets/data/history_cases.json'),
             )
             as List;
+    final Map<String, dynamic> edits = data['historyEdits'] ?? {};
+    for (final row in cases) {
+      final patch = edits[row['id']];
+      if (patch == null) continue;
+      final List qs = patch['questions'];
+      final List old = row['questions'];
+      if (qs.length != old.length ||
+          qs.asMap().entries.any(
+            (e) =>
+                e.value['id'] != old[e.key]['id'] ||
+                e.value['subject'] != 'history',
+          )) {
+        throw const FormatException('Invalid history passage');
+      }
+      row['title'] = patch['title'];
+      row['passage'] = patch['passage'];
+      row['questions'] = qs;
+    }
     return ContentBundle(
       [for (final s in data['subjects']) SubjectMeta.fromJson(s)],
       [for (final section in data['sections']) CourseSection(section)],
@@ -240,6 +296,7 @@ class ContentRepository {
             ],
           }),
       ],
+      edits,
     );
   }
 }

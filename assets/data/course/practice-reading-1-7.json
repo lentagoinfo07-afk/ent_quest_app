@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-1-7-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». Что команда хочет изменить по сравнению с прошлым сезоном?",
+      "kk": "«Кітап алмасу». Топ өткен маусыммен салыстырғанда нені жаңартқысы келеді?",
+      "en": "«Book exchange». What does the team plan to try instead of last season’s approach?"
+    },
+    "options": [
+      {
+        "ru": "номера на ящиках",
+        "kk": "жәшік нөмірлері",
+        "en": "numbered drawers"
+      },
+      {
+        "ru": "корзины с образцами книг",
+        "kk": "кітап үлгілері бар себеттер",
+        "en": "baskets with sample books"
+      },
+      {
+        "ru": "наклейки на полках",
+        "kk": "сөрелердегі жапсырмалар",
+        "en": "shelf labels"
+      },
+      {
+        "ru": "одинаковые метки на столе и инструменте",
+        "kk": "үстел мен құралдағы бірдей таңбалар",
+        "en": "matching marks on tools and benches"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Проблема описана в начале. Взрослые романы попадали на полку детских сказок. Прежний способ — наклейки на полках. На смену ему предложен новый — корзины с образцами книг.",
+      "kk": "Мәселе басында айтылған. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Бұрынғы амал — сөрелердегі жапсырмалар. Жаңа ұсыныс — кітап үлгілері бар себеттер.",
+      "en": "The notice starts with the issue. Novels for adults ended up on the shelf for children's stories. The previous approach was shelf labels. Its proposed replacement is baskets with sample books."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами · Объявление",
+        "kk": "Кітап алмасу · Хабарландыру",
+        "en": "Book exchange · Notice"
+      },
+      "body": {
+        "ru": "Взрослые романы попадали на полку детских сказок. Поэтому команда «Обмен книгами» приглашает помощников. В субботу в 12:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (наклейки на полках). Теперь проверяется новая идея — корзины с образцами книг. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Сол себепті «Кітап алмасу» тобы көмекшілерді шақырады. Сенбі күні сағат 12:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (сөрелердегі жапсырмалар). Енді жаңа ұсыныс сыналады. Ол — кітап үлгілері бар себеттер. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Novels for adults ended up on the shelf for children's stories. That is why the team behind “Book exchange” is inviting volunteers. On Saturday at 12:00 the coordinator will demonstrate the new approach. Last season the team used shelf labels. The new proposal is baskets with sample books. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-7-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». Какое действие прямо запрещено?",
+      "kk": "«Кітап алмасу». Қай әрекетке тікелей тыйым салынған?",
+      "en": "«Book exchange». What is explicitly forbidden?"
+    },
+    "options": [
+      {
+        "ru": "Оставлять отзыв",
+        "kk": "Пікір қалдыру",
+        "en": "Giving feedback"
+      },
+      {
+        "ru": "Прийти без записи",
+        "kk": "Тіркелмей келу",
+        "en": "Attending without registration"
+      },
+      {
+        "ru": "Снимать лица",
+        "kk": "Адамдардың жүзін түсіру",
+        "en": "Photographing faces"
+      },
+      {
+        "ru": "Пройти инструктаж",
+        "kk": "Кіріспе сабақтан өту",
+        "en": "Taking the briefing"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами · Объявление",
+        "kk": "Кітап алмасу · Хабарландыру",
+        "en": "Book exchange · Notice"
+      },
+      "body": {
+        "ru": "Взрослые романы попадали на полку детских сказок. Поэтому команда «Обмен книгами» приглашает помощников. В субботу в 12:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (наклейки на полках). Теперь проверяется новая идея — корзины с образцами книг. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Сол себепті «Кітап алмасу» тобы көмекшілерді шақырады. Сенбі күні сағат 12:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (сөрелердегі жапсырмалар). Енді жаңа ұсыныс сыналады. Ол — кітап үлгілері бар себеттер. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Novels for adults ended up on the shelf for children's stories. That is why the team behind “Book exchange” is inviting volunteers. On Saturday at 12:00 the coordinator will demonstrate the new approach. Last season the team used shelf labels. The new proposal is baskets with sample books. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-7-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». Что именно отмечали в журнале?",
+      "kk": "«Кітап алмасу». Журналда нақты нені белгіледі?",
+      "en": "«Book exchange». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "возвраты не на ту стойку",
+        "kk": "қате орынға қайтару",
+        "en": "returns to the wrong desk"
+      },
+      {
+        "ru": "исправления номера в бюллетене",
+        "kk": "бюллетеньдегі нөмірді түзету",
+        "en": "corrected ballot numbers"
+      },
+      {
+        "ru": "ошибки сортировки",
+        "kk": "сұрыптау қателері",
+        "en": "sorting mistakes"
+      },
+      {
+        "ru": "пропуски названия села",
+        "kk": "ауыл атауының болмауы",
+        "en": "missing village names"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Для этого выделили строку «ошибки сортировки».",
+      "kk": "Оған «сұрыптау қателері» деген жол бөлінді.",
+      "en": "The dedicated line was for “sorting mistakes”."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами · Записи группы",
+        "kk": "Кітап алмасу · Топ жазбалары",
+        "en": "Book exchange · Team log"
+      },
+      "body": {
+        "ru": "Группа «Обмен книгами» решила проверить впечатления с помощью журнала. Взрослые романы попадали на полку детских сказок. В журнале была отдельная строка «ошибки сортировки». Сначала действовал прежний способ (наклейки на полках). В ста наблюдениях отметку в этой строке поставили 25 раз. Затем появился новый вариант (корзины с образцами книг). На следующую сотню наблюдений пришлось 9 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. На этот раз почти все книги принесли уже разобранными по жанрам. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Кітап алмасу» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Журналда «сұрыптау қателері» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (сөрелердегі жапсырмалар). Алғашқы жүз бақылаудың ішінде осы жолға 25 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (кітап үлгілері бар себеттер). Келесі жүз бақылауда 9 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Book exchange” team checked its impressions against a log. Novels for adults ended up on the shelf for children's stories. The log had a separate line for “sorting mistakes”. The first method was shelf labels. In a hundred observations that line was marked 25 times. The team then introduced baskets with sample books. In the next hundred observations there were 9 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. This time most donations arrived sorted by genre. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-7-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». Сколько отметок было после изменения?",
+      "kk": "«Кітап алмасу». Өзгерістен кейін неше белгі болды?",
+      "en": "«Book exchange». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "25",
+        "kk": "25",
+        "en": "25"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      },
+      {
+        "ru": "34",
+        "kk": "34",
+        "en": "34"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Вторая сотня дала 9 отметок, первая — 25.",
+      "kk": "Екінші жүздікте 9, алғашқы жүздікте 25 белгі болды.",
+      "en": "The second hundred yielded 9 marks compared with 25 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами · Записи группы",
+        "kk": "Кітап алмасу · Топ жазбалары",
+        "en": "Book exchange · Team log"
+      },
+      "body": {
+        "ru": "Группа «Обмен книгами» решила проверить впечатления с помощью журнала. Взрослые романы попадали на полку детских сказок. В журнале была отдельная строка «ошибки сортировки». Сначала действовал прежний способ (наклейки на полках). В ста наблюдениях отметку в этой строке поставили 25 раз. Затем появился новый вариант (корзины с образцами книг). На следующую сотню наблюдений пришлось 9 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. На этот раз почти все книги принесли уже разобранными по жанрам. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Кітап алмасу» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Журналда «сұрыптау қателері» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (сөрелердегі жапсырмалар). Алғашқы жүз бақылаудың ішінде осы жолға 25 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (кітап үлгілері бар себеттер). Келесі жүз бақылауда 9 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Book exchange” team checked its impressions against a log. Novels for adults ended up on the shelf for children's stories. The log had a separate line for “sorting mistakes”. The first method was shelf labels. In a hundred observations that line was marked 25 times. The team then introduced baskets with sample books. In the next hundred observations there were 9 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. This time most donations arrived sorted by genre. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-1-7-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». Что помешало доказать причину изменения?",
+      "kk": "«Кітап алмасу». Өзгерістің себебін дәлелдеуге не кедергі болды?",
+      "en": "«Book exchange». What prevented a causal conclusion?"
+    },
+    "options": [
+      {
+        "ru": "опыт посетителей",
+        "kk": "келушілер тәжірибесі",
+        "en": "visitor experience"
+      },
+      {
+        "ru": "число снимков",
+        "kk": "суреттер саны",
+        "en": "number of photographs"
+      },
+      {
+        "ru": "стаж сотрудников",
+        "kk": "қызметкерлер өтілі",
+        "en": "staff experience"
+      },
+      {
+        "ru": "предварительная сортировка",
+        "kk": "алдын ала сұрыптау",
+        "en": "advance sorting"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "На этот раз почти все книги принесли уже разобранными по жанрам.",
+      "kk": "Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.",
+      "en": "This time most donations arrived sorted by genre."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами · Записи группы",
+        "kk": "Кітап алмасу · Топ жазбалары",
+        "en": "Book exchange · Team log"
+      },
+      "body": {
+        "ru": "Группа «Обмен книгами» решила проверить впечатления с помощью журнала. Взрослые романы попадали на полку детских сказок. В журнале была отдельная строка «ошибки сортировки». Сначала действовал прежний способ (наклейки на полках). В ста наблюдениях отметку в этой строке поставили 25 раз. Затем появился новый вариант (корзины с образцами книг). На следующую сотню наблюдений пришлось 9 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. На этот раз почти все книги принесли уже разобранными по жанрам. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Кітап алмасу» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Журналда «сұрыптау қателері» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (сөрелердегі жапсырмалар). Алғашқы жүз бақылаудың ішінде осы жолға 25 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (кітап үлгілері бар себеттер). Келесі жүз бақылауда 9 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Book exchange” team checked its impressions against a log. Novels for adults ended up on the shelf for children's stories. The log had a separate line for “sorting mistakes”. The first method was shelf labels. In a hundred observations that line was marked 25 times. The team then introduced baskets with sample books. In the next hundred observations there were 9 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. This time most donations arrived sorted by genre. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

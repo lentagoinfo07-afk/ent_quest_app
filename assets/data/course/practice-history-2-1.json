@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-2-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Археолог»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Археолог»",
+      "en": "Which detail belongs on the card «Archaeologist»"
+    },
+    "options": [
+      {
+        "ru": "исследователь поселений по раскопкам",
+        "kk": "қоныстарды қазба арқылы зерттейтін маман",
+        "en": "researcher who excavates settlements"
+      },
+      {
+        "ru": "место разведения огня в жилище",
+        "kk": "баспанада от жағатын орын",
+        "en": "place for a fire inside a dwelling"
+      },
+      {
+        "ru": "орудие для обработки шкур",
+        "kk": "тері өңдейтін құрал",
+        "en": "tool for treating hides"
+      },
+      {
+        "ru": "толща отложений со следами жизни людей",
+        "kk": "адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "deposit containing traces of human activity"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Археолог — исследователь поселений по раскопкам.",
+      "kk": "Археолог — қоныстарды қазба арқылы зерттейтін маман.",
+      "en": "Archaeologist — researcher who excavates settlements."
+    }
+  },
+  {
+    "id": "practice-history-2-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Культурный слой»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Мәдени қабат»",
+      "en": "Which detail belongs on the card «Cultural layer»"
+    },
+    "options": [
+      {
+        "ru": "толща отложений со следами жизни людей",
+        "kk": "адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "deposit containing traces of human activity"
+      },
+      {
+        "ru": "отход плавки руды",
+        "kk": "кен балқытудан қалған қалдық",
+        "en": "waste left by ore smelting"
+      },
+      {
+        "ru": "орудие для обработки шкур",
+        "kk": "тері өңдейтін құрал",
+        "en": "tool for treating hides"
+      },
+      {
+        "ru": "исследователь поселений по раскопкам",
+        "kk": "қоныстарды қазба арқылы зерттейтін маман",
+        "en": "researcher who excavates settlements"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Культурный слой — толща отложений со следами жизни людей.",
+      "kk": "Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты.",
+      "en": "Cultural layer — deposit containing traces of human activity."
+    }
+  },
+  {
+    "id": "practice-history-2-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Скребок»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Қырғыш»",
+      "en": "Which detail belongs on the card «Scraper»"
+    },
+    "options": [
+      {
+        "ru": "орудие для обработки шкур",
+        "kk": "тері өңдейтін құрал",
+        "en": "tool for treating hides"
+      },
+      {
+        "ru": "исследователь поселений по раскопкам",
+        "kk": "қоныстарды қазба арқылы зерттейтін маман",
+        "en": "researcher who excavates settlements"
+      },
+      {
+        "ru": "толща отложений со следами жизни людей",
+        "kk": "адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "deposit containing traces of human activity"
+      },
+      {
+        "ru": "место разведения огня в жилище",
+        "kk": "баспанада от жағатын орын",
+        "en": "place for a fire inside a dwelling"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Скребок — орудие для обработки шкур.",
+      "kk": "Қырғыш — тері өңдейтін құрал.",
+      "en": "Scraper — tool for treating hides."
+    }
+  },
+  {
+    "id": "practice-history-2-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Очаг»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Ошақ»",
+      "en": "Which detail belongs on the card «Hearth»"
+    },
+    "options": [
+      {
+        "ru": "толща отложений со следами жизни людей",
+        "kk": "адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "deposit containing traces of human activity"
+      },
+      {
+        "ru": "отход плавки руды",
+        "kk": "кен балқытудан қалған қалдық",
+        "en": "waste left by ore smelting"
+      },
+      {
+        "ru": "место разведения огня в жилище",
+        "kk": "баспанада от жағатын орын",
+        "en": "place for a fire inside a dwelling"
+      },
+      {
+        "ru": "орудие для обработки шкур",
+        "kk": "тері өңдейтін құрал",
+        "en": "tool for treating hides"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Очаг — место разведения огня в жилище.",
+      "kk": "Ошақ — баспанада от жағатын орын.",
+      "en": "Hearth — place for a fire inside a dwelling."
+    }
+  },
+  {
+    "id": "practice-history-2-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Шлак»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Қож»",
+      "en": "Which detail belongs on the card «Slag»"
+    },
+    "options": [
+      {
+        "ru": "орудие для обработки шкур",
+        "kk": "тері өңдейтін құрал",
+        "en": "tool for treating hides"
+      },
+      {
+        "ru": "исследователь поселений по раскопкам",
+        "kk": "қоныстарды қазба арқылы зерттейтін маман",
+        "en": "researcher who excavates settlements"
+      },
+      {
+        "ru": "отход плавки руды",
+        "kk": "кен балқытудан қалған қалдық",
+        "en": "waste left by ore smelting"
+      },
+      {
+        "ru": "место разведения огня в жилище",
+        "kk": "баспанада от жағатын орын",
+        "en": "place for a fire inside a dwelling"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Шлак — отход плавки руды.",
+      "kk": "Қож — кен балқытудан қалған қалдық.",
+      "en": "Slag — waste left by ore smelting."
+    }
+  }
+]

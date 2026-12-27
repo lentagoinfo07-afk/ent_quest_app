@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-2-5-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Ботай»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Ботай»",
+      "en": "Which detail belongs on the card «Botai»"
+    },
+    "options": [
+      {
+        "ru": "культура поздней бронзы Сарыарки",
+        "kk": "Сарыарқаның кейінгі қола мәдениеті",
+        "en": "Late Bronze Age culture of Saryarka"
+      },
+      {
+        "ru": "культура с курганами с каменными «усами»",
+        "kk": "мұртты обаларымен белгілі мәдениет",
+        "en": "culture known for mounds with stone whiskers"
+      },
+      {
+        "ru": "алтайские курганы с замёрзшими погребениями коней",
+        "kk": "жылқы жерленген тоң басқан Алтай обалары",
+        "en": "Altai mounds with frozen horse burials"
+      },
+      {
+        "ru": "энеолитическое поселение на севере Казахстана",
+        "kk": "Қазақстанның солтүстігіндегі энеолит қонысы",
+        "en": "Eneolithic settlement in northern Kazakhstan"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Ботай — энеолитическое поселение на севере Казахстана.",
+      "kk": "Ботай — Қазақстанның солтүстігіндегі энеолит қонысы.",
+      "en": "Botai — Eneolithic settlement in northern Kazakhstan."
+    }
+  },
+  {
+    "id": "practice-history-2-5-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Иссык»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Есік»",
+      "en": "Which detail belongs on the card «Issyk»"
+    },
+    "options": [
+      {
+        "ru": "энеолитическое поселение на севере Казахстана",
+        "kk": "Қазақстанның солтүстігіндегі энеолит қонысы",
+        "en": "Eneolithic settlement in northern Kazakhstan"
+      },
+      {
+        "ru": "алтайские курганы с замёрзшими погребениями коней",
+        "kk": "жылқы жерленген тоң басқан Алтай обалары",
+        "en": "Altai mounds with frozen horse burials"
+      },
+      {
+        "ru": "культура с курганами с каменными «усами»",
+        "kk": "мұртты обаларымен белгілі мәдениет",
+        "en": "culture known for mounds with stone whiskers"
+      },
+      {
+        "ru": "курган Жетысу с находкой Золотого человека",
+        "kk": "Алтын адам табылған Жетісу қорғаны",
+        "en": "Zhetysu burial mound where the Golden Man was found"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Иссык — курган Жетысу с находкой Золотого человека.",
+      "kk": "Есік — Алтын адам табылған Жетісу қорғаны.",
+      "en": "Issyk — Zhetysu burial mound where the Golden Man was found."
+    }
+  },
+  {
+    "id": "practice-history-2-5-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Тасмола»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Тасмола»",
+      "en": "Which detail belongs on the card «Tasmola»"
+    },
+    "options": [
+      {
+        "ru": "курган Жетысу с находкой Золотого человека",
+        "kk": "Алтын адам табылған Жетісу қорғаны",
+        "en": "Zhetysu burial mound where the Golden Man was found"
+      },
+      {
+        "ru": "алтайские курганы с замёрзшими погребениями коней",
+        "kk": "жылқы жерленген тоң басқан Алтай обалары",
+        "en": "Altai mounds with frozen horse burials"
+      },
+      {
+        "ru": "культура поздней бронзы Сарыарки",
+        "kk": "Сарыарқаның кейінгі қола мәдениеті",
+        "en": "Late Bronze Age culture of Saryarka"
+      },
+      {
+        "ru": "культура с курганами с каменными «усами»",
+        "kk": "мұртты обаларымен белгілі мәдениет",
+        "en": "culture known for mounds with stone whiskers"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Тасмола — культура с курганами с каменными «усами».",
+      "kk": "Тасмола — мұртты обаларымен белгілі мәдениет.",
+      "en": "Tasmola — culture known for mounds with stone whiskers."
+    }
+  },
+  {
+    "id": "practice-history-2-5-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Берель»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Берел»",
+      "en": "Which detail belongs on the card «Berel»"
+    },
+    "options": [
+      {
+        "ru": "культура с курганами с каменными «усами»",
+        "kk": "мұртты обаларымен белгілі мәдениет",
+        "en": "culture known for mounds with stone whiskers"
+      },
+      {
+        "ru": "культура поздней бронзы Сарыарки",
+        "kk": "Сарыарқаның кейінгі қола мәдениеті",
+        "en": "Late Bronze Age culture of Saryarka"
+      },
+      {
+        "ru": "энеолитическое поселение на севере Казахстана",
+        "kk": "Қазақстанның солтүстігіндегі энеолит қонысы",
+        "en": "Eneolithic settlement in northern Kazakhstan"
+      },
+      {
+        "ru": "алтайские курганы с замёрзшими погребениями коней",
+        "kk": "жылқы жерленген тоң басқан Алтай обалары",
+        "en": "Altai mounds with frozen horse burials"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Берель — алтайские курганы с замёрзшими погребениями коней.",
+      "kk": "Берел — жылқы жерленген тоң басқан Алтай обалары.",
+      "en": "Berel — Altai mounds with frozen horse burials."
+    }
+  },
+  {
+    "id": "practice-history-2-5-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Бегазы-Дандыбай»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Беғазы-Дәндібай»",
+      "en": "Which detail belongs on the card «Begazy-Dandybai»"
+    },
+    "options": [
+      {
+        "ru": "алтайские курганы с замёрзшими погребениями коней",
+        "kk": "жылқы жерленген тоң басқан Алтай обалары",
+        "en": "Altai mounds with frozen horse burials"
+      },
+      {
+        "ru": "культура с курганами с каменными «усами»",
+        "kk": "мұртты обаларымен белгілі мәдениет",
+        "en": "culture known for mounds with stone whiskers"
+      },
+      {
+        "ru": "энеолитическое поселение на севере Казахстана",
+        "kk": "Қазақстанның солтүстігіндегі энеолит қонысы",
+        "en": "Eneolithic settlement in northern Kazakhstan"
+      },
+      {
+        "ru": "культура поздней бронзы Сарыарки",
+        "kk": "Сарыарқаның кейінгі қола мәдениеті",
+        "en": "Late Bronze Age culture of Saryarka"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Бегазы-Дандыбай — культура поздней бронзы Сарыарки.",
+      "kk": "Беғазы-Дәндібай — Сарыарқаның кейінгі қола мәдениеті.",
+      "en": "Begazy-Dandybai — Late Bronze Age culture of Saryarka."
+    }
+  }
+]

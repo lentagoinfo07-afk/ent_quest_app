@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-1-5-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «энеолитическое поселение на севере Казахстана»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «Қазақстанның солтүстігіндегі энеолит қонысы»",
+      "en": "Identify the match «Eneolithic settlement in northern Kazakhstan»"
+    },
+    "options": [
+      {
+        "ru": "Бегазы-Дандыбай",
+        "kk": "Беғазы-Дәндібай",
+        "en": "Begazy-Dandybai"
+      },
+      {
+        "ru": "Иссык",
+        "kk": "Есік",
+        "en": "Issyk"
+      },
+      {
+        "ru": "Ботай",
+        "kk": "Ботай",
+        "en": "Botai"
+      },
+      {
+        "ru": "Берель",
+        "kk": "Берел",
+        "en": "Berel"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Ботай — энеолитическое поселение на севере Казахстана.",
+      "kk": "Ботай — Қазақстанның солтүстігіндегі энеолит қонысы.",
+      "en": "Botai — Eneolithic settlement in northern Kazakhstan."
+    }
+  },
+  {
+    "id": "practice-history-1-5-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «курган Жетысу с находкой Золотого человека»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «Алтын адам табылған Жетісу қорғаны»",
+      "en": "Identify the match «Zhetysu burial mound where the Golden Man was found»"
+    },
+    "options": [
+      {
+        "ru": "Тасмола",
+        "kk": "Тасмола",
+        "en": "Tasmola"
+      },
+      {
+        "ru": "Ботай",
+        "kk": "Ботай",
+        "en": "Botai"
+      },
+      {
+        "ru": "Иссык",
+        "kk": "Есік",
+        "en": "Issyk"
+      },
+      {
+        "ru": "Бегазы-Дандыбай",
+        "kk": "Беғазы-Дәндібай",
+        "en": "Begazy-Dandybai"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Иссык — курган Жетысу с находкой Золотого человека.",
+      "kk": "Есік — Алтын адам табылған Жетісу қорғаны.",
+      "en": "Issyk — Zhetysu burial mound where the Golden Man was found."
+    }
+  },
+  {
+    "id": "practice-history-1-5-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «культура с курганами с каменными «усами»»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «мұртты обаларымен белгілі мәдениет»",
+      "en": "Identify the match «culture known for mounds with stone whiskers»"
+    },
+    "options": [
+      {
+        "ru": "Берель",
+        "kk": "Берел",
+        "en": "Berel"
+      },
+      {
+        "ru": "Ботай",
+        "kk": "Ботай",
+        "en": "Botai"
+      },
+      {
+        "ru": "Тасмола",
+        "kk": "Тасмола",
+        "en": "Tasmola"
+      },
+      {
+        "ru": "Иссык",
+        "kk": "Есік",
+        "en": "Issyk"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Тасмола — культура с курганами с каменными «усами».",
+      "kk": "Тасмола — мұртты обаларымен белгілі мәдениет.",
+      "en": "Tasmola — culture known for mounds with stone whiskers."
+    }
+  },
+  {
+    "id": "practice-history-1-5-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «алтайские курганы с замёрзшими погребениями коней»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «жылқы жерленген тоң басқан Алтай обалары»",
+      "en": "Identify the match «Altai mounds with frozen horse burials»"
+    },
+    "options": [
+      {
+        "ru": "Бегазы-Дандыбай",
+        "kk": "Беғазы-Дәндібай",
+        "en": "Begazy-Dandybai"
+      },
+      {
+        "ru": "Иссык",
+        "kk": "Есік",
+        "en": "Issyk"
+      },
+      {
+        "ru": "Берель",
+        "kk": "Берел",
+        "en": "Berel"
+      },
+      {
+        "ru": "Тасмола",
+        "kk": "Тасмола",
+        "en": "Tasmola"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Берель — алтайские курганы с замёрзшими погребениями коней.",
+      "kk": "Берел — жылқы жерленген тоң басқан Алтай обалары.",
+      "en": "Berel — Altai mounds with frozen horse burials."
+    }
+  },
+  {
+    "id": "practice-history-1-5-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «культура поздней бронзы Сарыарки»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «Сарыарқаның кейінгі қола мәдениеті»",
+      "en": "Identify the match «Late Bronze Age culture of Saryarka»"
+    },
+    "options": [
+      {
+        "ru": "Бегазы-Дандыбай",
+        "kk": "Беғазы-Дәндібай",
+        "en": "Begazy-Dandybai"
+      },
+      {
+        "ru": "Берель",
+        "kk": "Берел",
+        "en": "Berel"
+      },
+      {
+        "ru": "Тасмола",
+        "kk": "Тасмола",
+        "en": "Tasmola"
+      },
+      {
+        "ru": "Ботай",
+        "kk": "Ботай",
+        "en": "Botai"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Бегазы-Дандыбай — культура поздней бронзы Сарыарки.",
+      "kk": "Беғазы-Дәндібай — Сарыарқаның кейінгі қола мәдениеті.",
+      "en": "Begazy-Dandybai — Late Bronze Age culture of Saryarka."
+    }
+  }
+]

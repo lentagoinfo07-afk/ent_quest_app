@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-2-11-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «04.10.1957»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «04.10.1957»",
+      "en": "Which detail belongs on the card «04.10.1957»"
+    },
+    "options": [
+      {
+        "ru": "создание движения «Невада–Семей»",
+        "kk": "«Невада–Семей» қозғалысының құрылуы",
+        "en": "creation of the Nevada–Semey movement"
+      },
+      {
+        "ru": "запуск первого искусственного спутника Земли",
+        "kk": "Жердің алғашқы жасанды серігінің ұшырылуы",
+        "en": "launch of the first artificial Earth satellite"
+      },
+      {
+        "ru": "первый полёт человека в космос",
+        "kk": "адамның ғарышқа алғаш ұшуы",
+        "en": "first human spaceflight"
+      },
+      {
+        "ru": "закрытие Семипалатинского полигона",
+        "kk": "Семей полигонының жабылуы",
+        "en": "closure of the Semipalatinsk test site"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "04.10.1957 — запуск первого искусственного спутника Земли.",
+      "kk": "04.10.1957 — Жердің алғашқы жасанды серігінің ұшырылуы.",
+      "en": "04.10.1957 — launch of the first artificial Earth satellite."
+    }
+  },
+  {
+    "id": "practice-history-2-11-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «12.04.1961»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «12.04.1961»",
+      "en": "Which detail belongs on the card «12.04.1961»"
+    },
+    "options": [
+      {
+        "ru": "закрытие Семипалатинского полигона",
+        "kk": "Семей полигонының жабылуы",
+        "en": "closure of the Semipalatinsk test site"
+      },
+      {
+        "ru": "первый полёт человека в космос",
+        "kk": "адамның ғарышқа алғаш ұшуы",
+        "en": "first human spaceflight"
+      },
+      {
+        "ru": "создание движения «Невада–Семей»",
+        "kk": "«Невада–Семей» қозғалысының құрылуы",
+        "en": "creation of the Nevada–Semey movement"
+      },
+      {
+        "ru": "запуск первого искусственного спутника Земли",
+        "kk": "Жердің алғашқы жасанды серігінің ұшырылуы",
+        "en": "launch of the first artificial Earth satellite"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "12.04.1961 — первый полёт человека в космос.",
+      "kk": "12.04.1961 — адамның ғарышқа алғаш ұшуы.",
+      "en": "12.04.1961 — first human spaceflight."
+    }
+  },
+  {
+    "id": "practice-history-2-11-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «28.02.1989»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «28.02.1989»",
+      "en": "Which detail belongs on the card «28.02.1989»"
+    },
+    "options": [
+      {
+        "ru": "закрытие Семипалатинского полигона",
+        "kk": "Семей полигонының жабылуы",
+        "en": "closure of the Semipalatinsk test site"
+      },
+      {
+        "ru": "создание движения «Невада–Семей»",
+        "kk": "«Невада–Семей» қозғалысының құрылуы",
+        "en": "creation of the Nevada–Semey movement"
+      },
+      {
+        "ru": "принятие Декларации о государственном суверенитете",
+        "kk": "Мемлекеттік егемендік туралы декларацияның қабылдануы",
+        "en": "adoption of the Declaration of State Sovereignty"
+      },
+      {
+        "ru": "первый полёт человека в космос",
+        "kk": "адамның ғарышқа алғаш ұшуы",
+        "en": "first human spaceflight"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "28.02.1989 — создание движения «Невада–Семей».",
+      "kk": "28.02.1989 — «Невада–Семей» қозғалысының құрылуы.",
+      "en": "28.02.1989 — creation of the Nevada–Semey movement."
+    }
+  },
+  {
+    "id": "practice-history-2-11-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «25.10.1990»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «25.10.1990»",
+      "en": "Which detail belongs on the card «25.10.1990»"
+    },
+    "options": [
+      {
+        "ru": "закрытие Семипалатинского полигона",
+        "kk": "Семей полигонының жабылуы",
+        "en": "closure of the Semipalatinsk test site"
+      },
+      {
+        "ru": "принятие Декларации о государственном суверенитете",
+        "kk": "Мемлекеттік егемендік туралы декларацияның қабылдануы",
+        "en": "adoption of the Declaration of State Sovereignty"
+      },
+      {
+        "ru": "создание движения «Невада–Семей»",
+        "kk": "«Невада–Семей» қозғалысының құрылуы",
+        "en": "creation of the Nevada–Semey movement"
+      },
+      {
+        "ru": "первый полёт человека в космос",
+        "kk": "адамның ғарышқа алғаш ұшуы",
+        "en": "first human spaceflight"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "25.10.1990 — принятие Декларации о государственном суверенитете.",
+      "kk": "25.10.1990 — Мемлекеттік егемендік туралы декларацияның қабылдануы.",
+      "en": "25.10.1990 — adoption of the Declaration of State Sovereignty."
+    }
+  },
+  {
+    "id": "practice-history-2-11-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «29.08.1991»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «29.08.1991»",
+      "en": "Which detail belongs on the card «29.08.1991»"
+    },
+    "options": [
+      {
+        "ru": "запуск первого искусственного спутника Земли",
+        "kk": "Жердің алғашқы жасанды серігінің ұшырылуы",
+        "en": "launch of the first artificial Earth satellite"
+      },
+      {
+        "ru": "закрытие Семипалатинского полигона",
+        "kk": "Семей полигонының жабылуы",
+        "en": "closure of the Semipalatinsk test site"
+      },
+      {
+        "ru": "создание движения «Невада–Семей»",
+        "kk": "«Невада–Семей» қозғалысының құрылуы",
+        "en": "creation of the Nevada–Semey movement"
+      },
+      {
+        "ru": "первый полёт человека в космос",
+        "kk": "адамның ғарышқа алғаш ұшуы",
+        "en": "first human spaceflight"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "29.08.1991 — закрытие Семипалатинского полигона.",
+      "kk": "29.08.1991 — Семей полигонының жабылуы.",
+      "en": "29.08.1991 — closure of the Semipalatinsk test site."
+    }
+  }
+]

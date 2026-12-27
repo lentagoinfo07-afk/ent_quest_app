@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-2-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Палеолит»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Палеолит»",
+      "en": "Which detail belongs on the card «Palaeolithic»"
+    },
+    "options": [
+      {
+        "ru": "средний каменный век",
+        "kk": "орта тас ғасыры",
+        "en": "Middle Stone Age"
+      },
+      {
+        "ru": "древний каменный век",
+        "kk": "ежелгі тас ғасыры",
+        "en": "Old Stone Age"
+      },
+      {
+        "ru": "эпоха после энеолита до железного века",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "медно-каменный век",
+        "kk": "мыс-тас ғасыры",
+        "en": "Copper Stone Age"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Палеолит — древний каменный век.",
+      "kk": "Палеолит — ежелгі тас ғасыры.",
+      "en": "Palaeolithic — Old Stone Age."
+    }
+  },
+  {
+    "id": "practice-history-2-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Мезолит»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Мезолит»",
+      "en": "Which detail belongs on the card «Mesolithic»"
+    },
+    "options": [
+      {
+        "ru": "древний каменный век",
+        "kk": "ежелгі тас ғасыры",
+        "en": "Old Stone Age"
+      },
+      {
+        "ru": "средний каменный век",
+        "kk": "орта тас ғасыры",
+        "en": "Middle Stone Age"
+      },
+      {
+        "ru": "медно-каменный век",
+        "kk": "мыс-тас ғасыры",
+        "en": "Copper Stone Age"
+      },
+      {
+        "ru": "эпоха после энеолита до железного века",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "period between the Copper Stone Age and Iron Age"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Мезолит — средний каменный век.",
+      "kk": "Мезолит — орта тас ғасыры.",
+      "en": "Mesolithic — Middle Stone Age."
+    }
+  },
+  {
+    "id": "practice-history-2-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Неолит»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Неолит»",
+      "en": "Which detail belongs on the card «Neolithic»"
+    },
+    "options": [
+      {
+        "ru": "эпоха после энеолита до железного века",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "новый каменный век",
+        "kk": "жаңа тас ғасыры",
+        "en": "New Stone Age"
+      },
+      {
+        "ru": "средний каменный век",
+        "kk": "орта тас ғасыры",
+        "en": "Middle Stone Age"
+      },
+      {
+        "ru": "древний каменный век",
+        "kk": "ежелгі тас ғасыры",
+        "en": "Old Stone Age"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Неолит — новый каменный век.",
+      "kk": "Неолит — жаңа тас ғасыры.",
+      "en": "Neolithic — New Stone Age."
+    }
+  },
+  {
+    "id": "practice-history-2-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Энеолит»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Энеолит»",
+      "en": "Which detail belongs on the card «Eneolithic»"
+    },
+    "options": [
+      {
+        "ru": "эпоха после энеолита до железного века",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "медно-каменный век",
+        "kk": "мыс-тас ғасыры",
+        "en": "Copper Stone Age"
+      },
+      {
+        "ru": "древний каменный век",
+        "kk": "ежелгі тас ғасыры",
+        "en": "Old Stone Age"
+      },
+      {
+        "ru": "средний каменный век",
+        "kk": "орта тас ғасыры",
+        "en": "Middle Stone Age"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Энеолит — медно-каменный век.",
+      "kk": "Энеолит — мыс-тас ғасыры.",
+      "en": "Eneolithic — Copper Stone Age."
+    }
+  },
+  {
+    "id": "practice-history-2-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Бронзовый век»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Қола дәуірі»",
+      "en": "Which detail belongs on the card «Bronze Age»"
+    },
+    "options": [
+      {
+        "ru": "древний каменный век",
+        "kk": "ежелгі тас ғасыры",
+        "en": "Old Stone Age"
+      },
+      {
+        "ru": "средний каменный век",
+        "kk": "орта тас ғасыры",
+        "en": "Middle Stone Age"
+      },
+      {
+        "ru": "эпоха после энеолита до железного века",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "новый каменный век",
+        "kk": "жаңа тас ғасыры",
+        "en": "New Stone Age"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Бронзовый век — эпоха после энеолита до железного века.",
+      "kk": "Қола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең.",
+      "en": "Bronze Age — period between the Copper Stone Age and Iron Age."
+    }
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-4-8-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Тұқым жәрмеңкесі». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Seed fair». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "общая тетрадь",
+        "kk": "ортақ дәптер",
+        "en": "a shared notebook"
+      },
+      {
+        "ru": "штамп на каждом конверте",
+        "kk": "әр қалтадағы мөр",
+        "en": "a stamp on each envelope"
+      },
+      {
+        "ru": "карта у старта",
+        "kk": "бастапқы нүктедегі карта",
+        "en": "a map at the start"
+      },
+      {
+        "ru": "стрелки на развилке",
+        "kk": "жол айрығындағы бағыттауыштар",
+        "en": "arrows at the fork"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — штамп на каждом конверте. На ярмарку пришло меньше новых участников.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (әр қалтадағы мөр). Жәрмеңкеге жаңадан келгендер азайды.",
+      "en": "The writers wanted everyone to adopt a stamp on each envelope. Fewer first-time participants attended the fair."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян · Письма в редакцию",
+        "kk": "Тұқым жәрмеңкесі · Редакцияға хаттар",
+        "en": "Seed fair · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Ярмарка семян», описана такая ситуация. При обмене семенами терялись сведения о годе сбора. Прежнее решение (общая тетрадь) заменили новым (штамп на каждом конверте). В отчёте показатель «конверты без года сбора» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. На ярмарку пришло меньше новых участников.\n\nВторое письмо пришло из проекта «Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (карта у старта), во второй опробовали новый (стрелки на развилке). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «неверные повороты» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Тұқым жәрмеңкесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Бұрынғы шешімнің (ортақ дәптер) орнына жаңа тәсіл енгізілді (әр қалтадағы мөр). Есепте «жылы жазылмаған қалталар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жәрмеңкеге жаңадан келгендер азайды.\n\nЕкінші хат «Өзен бойындағы бағыт» жобасынан келді. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (бастапқы нүктедегі карта), ал екінші топ жаңа нұсқаны сынады (жол айрығындағы бағыттауыштар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қате бұрылыстар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Seed fair”, described a problem. During seed swaps the harvest year was often lost. The club replaced a shared notebook with a stamp on each envelope. The reported figure for “envelopes without harvest years” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Fewer first-time participants attended the fair.\n\nThe second letter came from “Riverside trail”. Visitors often took the wrong turn towards the old bridge. This team tested things differently. For one week they compared two approaches side by side. One group used a map at the start while the other tried arrows at the fork. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “wrong turns” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-8-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». О какой проблеме написали во втором письме?",
+      "kk": "«Тұқым жәрмеңкесі». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Seed fair». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Во время записи ведущие иногда начинали говорить одновременно.",
+        "kk": "Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын.",
+        "en": "Presenters sometimes started speaking at the same time during recording."
+      },
+      {
+        "ru": "На развилке гости часто сворачивали к старому мосту по ошибке.",
+        "kk": "Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын.",
+        "en": "Visitors often took the wrong turn towards the old bridge."
+      },
+      {
+        "ru": "При обмене семенами терялись сведения о годе сбора.",
+        "kk": "Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын.",
+        "en": "During seed swaps the harvest year was often lost."
+      },
+      {
+        "ru": "Читатели долго искали тихие места перед экзаменом.",
+        "kk": "Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.",
+        "en": "Readers spent a long time looking for quiet seats before exams."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "На развилке гости часто сворачивали к старому мосту по ошибке.",
+      "kk": "Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын.",
+      "en": "Visitors often took the wrong turn towards the old bridge."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян · Письма в редакцию",
+        "kk": "Тұқым жәрмеңкесі · Редакцияға хаттар",
+        "en": "Seed fair · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Ярмарка семян», описана такая ситуация. При обмене семенами терялись сведения о годе сбора. Прежнее решение (общая тетрадь) заменили новым (штамп на каждом конверте). В отчёте показатель «конверты без года сбора» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. На ярмарку пришло меньше новых участников.\n\nВторое письмо пришло из проекта «Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (карта у старта), во второй опробовали новый (стрелки на развилке). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «неверные повороты» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Тұқым жәрмеңкесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Бұрынғы шешімнің (ортақ дәптер) орнына жаңа тәсіл енгізілді (әр қалтадағы мөр). Есепте «жылы жазылмаған қалталар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жәрмеңкеге жаңадан келгендер азайды.\n\nЕкінші хат «Өзен бойындағы бағыт» жобасынан келді. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (бастапқы нүктедегі карта), ал екінші топ жаңа нұсқаны сынады (жол айрығындағы бағыттауыштар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қате бұрылыстар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Seed fair”, described a problem. During seed swaps the harvest year was often lost. The club replaced a shared notebook with a stamp on each envelope. The reported figure for “envelopes without harvest years” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Fewer first-time participants attended the fair.\n\nThe second letter came from “Riverside trail”. Visitors often took the wrong turn towards the old bridge. This team tested things differently. For one week they compared two approaches side by side. One group used a map at the start while the other tried arrows at the fork. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “wrong turns” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-8-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Тұқым жәрмеңкесі». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Seed fair». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "общая тетрадь",
+        "kk": "ортақ дәптер",
+        "en": "a shared notebook"
+      },
+      {
+        "ru": "стрелки на развилке",
+        "kk": "жол айрығындағы бағыттауыштар",
+        "en": "arrows at the fork"
+      },
+      {
+        "ru": "карта у старта",
+        "kk": "бастапқы нүктедегі карта",
+        "en": "a map at the start"
+      },
+      {
+        "ru": "штамп на каждом конверте",
+        "kk": "әр қалтадағы мөр",
+        "en": "a stamp on each envelope"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — стрелки на развилке.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (жол айрығындағы бағыттауыштар).",
+      "en": "After the exchange group one used arrows at the fork."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян · Письма в редакцию",
+        "kk": "Тұқым жәрмеңкесі · Редакцияға хаттар",
+        "en": "Seed fair · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Ярмарка семян», описана такая ситуация. При обмене семенами терялись сведения о годе сбора. Прежнее решение (общая тетрадь) заменили новым (штамп на каждом конверте). В отчёте показатель «конверты без года сбора» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. На ярмарку пришло меньше новых участников.\n\nВторое письмо пришло из проекта «Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (карта у старта), во второй опробовали новый (стрелки на развилке). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «неверные повороты» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Тұқым жәрмеңкесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Бұрынғы шешімнің (ортақ дәптер) орнына жаңа тәсіл енгізілді (әр қалтадағы мөр). Есепте «жылы жазылмаған қалталар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жәрмеңкеге жаңадан келгендер азайды.\n\nЕкінші хат «Өзен бойындағы бағыт» жобасынан келді. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (бастапқы нүктедегі карта), ал екінші топ жаңа нұсқаны сынады (жол айрығындағы бағыттауыштар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қате бұрылыстар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Seed fair”, described a problem. During seed swaps the harvest year was often lost. The club replaced a shared notebook with a stamp on each envelope. The reported figure for “envelopes without harvest years” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Fewer first-time participants attended the fair.\n\nThe second letter came from “Riverside trail”. Visitors often took the wrong turn towards the old bridge. This team tested things differently. For one week they compared two approaches side by side. One group used a map at the start while the other tried arrows at the fork. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “wrong turns” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-8-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». Какой признак отличает вторую проверку от первой?",
+      "kk": "«Тұқым жәрмеңкесі». Екінші тексерудің біріншіден айырмасы неде?",
+      "en": "«Seed fair». What distinguishes the second trial?"
+    },
+    "options": [
+      {
+        "ru": "Обещание продолжения",
+        "kk": "Жалғасын уәде ету",
+        "en": "A promised follow-up"
+      },
+      {
+        "ru": "Обмен методами между группами",
+        "kk": "Топтардың әдіс алмасуы",
+        "en": "Groups exchanged methods"
+      },
+      {
+        "ru": "Письмо в журнал",
+        "kk": "Журналға хат",
+        "en": "A magazine letter"
+      },
+      {
+        "ru": "Улучшение показателя",
+        "kk": "Көрсеткіштің жақсаруы",
+        "en": "An improved figure"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Только второе письмо описывает смену методов между группами.",
+      "kk": "Тек екінші хатта топтардың әдіс алмасуы сипатталған.",
+      "en": "Only the second letter describes groups exchanging methods."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян · Письма в редакцию",
+        "kk": "Тұқым жәрмеңкесі · Редакцияға хаттар",
+        "en": "Seed fair · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Ярмарка семян», описана такая ситуация. При обмене семенами терялись сведения о годе сбора. Прежнее решение (общая тетрадь) заменили новым (штамп на каждом конверте). В отчёте показатель «конверты без года сбора» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. На ярмарку пришло меньше новых участников.\n\nВторое письмо пришло из проекта «Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (карта у старта), во второй опробовали новый (стрелки на развилке). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «неверные повороты» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Тұқым жәрмеңкесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Бұрынғы шешімнің (ортақ дәптер) орнына жаңа тәсіл енгізілді (әр қалтадағы мөр). Есепте «жылы жазылмаған қалталар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жәрмеңкеге жаңадан келгендер азайды.\n\nЕкінші хат «Өзен бойындағы бағыт» жобасынан келді. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (бастапқы нүктедегі карта), ал екінші топ жаңа нұсқаны сынады (жол айрығындағы бағыттауыштар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қате бұрылыстар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Seed fair”, described a problem. During seed swaps the harvest year was often lost. The club replaced a shared notebook with a stamp on each envelope. The reported figure for “envelopes without harvest years” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Fewer first-time participants attended the fair.\n\nThe second letter came from “Riverside trail”. Visitors often took the wrong turn towards the old bridge. This team tested things differently. For one week they compared two approaches side by side. One group used a map at the start while the other tried arrows at the fork. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “wrong turns” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-8-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Тұқым жәрмеңкесі». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Seed fair». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "загруженность зала",
+        "kk": "залдың толуы",
+        "en": "room occupancy"
+      },
+      {
+        "ru": "число репетиций",
+        "kk": "дайындық саны",
+        "en": "number of rehearsals"
+      },
+      {
+        "ru": "доля новичков",
+        "kk": "жаңа қатысушылар үлесі",
+        "en": "share of newcomers"
+      },
+      {
+        "ru": "предварительная сортировка",
+        "kk": "алдын ала сұрыптау",
+        "en": "advance sorting"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "На ярмарку пришло меньше новых участников.",
+      "kk": "Жәрмеңкеге жаңадан келгендер азайды.",
+      "en": "Fewer first-time participants attended the fair."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян · Письма в редакцию",
+        "kk": "Тұқым жәрмеңкесі · Редакцияға хаттар",
+        "en": "Seed fair · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Ярмарка семян», описана такая ситуация. При обмене семенами терялись сведения о годе сбора. Прежнее решение (общая тетрадь) заменили новым (штамп на каждом конверте). В отчёте показатель «конверты без года сбора» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. На ярмарку пришло меньше новых участников.\n\nВторое письмо пришло из проекта «Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (карта у старта), во второй опробовали новый (стрелки на развилке). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «неверные повороты» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Тұқым жәрмеңкесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Бұрынғы шешімнің (ортақ дәптер) орнына жаңа тәсіл енгізілді (әр қалтадағы мөр). Есепте «жылы жазылмаған қалталар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жәрмеңкеге жаңадан келгендер азайды.\n\nЕкінші хат «Өзен бойындағы бағыт» жобасынан келді. Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (бастапқы нүктедегі карта), ал екінші топ жаңа нұсқаны сынады (жол айрығындағы бағыттауыштар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қате бұрылыстар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Seed fair”, described a problem. During seed swaps the harvest year was often lost. The club replaced a shared notebook with a stamp on each envelope. The reported figure for “envelopes without harvest years” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Fewer first-time participants attended the fair.\n\nThe second letter came from “Riverside trail”. Visitors often took the wrong turn towards the old bridge. This team tested things differently. For one week they compared two approaches side by side. One group used a map at the start while the other tried arrows at the fork. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “wrong turns” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-3-8-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Керамика үйірмесі». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Pottery club». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "светящаяся отметка севера",
+        "kk": "солтүстікті көрсететін жарық белгі",
+        "en": "a luminous north marker"
+      },
+      {
+        "ru": "защитный экран от солнца",
+        "kk": "күннен қорғайтын қалқан",
+        "en": "a sun shield"
+      },
+      {
+        "ru": "открытый стеллаж",
+        "kk": "ашық сөре",
+        "en": "an open rack"
+      },
+      {
+        "ru": "памятка на обороте",
+        "kk": "артқы беттегі түсіндірме",
+        "en": "instructions on the back"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — защитный экран от солнца. Во второй период почти каждый день шёл дождь.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (күннен қорғайтын қалқан). Екінші кезеңде күн сайын дерлік жаңбыр жауды.",
+      "en": "The writers wanted everyone to adopt a sun shield. It rained almost every day during the second period."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики · Письма в редакцию",
+        "kk": "Керамика үйірмесі · Редакцияға хаттар",
+        "en": "Pottery club · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Кружок керамики», описана такая ситуация. Изделия трескались при сушке у окна. Прежнее решение (открытый стеллаж) заменили новым (защитный экран от солнца). В отчёте показатель «трещины при сушке» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Во второй период почти каждый день шёл дождь.\n\nВторое письмо пришло из проекта «Карта звёзд». На вечерних занятиях участники неверно ориентировали карту неба. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (памятка на обороте), во второй опробовали новый (светящаяся отметка севера). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки ориентации карты» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Керамика үйірмесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Терезе алдында кепкен бұйымдар жарылып кететін. Бұрынғы шешімнің (ашық сөре) орнына жаңа тәсіл енгізілді (күннен қорғайтын қалқан). Есепте «кептіру кезіндегі жарықтар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші кезеңде күн сайын дерлік жаңбыр жауды.\n\nЕкінші хат «Жұлдыз картасы» жобасынан келді. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (артқы беттегі түсіндірме), ал екінші топ жаңа нұсқаны сынады (солтүстікті көрсететін жарық белгі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «картаны бағыттау қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Pottery club”, described a problem. Pieces cracked while drying by the window. The club replaced an open rack with a sun shield. The reported figure for “drying cracks” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. It rained almost every day during the second period.\n\nThe second letter came from “Star chart”. Participants held their star charts the wrong way round at night. This team tested things differently. For one week they compared two approaches side by side. One group used instructions on the back while the other tried a luminous north marker. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “chart orientation errors” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-8-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». О какой проблеме написали во втором письме?",
+      "kk": "«Керамика үйірмесі». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Pottery club». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "В аудиозаписях интервью часто отсутствовало название села.",
+        "kk": "Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын.",
+        "en": "Interviews often lacked the village name."
+      },
+      {
+        "ru": "На вечерних занятиях участники неверно ориентировали карту неба.",
+        "kk": "Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді.",
+        "en": "Participants held their star charts the wrong way round at night."
+      },
+      {
+        "ru": "Изделия трескались при сушке у окна.",
+        "kk": "Терезе алдында кепкен бұйымдар жарылып кететін.",
+        "en": "Pieces cracked while drying by the window."
+      },
+      {
+        "ru": "Дежурные иногда поливали одни и те же грядки дважды.",
+        "kk": "Кезекшілер кейде бір жүйекті екі рет суаратын.",
+        "en": "Monitors sometimes watered the same beds twice."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "На вечерних занятиях участники неверно ориентировали карту неба.",
+      "kk": "Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді.",
+      "en": "Participants held their star charts the wrong way round at night."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики · Письма в редакцию",
+        "kk": "Керамика үйірмесі · Редакцияға хаттар",
+        "en": "Pottery club · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Кружок керамики», описана такая ситуация. Изделия трескались при сушке у окна. Прежнее решение (открытый стеллаж) заменили новым (защитный экран от солнца). В отчёте показатель «трещины при сушке» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Во второй период почти каждый день шёл дождь.\n\nВторое письмо пришло из проекта «Карта звёзд». На вечерних занятиях участники неверно ориентировали карту неба. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (памятка на обороте), во второй опробовали новый (светящаяся отметка севера). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки ориентации карты» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Керамика үйірмесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Терезе алдында кепкен бұйымдар жарылып кететін. Бұрынғы шешімнің (ашық сөре) орнына жаңа тәсіл енгізілді (күннен қорғайтын қалқан). Есепте «кептіру кезіндегі жарықтар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші кезеңде күн сайын дерлік жаңбыр жауды.\n\nЕкінші хат «Жұлдыз картасы» жобасынан келді. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (артқы беттегі түсіндірме), ал екінші топ жаңа нұсқаны сынады (солтүстікті көрсететін жарық белгі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «картаны бағыттау қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Pottery club”, described a problem. Pieces cracked while drying by the window. The club replaced an open rack with a sun shield. The reported figure for “drying cracks” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. It rained almost every day during the second period.\n\nThe second letter came from “Star chart”. Participants held their star charts the wrong way round at night. This team tested things differently. For one week they compared two approaches side by side. One group used instructions on the back while the other tried a luminous north marker. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “chart orientation errors” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-8-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Керамика үйірмесі». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Pottery club». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "памятка на обороте",
+        "kk": "артқы беттегі түсіндірме",
+        "en": "instructions on the back"
+      },
+      {
+        "ru": "защитный экран от солнца",
+        "kk": "күннен қорғайтын қалқан",
+        "en": "a sun shield"
+      },
+      {
+        "ru": "светящаяся отметка севера",
+        "kk": "солтүстікті көрсететін жарық белгі",
+        "en": "a luminous north marker"
+      },
+      {
+        "ru": "открытый стеллаж",
+        "kk": "ашық сөре",
+        "en": "an open rack"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — светящаяся отметка севера.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (солтүстікті көрсететін жарық белгі).",
+      "en": "After the exchange group one used a luminous north marker."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики · Письма в редакцию",
+        "kk": "Керамика үйірмесі · Редакцияға хаттар",
+        "en": "Pottery club · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Кружок керамики», описана такая ситуация. Изделия трескались при сушке у окна. Прежнее решение (открытый стеллаж) заменили новым (защитный экран от солнца). В отчёте показатель «трещины при сушке» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Во второй период почти каждый день шёл дождь.\n\nВторое письмо пришло из проекта «Карта звёзд». На вечерних занятиях участники неверно ориентировали карту неба. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (памятка на обороте), во второй опробовали новый (светящаяся отметка севера). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки ориентации карты» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Керамика үйірмесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Терезе алдында кепкен бұйымдар жарылып кететін. Бұрынғы шешімнің (ашық сөре) орнына жаңа тәсіл енгізілді (күннен қорғайтын қалқан). Есепте «кептіру кезіндегі жарықтар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші кезеңде күн сайын дерлік жаңбыр жауды.\n\nЕкінші хат «Жұлдыз картасы» жобасынан келді. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (артқы беттегі түсіндірме), ал екінші топ жаңа нұсқаны сынады (солтүстікті көрсететін жарық белгі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «картаны бағыттау қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Pottery club”, described a problem. Pieces cracked while drying by the window. The club replaced an open rack with a sun shield. The reported figure for “drying cracks” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. It rained almost every day during the second period.\n\nThe second letter came from “Star chart”. Participants held their star charts the wrong way round at night. This team tested things differently. For one week they compared two approaches side by side. One group used instructions on the back while the other tried a luminous north marker. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “chart orientation errors” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-8-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». Какой признак отличает вторую проверку от первой?",
+      "kk": "«Керамика үйірмесі». Екінші тексерудің біріншіден айырмасы неде?",
+      "en": "«Pottery club». What distinguishes the second trial?"
+    },
+    "options": [
+      {
+        "ru": "Письмо в журнал",
+        "kk": "Журналға хат",
+        "en": "A magazine letter"
+      },
+      {
+        "ru": "Улучшение показателя",
+        "kk": "Көрсеткіштің жақсаруы",
+        "en": "An improved figure"
+      },
+      {
+        "ru": "Обмен методами между группами",
+        "kk": "Топтардың әдіс алмасуы",
+        "en": "Groups exchanged methods"
+      },
+      {
+        "ru": "Обещание продолжения",
+        "kk": "Жалғасын уәде ету",
+        "en": "A promised follow-up"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Только второе письмо описывает смену методов между группами.",
+      "kk": "Тек екінші хатта топтардың әдіс алмасуы сипатталған.",
+      "en": "Only the second letter describes groups exchanging methods."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики · Письма в редакцию",
+        "kk": "Керамика үйірмесі · Редакцияға хаттар",
+        "en": "Pottery club · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Кружок керамики», описана такая ситуация. Изделия трескались при сушке у окна. Прежнее решение (открытый стеллаж) заменили новым (защитный экран от солнца). В отчёте показатель «трещины при сушке» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Во второй период почти каждый день шёл дождь.\n\nВторое письмо пришло из проекта «Карта звёзд». На вечерних занятиях участники неверно ориентировали карту неба. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (памятка на обороте), во второй опробовали новый (светящаяся отметка севера). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки ориентации карты» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Керамика үйірмесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Терезе алдында кепкен бұйымдар жарылып кететін. Бұрынғы шешімнің (ашық сөре) орнына жаңа тәсіл енгізілді (күннен қорғайтын қалқан). Есепте «кептіру кезіндегі жарықтар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші кезеңде күн сайын дерлік жаңбыр жауды.\n\nЕкінші хат «Жұлдыз картасы» жобасынан келді. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (артқы беттегі түсіндірме), ал екінші топ жаңа нұсқаны сынады (солтүстікті көрсететін жарық белгі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «картаны бағыттау қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Pottery club”, described a problem. Pieces cracked while drying by the window. The club replaced an open rack with a sun shield. The reported figure for “drying cracks” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. It rained almost every day during the second period.\n\nThe second letter came from “Star chart”. Participants held their star charts the wrong way round at night. This team tested things differently. For one week they compared two approaches side by side. One group used instructions on the back while the other tried a luminous north marker. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “chart orientation errors” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-8-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Керамика үйірмесі». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Pottery club». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "доля новичков",
+        "kk": "жаңа қатысушылар үлесі",
+        "en": "share of newcomers"
+      },
+      {
+        "ru": "стаж сотрудников",
+        "kk": "қызметкерлер өтілі",
+        "en": "staff experience"
+      },
+      {
+        "ru": "влажность воздуха",
+        "kk": "ауа ылғалдылығы",
+        "en": "air humidity"
+      },
+      {
+        "ru": "опыт посетителей",
+        "kk": "келушілер тәжірибесі",
+        "en": "visitor experience"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Во второй период почти каждый день шёл дождь.",
+      "kk": "Екінші кезеңде күн сайын дерлік жаңбыр жауды.",
+      "en": "It rained almost every day during the second period."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики · Письма в редакцию",
+        "kk": "Керамика үйірмесі · Редакцияға хаттар",
+        "en": "Pottery club · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Кружок керамики», описана такая ситуация. Изделия трескались при сушке у окна. Прежнее решение (открытый стеллаж) заменили новым (защитный экран от солнца). В отчёте показатель «трещины при сушке» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Во второй период почти каждый день шёл дождь.\n\nВторое письмо пришло из проекта «Карта звёзд». На вечерних занятиях участники неверно ориентировали карту неба. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (памятка на обороте), во второй опробовали новый (светящаяся отметка севера). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки ориентации карты» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Керамика үйірмесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Терезе алдында кепкен бұйымдар жарылып кететін. Бұрынғы шешімнің (ашық сөре) орнына жаңа тәсіл енгізілді (күннен қорғайтын қалқан). Есепте «кептіру кезіндегі жарықтар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Екінші кезеңде күн сайын дерлік жаңбыр жауды.\n\nЕкінші хат «Жұлдыз картасы» жобасынан келді. Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (артқы беттегі түсіндірме), ал екінші топ жаңа нұсқаны сынады (солтүстікті көрсететін жарық белгі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «картаны бағыттау қателері» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Pottery club”, described a problem. Pieces cracked while drying by the window. The club replaced an open rack with a sun shield. The reported figure for “drying cracks” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. It rained almost every day during the second period.\n\nThe second letter came from “Star chart”. Participants held their star charts the wrong way round at night. This team tested things differently. For one week they compared two approaches side by side. One group used instructions on the back while the other tried a luminous north marker. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “chart orientation errors” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

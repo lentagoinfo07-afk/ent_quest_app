@@ -1261,6 +1261,4474 @@
           ]
         }
       ]
+    },
+    {
+      "subject": "history",
+      "id": "practice-history-1",
+      "title": {
+        "ru": "Узнайте по описанию",
+        "kk": "Сипаттамадан табу",
+        "en": "Identify by description"
+      },
+      "lessons": [
+        {
+          "id": "practice-history-1-1",
+          "title": {
+            "ru": "Археология",
+            "kk": "Археология",
+            "en": "Archaeology"
+          },
+          "ids": [
+            "practice-history-1-1-q1",
+            "practice-history-1-1-q2",
+            "practice-history-1-1-q3",
+            "practice-history-1-1-q4",
+            "practice-history-1-1-q5"
+          ]
+        },
+        {
+          "id": "practice-history-1-2",
+          "title": {
+            "ru": "Материалы и технологии",
+            "kk": "Материалдар мен технологиялар",
+            "en": "Materials and technology"
+          },
+          "ids": [
+            "practice-history-1-2-q1",
+            "practice-history-1-2-q2",
+            "practice-history-1-2-q3",
+            "practice-history-1-2-q4",
+            "practice-history-1-2-q5"
+          ]
+        },
+        {
+          "id": "practice-history-1-3",
+          "title": {
+            "ru": "Периоды древности",
+            "kk": "Ежелгі дәуір кезеңдері",
+            "en": "Ancient periods"
+          },
+          "ids": [
+            "practice-history-1-3-q1",
+            "practice-history-1-3-q2",
+            "practice-history-1-3-q3",
+            "practice-history-1-3-q4",
+            "practice-history-1-3-q5"
+          ]
+        },
+        {
+          "id": "practice-history-1-4",
+          "title": {
+            "ru": "Степное хозяйство",
+            "kk": "Дала шаруашылығы",
+            "en": "Steppe economy"
+          },
+          "ids": [
+            "practice-history-1-4-q1",
+            "practice-history-1-4-q2",
+            "practice-history-1-4-q3",
+            "practice-history-1-4-q4",
+            "practice-history-1-4-q5"
+          ]
+        },
+        {
+          "id": "practice-history-1-5",
+          "title": {
+            "ru": "Древние памятники",
+            "kk": "Ежелгі ескерткіштер",
+            "en": "Ancient sites"
+          },
+          "ids": [
+            "practice-history-1-5-q1",
+            "practice-history-1-5-q2",
+            "practice-history-1-5-q3",
+            "practice-history-1-5-q4",
+            "practice-history-1-5-q5"
+          ]
+        },
+        {
+          "id": "practice-history-1-6",
+          "title": {
+            "ru": "Племена и территории",
+            "kk": "Тайпалар мен аумақтар",
+            "en": "Tribes and territories"
+          },
+          "ids": [
+            "practice-history-1-6-q1",
+            "practice-history-1-6-q2",
+            "practice-history-1-6-q3",
+            "practice-history-1-6-q4",
+            "practice-history-1-6-q5"
+          ]
+        },
+        {
+          "id": "practice-history-1-7",
+          "title": {
+            "ru": "Люди и источники",
+            "kk": "Тұлғалар мен деректер",
+            "en": "People and sources"
+          },
+          "ids": [
+            "practice-history-1-7-q1",
+            "practice-history-1-7-q2",
+            "practice-history-1-7-q3",
+            "practice-history-1-7-q4",
+            "practice-history-1-7-q5"
+          ]
+        },
+        {
+          "id": "practice-history-1-8",
+          "title": {
+            "ru": "Казахское ханство",
+            "kk": "Қазақ хандығы",
+            "en": "Kazakh Khanate"
+          },
+          "ids": [
+            "practice-history-1-8-q1",
+            "practice-history-1-8-q2",
+            "practice-history-1-8-q3",
+            "practice-history-1-8-q4",
+            "practice-history-1-8-q5"
+          ]
+        },
+        {
+          "id": "practice-history-1-9",
+          "title": {
+            "ru": "Даты и события",
+            "kk": "Даталар мен оқиғалар",
+            "en": "Dates and events"
+          },
+          "ids": [
+            "practice-history-1-9-q1",
+            "practice-history-1-9-q2",
+            "practice-history-1-9-q3",
+            "practice-history-1-9-q4",
+            "practice-history-1-9-q5"
+          ]
+        },
+        {
+          "id": "practice-history-1-10",
+          "title": {
+            "ru": "Общество и наука",
+            "kk": "Қоғам және ғылым",
+            "en": "Society and science"
+          },
+          "ids": [
+            "practice-history-1-10-q1",
+            "practice-history-1-10-q2",
+            "practice-history-1-10-q3",
+            "practice-history-1-10-q4",
+            "practice-history-1-10-q5"
+          ]
+        },
+        {
+          "id": "practice-history-1-11",
+          "title": {
+            "ru": "Путь к суверенитету",
+            "kk": "Егемендікке жол",
+            "en": "Road to sovereignty"
+          },
+          "ids": [
+            "practice-history-1-11-q1",
+            "practice-history-1-11-q2",
+            "practice-history-1-11-q3",
+            "practice-history-1-11-q4",
+            "practice-history-1-11-q5"
+          ]
+        },
+        {
+          "id": "practice-history-1-12",
+          "title": {
+            "ru": "Независимость",
+            "kk": "Тәуелсіздік",
+            "en": "Independence"
+          },
+          "ids": [
+            "practice-history-1-12-q1",
+            "practice-history-1-12-q2",
+            "practice-history-1-12-q3",
+            "practice-history-1-12-q4",
+            "practice-history-1-12-q5"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "id": "practice-history-2",
+      "title": {
+        "ru": "Значение и роль",
+        "kk": "Мағынасы мен рөлі",
+        "en": "Meaning and role"
+      },
+      "lessons": [
+        {
+          "id": "practice-history-2-1",
+          "title": {
+            "ru": "Археология",
+            "kk": "Археология",
+            "en": "Archaeology"
+          },
+          "ids": [
+            "practice-history-2-1-q1",
+            "practice-history-2-1-q2",
+            "practice-history-2-1-q3",
+            "practice-history-2-1-q4",
+            "practice-history-2-1-q5"
+          ]
+        },
+        {
+          "id": "practice-history-2-2",
+          "title": {
+            "ru": "Материалы и технологии",
+            "kk": "Материалдар мен технологиялар",
+            "en": "Materials and technology"
+          },
+          "ids": [
+            "practice-history-2-2-q1",
+            "practice-history-2-2-q2",
+            "practice-history-2-2-q3",
+            "practice-history-2-2-q4",
+            "practice-history-2-2-q5"
+          ]
+        },
+        {
+          "id": "practice-history-2-3",
+          "title": {
+            "ru": "Периоды древности",
+            "kk": "Ежелгі дәуір кезеңдері",
+            "en": "Ancient periods"
+          },
+          "ids": [
+            "practice-history-2-3-q1",
+            "practice-history-2-3-q2",
+            "practice-history-2-3-q3",
+            "practice-history-2-3-q4",
+            "practice-history-2-3-q5"
+          ]
+        },
+        {
+          "id": "practice-history-2-4",
+          "title": {
+            "ru": "Степное хозяйство",
+            "kk": "Дала шаруашылығы",
+            "en": "Steppe economy"
+          },
+          "ids": [
+            "practice-history-2-4-q1",
+            "practice-history-2-4-q2",
+            "practice-history-2-4-q3",
+            "practice-history-2-4-q4",
+            "practice-history-2-4-q5"
+          ]
+        },
+        {
+          "id": "practice-history-2-5",
+          "title": {
+            "ru": "Древние памятники",
+            "kk": "Ежелгі ескерткіштер",
+            "en": "Ancient sites"
+          },
+          "ids": [
+            "practice-history-2-5-q1",
+            "practice-history-2-5-q2",
+            "practice-history-2-5-q3",
+            "practice-history-2-5-q4",
+            "practice-history-2-5-q5"
+          ]
+        },
+        {
+          "id": "practice-history-2-6",
+          "title": {
+            "ru": "Племена и территории",
+            "kk": "Тайпалар мен аумақтар",
+            "en": "Tribes and territories"
+          },
+          "ids": [
+            "practice-history-2-6-q1",
+            "practice-history-2-6-q2",
+            "practice-history-2-6-q3",
+            "practice-history-2-6-q4",
+            "practice-history-2-6-q5"
+          ]
+        },
+        {
+          "id": "practice-history-2-7",
+          "title": {
+            "ru": "Люди и источники",
+            "kk": "Тұлғалар мен деректер",
+            "en": "People and sources"
+          },
+          "ids": [
+            "practice-history-2-7-q1",
+            "practice-history-2-7-q2",
+            "practice-history-2-7-q3",
+            "practice-history-2-7-q4",
+            "practice-history-2-7-q5"
+          ]
+        },
+        {
+          "id": "practice-history-2-8",
+          "title": {
+            "ru": "Казахское ханство",
+            "kk": "Қазақ хандығы",
+            "en": "Kazakh Khanate"
+          },
+          "ids": [
+            "practice-history-2-8-q1",
+            "practice-history-2-8-q2",
+            "practice-history-2-8-q3",
+            "practice-history-2-8-q4",
+            "practice-history-2-8-q5"
+          ]
+        },
+        {
+          "id": "practice-history-2-9",
+          "title": {
+            "ru": "Даты и события",
+            "kk": "Даталар мен оқиғалар",
+            "en": "Dates and events"
+          },
+          "ids": [
+            "practice-history-2-9-q1",
+            "practice-history-2-9-q2",
+            "practice-history-2-9-q3",
+            "practice-history-2-9-q4",
+            "practice-history-2-9-q5"
+          ]
+        },
+        {
+          "id": "practice-history-2-10",
+          "title": {
+            "ru": "Общество и наука",
+            "kk": "Қоғам және ғылым",
+            "en": "Society and science"
+          },
+          "ids": [
+            "practice-history-2-10-q1",
+            "practice-history-2-10-q2",
+            "practice-history-2-10-q3",
+            "practice-history-2-10-q4",
+            "practice-history-2-10-q5"
+          ]
+        },
+        {
+          "id": "practice-history-2-11",
+          "title": {
+            "ru": "Путь к суверенитету",
+            "kk": "Егемендікке жол",
+            "en": "Road to sovereignty"
+          },
+          "ids": [
+            "practice-history-2-11-q1",
+            "practice-history-2-11-q2",
+            "practice-history-2-11-q3",
+            "practice-history-2-11-q4",
+            "practice-history-2-11-q5"
+          ]
+        },
+        {
+          "id": "practice-history-2-12",
+          "title": {
+            "ru": "Независимость",
+            "kk": "Тәуелсіздік",
+            "en": "Independence"
+          },
+          "ids": [
+            "practice-history-2-12-q1",
+            "practice-history-2-12-q2",
+            "practice-history-2-12-q3",
+            "practice-history-2-12-q4",
+            "practice-history-2-12-q5"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "id": "practice-history-3",
+      "title": {
+        "ru": "Парные связи",
+        "kk": "Жұптық байланыстар",
+        "en": "Paired connections"
+      },
+      "lessons": [
+        {
+          "id": "practice-history-3-1",
+          "title": {
+            "ru": "Археология",
+            "kk": "Археология",
+            "en": "Archaeology"
+          },
+          "ids": [
+            "practice-history-3-1-q1",
+            "practice-history-3-1-q2",
+            "practice-history-3-1-q3",
+            "practice-history-3-1-q4",
+            "practice-history-3-1-q5"
+          ]
+        },
+        {
+          "id": "practice-history-3-2",
+          "title": {
+            "ru": "Материалы и технологии",
+            "kk": "Материалдар мен технологиялар",
+            "en": "Materials and technology"
+          },
+          "ids": [
+            "practice-history-3-2-q1",
+            "practice-history-3-2-q2",
+            "practice-history-3-2-q3",
+            "practice-history-3-2-q4",
+            "practice-history-3-2-q5"
+          ]
+        },
+        {
+          "id": "practice-history-3-3",
+          "title": {
+            "ru": "Периоды древности",
+            "kk": "Ежелгі дәуір кезеңдері",
+            "en": "Ancient periods"
+          },
+          "ids": [
+            "practice-history-3-3-q1",
+            "practice-history-3-3-q2",
+            "practice-history-3-3-q3",
+            "practice-history-3-3-q4",
+            "practice-history-3-3-q5"
+          ]
+        },
+        {
+          "id": "practice-history-3-4",
+          "title": {
+            "ru": "Степное хозяйство",
+            "kk": "Дала шаруашылығы",
+            "en": "Steppe economy"
+          },
+          "ids": [
+            "practice-history-3-4-q1",
+            "practice-history-3-4-q2",
+            "practice-history-3-4-q3",
+            "practice-history-3-4-q4",
+            "practice-history-3-4-q5"
+          ]
+        },
+        {
+          "id": "practice-history-3-5",
+          "title": {
+            "ru": "Древние памятники",
+            "kk": "Ежелгі ескерткіштер",
+            "en": "Ancient sites"
+          },
+          "ids": [
+            "practice-history-3-5-q1",
+            "practice-history-3-5-q2",
+            "practice-history-3-5-q3",
+            "practice-history-3-5-q4",
+            "practice-history-3-5-q5"
+          ]
+        },
+        {
+          "id": "practice-history-3-6",
+          "title": {
+            "ru": "Племена и территории",
+            "kk": "Тайпалар мен аумақтар",
+            "en": "Tribes and territories"
+          },
+          "ids": [
+            "practice-history-3-6-q1",
+            "practice-history-3-6-q2",
+            "practice-history-3-6-q3",
+            "practice-history-3-6-q4",
+            "practice-history-3-6-q5"
+          ]
+        },
+        {
+          "id": "practice-history-3-7",
+          "title": {
+            "ru": "Люди и источники",
+            "kk": "Тұлғалар мен деректер",
+            "en": "People and sources"
+          },
+          "ids": [
+            "practice-history-3-7-q1",
+            "practice-history-3-7-q2",
+            "practice-history-3-7-q3",
+            "practice-history-3-7-q4",
+            "practice-history-3-7-q5"
+          ]
+        },
+        {
+          "id": "practice-history-3-8",
+          "title": {
+            "ru": "Казахское ханство",
+            "kk": "Қазақ хандығы",
+            "en": "Kazakh Khanate"
+          },
+          "ids": [
+            "practice-history-3-8-q1",
+            "practice-history-3-8-q2",
+            "practice-history-3-8-q3",
+            "practice-history-3-8-q4",
+            "practice-history-3-8-q5"
+          ]
+        },
+        {
+          "id": "practice-history-3-9",
+          "title": {
+            "ru": "Даты и события",
+            "kk": "Даталар мен оқиғалар",
+            "en": "Dates and events"
+          },
+          "ids": [
+            "practice-history-3-9-q1",
+            "practice-history-3-9-q2",
+            "practice-history-3-9-q3",
+            "practice-history-3-9-q4",
+            "practice-history-3-9-q5"
+          ]
+        },
+        {
+          "id": "practice-history-3-10",
+          "title": {
+            "ru": "Общество и наука",
+            "kk": "Қоғам және ғылым",
+            "en": "Society and science"
+          },
+          "ids": [
+            "practice-history-3-10-q1",
+            "practice-history-3-10-q2",
+            "practice-history-3-10-q3",
+            "practice-history-3-10-q4",
+            "practice-history-3-10-q5"
+          ]
+        },
+        {
+          "id": "practice-history-3-11",
+          "title": {
+            "ru": "Путь к суверенитету",
+            "kk": "Егемендікке жол",
+            "en": "Road to sovereignty"
+          },
+          "ids": [
+            "practice-history-3-11-q1",
+            "practice-history-3-11-q2",
+            "practice-history-3-11-q3",
+            "practice-history-3-11-q4",
+            "practice-history-3-11-q5"
+          ]
+        },
+        {
+          "id": "practice-history-3-12",
+          "title": {
+            "ru": "Независимость",
+            "kk": "Тәуелсіздік",
+            "en": "Independence"
+          },
+          "ids": [
+            "practice-history-3-12-q1",
+            "practice-history-3-12-q2",
+            "practice-history-3-12-q3",
+            "practice-history-3-12-q4",
+            "practice-history-3-12-q5"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "history",
+      "id": "practice-history-4",
+      "title": {
+        "ru": "Проверка соответствий",
+        "kk": "Сәйкестікті тексеру",
+        "en": "Checking matches"
+      },
+      "lessons": [
+        {
+          "id": "practice-history-4-1",
+          "title": {
+            "ru": "Археология",
+            "kk": "Археология",
+            "en": "Archaeology"
+          },
+          "ids": [
+            "practice-history-4-1-q1",
+            "practice-history-4-1-q2",
+            "practice-history-4-1-q3",
+            "practice-history-4-1-q4",
+            "practice-history-4-1-q5"
+          ]
+        },
+        {
+          "id": "practice-history-4-2",
+          "title": {
+            "ru": "Материалы и технологии",
+            "kk": "Материалдар мен технологиялар",
+            "en": "Materials and technology"
+          },
+          "ids": [
+            "practice-history-4-2-q1",
+            "practice-history-4-2-q2",
+            "practice-history-4-2-q3",
+            "practice-history-4-2-q4",
+            "practice-history-4-2-q5"
+          ]
+        },
+        {
+          "id": "practice-history-4-3",
+          "title": {
+            "ru": "Периоды древности",
+            "kk": "Ежелгі дәуір кезеңдері",
+            "en": "Ancient periods"
+          },
+          "ids": [
+            "practice-history-4-3-q1",
+            "practice-history-4-3-q2",
+            "practice-history-4-3-q3",
+            "practice-history-4-3-q4",
+            "practice-history-4-3-q5"
+          ]
+        },
+        {
+          "id": "practice-history-4-4",
+          "title": {
+            "ru": "Степное хозяйство",
+            "kk": "Дала шаруашылығы",
+            "en": "Steppe economy"
+          },
+          "ids": [
+            "practice-history-4-4-q1",
+            "practice-history-4-4-q2",
+            "practice-history-4-4-q3",
+            "practice-history-4-4-q4",
+            "practice-history-4-4-q5"
+          ]
+        },
+        {
+          "id": "practice-history-4-5",
+          "title": {
+            "ru": "Древние памятники",
+            "kk": "Ежелгі ескерткіштер",
+            "en": "Ancient sites"
+          },
+          "ids": [
+            "practice-history-4-5-q1",
+            "practice-history-4-5-q2",
+            "practice-history-4-5-q3",
+            "practice-history-4-5-q4",
+            "practice-history-4-5-q5"
+          ]
+        },
+        {
+          "id": "practice-history-4-6",
+          "title": {
+            "ru": "Племена и территории",
+            "kk": "Тайпалар мен аумақтар",
+            "en": "Tribes and territories"
+          },
+          "ids": [
+            "practice-history-4-6-q1",
+            "practice-history-4-6-q2",
+            "practice-history-4-6-q3",
+            "practice-history-4-6-q4",
+            "practice-history-4-6-q5"
+          ]
+        },
+        {
+          "id": "practice-history-4-7",
+          "title": {
+            "ru": "Люди и источники",
+            "kk": "Тұлғалар мен деректер",
+            "en": "People and sources"
+          },
+          "ids": [
+            "practice-history-4-7-q1",
+            "practice-history-4-7-q2",
+            "practice-history-4-7-q3",
+            "practice-history-4-7-q4",
+            "practice-history-4-7-q5"
+          ]
+        },
+        {
+          "id": "practice-history-4-8",
+          "title": {
+            "ru": "Казахское ханство",
+            "kk": "Қазақ хандығы",
+            "en": "Kazakh Khanate"
+          },
+          "ids": [
+            "practice-history-4-8-q1",
+            "practice-history-4-8-q2",
+            "practice-history-4-8-q3",
+            "practice-history-4-8-q4",
+            "practice-history-4-8-q5"
+          ]
+        },
+        {
+          "id": "practice-history-4-9",
+          "title": {
+            "ru": "Даты и события",
+            "kk": "Даталар мен оқиғалар",
+            "en": "Dates and events"
+          },
+          "ids": [
+            "practice-history-4-9-q1",
+            "practice-history-4-9-q2",
+            "practice-history-4-9-q3",
+            "practice-history-4-9-q4",
+            "practice-history-4-9-q5"
+          ]
+        },
+        {
+          "id": "practice-history-4-10",
+          "title": {
+            "ru": "Общество и наука",
+            "kk": "Қоғам және ғылым",
+            "en": "Society and science"
+          },
+          "ids": [
+            "practice-history-4-10-q1",
+            "practice-history-4-10-q2",
+            "practice-history-4-10-q3",
+            "practice-history-4-10-q4",
+            "practice-history-4-10-q5"
+          ]
+        },
+        {
+          "id": "practice-history-4-11",
+          "title": {
+            "ru": "Путь к суверенитету",
+            "kk": "Егемендікке жол",
+            "en": "Road to sovereignty"
+          },
+          "ids": [
+            "practice-history-4-11-q1",
+            "practice-history-4-11-q2",
+            "practice-history-4-11-q3",
+            "practice-history-4-11-q4",
+            "practice-history-4-11-q5"
+          ]
+        },
+        {
+          "id": "practice-history-4-12",
+          "title": {
+            "ru": "Независимость",
+            "kk": "Тәуелсіздік",
+            "en": "Independence"
+          },
+          "ids": [
+            "practice-history-4-12-q1",
+            "practice-history-4-12-q2",
+            "practice-history-4-12-q3",
+            "practice-history-4-12-q4",
+            "practice-history-4-12-q5"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "math",
+      "id": "practice-math-1",
+      "title": {
+        "ru": "Числа и покупки",
+        "kk": "Сандар мен сатып алу",
+        "en": "Numbers and shopping"
+      },
+      "lessons": [
+        {
+          "id": "practice-math-1-1",
+          "title": {
+            "ru": "Практикум 1 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 1-жаттығу",
+            "en": "Numbers and shopping · Set 1"
+          },
+          "ids": [
+            "practice-math-1-1-q1",
+            "practice-math-1-1-q2",
+            "practice-math-1-1-q3",
+            "practice-math-1-1-q4",
+            "practice-math-1-1-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-2",
+          "title": {
+            "ru": "Практикум 2 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 2-жаттығу",
+            "en": "Numbers and shopping · Set 2"
+          },
+          "ids": [
+            "practice-math-1-2-q1",
+            "practice-math-1-2-q2",
+            "practice-math-1-2-q3",
+            "practice-math-1-2-q4",
+            "practice-math-1-2-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-3",
+          "title": {
+            "ru": "Практикум 3 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 3-жаттығу",
+            "en": "Numbers and shopping · Set 3"
+          },
+          "ids": [
+            "practice-math-1-3-q1",
+            "practice-math-1-3-q2",
+            "practice-math-1-3-q3",
+            "practice-math-1-3-q4",
+            "practice-math-1-3-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-4",
+          "title": {
+            "ru": "Практикум 4 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 4-жаттығу",
+            "en": "Numbers and shopping · Set 4"
+          },
+          "ids": [
+            "practice-math-1-4-q1",
+            "practice-math-1-4-q2",
+            "practice-math-1-4-q3",
+            "practice-math-1-4-q4",
+            "practice-math-1-4-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-5",
+          "title": {
+            "ru": "Практикум 5 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 5-жаттығу",
+            "en": "Numbers and shopping · Set 5"
+          },
+          "ids": [
+            "practice-math-1-5-q1",
+            "practice-math-1-5-q2",
+            "practice-math-1-5-q3",
+            "practice-math-1-5-q4",
+            "practice-math-1-5-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-6",
+          "title": {
+            "ru": "Практикум 6 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 6-жаттығу",
+            "en": "Numbers and shopping · Set 6"
+          },
+          "ids": [
+            "practice-math-1-6-q1",
+            "practice-math-1-6-q2",
+            "practice-math-1-6-q3",
+            "practice-math-1-6-q4",
+            "practice-math-1-6-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-7",
+          "title": {
+            "ru": "Практикум 7 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 7-жаттығу",
+            "en": "Numbers and shopping · Set 7"
+          },
+          "ids": [
+            "practice-math-1-7-q1",
+            "practice-math-1-7-q2",
+            "practice-math-1-7-q3",
+            "practice-math-1-7-q4",
+            "practice-math-1-7-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-8",
+          "title": {
+            "ru": "Практикум 8 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 8-жаттығу",
+            "en": "Numbers and shopping · Set 8"
+          },
+          "ids": [
+            "practice-math-1-8-q1",
+            "practice-math-1-8-q2",
+            "practice-math-1-8-q3",
+            "practice-math-1-8-q4",
+            "practice-math-1-8-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-9",
+          "title": {
+            "ru": "Практикум 9 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 9-жаттығу",
+            "en": "Numbers and shopping · Set 9"
+          },
+          "ids": [
+            "practice-math-1-9-q1",
+            "practice-math-1-9-q2",
+            "practice-math-1-9-q3",
+            "practice-math-1-9-q4",
+            "practice-math-1-9-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-10",
+          "title": {
+            "ru": "Практикум 10 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 10-жаттығу",
+            "en": "Numbers and shopping · Set 10"
+          },
+          "ids": [
+            "practice-math-1-10-q1",
+            "practice-math-1-10-q2",
+            "practice-math-1-10-q3",
+            "practice-math-1-10-q4",
+            "practice-math-1-10-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-11",
+          "title": {
+            "ru": "Практикум 11 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 11-жаттығу",
+            "en": "Numbers and shopping · Set 11"
+          },
+          "ids": [
+            "practice-math-1-11-q1",
+            "practice-math-1-11-q2",
+            "practice-math-1-11-q3",
+            "practice-math-1-11-q4",
+            "practice-math-1-11-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-12",
+          "title": {
+            "ru": "Практикум 12 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 12-жаттығу",
+            "en": "Numbers and shopping · Set 12"
+          },
+          "ids": [
+            "practice-math-1-12-q1",
+            "practice-math-1-12-q2",
+            "practice-math-1-12-q3",
+            "practice-math-1-12-q4",
+            "practice-math-1-12-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-13",
+          "title": {
+            "ru": "Практикум 13 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 13-жаттығу",
+            "en": "Numbers and shopping · Set 13"
+          },
+          "ids": [
+            "practice-math-1-13-q1",
+            "practice-math-1-13-q2",
+            "practice-math-1-13-q3",
+            "practice-math-1-13-q4",
+            "practice-math-1-13-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-14",
+          "title": {
+            "ru": "Практикум 14 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 14-жаттығу",
+            "en": "Numbers and shopping · Set 14"
+          },
+          "ids": [
+            "practice-math-1-14-q1",
+            "practice-math-1-14-q2",
+            "practice-math-1-14-q3",
+            "practice-math-1-14-q4",
+            "practice-math-1-14-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-15",
+          "title": {
+            "ru": "Практикум 15 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 15-жаттығу",
+            "en": "Numbers and shopping · Set 15"
+          },
+          "ids": [
+            "practice-math-1-15-q1",
+            "practice-math-1-15-q2",
+            "practice-math-1-15-q3",
+            "practice-math-1-15-q4",
+            "practice-math-1-15-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-16",
+          "title": {
+            "ru": "Практикум 16 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 16-жаттығу",
+            "en": "Numbers and shopping · Set 16"
+          },
+          "ids": [
+            "practice-math-1-16-q1",
+            "practice-math-1-16-q2",
+            "practice-math-1-16-q3",
+            "practice-math-1-16-q4",
+            "practice-math-1-16-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-17",
+          "title": {
+            "ru": "Практикум 17 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 17-жаттығу",
+            "en": "Numbers and shopping · Set 17"
+          },
+          "ids": [
+            "practice-math-1-17-q1",
+            "practice-math-1-17-q2",
+            "practice-math-1-17-q3",
+            "practice-math-1-17-q4",
+            "practice-math-1-17-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-18",
+          "title": {
+            "ru": "Практикум 18 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 18-жаттығу",
+            "en": "Numbers and shopping · Set 18"
+          },
+          "ids": [
+            "practice-math-1-18-q1",
+            "practice-math-1-18-q2",
+            "practice-math-1-18-q3",
+            "practice-math-1-18-q4",
+            "practice-math-1-18-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-19",
+          "title": {
+            "ru": "Практикум 19 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 19-жаттығу",
+            "en": "Numbers and shopping · Set 19"
+          },
+          "ids": [
+            "practice-math-1-19-q1",
+            "practice-math-1-19-q2",
+            "practice-math-1-19-q3",
+            "practice-math-1-19-q4",
+            "practice-math-1-19-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-20",
+          "title": {
+            "ru": "Практикум 20 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 20-жаттығу",
+            "en": "Numbers and shopping · Set 20"
+          },
+          "ids": [
+            "practice-math-1-20-q1",
+            "practice-math-1-20-q2",
+            "practice-math-1-20-q3",
+            "practice-math-1-20-q4",
+            "practice-math-1-20-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-21",
+          "title": {
+            "ru": "Практикум 21 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 21-жаттығу",
+            "en": "Numbers and shopping · Set 21"
+          },
+          "ids": [
+            "practice-math-1-21-q1",
+            "practice-math-1-21-q2",
+            "practice-math-1-21-q3",
+            "practice-math-1-21-q4",
+            "practice-math-1-21-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-22",
+          "title": {
+            "ru": "Практикум 22 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 22-жаттығу",
+            "en": "Numbers and shopping · Set 22"
+          },
+          "ids": [
+            "practice-math-1-22-q1",
+            "practice-math-1-22-q2",
+            "practice-math-1-22-q3",
+            "practice-math-1-22-q4",
+            "practice-math-1-22-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-23",
+          "title": {
+            "ru": "Практикум 23 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 23-жаттығу",
+            "en": "Numbers and shopping · Set 23"
+          },
+          "ids": [
+            "practice-math-1-23-q1",
+            "practice-math-1-23-q2",
+            "practice-math-1-23-q3",
+            "practice-math-1-23-q4",
+            "practice-math-1-23-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-24",
+          "title": {
+            "ru": "Практикум 24 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 24-жаттығу",
+            "en": "Numbers and shopping · Set 24"
+          },
+          "ids": [
+            "practice-math-1-24-q1",
+            "practice-math-1-24-q2",
+            "practice-math-1-24-q3",
+            "practice-math-1-24-q4",
+            "practice-math-1-24-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-25",
+          "title": {
+            "ru": "Практикум 25 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 25-жаттығу",
+            "en": "Numbers and shopping · Set 25"
+          },
+          "ids": [
+            "practice-math-1-25-q1",
+            "practice-math-1-25-q2",
+            "practice-math-1-25-q3",
+            "practice-math-1-25-q4",
+            "practice-math-1-25-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-26",
+          "title": {
+            "ru": "Практикум 26 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 26-жаттығу",
+            "en": "Numbers and shopping · Set 26"
+          },
+          "ids": [
+            "practice-math-1-26-q1",
+            "practice-math-1-26-q2",
+            "practice-math-1-26-q3",
+            "practice-math-1-26-q4",
+            "practice-math-1-26-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-27",
+          "title": {
+            "ru": "Практикум 27 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 27-жаттығу",
+            "en": "Numbers and shopping · Set 27"
+          },
+          "ids": [
+            "practice-math-1-27-q1",
+            "practice-math-1-27-q2",
+            "practice-math-1-27-q3",
+            "practice-math-1-27-q4",
+            "practice-math-1-27-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-28",
+          "title": {
+            "ru": "Практикум 28 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 28-жаттығу",
+            "en": "Numbers and shopping · Set 28"
+          },
+          "ids": [
+            "practice-math-1-28-q1",
+            "practice-math-1-28-q2",
+            "practice-math-1-28-q3",
+            "practice-math-1-28-q4",
+            "practice-math-1-28-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        },
+        {
+          "id": "practice-math-1-29",
+          "title": {
+            "ru": "Практикум 29 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 29-жаттығу",
+            "en": "Numbers and shopping · Set 29"
+          },
+          "ids": [
+            "practice-math-1-29-q1",
+            "practice-math-1-29-q2",
+            "practice-math-1-29-q3",
+            "practice-math-1-29-q4",
+            "practice-math-1-29-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "11111",
+          "skills": [
+            "math-0",
+            "math-1",
+            "math-5",
+            "math-6",
+            "math-8"
+          ]
+        },
+        {
+          "id": "practice-math-1-30",
+          "title": {
+            "ru": "Практикум 30 · Числа и покупки",
+            "kk": "Сандар мен сатып алу · 30-жаттығу",
+            "en": "Numbers and shopping · Set 30"
+          },
+          "ids": [
+            "practice-math-1-30-q1",
+            "practice-math-1-30-q2",
+            "practice-math-1-30-q3",
+            "practice-math-1-30-q4",
+            "practice-math-1-30-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "11111",
+          "skills": [
+            "math-2",
+            "math-3",
+            "math-4",
+            "math-7",
+            "math-9"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "math",
+      "id": "practice-math-2",
+      "title": {
+        "ru": "Данные и шансы",
+        "kk": "Деректер мен мүмкіндік",
+        "en": "Data and chance"
+      },
+      "lessons": [
+        {
+          "id": "practice-math-2-1",
+          "title": {
+            "ru": "Практикум 1 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 1-жаттығу",
+            "en": "Data and chance · Set 1"
+          },
+          "ids": [
+            "practice-math-2-1-q1",
+            "practice-math-2-1-q2",
+            "practice-math-2-1-q3",
+            "practice-math-2-1-q4",
+            "practice-math-2-1-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-2",
+          "title": {
+            "ru": "Практикум 2 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 2-жаттығу",
+            "en": "Data and chance · Set 2"
+          },
+          "ids": [
+            "practice-math-2-2-q1",
+            "practice-math-2-2-q2",
+            "practice-math-2-2-q3",
+            "practice-math-2-2-q4",
+            "practice-math-2-2-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-3",
+          "title": {
+            "ru": "Практикум 3 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 3-жаттығу",
+            "en": "Data and chance · Set 3"
+          },
+          "ids": [
+            "practice-math-2-3-q1",
+            "practice-math-2-3-q2",
+            "practice-math-2-3-q3",
+            "practice-math-2-3-q4",
+            "practice-math-2-3-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-4",
+          "title": {
+            "ru": "Практикум 4 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 4-жаттығу",
+            "en": "Data and chance · Set 4"
+          },
+          "ids": [
+            "practice-math-2-4-q1",
+            "practice-math-2-4-q2",
+            "practice-math-2-4-q3",
+            "practice-math-2-4-q4",
+            "practice-math-2-4-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-5",
+          "title": {
+            "ru": "Практикум 5 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 5-жаттығу",
+            "en": "Data and chance · Set 5"
+          },
+          "ids": [
+            "practice-math-2-5-q1",
+            "practice-math-2-5-q2",
+            "practice-math-2-5-q3",
+            "practice-math-2-5-q4",
+            "practice-math-2-5-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-6",
+          "title": {
+            "ru": "Практикум 6 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 6-жаттығу",
+            "en": "Data and chance · Set 6"
+          },
+          "ids": [
+            "practice-math-2-6-q1",
+            "practice-math-2-6-q2",
+            "practice-math-2-6-q3",
+            "practice-math-2-6-q4",
+            "practice-math-2-6-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-7",
+          "title": {
+            "ru": "Практикум 7 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 7-жаттығу",
+            "en": "Data and chance · Set 7"
+          },
+          "ids": [
+            "practice-math-2-7-q1",
+            "practice-math-2-7-q2",
+            "practice-math-2-7-q3",
+            "practice-math-2-7-q4",
+            "practice-math-2-7-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-8",
+          "title": {
+            "ru": "Практикум 8 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 8-жаттығу",
+            "en": "Data and chance · Set 8"
+          },
+          "ids": [
+            "practice-math-2-8-q1",
+            "practice-math-2-8-q2",
+            "practice-math-2-8-q3",
+            "practice-math-2-8-q4",
+            "practice-math-2-8-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-9",
+          "title": {
+            "ru": "Практикум 9 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 9-жаттығу",
+            "en": "Data and chance · Set 9"
+          },
+          "ids": [
+            "practice-math-2-9-q1",
+            "practice-math-2-9-q2",
+            "practice-math-2-9-q3",
+            "practice-math-2-9-q4",
+            "practice-math-2-9-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-10",
+          "title": {
+            "ru": "Практикум 10 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 10-жаттығу",
+            "en": "Data and chance · Set 10"
+          },
+          "ids": [
+            "practice-math-2-10-q1",
+            "practice-math-2-10-q2",
+            "practice-math-2-10-q3",
+            "practice-math-2-10-q4",
+            "practice-math-2-10-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-11",
+          "title": {
+            "ru": "Практикум 11 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 11-жаттығу",
+            "en": "Data and chance · Set 11"
+          },
+          "ids": [
+            "practice-math-2-11-q1",
+            "practice-math-2-11-q2",
+            "practice-math-2-11-q3",
+            "practice-math-2-11-q4",
+            "practice-math-2-11-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-12",
+          "title": {
+            "ru": "Практикум 12 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 12-жаттығу",
+            "en": "Data and chance · Set 12"
+          },
+          "ids": [
+            "practice-math-2-12-q1",
+            "practice-math-2-12-q2",
+            "practice-math-2-12-q3",
+            "practice-math-2-12-q4",
+            "practice-math-2-12-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-13",
+          "title": {
+            "ru": "Практикум 13 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 13-жаттығу",
+            "en": "Data and chance · Set 13"
+          },
+          "ids": [
+            "practice-math-2-13-q1",
+            "practice-math-2-13-q2",
+            "practice-math-2-13-q3",
+            "practice-math-2-13-q4",
+            "practice-math-2-13-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-14",
+          "title": {
+            "ru": "Практикум 14 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 14-жаттығу",
+            "en": "Data and chance · Set 14"
+          },
+          "ids": [
+            "practice-math-2-14-q1",
+            "practice-math-2-14-q2",
+            "practice-math-2-14-q3",
+            "practice-math-2-14-q4",
+            "practice-math-2-14-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-15",
+          "title": {
+            "ru": "Практикум 15 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 15-жаттығу",
+            "en": "Data and chance · Set 15"
+          },
+          "ids": [
+            "practice-math-2-15-q1",
+            "practice-math-2-15-q2",
+            "practice-math-2-15-q3",
+            "practice-math-2-15-q4",
+            "practice-math-2-15-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-16",
+          "title": {
+            "ru": "Практикум 16 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 16-жаттығу",
+            "en": "Data and chance · Set 16"
+          },
+          "ids": [
+            "practice-math-2-16-q1",
+            "practice-math-2-16-q2",
+            "practice-math-2-16-q3",
+            "practice-math-2-16-q4",
+            "practice-math-2-16-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-17",
+          "title": {
+            "ru": "Практикум 17 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 17-жаттығу",
+            "en": "Data and chance · Set 17"
+          },
+          "ids": [
+            "practice-math-2-17-q1",
+            "practice-math-2-17-q2",
+            "practice-math-2-17-q3",
+            "practice-math-2-17-q4",
+            "practice-math-2-17-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-18",
+          "title": {
+            "ru": "Практикум 18 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 18-жаттығу",
+            "en": "Data and chance · Set 18"
+          },
+          "ids": [
+            "practice-math-2-18-q1",
+            "practice-math-2-18-q2",
+            "practice-math-2-18-q3",
+            "practice-math-2-18-q4",
+            "practice-math-2-18-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-19",
+          "title": {
+            "ru": "Практикум 19 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 19-жаттығу",
+            "en": "Data and chance · Set 19"
+          },
+          "ids": [
+            "practice-math-2-19-q1",
+            "practice-math-2-19-q2",
+            "practice-math-2-19-q3",
+            "practice-math-2-19-q4",
+            "practice-math-2-19-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-20",
+          "title": {
+            "ru": "Практикум 20 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 20-жаттығу",
+            "en": "Data and chance · Set 20"
+          },
+          "ids": [
+            "practice-math-2-20-q1",
+            "practice-math-2-20-q2",
+            "practice-math-2-20-q3",
+            "practice-math-2-20-q4",
+            "practice-math-2-20-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-21",
+          "title": {
+            "ru": "Практикум 21 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 21-жаттығу",
+            "en": "Data and chance · Set 21"
+          },
+          "ids": [
+            "practice-math-2-21-q1",
+            "practice-math-2-21-q2",
+            "practice-math-2-21-q3",
+            "practice-math-2-21-q4",
+            "practice-math-2-21-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-22",
+          "title": {
+            "ru": "Практикум 22 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 22-жаттығу",
+            "en": "Data and chance · Set 22"
+          },
+          "ids": [
+            "practice-math-2-22-q1",
+            "practice-math-2-22-q2",
+            "practice-math-2-22-q3",
+            "practice-math-2-22-q4",
+            "practice-math-2-22-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-23",
+          "title": {
+            "ru": "Практикум 23 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 23-жаттығу",
+            "en": "Data and chance · Set 23"
+          },
+          "ids": [
+            "practice-math-2-23-q1",
+            "practice-math-2-23-q2",
+            "practice-math-2-23-q3",
+            "practice-math-2-23-q4",
+            "practice-math-2-23-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-24",
+          "title": {
+            "ru": "Практикум 24 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 24-жаттығу",
+            "en": "Data and chance · Set 24"
+          },
+          "ids": [
+            "practice-math-2-24-q1",
+            "practice-math-2-24-q2",
+            "practice-math-2-24-q3",
+            "practice-math-2-24-q4",
+            "practice-math-2-24-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-25",
+          "title": {
+            "ru": "Практикум 25 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 25-жаттығу",
+            "en": "Data and chance · Set 25"
+          },
+          "ids": [
+            "practice-math-2-25-q1",
+            "practice-math-2-25-q2",
+            "practice-math-2-25-q3",
+            "practice-math-2-25-q4",
+            "practice-math-2-25-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-26",
+          "title": {
+            "ru": "Практикум 26 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 26-жаттығу",
+            "en": "Data and chance · Set 26"
+          },
+          "ids": [
+            "practice-math-2-26-q1",
+            "practice-math-2-26-q2",
+            "practice-math-2-26-q3",
+            "practice-math-2-26-q4",
+            "practice-math-2-26-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-27",
+          "title": {
+            "ru": "Практикум 27 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 27-жаттығу",
+            "en": "Data and chance · Set 27"
+          },
+          "ids": [
+            "practice-math-2-27-q1",
+            "practice-math-2-27-q2",
+            "practice-math-2-27-q3",
+            "practice-math-2-27-q4",
+            "practice-math-2-27-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-28",
+          "title": {
+            "ru": "Практикум 28 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 28-жаттығу",
+            "en": "Data and chance · Set 28"
+          },
+          "ids": [
+            "practice-math-2-28-q1",
+            "practice-math-2-28-q2",
+            "practice-math-2-28-q3",
+            "practice-math-2-28-q4",
+            "practice-math-2-28-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        },
+        {
+          "id": "practice-math-2-29",
+          "title": {
+            "ru": "Практикум 29 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 29-жаттығу",
+            "en": "Data and chance · Set 29"
+          },
+          "ids": [
+            "practice-math-2-29-q1",
+            "practice-math-2-29-q2",
+            "practice-math-2-29-q3",
+            "practice-math-2-29-q4",
+            "practice-math-2-29-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "22222",
+          "skills": [
+            "math-10",
+            "math-11",
+            "math-15",
+            "math-16",
+            "math-18"
+          ]
+        },
+        {
+          "id": "practice-math-2-30",
+          "title": {
+            "ru": "Практикум 30 · Данные и шансы",
+            "kk": "Деректер мен мүмкіндік · 30-жаттығу",
+            "en": "Data and chance · Set 30"
+          },
+          "ids": [
+            "practice-math-2-30-q1",
+            "practice-math-2-30-q2",
+            "practice-math-2-30-q3",
+            "practice-math-2-30-q4",
+            "practice-math-2-30-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "22222",
+          "skills": [
+            "math-12",
+            "math-13",
+            "math-14",
+            "math-17",
+            "math-19"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "math",
+      "id": "practice-math-3",
+      "title": {
+        "ru": "Движение и зависимости",
+        "kk": "Қозғалыс пен тәуелділік",
+        "en": "Motion and relationships"
+      },
+      "lessons": [
+        {
+          "id": "practice-math-3-1",
+          "title": {
+            "ru": "Практикум 1 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 1-жаттығу",
+            "en": "Motion and relationships · Set 1"
+          },
+          "ids": [
+            "practice-math-3-1-q1",
+            "practice-math-3-1-q2",
+            "practice-math-3-1-q3",
+            "practice-math-3-1-q4",
+            "practice-math-3-1-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-2",
+          "title": {
+            "ru": "Практикум 2 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 2-жаттығу",
+            "en": "Motion and relationships · Set 2"
+          },
+          "ids": [
+            "practice-math-3-2-q1",
+            "practice-math-3-2-q2",
+            "practice-math-3-2-q3",
+            "practice-math-3-2-q4",
+            "practice-math-3-2-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-3",
+          "title": {
+            "ru": "Практикум 3 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 3-жаттығу",
+            "en": "Motion and relationships · Set 3"
+          },
+          "ids": [
+            "practice-math-3-3-q1",
+            "practice-math-3-3-q2",
+            "practice-math-3-3-q3",
+            "practice-math-3-3-q4",
+            "practice-math-3-3-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-4",
+          "title": {
+            "ru": "Практикум 4 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 4-жаттығу",
+            "en": "Motion and relationships · Set 4"
+          },
+          "ids": [
+            "practice-math-3-4-q1",
+            "practice-math-3-4-q2",
+            "practice-math-3-4-q3",
+            "practice-math-3-4-q4",
+            "practice-math-3-4-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-5",
+          "title": {
+            "ru": "Практикум 5 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 5-жаттығу",
+            "en": "Motion and relationships · Set 5"
+          },
+          "ids": [
+            "practice-math-3-5-q1",
+            "practice-math-3-5-q2",
+            "practice-math-3-5-q3",
+            "practice-math-3-5-q4",
+            "practice-math-3-5-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-6",
+          "title": {
+            "ru": "Практикум 6 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 6-жаттығу",
+            "en": "Motion and relationships · Set 6"
+          },
+          "ids": [
+            "practice-math-3-6-q1",
+            "practice-math-3-6-q2",
+            "practice-math-3-6-q3",
+            "practice-math-3-6-q4",
+            "practice-math-3-6-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-7",
+          "title": {
+            "ru": "Практикум 7 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 7-жаттығу",
+            "en": "Motion and relationships · Set 7"
+          },
+          "ids": [
+            "practice-math-3-7-q1",
+            "practice-math-3-7-q2",
+            "practice-math-3-7-q3",
+            "practice-math-3-7-q4",
+            "practice-math-3-7-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-8",
+          "title": {
+            "ru": "Практикум 8 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 8-жаттығу",
+            "en": "Motion and relationships · Set 8"
+          },
+          "ids": [
+            "practice-math-3-8-q1",
+            "practice-math-3-8-q2",
+            "practice-math-3-8-q3",
+            "practice-math-3-8-q4",
+            "practice-math-3-8-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-9",
+          "title": {
+            "ru": "Практикум 9 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 9-жаттығу",
+            "en": "Motion and relationships · Set 9"
+          },
+          "ids": [
+            "practice-math-3-9-q1",
+            "practice-math-3-9-q2",
+            "practice-math-3-9-q3",
+            "practice-math-3-9-q4",
+            "practice-math-3-9-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-10",
+          "title": {
+            "ru": "Практикум 10 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 10-жаттығу",
+            "en": "Motion and relationships · Set 10"
+          },
+          "ids": [
+            "practice-math-3-10-q1",
+            "practice-math-3-10-q2",
+            "practice-math-3-10-q3",
+            "practice-math-3-10-q4",
+            "practice-math-3-10-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-11",
+          "title": {
+            "ru": "Практикум 11 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 11-жаттығу",
+            "en": "Motion and relationships · Set 11"
+          },
+          "ids": [
+            "practice-math-3-11-q1",
+            "practice-math-3-11-q2",
+            "practice-math-3-11-q3",
+            "practice-math-3-11-q4",
+            "practice-math-3-11-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-12",
+          "title": {
+            "ru": "Практикум 12 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 12-жаттығу",
+            "en": "Motion and relationships · Set 12"
+          },
+          "ids": [
+            "practice-math-3-12-q1",
+            "practice-math-3-12-q2",
+            "practice-math-3-12-q3",
+            "practice-math-3-12-q4",
+            "practice-math-3-12-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-13",
+          "title": {
+            "ru": "Практикум 13 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 13-жаттығу",
+            "en": "Motion and relationships · Set 13"
+          },
+          "ids": [
+            "practice-math-3-13-q1",
+            "practice-math-3-13-q2",
+            "practice-math-3-13-q3",
+            "practice-math-3-13-q4",
+            "practice-math-3-13-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-14",
+          "title": {
+            "ru": "Практикум 14 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 14-жаттығу",
+            "en": "Motion and relationships · Set 14"
+          },
+          "ids": [
+            "practice-math-3-14-q1",
+            "practice-math-3-14-q2",
+            "practice-math-3-14-q3",
+            "practice-math-3-14-q4",
+            "practice-math-3-14-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-15",
+          "title": {
+            "ru": "Практикум 15 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 15-жаттығу",
+            "en": "Motion and relationships · Set 15"
+          },
+          "ids": [
+            "practice-math-3-15-q1",
+            "practice-math-3-15-q2",
+            "practice-math-3-15-q3",
+            "practice-math-3-15-q4",
+            "practice-math-3-15-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-16",
+          "title": {
+            "ru": "Практикум 16 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 16-жаттығу",
+            "en": "Motion and relationships · Set 16"
+          },
+          "ids": [
+            "practice-math-3-16-q1",
+            "practice-math-3-16-q2",
+            "practice-math-3-16-q3",
+            "practice-math-3-16-q4",
+            "practice-math-3-16-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-17",
+          "title": {
+            "ru": "Практикум 17 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 17-жаттығу",
+            "en": "Motion and relationships · Set 17"
+          },
+          "ids": [
+            "practice-math-3-17-q1",
+            "practice-math-3-17-q2",
+            "practice-math-3-17-q3",
+            "practice-math-3-17-q4",
+            "practice-math-3-17-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-18",
+          "title": {
+            "ru": "Практикум 18 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 18-жаттығу",
+            "en": "Motion and relationships · Set 18"
+          },
+          "ids": [
+            "practice-math-3-18-q1",
+            "practice-math-3-18-q2",
+            "practice-math-3-18-q3",
+            "practice-math-3-18-q4",
+            "practice-math-3-18-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-19",
+          "title": {
+            "ru": "Практикум 19 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 19-жаттығу",
+            "en": "Motion and relationships · Set 19"
+          },
+          "ids": [
+            "practice-math-3-19-q1",
+            "practice-math-3-19-q2",
+            "practice-math-3-19-q3",
+            "practice-math-3-19-q4",
+            "practice-math-3-19-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-20",
+          "title": {
+            "ru": "Практикум 20 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 20-жаттығу",
+            "en": "Motion and relationships · Set 20"
+          },
+          "ids": [
+            "practice-math-3-20-q1",
+            "practice-math-3-20-q2",
+            "practice-math-3-20-q3",
+            "practice-math-3-20-q4",
+            "practice-math-3-20-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-21",
+          "title": {
+            "ru": "Практикум 21 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 21-жаттығу",
+            "en": "Motion and relationships · Set 21"
+          },
+          "ids": [
+            "practice-math-3-21-q1",
+            "practice-math-3-21-q2",
+            "practice-math-3-21-q3",
+            "practice-math-3-21-q4",
+            "practice-math-3-21-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-22",
+          "title": {
+            "ru": "Практикум 22 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 22-жаттығу",
+            "en": "Motion and relationships · Set 22"
+          },
+          "ids": [
+            "practice-math-3-22-q1",
+            "practice-math-3-22-q2",
+            "practice-math-3-22-q3",
+            "practice-math-3-22-q4",
+            "practice-math-3-22-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-23",
+          "title": {
+            "ru": "Практикум 23 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 23-жаттығу",
+            "en": "Motion and relationships · Set 23"
+          },
+          "ids": [
+            "practice-math-3-23-q1",
+            "practice-math-3-23-q2",
+            "practice-math-3-23-q3",
+            "practice-math-3-23-q4",
+            "practice-math-3-23-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-24",
+          "title": {
+            "ru": "Практикум 24 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 24-жаттығу",
+            "en": "Motion and relationships · Set 24"
+          },
+          "ids": [
+            "practice-math-3-24-q1",
+            "practice-math-3-24-q2",
+            "practice-math-3-24-q3",
+            "practice-math-3-24-q4",
+            "practice-math-3-24-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-25",
+          "title": {
+            "ru": "Практикум 25 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 25-жаттығу",
+            "en": "Motion and relationships · Set 25"
+          },
+          "ids": [
+            "practice-math-3-25-q1",
+            "practice-math-3-25-q2",
+            "practice-math-3-25-q3",
+            "practice-math-3-25-q4",
+            "practice-math-3-25-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-26",
+          "title": {
+            "ru": "Практикум 26 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 26-жаттығу",
+            "en": "Motion and relationships · Set 26"
+          },
+          "ids": [
+            "practice-math-3-26-q1",
+            "practice-math-3-26-q2",
+            "practice-math-3-26-q3",
+            "practice-math-3-26-q4",
+            "practice-math-3-26-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-27",
+          "title": {
+            "ru": "Практикум 27 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 27-жаттығу",
+            "en": "Motion and relationships · Set 27"
+          },
+          "ids": [
+            "practice-math-3-27-q1",
+            "practice-math-3-27-q2",
+            "practice-math-3-27-q3",
+            "practice-math-3-27-q4",
+            "practice-math-3-27-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-28",
+          "title": {
+            "ru": "Практикум 28 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 28-жаттығу",
+            "en": "Motion and relationships · Set 28"
+          },
+          "ids": [
+            "practice-math-3-28-q1",
+            "practice-math-3-28-q2",
+            "practice-math-3-28-q3",
+            "practice-math-3-28-q4",
+            "practice-math-3-28-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        },
+        {
+          "id": "practice-math-3-29",
+          "title": {
+            "ru": "Практикум 29 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 29-жаттығу",
+            "en": "Motion and relationships · Set 29"
+          },
+          "ids": [
+            "practice-math-3-29-q1",
+            "practice-math-3-29-q2",
+            "practice-math-3-29-q3",
+            "practice-math-3-29-q4",
+            "practice-math-3-29-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "33333",
+          "skills": [
+            "math-20",
+            "math-21",
+            "math-25",
+            "math-26",
+            "math-28"
+          ]
+        },
+        {
+          "id": "practice-math-3-30",
+          "title": {
+            "ru": "Практикум 30 · Движение и зависимости",
+            "kk": "Қозғалыс пен тәуелділік · 30-жаттығу",
+            "en": "Motion and relationships · Set 30"
+          },
+          "ids": [
+            "practice-math-3-30-q1",
+            "practice-math-3-30-q2",
+            "practice-math-3-30-q3",
+            "practice-math-3-30-q4",
+            "practice-math-3-30-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "33333",
+          "skills": [
+            "math-22",
+            "math-23",
+            "math-24",
+            "math-27",
+            "math-29"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "math",
+      "id": "practice-math-4",
+      "title": {
+        "ru": "Геометрия и измерения",
+        "kk": "Геометрия және өлшеу",
+        "en": "Geometry and measurement"
+      },
+      "lessons": [
+        {
+          "id": "practice-math-4-1",
+          "title": {
+            "ru": "Практикум 1 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 1-жаттығу",
+            "en": "Geometry and measurement · Set 1"
+          },
+          "ids": [
+            "practice-math-4-1-q1",
+            "practice-math-4-1-q2",
+            "practice-math-4-1-q3",
+            "practice-math-4-1-q4",
+            "practice-math-4-1-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-2",
+          "title": {
+            "ru": "Практикум 2 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 2-жаттығу",
+            "en": "Geometry and measurement · Set 2"
+          },
+          "ids": [
+            "practice-math-4-2-q1",
+            "practice-math-4-2-q2",
+            "practice-math-4-2-q3",
+            "practice-math-4-2-q4",
+            "practice-math-4-2-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-3",
+          "title": {
+            "ru": "Практикум 3 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 3-жаттығу",
+            "en": "Geometry and measurement · Set 3"
+          },
+          "ids": [
+            "practice-math-4-3-q1",
+            "practice-math-4-3-q2",
+            "practice-math-4-3-q3",
+            "practice-math-4-3-q4",
+            "practice-math-4-3-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-4",
+          "title": {
+            "ru": "Практикум 4 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 4-жаттығу",
+            "en": "Geometry and measurement · Set 4"
+          },
+          "ids": [
+            "practice-math-4-4-q1",
+            "practice-math-4-4-q2",
+            "practice-math-4-4-q3",
+            "practice-math-4-4-q4",
+            "practice-math-4-4-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-5",
+          "title": {
+            "ru": "Практикум 5 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 5-жаттығу",
+            "en": "Geometry and measurement · Set 5"
+          },
+          "ids": [
+            "practice-math-4-5-q1",
+            "practice-math-4-5-q2",
+            "practice-math-4-5-q3",
+            "practice-math-4-5-q4",
+            "practice-math-4-5-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-6",
+          "title": {
+            "ru": "Практикум 6 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 6-жаттығу",
+            "en": "Geometry and measurement · Set 6"
+          },
+          "ids": [
+            "practice-math-4-6-q1",
+            "practice-math-4-6-q2",
+            "practice-math-4-6-q3",
+            "practice-math-4-6-q4",
+            "practice-math-4-6-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-7",
+          "title": {
+            "ru": "Практикум 7 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 7-жаттығу",
+            "en": "Geometry and measurement · Set 7"
+          },
+          "ids": [
+            "practice-math-4-7-q1",
+            "practice-math-4-7-q2",
+            "practice-math-4-7-q3",
+            "practice-math-4-7-q4",
+            "practice-math-4-7-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-8",
+          "title": {
+            "ru": "Практикум 8 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 8-жаттығу",
+            "en": "Geometry and measurement · Set 8"
+          },
+          "ids": [
+            "practice-math-4-8-q1",
+            "practice-math-4-8-q2",
+            "practice-math-4-8-q3",
+            "practice-math-4-8-q4",
+            "practice-math-4-8-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-9",
+          "title": {
+            "ru": "Практикум 9 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 9-жаттығу",
+            "en": "Geometry and measurement · Set 9"
+          },
+          "ids": [
+            "practice-math-4-9-q1",
+            "practice-math-4-9-q2",
+            "practice-math-4-9-q3",
+            "practice-math-4-9-q4",
+            "practice-math-4-9-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-10",
+          "title": {
+            "ru": "Практикум 10 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 10-жаттығу",
+            "en": "Geometry and measurement · Set 10"
+          },
+          "ids": [
+            "practice-math-4-10-q1",
+            "practice-math-4-10-q2",
+            "practice-math-4-10-q3",
+            "practice-math-4-10-q4",
+            "practice-math-4-10-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-11",
+          "title": {
+            "ru": "Практикум 11 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 11-жаттығу",
+            "en": "Geometry and measurement · Set 11"
+          },
+          "ids": [
+            "practice-math-4-11-q1",
+            "practice-math-4-11-q2",
+            "practice-math-4-11-q3",
+            "practice-math-4-11-q4",
+            "practice-math-4-11-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-12",
+          "title": {
+            "ru": "Практикум 12 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 12-жаттығу",
+            "en": "Geometry and measurement · Set 12"
+          },
+          "ids": [
+            "practice-math-4-12-q1",
+            "practice-math-4-12-q2",
+            "practice-math-4-12-q3",
+            "practice-math-4-12-q4",
+            "practice-math-4-12-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-13",
+          "title": {
+            "ru": "Практикум 13 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 13-жаттығу",
+            "en": "Geometry and measurement · Set 13"
+          },
+          "ids": [
+            "practice-math-4-13-q1",
+            "practice-math-4-13-q2",
+            "practice-math-4-13-q3",
+            "practice-math-4-13-q4",
+            "practice-math-4-13-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-14",
+          "title": {
+            "ru": "Практикум 14 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 14-жаттығу",
+            "en": "Geometry and measurement · Set 14"
+          },
+          "ids": [
+            "practice-math-4-14-q1",
+            "practice-math-4-14-q2",
+            "practice-math-4-14-q3",
+            "practice-math-4-14-q4",
+            "practice-math-4-14-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-15",
+          "title": {
+            "ru": "Практикум 15 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 15-жаттығу",
+            "en": "Geometry and measurement · Set 15"
+          },
+          "ids": [
+            "practice-math-4-15-q1",
+            "practice-math-4-15-q2",
+            "practice-math-4-15-q3",
+            "practice-math-4-15-q4",
+            "practice-math-4-15-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-16",
+          "title": {
+            "ru": "Практикум 16 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 16-жаттығу",
+            "en": "Geometry and measurement · Set 16"
+          },
+          "ids": [
+            "practice-math-4-16-q1",
+            "practice-math-4-16-q2",
+            "practice-math-4-16-q3",
+            "practice-math-4-16-q4",
+            "practice-math-4-16-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-17",
+          "title": {
+            "ru": "Практикум 17 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 17-жаттығу",
+            "en": "Geometry and measurement · Set 17"
+          },
+          "ids": [
+            "practice-math-4-17-q1",
+            "practice-math-4-17-q2",
+            "practice-math-4-17-q3",
+            "practice-math-4-17-q4",
+            "practice-math-4-17-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-18",
+          "title": {
+            "ru": "Практикум 18 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 18-жаттығу",
+            "en": "Geometry and measurement · Set 18"
+          },
+          "ids": [
+            "practice-math-4-18-q1",
+            "practice-math-4-18-q2",
+            "practice-math-4-18-q3",
+            "practice-math-4-18-q4",
+            "practice-math-4-18-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-19",
+          "title": {
+            "ru": "Практикум 19 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 19-жаттығу",
+            "en": "Geometry and measurement · Set 19"
+          },
+          "ids": [
+            "practice-math-4-19-q1",
+            "practice-math-4-19-q2",
+            "practice-math-4-19-q3",
+            "practice-math-4-19-q4",
+            "practice-math-4-19-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-20",
+          "title": {
+            "ru": "Практикум 20 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 20-жаттығу",
+            "en": "Geometry and measurement · Set 20"
+          },
+          "ids": [
+            "practice-math-4-20-q1",
+            "practice-math-4-20-q2",
+            "practice-math-4-20-q3",
+            "practice-math-4-20-q4",
+            "practice-math-4-20-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-21",
+          "title": {
+            "ru": "Практикум 21 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 21-жаттығу",
+            "en": "Geometry and measurement · Set 21"
+          },
+          "ids": [
+            "practice-math-4-21-q1",
+            "practice-math-4-21-q2",
+            "practice-math-4-21-q3",
+            "practice-math-4-21-q4",
+            "practice-math-4-21-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-22",
+          "title": {
+            "ru": "Практикум 22 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 22-жаттығу",
+            "en": "Geometry and measurement · Set 22"
+          },
+          "ids": [
+            "practice-math-4-22-q1",
+            "practice-math-4-22-q2",
+            "practice-math-4-22-q3",
+            "practice-math-4-22-q4",
+            "practice-math-4-22-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-23",
+          "title": {
+            "ru": "Практикум 23 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 23-жаттығу",
+            "en": "Geometry and measurement · Set 23"
+          },
+          "ids": [
+            "practice-math-4-23-q1",
+            "practice-math-4-23-q2",
+            "practice-math-4-23-q3",
+            "practice-math-4-23-q4",
+            "practice-math-4-23-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-24",
+          "title": {
+            "ru": "Практикум 24 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 24-жаттығу",
+            "en": "Geometry and measurement · Set 24"
+          },
+          "ids": [
+            "practice-math-4-24-q1",
+            "practice-math-4-24-q2",
+            "practice-math-4-24-q3",
+            "practice-math-4-24-q4",
+            "practice-math-4-24-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-25",
+          "title": {
+            "ru": "Практикум 25 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 25-жаттығу",
+            "en": "Geometry and measurement · Set 25"
+          },
+          "ids": [
+            "practice-math-4-25-q1",
+            "practice-math-4-25-q2",
+            "practice-math-4-25-q3",
+            "practice-math-4-25-q4",
+            "practice-math-4-25-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-26",
+          "title": {
+            "ru": "Практикум 26 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 26-жаттығу",
+            "en": "Geometry and measurement · Set 26"
+          },
+          "ids": [
+            "practice-math-4-26-q1",
+            "practice-math-4-26-q2",
+            "practice-math-4-26-q3",
+            "practice-math-4-26-q4",
+            "practice-math-4-26-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-27",
+          "title": {
+            "ru": "Практикум 27 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 27-жаттығу",
+            "en": "Geometry and measurement · Set 27"
+          },
+          "ids": [
+            "practice-math-4-27-q1",
+            "practice-math-4-27-q2",
+            "practice-math-4-27-q3",
+            "practice-math-4-27-q4",
+            "practice-math-4-27-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-28",
+          "title": {
+            "ru": "Практикум 28 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 28-жаттығу",
+            "en": "Geometry and measurement · Set 28"
+          },
+          "ids": [
+            "practice-math-4-28-q1",
+            "practice-math-4-28-q2",
+            "practice-math-4-28-q3",
+            "practice-math-4-28-q4",
+            "practice-math-4-28-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        },
+        {
+          "id": "practice-math-4-29",
+          "title": {
+            "ru": "Практикум 29 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 29-жаттығу",
+            "en": "Geometry and measurement · Set 29"
+          },
+          "ids": [
+            "practice-math-4-29-q1",
+            "practice-math-4-29-q2",
+            "practice-math-4-29-q3",
+            "practice-math-4-29-q4",
+            "practice-math-4-29-q5"
+          ],
+          "levels": "AABBC",
+          "domains": "44444",
+          "skills": [
+            "math-30",
+            "math-31",
+            "math-35",
+            "math-36",
+            "math-38"
+          ]
+        },
+        {
+          "id": "practice-math-4-30",
+          "title": {
+            "ru": "Практикум 30 · Геометрия и измерения",
+            "kk": "Геометрия және өлшеу · 30-жаттығу",
+            "en": "Geometry and measurement · Set 30"
+          },
+          "ids": [
+            "practice-math-4-30-q1",
+            "practice-math-4-30-q2",
+            "practice-math-4-30-q3",
+            "practice-math-4-30-q4",
+            "practice-math-4-30-q5"
+          ],
+          "levels": "AAABC",
+          "domains": "44444",
+          "skills": [
+            "math-32",
+            "math-33",
+            "math-34",
+            "math-37",
+            "math-39"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "reading",
+      "id": "practice-reading-1",
+      "title": {
+        "ru": "Чтение документов",
+        "kk": "Құжаттарды оқу",
+        "en": "Reading documents"
+      },
+      "lessons": [
+        {
+          "id": "practice-reading-1-1",
+          "title": {
+            "ru": "Тихая библиотека · Факты",
+            "kk": "Тыныш кітапхана · Деректер",
+            "en": "Quiet library · Facts"
+          },
+          "ids": [
+            "practice-reading-1-1-q1",
+            "practice-reading-1-1-q2",
+            "practice-reading-1-1-q3",
+            "practice-reading-1-1-q4",
+            "practice-reading-1-1-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-0"
+          ]
+        },
+        {
+          "id": "practice-reading-1-2",
+          "title": {
+            "ru": "Тихая библиотека · Выводы",
+            "kk": "Тыныш кітапхана · Қорытындылар",
+            "en": "Quiet library · Inferences"
+          },
+          "ids": [
+            "practice-reading-1-2-q1",
+            "practice-reading-1-2-q2",
+            "practice-reading-1-2-q3",
+            "practice-reading-1-2-q4",
+            "practice-reading-1-2-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-0",
+            "story-3"
+          ]
+        },
+        {
+          "id": "practice-reading-1-3",
+          "title": {
+            "ru": "Школьная теплица · Факты",
+            "kk": "Мектеп жылыжайы · Деректер",
+            "en": "School greenhouse · Facts"
+          },
+          "ids": [
+            "practice-reading-1-3-q1",
+            "practice-reading-1-3-q2",
+            "practice-reading-1-3-q3",
+            "practice-reading-1-3-q4",
+            "practice-reading-1-3-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-1"
+          ]
+        },
+        {
+          "id": "practice-reading-1-4",
+          "title": {
+            "ru": "Школьная теплица · Выводы",
+            "kk": "Мектеп жылыжайы · Қорытындылар",
+            "en": "School greenhouse · Inferences"
+          },
+          "ids": [
+            "practice-reading-1-4-q1",
+            "practice-reading-1-4-q2",
+            "practice-reading-1-4-q3",
+            "practice-reading-1-4-q4",
+            "practice-reading-1-4-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-1",
+            "story-4"
+          ]
+        },
+        {
+          "id": "practice-reading-1-5",
+          "title": {
+            "ru": "Маршрут у реки · Факты",
+            "kk": "Өзен бойындағы бағыт · Деректер",
+            "en": "Riverside trail · Facts"
+          },
+          "ids": [
+            "practice-reading-1-5-q1",
+            "practice-reading-1-5-q2",
+            "practice-reading-1-5-q3",
+            "practice-reading-1-5-q4",
+            "practice-reading-1-5-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-2"
+          ]
+        },
+        {
+          "id": "practice-reading-1-6",
+          "title": {
+            "ru": "Маршрут у реки · Выводы",
+            "kk": "Өзен бойындағы бағыт · Қорытындылар",
+            "en": "Riverside trail · Inferences"
+          },
+          "ids": [
+            "practice-reading-1-6-q1",
+            "practice-reading-1-6-q2",
+            "practice-reading-1-6-q3",
+            "practice-reading-1-6-q4",
+            "practice-reading-1-6-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-2",
+            "story-5"
+          ]
+        },
+        {
+          "id": "practice-reading-1-7",
+          "title": {
+            "ru": "Обмен книгами · Факты",
+            "kk": "Кітап алмасу · Деректер",
+            "en": "Book exchange · Facts"
+          },
+          "ids": [
+            "practice-reading-1-7-q1",
+            "practice-reading-1-7-q2",
+            "practice-reading-1-7-q3",
+            "practice-reading-1-7-q4",
+            "practice-reading-1-7-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-3"
+          ]
+        },
+        {
+          "id": "practice-reading-1-8",
+          "title": {
+            "ru": "Обмен книгами · Выводы",
+            "kk": "Кітап алмасу · Қорытындылар",
+            "en": "Book exchange · Inferences"
+          },
+          "ids": [
+            "practice-reading-1-8-q1",
+            "practice-reading-1-8-q2",
+            "practice-reading-1-8-q3",
+            "practice-reading-1-8-q4",
+            "practice-reading-1-8-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-3",
+            "story-6"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "reading",
+      "id": "practice-reading-2",
+      "title": {
+        "ru": "Наблюдения и выводы",
+        "kk": "Бақылау мен қорытынды",
+        "en": "Observation and inference"
+      },
+      "lessons": [
+        {
+          "id": "practice-reading-2-1",
+          "title": {
+            "ru": "Городской каток · Факты",
+            "kk": "Қалалық мұз айдыны · Деректер",
+            "en": "Town ice rink · Facts"
+          },
+          "ids": [
+            "practice-reading-2-1-q1",
+            "practice-reading-2-1-q2",
+            "practice-reading-2-1-q3",
+            "practice-reading-2-1-q4",
+            "practice-reading-2-1-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-4"
+          ]
+        },
+        {
+          "id": "practice-reading-2-2",
+          "title": {
+            "ru": "Городской каток · Выводы",
+            "kk": "Қалалық мұз айдыны · Қорытындылар",
+            "en": "Town ice rink · Inferences"
+          },
+          "ids": [
+            "practice-reading-2-2-q1",
+            "practice-reading-2-2-q2",
+            "practice-reading-2-2-q3",
+            "practice-reading-2-2-q4",
+            "practice-reading-2-2-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-4",
+            "story-7"
+          ]
+        },
+        {
+          "id": "practice-reading-2-3",
+          "title": {
+            "ru": "Радиостудия · Факты",
+            "kk": "Радиостудия · Деректер",
+            "en": "Radio studio · Facts"
+          },
+          "ids": [
+            "practice-reading-2-3-q1",
+            "practice-reading-2-3-q2",
+            "practice-reading-2-3-q3",
+            "practice-reading-2-3-q4",
+            "practice-reading-2-3-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-5"
+          ]
+        },
+        {
+          "id": "practice-reading-2-4",
+          "title": {
+            "ru": "Радиостудия · Выводы",
+            "kk": "Радиостудия · Қорытындылар",
+            "en": "Radio studio · Inferences"
+          },
+          "ids": [
+            "practice-reading-2-4-q1",
+            "practice-reading-2-4-q2",
+            "practice-reading-2-4-q3",
+            "practice-reading-2-4-q4",
+            "practice-reading-2-4-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-5",
+            "story-8"
+          ]
+        },
+        {
+          "id": "practice-reading-2-5",
+          "title": {
+            "ru": "Мастерская ремонта · Факты",
+            "kk": "Жөндеу шеберханасы · Деректер",
+            "en": "Repair workshop · Facts"
+          },
+          "ids": [
+            "practice-reading-2-5-q1",
+            "practice-reading-2-5-q2",
+            "practice-reading-2-5-q3",
+            "practice-reading-2-5-q4",
+            "practice-reading-2-5-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-6"
+          ]
+        },
+        {
+          "id": "practice-reading-2-6",
+          "title": {
+            "ru": "Мастерская ремонта · Выводы",
+            "kk": "Жөндеу шеберханасы · Қорытындылар",
+            "en": "Repair workshop · Inferences"
+          },
+          "ids": [
+            "practice-reading-2-6-q1",
+            "practice-reading-2-6-q2",
+            "practice-reading-2-6-q3",
+            "practice-reading-2-6-q4",
+            "practice-reading-2-6-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-6",
+            "story-9"
+          ]
+        },
+        {
+          "id": "practice-reading-2-7",
+          "title": {
+            "ru": "Выставка фотографий · Факты",
+            "kk": "Фотокөрме · Деректер",
+            "en": "Photo exhibition · Facts"
+          },
+          "ids": [
+            "practice-reading-2-7-q1",
+            "practice-reading-2-7-q2",
+            "practice-reading-2-7-q3",
+            "practice-reading-2-7-q4",
+            "practice-reading-2-7-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-7"
+          ]
+        },
+        {
+          "id": "practice-reading-2-8",
+          "title": {
+            "ru": "Выставка фотографий · Выводы",
+            "kk": "Фотокөрме · Қорытындылар",
+            "en": "Photo exhibition · Inferences"
+          },
+          "ids": [
+            "practice-reading-2-8-q1",
+            "practice-reading-2-8-q2",
+            "practice-reading-2-8-q3",
+            "practice-reading-2-8-q4",
+            "practice-reading-2-8-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-7",
+            "story-10"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "reading",
+      "id": "practice-reading-3",
+      "title": {
+        "ru": "Анализ аргументов",
+        "kk": "Дәлелдерді талдау",
+        "en": "Evaluating arguments"
+      },
+      "lessons": [
+        {
+          "id": "practice-reading-3-1",
+          "title": {
+            "ru": "Театр теней · Факты",
+            "kk": "Көлеңке театры · Деректер",
+            "en": "Shadow theatre · Facts"
+          },
+          "ids": [
+            "practice-reading-3-1-q1",
+            "practice-reading-3-1-q2",
+            "practice-reading-3-1-q3",
+            "practice-reading-3-1-q4",
+            "practice-reading-3-1-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-8"
+          ]
+        },
+        {
+          "id": "practice-reading-3-2",
+          "title": {
+            "ru": "Театр теней · Выводы",
+            "kk": "Көлеңке театры · Қорытындылар",
+            "en": "Shadow theatre · Inferences"
+          },
+          "ids": [
+            "practice-reading-3-2-q1",
+            "practice-reading-3-2-q2",
+            "practice-reading-3-2-q3",
+            "practice-reading-3-2-q4",
+            "practice-reading-3-2-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-8",
+            "story-11"
+          ]
+        },
+        {
+          "id": "practice-reading-3-3",
+          "title": {
+            "ru": "Пункт переработки · Факты",
+            "kk": "Қайта өңдеу орны · Деректер",
+            "en": "Recycling station · Facts"
+          },
+          "ids": [
+            "practice-reading-3-3-q1",
+            "practice-reading-3-3-q2",
+            "practice-reading-3-3-q3",
+            "practice-reading-3-3-q4",
+            "practice-reading-3-3-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-9"
+          ]
+        },
+        {
+          "id": "practice-reading-3-4",
+          "title": {
+            "ru": "Пункт переработки · Выводы",
+            "kk": "Қайта өңдеу орны · Қорытындылар",
+            "en": "Recycling station · Inferences"
+          },
+          "ids": [
+            "practice-reading-3-4-q1",
+            "practice-reading-3-4-q2",
+            "practice-reading-3-4-q3",
+            "practice-reading-3-4-q4",
+            "practice-reading-3-4-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-9",
+            "story-12"
+          ]
+        },
+        {
+          "id": "practice-reading-3-5",
+          "title": {
+            "ru": "Автобусный узел · Факты",
+            "kk": "Автобус торабы · Деректер",
+            "en": "Bus interchange · Facts"
+          },
+          "ids": [
+            "practice-reading-3-5-q1",
+            "practice-reading-3-5-q2",
+            "practice-reading-3-5-q3",
+            "practice-reading-3-5-q4",
+            "practice-reading-3-5-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-10"
+          ]
+        },
+        {
+          "id": "practice-reading-3-6",
+          "title": {
+            "ru": "Автобусный узел · Выводы",
+            "kk": "Автобус торабы · Қорытындылар",
+            "en": "Bus interchange · Inferences"
+          },
+          "ids": [
+            "practice-reading-3-6-q1",
+            "practice-reading-3-6-q2",
+            "practice-reading-3-6-q3",
+            "practice-reading-3-6-q4",
+            "practice-reading-3-6-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-10",
+            "story-13"
+          ]
+        },
+        {
+          "id": "practice-reading-3-7",
+          "title": {
+            "ru": "Кружок керамики · Факты",
+            "kk": "Керамика үйірмесі · Деректер",
+            "en": "Pottery club · Facts"
+          },
+          "ids": [
+            "practice-reading-3-7-q1",
+            "practice-reading-3-7-q2",
+            "practice-reading-3-7-q3",
+            "practice-reading-3-7-q4",
+            "practice-reading-3-7-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-11"
+          ]
+        },
+        {
+          "id": "practice-reading-3-8",
+          "title": {
+            "ru": "Кружок керамики · Выводы",
+            "kk": "Керамика үйірмесі · Қорытындылар",
+            "en": "Pottery club · Inferences"
+          },
+          "ids": [
+            "practice-reading-3-8-q1",
+            "practice-reading-3-8-q2",
+            "practice-reading-3-8-q3",
+            "practice-reading-3-8-q4",
+            "practice-reading-3-8-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-11",
+            "story-14"
+          ]
+        }
+      ]
+    },
+    {
+      "subject": "reading",
+      "id": "practice-reading-4",
+      "title": {
+        "ru": "Сравнение источников",
+        "kk": "Деректерді салыстыру",
+        "en": "Comparing sources"
+      },
+      "lessons": [
+        {
+          "id": "practice-reading-4-1",
+          "title": {
+            "ru": "Архив воспоминаний · Факты",
+            "kk": "Естеліктер мұрағаты · Деректер",
+            "en": "Memory archive · Facts"
+          },
+          "ids": [
+            "practice-reading-4-1-q1",
+            "practice-reading-4-1-q2",
+            "practice-reading-4-1-q3",
+            "practice-reading-4-1-q4",
+            "practice-reading-4-1-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-12"
+          ]
+        },
+        {
+          "id": "practice-reading-4-2",
+          "title": {
+            "ru": "Архив воспоминаний · Выводы",
+            "kk": "Естеліктер мұрағаты · Қорытындылар",
+            "en": "Memory archive · Inferences"
+          },
+          "ids": [
+            "practice-reading-4-2-q1",
+            "practice-reading-4-2-q2",
+            "practice-reading-4-2-q3",
+            "practice-reading-4-2-q4",
+            "practice-reading-4-2-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-12",
+            "story-15"
+          ]
+        },
+        {
+          "id": "practice-reading-4-3",
+          "title": {
+            "ru": "Прокат велосипедов · Факты",
+            "kk": "Велосипед жалдау · Деректер",
+            "en": "Bicycle hire · Facts"
+          },
+          "ids": [
+            "practice-reading-4-3-q1",
+            "practice-reading-4-3-q2",
+            "practice-reading-4-3-q3",
+            "practice-reading-4-3-q4",
+            "practice-reading-4-3-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-13"
+          ]
+        },
+        {
+          "id": "practice-reading-4-4",
+          "title": {
+            "ru": "Прокат велосипедов · Выводы",
+            "kk": "Велосипед жалдау · Қорытындылар",
+            "en": "Bicycle hire · Inferences"
+          },
+          "ids": [
+            "practice-reading-4-4-q1",
+            "practice-reading-4-4-q2",
+            "practice-reading-4-4-q3",
+            "practice-reading-4-4-q4",
+            "practice-reading-4-4-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-13",
+            "story-0"
+          ]
+        },
+        {
+          "id": "practice-reading-4-5",
+          "title": {
+            "ru": "Карта звёзд · Факты",
+            "kk": "Жұлдыз картасы · Деректер",
+            "en": "Star chart · Facts"
+          },
+          "ids": [
+            "practice-reading-4-5-q1",
+            "practice-reading-4-5-q2",
+            "practice-reading-4-5-q3",
+            "practice-reading-4-5-q4",
+            "practice-reading-4-5-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-14"
+          ]
+        },
+        {
+          "id": "practice-reading-4-6",
+          "title": {
+            "ru": "Карта звёзд · Выводы",
+            "kk": "Жұлдыз картасы · Қорытындылар",
+            "en": "Star chart · Inferences"
+          },
+          "ids": [
+            "practice-reading-4-6-q1",
+            "practice-reading-4-6-q2",
+            "practice-reading-4-6-q3",
+            "practice-reading-4-6-q4",
+            "practice-reading-4-6-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-14",
+            "story-1"
+          ]
+        },
+        {
+          "id": "practice-reading-4-7",
+          "title": {
+            "ru": "Ярмарка семян · Факты",
+            "kk": "Тұқым жәрмеңкесі · Деректер",
+            "en": "Seed fair · Facts"
+          },
+          "ids": [
+            "practice-reading-4-7-q1",
+            "practice-reading-4-7-q2",
+            "practice-reading-4-7-q3",
+            "practice-reading-4-7-q4",
+            "practice-reading-4-7-q5"
+          ],
+          "levels": "AAAAB",
+          "passages": [
+            2,
+            3
+          ],
+          "skills": [
+            "story-15"
+          ]
+        },
+        {
+          "id": "practice-reading-4-8",
+          "title": {
+            "ru": "Ярмарка семян · Выводы",
+            "kk": "Тұқым жәрмеңкесі · Қорытындылар",
+            "en": "Seed fair · Inferences"
+          },
+          "ids": [
+            "practice-reading-4-8-q1",
+            "practice-reading-4-8-q2",
+            "practice-reading-4-8-q3",
+            "practice-reading-4-8-q4",
+            "practice-reading-4-8-q5"
+          ],
+          "levels": "ABBCC",
+          "passages": [
+            5
+          ],
+          "skills": [
+            "story-15",
+            "story-2"
+          ]
+        }
+      ]
     }
   ]
 }

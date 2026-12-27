@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-2-1-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». Что будут проверять в субботу?",
+      "kk": "«Қалалық мұз айдыны». Сенбіде нені сынайды?",
+      "en": "«Town ice rink». What will be tested on Saturday?"
+    },
+    "options": [
+      {
+        "ru": "миниатюры на бюллетене",
+        "kk": "бюллетеньдегі шағын суреттер",
+        "en": "thumbnails on the ballot"
+      },
+      {
+        "ru": "список у выхода",
+        "kk": "шығаберістегі тізім",
+        "en": "a list by the exit"
+      },
+      {
+        "ru": "объявление по громкой связи",
+        "kk": "дауыс зорайтқыштағы хабарландыру",
+        "en": "a loudspeaker announcement"
+      },
+      {
+        "ru": "отдельная дорожка для возврата",
+        "kk": "қайтаруға арналған бөлек жол",
+        "en": "a separate return lane"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Проблема описана в начале. Новички возвращали коньки на стойку выдачи и задерживали очередь. Прежний способ — объявление по громкой связи. На смену ему предложен новый — отдельная дорожка для возврата.",
+      "kk": "Мәселе басында айтылған. Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. Бұрынғы амал — дауыс зорайтқыштағы хабарландыру. Жаңа ұсыныс — қайтаруға арналған бөлек жол.",
+      "en": "The notice starts with the issue. Beginners returned skates to the collection desk and held up the queue. The previous approach was a loudspeaker announcement. Its proposed replacement is a separate return lane."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток · Объявление",
+        "kk": "Қалалық мұз айдыны · Хабарландыру",
+        "en": "Town ice rink · Notice"
+      },
+      "body": {
+        "ru": "Новички возвращали коньки на стойку выдачи и задерживали очередь. Поэтому команда «Городской каток» приглашает помощников. В субботу в 9:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (объявление по громкой связи). Теперь проверяется новая идея — отдельная дорожка для возврата. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. Сол себепті «Қалалық мұз айдыны» тобы көмекшілерді шақырады. Сенбі күні сағат 9:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (дауыс зорайтқыштағы хабарландыру). Енді жаңа ұсыныс сыналады. Ол — қайтаруға арналған бөлек жол. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Beginners returned skates to the collection desk and held up the queue. That is why the team behind “Town ice rink” is inviting volunteers. On Saturday at 9:00 the coordinator will demonstrate the new approach. Last season the team used a loudspeaker announcement. The new proposal is a separate return lane. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-1-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». Кому разрешено заполнять лист?",
+      "kk": "«Қалалық мұз айдыны». Парақты кім толтыра алады?",
+      "en": "«Town ice rink». Who may fill in a sheet?"
+    },
+    "options": [
+      {
+        "ru": "Только авторам отзывов",
+        "kk": "Тек пікір жазғандар",
+        "en": "Only feedback writers"
+      },
+      {
+        "ru": "Только фотографам",
+        "kk": "Тек фотографтар",
+        "en": "Only photographers"
+      },
+      {
+        "ru": "Всем зрителям",
+        "kk": "Барлық көрермен",
+        "en": "All spectators"
+      },
+      {
+        "ru": "Прошедшим инструктаж",
+        "kk": "Кіріспе сабақтан өткендер",
+        "en": "People who completed the briefing"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток · Объявление",
+        "kk": "Қалалық мұз айдыны · Хабарландыру",
+        "en": "Town ice rink · Notice"
+      },
+      "body": {
+        "ru": "Новички возвращали коньки на стойку выдачи и задерживали очередь. Поэтому команда «Городской каток» приглашает помощников. В субботу в 9:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (объявление по громкой связи). Теперь проверяется новая идея — отдельная дорожка для возврата. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. Сол себепті «Қалалық мұз айдыны» тобы көмекшілерді шақырады. Сенбі күні сағат 9:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (дауыс зорайтқыштағы хабарландыру). Енді жаңа ұсыныс сыналады. Ол — қайтаруға арналған бөлек жол. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Beginners returned skates to the collection desk and held up the queue. That is why the team behind “Town ice rink” is inviting volunteers. On Saturday at 9:00 the coordinator will demonstrate the new approach. Last season the team used a loudspeaker announcement. The new proposal is a separate return lane. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-1-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». Что именно отмечали в журнале?",
+      "kk": "«Қалалық мұз айдыны». Журналда нақты нені белгіледі?",
+      "en": "«Town ice rink». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "запоздалые выходы",
+        "kk": "кеш шыққан көріністер",
+        "en": "late entrances"
+      },
+      {
+        "ru": "наложения голосов",
+        "kk": "дауыстардың қабаттасуы",
+        "en": "overlapping voices"
+      },
+      {
+        "ru": "нарушения границ стоянки",
+        "kk": "тұрақ шегінен шығу",
+        "en": "parking boundary violations"
+      },
+      {
+        "ru": "возвраты не на ту стойку",
+        "kk": "қате орынға қайтару",
+        "en": "returns to the wrong desk"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Для этого выделили строку «возвраты не на ту стойку».",
+      "kk": "Оған «қате орынға қайтару» деген жол бөлінді.",
+      "en": "The dedicated line was for “returns to the wrong desk”."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток · Записи группы",
+        "kk": "Қалалық мұз айдыны · Топ жазбалары",
+        "en": "Town ice rink · Team log"
+      },
+      "body": {
+        "ru": "Группа «Городской каток» решила проверить впечатления с помощью журнала. Новички возвращали коньки на стойку выдачи и задерживали очередь. В журнале была отдельная строка «возвраты не на ту стойку». Сначала действовал прежний способ (объявление по громкой связи). В ста наблюдениях отметку в этой строке поставили 26 раз. Затем появился новый вариант (отдельная дорожка для возврата). На следующую сотню наблюдений пришлось 10 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Вторая группа состояла в основном из постоянных посетителей. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Қалалық мұз айдыны» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. Журналда «қате орынға қайтару» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (дауыс зорайтқыштағы хабарландыру). Алғашқы жүз бақылаудың ішінде осы жолға 26 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (қайтаруға арналған бөлек жол). Келесі жүз бақылауда 10 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екінші топта тұрақты келушілер басым болды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Town ice rink” team checked its impressions against a log. Beginners returned skates to the collection desk and held up the queue. The log had a separate line for “returns to the wrong desk”. The first method was a loudspeaker announcement. In a hundred observations that line was marked 26 times. The team then introduced a separate return lane. In the next hundred observations there were 10 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Most members of the second group were regular visitors. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-1-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». Сколько отметок было после изменения?",
+      "kk": "«Қалалық мұз айдыны». Өзгерістен кейін неше белгі болды?",
+      "en": "«Town ice rink». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "26",
+        "kk": "26",
+        "en": "26"
+      },
+      {
+        "ru": "36",
+        "kk": "36",
+        "en": "36"
+      },
+      {
+        "ru": "10",
+        "kk": "10",
+        "en": "10"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Вторая сотня дала 10 отметок, первая — 26.",
+      "kk": "Екінші жүздікте 10, алғашқы жүздікте 26 белгі болды.",
+      "en": "The second hundred yielded 10 marks compared with 26 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток · Записи группы",
+        "kk": "Қалалық мұз айдыны · Топ жазбалары",
+        "en": "Town ice rink · Team log"
+      },
+      "body": {
+        "ru": "Группа «Городской каток» решила проверить впечатления с помощью журнала. Новички возвращали коньки на стойку выдачи и задерживали очередь. В журнале была отдельная строка «возвраты не на ту стойку». Сначала действовал прежний способ (объявление по громкой связи). В ста наблюдениях отметку в этой строке поставили 26 раз. Затем появился новый вариант (отдельная дорожка для возврата). На следующую сотню наблюдений пришлось 10 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Вторая группа состояла в основном из постоянных посетителей. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Қалалық мұз айдыны» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. Журналда «қате орынға қайтару» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (дауыс зорайтқыштағы хабарландыру). Алғашқы жүз бақылаудың ішінде осы жолға 26 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (қайтаруға арналған бөлек жол). Келесі жүз бақылауда 10 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екінші топта тұрақты келушілер басым болды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Town ice rink” team checked its impressions against a log. Beginners returned skates to the collection desk and held up the queue. The log had a separate line for “returns to the wrong desk”. The first method was a loudspeaker announcement. In a hundred observations that line was marked 26 times. The team then introduced a separate return lane. In the next hundred observations there were 10 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Most members of the second group were regular visitors. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-1-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». Почему первый день оставили?",
+      "kk": "«Қалалық мұз айдыны». Бірінші күнді неге қалдырды?",
+      "en": "«Town ice rink». Why was the first day retained?"
+    },
+    "options": [
+      {
+        "ru": "Все результаты равны",
+        "kk": "Нәтиже бірдей",
+        "en": "All results matched"
+      },
+      {
+        "ru": "Журнал потеряли",
+        "kk": "Журнал жоғалды",
+        "en": "The log was lost"
+      },
+      {
+        "ru": "Других дней не было",
+        "kk": "Басқа күн болмады",
+        "en": "It was the only day"
+      },
+      {
+        "ru": "Исключение не согласовали заранее",
+        "kk": "Алып тастау алдын ала келісілмеді",
+        "en": "No exclusion was agreed in advance"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Редактор отверг изменение правил после сбора данных.",
+      "kk": "Редактор дерек жиналған соң ережені өзгертуді қолдамады.",
+      "en": "The editor opposed changing the rules after collection."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток · Записи группы",
+        "kk": "Қалалық мұз айдыны · Топ жазбалары",
+        "en": "Town ice rink · Team log"
+      },
+      "body": {
+        "ru": "Группа «Городской каток» решила проверить впечатления с помощью журнала. Новички возвращали коньки на стойку выдачи и задерживали очередь. В журнале была отдельная строка «возвраты не на ту стойку». Сначала действовал прежний способ (объявление по громкой связи). В ста наблюдениях отметку в этой строке поставили 26 раз. Затем появился новый вариант (отдельная дорожка для возврата). На следующую сотню наблюдений пришлось 10 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Вторая группа состояла в основном из постоянных посетителей. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Қалалық мұз айдыны» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. Журналда «қате орынға қайтару» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (дауыс зорайтқыштағы хабарландыру). Алғашқы жүз бақылаудың ішінде осы жолға 26 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (қайтаруға арналған бөлек жол). Келесі жүз бақылауда 10 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екінші топта тұрақты келушілер басым болды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Town ice rink” team checked its impressions against a log. Beginners returned skates to the collection desk and held up the queue. The log had a separate line for “returns to the wrong desk”. The first method was a loudspeaker announcement. In a hundred observations that line was marked 26 times. The team then introduced a separate return lane. In the next hundred observations there were 10 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Most members of the second group were regular visitors. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

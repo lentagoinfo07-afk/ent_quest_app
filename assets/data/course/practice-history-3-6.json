@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-3-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «объединение в Жетысу в долине Или / держава во главе с шаньюем Модэ»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «Жетісудағы Іле аңғарындағы бірлестік / Мөде шаньюй басқарған держава»",
+      "en": "Match both descriptions in order «union in the Ili valley of Zhetysu / empire ruled by Modu Chanyu»"
+    },
+    "options": [
+      {
+        "ru": "Усуни / Хунну",
+        "kk": "Үйсіндер / Ғұндар",
+        "en": "Wusun / Xiongnu"
+      },
+      {
+        "ru": "Усуни / Тиграхауда",
+        "kk": "Үйсіндер / Тиграхауда",
+        "en": "Wusun / Tigraxauda"
+      },
+      {
+        "ru": "Сарматы / Хунну",
+        "kk": "Сарматтар / Ғұндар",
+        "en": "Sarmatians / Xiongnu"
+      },
+      {
+        "ru": "Хунну / Усуни",
+        "kk": "Ғұндар / Үйсіндер",
+        "en": "Xiongnu / Wusun"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Усуни — объединение в Жетысу в долине Или. Хунну — держава во главе с шаньюем Модэ.",
+      "kk": "Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік. Ғұндар — Мөде шаньюй басқарған держава.",
+      "en": "Wusun — union in the Ili valley of Zhetysu. Xiongnu — empire ruled by Modu Chanyu."
+    }
+  },
+  {
+    "id": "practice-history-3-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «государство на среднем течении Сырдарьи / держава во главе с шаньюем Модэ»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «Сырдарияның орта ағысындағы мемлекет / Мөде шаньюй басқарған держава»",
+      "en": "Match both descriptions in order «state on the middle Syr Darya / empire ruled by Modu Chanyu»"
+    },
+    "options": [
+      {
+        "ru": "Кангюи / Хунну",
+        "kk": "Қаңлылар / Ғұндар",
+        "en": "Kangju / Xiongnu"
+      },
+      {
+        "ru": "Кангюи / Усуни",
+        "kk": "Қаңлылар / Үйсіндер",
+        "en": "Kangju / Wusun"
+      },
+      {
+        "ru": "Тиграхауда / Хунну",
+        "kk": "Тиграхауда / Ғұндар",
+        "en": "Tigraxauda / Xiongnu"
+      },
+      {
+        "ru": "Хунну / Кангюи",
+        "kk": "Ғұндар / Қаңлылар",
+        "en": "Xiongnu / Kangju"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Кангюи — государство на среднем течении Сырдарьи. Хунну — держава во главе с шаньюем Модэ.",
+      "kk": "Қаңлылар — Сырдарияның орта ағысындағы мемлекет. Ғұндар — Мөде шаньюй басқарған держава.",
+      "en": "Kangju — state on the middle Syr Darya. Xiongnu — empire ruled by Modu Chanyu."
+    }
+  },
+  {
+    "id": "practice-history-3-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «племена западного Казахстана, известные античным авторам / объединение в Жетысу в долине Или»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «антикалық авторлар жазған Батыс Қазақстан тайпалары / Жетісудағы Іле аңғарындағы бірлестік»",
+      "en": "Match both descriptions in order «tribes of western Kazakhstan described by classical authors / union in the Ili valley of Zhetysu»"
+    },
+    "options": [
+      {
+        "ru": "Сарматы / Усуни",
+        "kk": "Сарматтар / Үйсіндер",
+        "en": "Sarmatians / Wusun"
+      },
+      {
+        "ru": "Сарматы / Тиграхауда",
+        "kk": "Сарматтар / Тиграхауда",
+        "en": "Sarmatians / Tigraxauda"
+      },
+      {
+        "ru": "Кангюи / Усуни",
+        "kk": "Қаңлылар / Үйсіндер",
+        "en": "Kangju / Wusun"
+      },
+      {
+        "ru": "Усуни / Сарматы",
+        "kk": "Үйсіндер / Сарматтар",
+        "en": "Wusun / Sarmatians"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сарматы — племена западного Казахстана, известные античным авторам. Усуни — объединение в Жетысу в долине Или.",
+      "kk": "Сарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары. Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік.",
+      "en": "Sarmatians — tribes of western Kazakhstan described by classical authors. Wusun — union in the Ili valley of Zhetysu."
+    }
+  },
+  {
+    "id": "practice-history-3-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «держава во главе с шаньюем Модэ / объединение в Жетысу в долине Или»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «Мөде шаньюй басқарған держава / Жетісудағы Іле аңғарындағы бірлестік»",
+      "en": "Match both descriptions in order «empire ruled by Modu Chanyu / union in the Ili valley of Zhetysu»"
+    },
+    "options": [
+      {
+        "ru": "Хунну / Усуни",
+        "kk": "Ғұндар / Үйсіндер",
+        "en": "Xiongnu / Wusun"
+      },
+      {
+        "ru": "Хунну / Кангюи",
+        "kk": "Ғұндар / Қаңлылар",
+        "en": "Xiongnu / Kangju"
+      },
+      {
+        "ru": "Сарматы / Усуни",
+        "kk": "Сарматтар / Үйсіндер",
+        "en": "Sarmatians / Wusun"
+      },
+      {
+        "ru": "Усуни / Хунну",
+        "kk": "Үйсіндер / Ғұндар",
+        "en": "Wusun / Xiongnu"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Хунну — держава во главе с шаньюем Модэ. Усуни — объединение в Жетысу в долине Или.",
+      "kk": "Ғұндар — Мөде шаньюй басқарған держава. Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік.",
+      "en": "Xiongnu — empire ruled by Modu Chanyu. Wusun — union in the Ili valley of Zhetysu."
+    }
+  },
+  {
+    "id": "practice-history-3-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «группа саков в остроконечных головных уборах / держава во главе с шаньюем Модэ»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «шошақ бөрік киген сақтар тобы / Мөде шаньюй басқарған держава»",
+      "en": "Match both descriptions in order «Saka group known for pointed caps / empire ruled by Modu Chanyu»"
+    },
+    "options": [
+      {
+        "ru": "Сарматы / Хунну",
+        "kk": "Сарматтар / Ғұндар",
+        "en": "Sarmatians / Xiongnu"
+      },
+      {
+        "ru": "Хунну / Тиграхауда",
+        "kk": "Ғұндар / Тиграхауда",
+        "en": "Xiongnu / Tigraxauda"
+      },
+      {
+        "ru": "Тиграхауда / Хунну",
+        "kk": "Тиграхауда / Ғұндар",
+        "en": "Tigraxauda / Xiongnu"
+      },
+      {
+        "ru": "Тиграхауда / Кангюи",
+        "kk": "Тиграхауда / Қаңлылар",
+        "en": "Tigraxauda / Kangju"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Тиграхауда — группа саков в остроконечных головных уборах. Хунну — держава во главе с шаньюем Модэ.",
+      "kk": "Тиграхауда — шошақ бөрік киген сақтар тобы. Ғұндар — Мөде шаньюй басқарған держава.",
+      "en": "Tigraxauda — Saka group known for pointed caps. Xiongnu — empire ruled by Modu Chanyu."
+    }
+  }
+]

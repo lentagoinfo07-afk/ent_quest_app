@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-2-8-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Фотокөрме». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Photo exhibition». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "список у выхода",
+        "kk": "шығаберістегі тізім",
+        "en": "a list by the exit"
+      },
+      {
+        "ru": "указатели времени в пути",
+        "kk": "жол уақытын көрсететін белгілер",
+        "en": "walking time signs"
+      },
+      {
+        "ru": "миниатюры на бюллетене",
+        "kk": "бюллетеньдегі шағын суреттер",
+        "en": "thumbnails on the ballot"
+      },
+      {
+        "ru": "расписание на стене",
+        "kk": "қабырғадағы кесте",
+        "en": "a wall timetable"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — миниатюры на бюллетене. Часть снимков отправили на другую выставку, и выбор сократился.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (бюллетеньдегі шағын суреттер). Кей суреттер басқа көрмеге жіберіліп, таңдау азайды.",
+      "en": "The writers wanted everyone to adopt thumbnails on the ballot. Some pictures went to another exhibition, leaving fewer choices."
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий · Письма в редакцию",
+        "kk": "Фотокөрме · Редакцияға хаттар",
+        "en": "Photo exhibition · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Выставка фотографий», описана такая ситуация. При голосовании зрители путали номера соседних работ. Прежнее решение (список у выхода) заменили новым (миниатюры на бюллетене). В отчёте показатель «исправления номера в бюллетене» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Часть снимков отправили на другую выставку, и выбор сократился.\n\nВторое письмо пришло из проекта «Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (расписание на стене), во второй опробовали новый (указатели времени в пути). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «пропущенные пересадки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Фотокөрме» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Бұрынғы шешімнің (шығаберістегі тізім) орнына жаңа тәсіл енгізілді (бюллетеньдегі шағын суреттер). Есепте «бюллетеньдегі нөмірді түзету» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Кей суреттер басқа көрмеге жіберіліп, таңдау азайды.\n\nЕкінші хат «Автобус торабы» жобасынан келді. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қабырғадағы кесте), ал екінші топ жаңа нұсқаны сынады (жол уақытын көрсететін белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «үлгермеген ауысулар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Photo exhibition”, described a problem. Voters confused the numbers of neighbouring photographs. The club replaced a list by the exit with thumbnails on the ballot. The reported figure for “corrected ballot numbers” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Some pictures went to another exhibition, leaving fewer choices.\n\nThe second letter came from “Bus interchange”. Passengers missed connections between two platforms. This team tested things differently. For one week they compared two approaches side by side. One group used a wall timetable while the other tried walking time signs. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “missed connections” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-8-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». О какой проблеме написали во втором письме?",
+      "kk": "«Фотокөрме». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Photo exhibition». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "При голосовании зрители путали номера соседних работ.",
+        "kk": "Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды.",
+        "en": "Voters confused the numbers of neighbouring photographs."
+      },
+      {
+        "ru": "Актёры за ширмой опаздывали с выходом фигурок.",
+        "kk": "Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді.",
+        "en": "Performers behind the screen were late moving puppets into view."
+      },
+      {
+        "ru": "Пассажиры опаздывали на пересадку между двумя платформами.",
+        "kk": "Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін.",
+        "en": "Passengers missed connections between two platforms."
+      },
+      {
+        "ru": "Прокатные велосипеды оставляли за пределами стоянки.",
+        "kk": "Жалға алынған велосипедтерді тұрақтан тыс қалдыратын.",
+        "en": "Rental bicycles were left outside the parking area."
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Пассажиры опаздывали на пересадку между двумя платформами.",
+      "kk": "Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін.",
+      "en": "Passengers missed connections between two platforms."
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий · Письма в редакцию",
+        "kk": "Фотокөрме · Редакцияға хаттар",
+        "en": "Photo exhibition · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Выставка фотографий», описана такая ситуация. При голосовании зрители путали номера соседних работ. Прежнее решение (список у выхода) заменили новым (миниатюры на бюллетене). В отчёте показатель «исправления номера в бюллетене» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Часть снимков отправили на другую выставку, и выбор сократился.\n\nВторое письмо пришло из проекта «Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (расписание на стене), во второй опробовали новый (указатели времени в пути). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «пропущенные пересадки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Фотокөрме» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Бұрынғы шешімнің (шығаберістегі тізім) орнына жаңа тәсіл енгізілді (бюллетеньдегі шағын суреттер). Есепте «бюллетеньдегі нөмірді түзету» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Кей суреттер басқа көрмеге жіберіліп, таңдау азайды.\n\nЕкінші хат «Автобус торабы» жобасынан келді. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қабырғадағы кесте), ал екінші топ жаңа нұсқаны сынады (жол уақытын көрсететін белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «үлгермеген ауысулар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Photo exhibition”, described a problem. Voters confused the numbers of neighbouring photographs. The club replaced a list by the exit with thumbnails on the ballot. The reported figure for “corrected ballot numbers” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Some pictures went to another exhibition, leaving fewer choices.\n\nThe second letter came from “Bus interchange”. Passengers missed connections between two platforms. This team tested things differently. For one week they compared two approaches side by side. One group used a wall timetable while the other tried walking time signs. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “missed connections” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-8-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Фотокөрме». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Photo exhibition». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "расписание на стене",
+        "kk": "қабырғадағы кесте",
+        "en": "a wall timetable"
+      },
+      {
+        "ru": "указатели времени в пути",
+        "kk": "жол уақытын көрсететін белгілер",
+        "en": "walking time signs"
+      },
+      {
+        "ru": "миниатюры на бюллетене",
+        "kk": "бюллетеньдегі шағын суреттер",
+        "en": "thumbnails on the ballot"
+      },
+      {
+        "ru": "список у выхода",
+        "kk": "шығаберістегі тізім",
+        "en": "a list by the exit"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — указатели времени в пути.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (жол уақытын көрсететін белгілер).",
+      "en": "After the exchange group one used walking time signs."
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий · Письма в редакцию",
+        "kk": "Фотокөрме · Редакцияға хаттар",
+        "en": "Photo exhibition · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Выставка фотографий», описана такая ситуация. При голосовании зрители путали номера соседних работ. Прежнее решение (список у выхода) заменили новым (миниатюры на бюллетене). В отчёте показатель «исправления номера в бюллетене» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Часть снимков отправили на другую выставку, и выбор сократился.\n\nВторое письмо пришло из проекта «Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (расписание на стене), во второй опробовали новый (указатели времени в пути). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «пропущенные пересадки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Фотокөрме» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Бұрынғы шешімнің (шығаберістегі тізім) орнына жаңа тәсіл енгізілді (бюллетеньдегі шағын суреттер). Есепте «бюллетеньдегі нөмірді түзету» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Кей суреттер басқа көрмеге жіберіліп, таңдау азайды.\n\nЕкінші хат «Автобус торабы» жобасынан келді. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қабырғадағы кесте), ал екінші топ жаңа нұсқаны сынады (жол уақытын көрсететін белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «үлгермеген ауысулар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Photo exhibition”, described a problem. Voters confused the numbers of neighbouring photographs. The club replaced a list by the exit with thumbnails on the ballot. The reported figure for “corrected ballot numbers” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Some pictures went to another exhibition, leaving fewer choices.\n\nThe second letter came from “Bus interchange”. Passengers missed connections between two platforms. This team tested things differently. For one week they compared two approaches side by side. One group used a wall timetable while the other tried walking time signs. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “missed connections” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-8-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». Какой признак отличает вторую проверку от первой?",
+      "kk": "«Фотокөрме». Екінші тексерудің біріншіден айырмасы неде?",
+      "en": "«Photo exhibition». What distinguishes the second trial?"
+    },
+    "options": [
+      {
+        "ru": "Обмен методами между группами",
+        "kk": "Топтардың әдіс алмасуы",
+        "en": "Groups exchanged methods"
+      },
+      {
+        "ru": "Письмо в журнал",
+        "kk": "Журналға хат",
+        "en": "A magazine letter"
+      },
+      {
+        "ru": "Улучшение показателя",
+        "kk": "Көрсеткіштің жақсаруы",
+        "en": "An improved figure"
+      },
+      {
+        "ru": "Обещание продолжения",
+        "kk": "Жалғасын уәде ету",
+        "en": "A promised follow-up"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Только второе письмо описывает смену методов между группами.",
+      "kk": "Тек екінші хатта топтардың әдіс алмасуы сипатталған.",
+      "en": "Only the second letter describes groups exchanging methods."
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий · Письма в редакцию",
+        "kk": "Фотокөрме · Редакцияға хаттар",
+        "en": "Photo exhibition · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Выставка фотографий», описана такая ситуация. При голосовании зрители путали номера соседних работ. Прежнее решение (список у выхода) заменили новым (миниатюры на бюллетене). В отчёте показатель «исправления номера в бюллетене» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Часть снимков отправили на другую выставку, и выбор сократился.\n\nВторое письмо пришло из проекта «Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (расписание на стене), во второй опробовали новый (указатели времени в пути). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «пропущенные пересадки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Фотокөрме» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Бұрынғы шешімнің (шығаберістегі тізім) орнына жаңа тәсіл енгізілді (бюллетеньдегі шағын суреттер). Есепте «бюллетеньдегі нөмірді түзету» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Кей суреттер басқа көрмеге жіберіліп, таңдау азайды.\n\nЕкінші хат «Автобус торабы» жобасынан келді. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қабырғадағы кесте), ал екінші топ жаңа нұсқаны сынады (жол уақытын көрсететін белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «үлгермеген ауысулар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Photo exhibition”, described a problem. Voters confused the numbers of neighbouring photographs. The club replaced a list by the exit with thumbnails on the ballot. The reported figure for “corrected ballot numbers” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Some pictures went to another exhibition, leaving fewer choices.\n\nThe second letter came from “Bus interchange”. Passengers missed connections between two platforms. This team tested things differently. For one week they compared two approaches side by side. One group used a wall timetable while the other tried walking time signs. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “missed connections” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-2-8-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Фотокөрме». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Photo exhibition». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "число снимков",
+        "kk": "суреттер саны",
+        "en": "number of photographs"
+      },
+      {
+        "ru": "число репетиций",
+        "kk": "дайындық саны",
+        "en": "number of rehearsals"
+      },
+      {
+        "ru": "влажность воздуха",
+        "kk": "ауа ылғалдылығы",
+        "en": "air humidity"
+      },
+      {
+        "ru": "загруженность зала",
+        "kk": "залдың толуы",
+        "en": "room occupancy"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Часть снимков отправили на другую выставку, и выбор сократился.",
+      "kk": "Кей суреттер басқа көрмеге жіберіліп, таңдау азайды.",
+      "en": "Some pictures went to another exhibition, leaving fewer choices."
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий · Письма в редакцию",
+        "kk": "Фотокөрме · Редакцияға хаттар",
+        "en": "Photo exhibition · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Выставка фотографий», описана такая ситуация. При голосовании зрители путали номера соседних работ. Прежнее решение (список у выхода) заменили новым (миниатюры на бюллетене). В отчёте показатель «исправления номера в бюллетене» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Часть снимков отправили на другую выставку, и выбор сократился.\n\nВторое письмо пришло из проекта «Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (расписание на стене), во второй опробовали новый (указатели времени в пути). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «пропущенные пересадки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Фотокөрме» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Бұрынғы шешімнің (шығаберістегі тізім) орнына жаңа тәсіл енгізілді (бюллетеньдегі шағын суреттер). Есепте «бюллетеньдегі нөмірді түзету» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Кей суреттер басқа көрмеге жіберіліп, таңдау азайды.\n\nЕкінші хат «Автобус торабы» жобасынан келді. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қабырғадағы кесте), ал екінші топ жаңа нұсқаны сынады (жол уақытын көрсететін белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «үлгермеген ауысулар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Photo exhibition”, described a problem. Voters confused the numbers of neighbouring photographs. The club replaced a list by the exit with thumbnails on the ballot. The reported figure for “corrected ballot numbers” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Some pictures went to another exhibition, leaving fewer choices.\n\nThe second letter came from “Bus interchange”. Passengers missed connections between two platforms. This team tested things differently. For one week they compared two approaches side by side. One group used a wall timetable while the other tried walking time signs. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “missed connections” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

@@ -1,0 +1,180 @@
+import 'package:ent_quest_app/admin/catalog.dart';
+import 'package:ent_quest_app/admin/history_editor.dart';
+import 'package:ent_quest_app/admin/lesson_editor.dart';
+import 'package:ent_quest_app/data/history_topics.dart';
+import 'package:ent_quest_app/admin/overview.dart';
+import 'package:ent_quest_app/admin/studio_shell.dart';
+import 'package:ent_quest_app/data/publications.dart';
+import 'package:ent_quest_app/data/repository.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  late ContentBundle course;
+  setUpAll(() async {
+    course = await ContentRepository.load();
+  });
+
+  test('Publishing lesson media preserves UNT question metadata', () async {
+    final base = await Publications.index({});
+    for (final subject in ['math', 'reading']) {
+      final section = course.forSubject(subject).first;
+      final lesson = section.lessons.first;
+      dynamic entry(Json data) => (data['sections'] as List)
+          .firstWhere((s) => s['id'] == section.id)['lessons']
+          .first;
+      final result = await Publications.index({
+        lesson.id: {
+          'section': section.id,
+          'questions': await lesson.rawQuestions(),
+          'media': {
+            'ru': {'description': 'Обновление'},
+          },
+        },
+      });
+      expect(entry(result)['media']['ru']['description'], 'Обновление');
+      for (final field in ['ids', 'levels', 'domains', 'passages']) {
+        expect(entry(result)[field], entry(base)[field]);
+      }
+    }
+  });
+
+  test(
+    'History publications update both books and the UNT passage without duplicate questions',
+    () async {
+      final ru = (await historyBook(course, false))['items'] as List;
+      final kk = (await historyBook(course, true))['items'] as List;
+      final Json changes = {};
+      for (final ref in course.historyCases) {
+        final n = ref.id.substring('history-case-'.length);
+        final r = ru.firstWhere((t) => t['number'] == n);
+        final k = kk.firstWhere((t) => t['number'] == n);
+        final patch = historyDraft(r, k, null, ref.ids.toSet());
+        expect(patch['questions'].length + 5, r['quiz'].length);
+        changes[historyMediaId(n)] = patch;
+      }
+      final ref = course.historyCases.first;
+      final qs = await ref.rawQuestions();
+      changes[ref.id] = {
+        'title': qs.first['context']['title'],
+        'passage': {'ru': 'Новый текст', 'kk': 'Мәтін', 'en': 'Text'},
+        'questions': qs,
+      };
+      changes[historyMediaId(
+            ru.first['number'],
+          )]['questions'][0]['prompt']['ru'] =
+          'Новый вопрос';
+      final updated = await Publications.bundle(changes);
+      final after = (await historyBook(updated, false))['items'] as List;
+      final kaz = (await historyBook(updated, true))['items'] as List;
+      expect(after.first['quiz'].first['prompt'], 'Новый вопрос');
+      expect(
+        (await updated.historyCases.first.load())
+            .questions
+            .first
+            .context!
+            .body
+            .ru,
+        'Новый текст',
+      );
+      for (final (i, t) in after.indexed) {
+        expect(t['quiz'].length, ru[i]['quiz'].length);
+        for (final (j, q) in (kaz[i]['quiz'] as List).indexed) {
+          expect(q['correct'], kk[i]['quiz'][j]['correct']);
+        }
+      }
+    },
+  );
+
+  testWidgets('Save unfinished lesson as a draft without publishing', (
+    tester,
+  ) async {
+    Json? saved;
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Builder(
+          builder: (ctx) => TextButton(
+            onPressed: () async {
+              saved = await Navigator.push<Json>(
+                ctx,
+                MaterialPageRoute(
+                  builder: (_) => LessonEditor(
+                    id: 'course-new',
+                    subject: 'math',
+                    draft: {
+                      'title': <String, dynamic>{},
+                      'media': <String, dynamic>{},
+                      'questions': [],
+                    },
+                  ),
+                ),
+              );
+            },
+            child: const Text('Open'),
+          ),
+        ),
+      ),
+    );
+    await tester.tap(find.text('Open'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byIcon(Icons.save_outlined));
+    await tester.pumpAndSettle();
+    expect(saved?['_draft'], true);
+  });
+
+  for (final width in [360.0, 1280.0]) {
+    testWidgets('Studio opens math from overview at $width', (tester) async {
+      tester.view.devicePixelRatio = 1;
+      tester.view.physicalSize = Size(width, 800);
+      addTearDown(tester.view.reset);
+      final message = TextEditingController();
+      addTearDown(message.dispose);
+      String? selected;
+      Widget shell(Widget body) => MaterialApp(
+        home: StudioShell(
+          tab: selected == null ? 0 : 1,
+          select: (_) {},
+          reload: () {},
+          signOut: null,
+          body: body,
+        ),
+      );
+      await tester.pumpWidget(
+        shell(
+          Overview(
+            catalog: course,
+            students: const [],
+            message: message,
+            open: (s) => selected = s,
+            announce: (_) {},
+          ),
+        ),
+      );
+      final math = find.byIcon(Icons.calculate_rounded);
+      await tester.ensureVisible(math);
+      await tester.tap(math);
+      expect(selected, 'math');
+      await tester.pumpWidget(
+        shell(
+          Catalog(
+            base: course,
+            catalog: course,
+            entries: {},
+            initialSubject: selected,
+            edit: (_, [lesson]) {},
+            hide: (_, _) {},
+            restore: (_, _) {},
+            history: () {},
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(
+        find.text(course.forSubject('math').first.title.ru),
+        findsOneWidget,
+      );
+      expect(tester.takeException(), isNull);
+    });
+  }
+}

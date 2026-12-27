@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-1-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «исследователь поселений по раскопкам»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «қоныстарды қазба арқылы зерттейтін маман»",
+      "en": "Identify the match «researcher who excavates settlements»"
+    },
+    "options": [
+      {
+        "ru": "Скребок",
+        "kk": "Қырғыш",
+        "en": "Scraper"
+      },
+      {
+        "ru": "Шлак",
+        "kk": "Қож",
+        "en": "Slag"
+      },
+      {
+        "ru": "Археолог",
+        "kk": "Археолог",
+        "en": "Archaeologist"
+      },
+      {
+        "ru": "Очаг",
+        "kk": "Ошақ",
+        "en": "Hearth"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Археолог — исследователь поселений по раскопкам.",
+      "kk": "Археолог — қоныстарды қазба арқылы зерттейтін маман.",
+      "en": "Archaeologist — researcher who excavates settlements."
+    }
+  },
+  {
+    "id": "practice-history-1-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «толща отложений со следами жизни людей»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «адам тіршілігінің іздері бар шөгінді қабаты»",
+      "en": "Identify the match «deposit containing traces of human activity»"
+    },
+    "options": [
+      {
+        "ru": "Очаг",
+        "kk": "Ошақ",
+        "en": "Hearth"
+      },
+      {
+        "ru": "Шлак",
+        "kk": "Қож",
+        "en": "Slag"
+      },
+      {
+        "ru": "Культурный слой",
+        "kk": "Мәдени қабат",
+        "en": "Cultural layer"
+      },
+      {
+        "ru": "Археолог",
+        "kk": "Археолог",
+        "en": "Archaeologist"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Культурный слой — толща отложений со следами жизни людей.",
+      "kk": "Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты.",
+      "en": "Cultural layer — deposit containing traces of human activity."
+    }
+  },
+  {
+    "id": "practice-history-1-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «орудие для обработки шкур»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «тері өңдейтін құрал»",
+      "en": "Identify the match «tool for treating hides»"
+    },
+    "options": [
+      {
+        "ru": "Скребок",
+        "kk": "Қырғыш",
+        "en": "Scraper"
+      },
+      {
+        "ru": "Культурный слой",
+        "kk": "Мәдени қабат",
+        "en": "Cultural layer"
+      },
+      {
+        "ru": "Шлак",
+        "kk": "Қож",
+        "en": "Slag"
+      },
+      {
+        "ru": "Археолог",
+        "kk": "Археолог",
+        "en": "Archaeologist"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Скребок — орудие для обработки шкур.",
+      "kk": "Қырғыш — тері өңдейтін құрал.",
+      "en": "Scraper — tool for treating hides."
+    }
+  },
+  {
+    "id": "practice-history-1-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «место разведения огня в жилище»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «баспанада от жағатын орын»",
+      "en": "Identify the match «place for a fire inside a dwelling»"
+    },
+    "options": [
+      {
+        "ru": "Очаг",
+        "kk": "Ошақ",
+        "en": "Hearth"
+      },
+      {
+        "ru": "Скребок",
+        "kk": "Қырғыш",
+        "en": "Scraper"
+      },
+      {
+        "ru": "Культурный слой",
+        "kk": "Мәдени қабат",
+        "en": "Cultural layer"
+      },
+      {
+        "ru": "Археолог",
+        "kk": "Археолог",
+        "en": "Archaeologist"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Очаг — место разведения огня в жилище.",
+      "kk": "Ошақ — баспанада от жағатын орын.",
+      "en": "Hearth — place for a fire inside a dwelling."
+    }
+  },
+  {
+    "id": "practice-history-1-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «отход плавки руды»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «кен балқытудан қалған қалдық»",
+      "en": "Identify the match «waste left by ore smelting»"
+    },
+    "options": [
+      {
+        "ru": "Шлак",
+        "kk": "Қож",
+        "en": "Slag"
+      },
+      {
+        "ru": "Скребок",
+        "kk": "Қырғыш",
+        "en": "Scraper"
+      },
+      {
+        "ru": "Очаг",
+        "kk": "Ошақ",
+        "en": "Hearth"
+      },
+      {
+        "ru": "Культурный слой",
+        "kk": "Мәдени қабат",
+        "en": "Cultural layer"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Шлак — отход плавки руды.",
+      "kk": "Қож — кен балқытудан қалған қалдық.",
+      "en": "Slag — waste left by ore smelting."
+    }
+  }
+]

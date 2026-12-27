@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-4-2-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Естеліктер мұрағаты». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Memory archive». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "обязательное поле в форме",
+        "kk": "нысандағы міндетті жол",
+        "en": "a mandatory form field"
+      },
+      {
+        "ru": "штамп на каждом конверте",
+        "kk": "әр қалтадағы мөр",
+        "en": "a stamp on each envelope"
+      },
+      {
+        "ru": "памятка в блокноте",
+        "kk": "дәптердегі еске салу",
+        "en": "a notebook reminder"
+      },
+      {
+        "ru": "общая тетрадь",
+        "kk": "ортақ дәптер",
+        "en": "a shared notebook"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — обязательное поле в форме. Новые интервью записывали только опытные сотрудники.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (нысандағы міндетті жол). Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды.",
+      "en": "The writers wanted everyone to adopt a mandatory form field. Only experienced staff recorded the new interviews."
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний · Письма в редакцию",
+        "kk": "Естеліктер мұрағаты · Редакцияға хаттар",
+        "en": "Memory archive · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Архив воспоминаний», описана такая ситуация. В аудиозаписях интервью часто отсутствовало название села. Прежнее решение (памятка в блокноте) заменили новым (обязательное поле в форме). В отчёте показатель «пропуски названия села» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Новые интервью записывали только опытные сотрудники.\n\nВторое письмо пришло из проекта «Ярмарка семян». При обмене семенами терялись сведения о годе сбора. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (общая тетрадь), во второй опробовали новый (штамп на каждом конверте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «конверты без года сбора» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Естеліктер мұрағаты» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Бұрынғы шешімнің (дәптердегі еске салу) орнына жаңа тәсіл енгізілді (нысандағы міндетті жол). Есепте «ауыл атауының болмауы» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды.\n\nЕкінші хат «Тұқым жәрмеңкесі» жобасынан келді. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ортақ дәптер), ал екінші топ жаңа нұсқаны сынады (әр қалтадағы мөр). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «жылы жазылмаған қалталар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Memory archive”, described a problem. Interviews often lacked the village name. The club replaced a notebook reminder with a mandatory form field. The reported figure for “missing village names” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Only experienced staff recorded the new interviews.\n\nThe second letter came from “Seed fair”. During seed swaps the harvest year was often lost. This team tested things differently. For one week they compared two approaches side by side. One group used a shared notebook while the other tried a stamp on each envelope. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “envelopes without harvest years” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-2-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». О какой проблеме написали во втором письме?",
+      "kk": "«Естеліктер мұрағаты». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Memory archive». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "На развилке гости часто сворачивали к старому мосту по ошибке.",
+        "kk": "Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын.",
+        "en": "Visitors often took the wrong turn towards the old bridge."
+      },
+      {
+        "ru": "Прокатные велосипеды оставляли за пределами стоянки.",
+        "kk": "Жалға алынған велосипедтерді тұрақтан тыс қалдыратын.",
+        "en": "Rental bicycles were left outside the parking area."
+      },
+      {
+        "ru": "В аудиозаписях интервью часто отсутствовало название села.",
+        "kk": "Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын.",
+        "en": "Interviews often lacked the village name."
+      },
+      {
+        "ru": "При обмене семенами терялись сведения о годе сбора.",
+        "kk": "Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын.",
+        "en": "During seed swaps the harvest year was often lost."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "При обмене семенами терялись сведения о годе сбора.",
+      "kk": "Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын.",
+      "en": "During seed swaps the harvest year was often lost."
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний · Письма в редакцию",
+        "kk": "Естеліктер мұрағаты · Редакцияға хаттар",
+        "en": "Memory archive · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Архив воспоминаний», описана такая ситуация. В аудиозаписях интервью часто отсутствовало название села. Прежнее решение (памятка в блокноте) заменили новым (обязательное поле в форме). В отчёте показатель «пропуски названия села» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Новые интервью записывали только опытные сотрудники.\n\nВторое письмо пришло из проекта «Ярмарка семян». При обмене семенами терялись сведения о годе сбора. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (общая тетрадь), во второй опробовали новый (штамп на каждом конверте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «конверты без года сбора» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Естеліктер мұрағаты» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Бұрынғы шешімнің (дәптердегі еске салу) орнына жаңа тәсіл енгізілді (нысандағы міндетті жол). Есепте «ауыл атауының болмауы» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды.\n\nЕкінші хат «Тұқым жәрмеңкесі» жобасынан келді. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ортақ дәптер), ал екінші топ жаңа нұсқаны сынады (әр қалтадағы мөр). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «жылы жазылмаған қалталар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Memory archive”, described a problem. Interviews often lacked the village name. The club replaced a notebook reminder with a mandatory form field. The reported figure for “missing village names” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Only experienced staff recorded the new interviews.\n\nThe second letter came from “Seed fair”. During seed swaps the harvest year was often lost. This team tested things differently. For one week they compared two approaches side by side. One group used a shared notebook while the other tried a stamp on each envelope. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “envelopes without harvest years” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-2-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Естеліктер мұрағаты». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Memory archive». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "обязательное поле в форме",
+        "kk": "нысандағы міндетті жол",
+        "en": "a mandatory form field"
+      },
+      {
+        "ru": "общая тетрадь",
+        "kk": "ортақ дәптер",
+        "en": "a shared notebook"
+      },
+      {
+        "ru": "памятка в блокноте",
+        "kk": "дәптердегі еске салу",
+        "en": "a notebook reminder"
+      },
+      {
+        "ru": "штамп на каждом конверте",
+        "kk": "әр қалтадағы мөр",
+        "en": "a stamp on each envelope"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — штамп на каждом конверте.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (әр қалтадағы мөр).",
+      "en": "After the exchange group one used a stamp on each envelope."
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний · Письма в редакцию",
+        "kk": "Естеліктер мұрағаты · Редакцияға хаттар",
+        "en": "Memory archive · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Архив воспоминаний», описана такая ситуация. В аудиозаписях интервью часто отсутствовало название села. Прежнее решение (памятка в блокноте) заменили новым (обязательное поле в форме). В отчёте показатель «пропуски названия села» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Новые интервью записывали только опытные сотрудники.\n\nВторое письмо пришло из проекта «Ярмарка семян». При обмене семенами терялись сведения о годе сбора. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (общая тетрадь), во второй опробовали новый (штамп на каждом конверте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «конверты без года сбора» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Естеліктер мұрағаты» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Бұрынғы шешімнің (дәптердегі еске салу) орнына жаңа тәсіл енгізілді (нысандағы міндетті жол). Есепте «ауыл атауының болмауы» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды.\n\nЕкінші хат «Тұқым жәрмеңкесі» жобасынан келді. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ортақ дәптер), ал екінші топ жаңа нұсқаны сынады (әр қалтадағы мөр). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «жылы жазылмаған қалталар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Memory archive”, described a problem. Interviews often lacked the village name. The club replaced a notebook reminder with a mandatory form field. The reported figure for “missing village names” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Only experienced staff recorded the new interviews.\n\nThe second letter came from “Seed fair”. During seed swaps the harvest year was often lost. This team tested things differently. For one week they compared two approaches side by side. One group used a shared notebook while the other tried a stamp on each envelope. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “envelopes without harvest years” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-2-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». Зачем группы поменялись способами?",
+      "kk": "«Естеліктер мұрағаты». Топтар неліктен әдістерін алмастырды?",
+      "en": "«Memory archive». Why did the groups swap methods?"
+    },
+    "options": [
+      {
+        "ru": "Заменить редактора",
+        "kk": "Редакторды ауыстыру",
+        "en": "To replace the editor"
+      },
+      {
+        "ru": "Сократить число участников",
+        "kk": "Қатысушыларды азайту",
+        "en": "To reduce group sizes"
+      },
+      {
+        "ru": "Скрыть ошибку",
+        "kk": "Қатені жасыру",
+        "en": "To hide an error"
+      },
+      {
+        "ru": "Проверить влияние опыта",
+        "kk": "Тәжірибе әсерін тексеру",
+        "en": "To check the effect of experience"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Сравнивали методы в обеих группах, чтобы отделить эффект метода от опыта группы.",
+      "kk": "Әдіс ықпалын топ тәжірибесінен ажырату үшін екі топта да салыстырды.",
+      "en": "Both groups tried both methods to distinguish experience from the method itself."
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний · Письма в редакцию",
+        "kk": "Естеліктер мұрағаты · Редакцияға хаттар",
+        "en": "Memory archive · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Архив воспоминаний», описана такая ситуация. В аудиозаписях интервью часто отсутствовало название села. Прежнее решение (памятка в блокноте) заменили новым (обязательное поле в форме). В отчёте показатель «пропуски названия села» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Новые интервью записывали только опытные сотрудники.\n\nВторое письмо пришло из проекта «Ярмарка семян». При обмене семенами терялись сведения о годе сбора. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (общая тетрадь), во второй опробовали новый (штамп на каждом конверте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «конверты без года сбора» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Естеліктер мұрағаты» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Бұрынғы шешімнің (дәптердегі еске салу) орнына жаңа тәсіл енгізілді (нысандағы міндетті жол). Есепте «ауыл атауының болмауы» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды.\n\nЕкінші хат «Тұқым жәрмеңкесі» жобасынан келді. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ортақ дәптер), ал екінші топ жаңа нұсқаны сынады (әр қалтадағы мөр). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «жылы жазылмаған қалталар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Memory archive”, described a problem. Interviews often lacked the village name. The club replaced a notebook reminder with a mandatory form field. The reported figure for “missing village names” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Only experienced staff recorded the new interviews.\n\nThe second letter came from “Seed fair”. During seed swaps the harvest year was often lost. This team tested things differently. For one week they compared two approaches side by side. One group used a shared notebook while the other tried a stamp on each envelope. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “envelopes without harvest years” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-2-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Естеліктер мұрағаты». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Memory archive». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "размер стоянки",
+        "kk": "тұрақ көлемі",
+        "en": "parking area size"
+      },
+      {
+        "ru": "загруженность зала",
+        "kk": "залдың толуы",
+        "en": "room occupancy"
+      },
+      {
+        "ru": "число ведущих",
+        "kk": "жүргізушілер саны",
+        "en": "number of presenters"
+      },
+      {
+        "ru": "стаж сотрудников",
+        "kk": "қызметкерлер өтілі",
+        "en": "staff experience"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Новые интервью записывали только опытные сотрудники.",
+      "kk": "Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды.",
+      "en": "Only experienced staff recorded the new interviews."
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний · Письма в редакцию",
+        "kk": "Естеліктер мұрағаты · Редакцияға хаттар",
+        "en": "Memory archive · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Архив воспоминаний», описана такая ситуация. В аудиозаписях интервью часто отсутствовало название села. Прежнее решение (памятка в блокноте) заменили новым (обязательное поле в форме). В отчёте показатель «пропуски названия села» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Новые интервью записывали только опытные сотрудники.\n\nВторое письмо пришло из проекта «Ярмарка семян». При обмене семенами терялись сведения о годе сбора. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (общая тетрадь), во второй опробовали новый (штамп на каждом конверте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «конверты без года сбора» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Естеліктер мұрағаты» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Бұрынғы шешімнің (дәптердегі еске салу) орнына жаңа тәсіл енгізілді (нысандағы міндетті жол). Есепте «ауыл атауының болмауы» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды.\n\nЕкінші хат «Тұқым жәрмеңкесі» жобасынан келді. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (ортақ дәптер), ал екінші топ жаңа нұсқаны сынады (әр қалтадағы мөр). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «жылы жазылмаған қалталар» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Memory archive”, described a problem. Interviews often lacked the village name. The club replaced a notebook reminder with a mandatory form field. The reported figure for “missing village names” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Only experienced staff recorded the new interviews.\n\nThe second letter came from “Seed fair”. During seed swaps the harvest year was often lost. This team tested things differently. For one week they compared two approaches side by side. One group used a shared notebook while the other tried a stamp on each envelope. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “envelopes without harvest years” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

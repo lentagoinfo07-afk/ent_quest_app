@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-4-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Племена и территории · 1»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Тайпалар мен аумақтар · 1»",
+      "en": "Which of four exhibit labels is incorrect? Section «Tribes and territories · 1»"
+    },
+    "options": [
+      {
+        "ru": "Сарматы — племена западного Казахстана, известные античным авторам",
+        "kk": "Сарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "Sarmatians — tribes of western Kazakhstan described by classical authors"
+      },
+      {
+        "ru": "Тиграхауда — группа саков в остроконечных головных уборах",
+        "kk": "Тиграхауда — шошақ бөрік киген сақтар тобы",
+        "en": "Tigraxauda — Saka group known for pointed caps"
+      },
+      {
+        "ru": "Усуни — государство на среднем течении Сырдарьи",
+        "kk": "Үйсіндер — Сырдарияның орта ағысындағы мемлекет",
+        "en": "Wusun — state on the middle Syr Darya"
+      },
+      {
+        "ru": "Хунну — держава во главе с шаньюем Модэ",
+        "kk": "Ғұндар — Мөде шаньюй басқарған держава",
+        "en": "Xiongnu — empire ruled by Modu Chanyu"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Усуни — объединение в Жетысу в долине Или. Кангюи — государство на среднем течении Сырдарьи.",
+      "kk": "Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік. Қаңлылар — Сырдарияның орта ағысындағы мемлекет.",
+      "en": "Wusun — union in the Ili valley of Zhetysu. Kangju — state on the middle Syr Darya."
+    }
+  },
+  {
+    "id": "practice-history-4-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Племена и территории · 2»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Тайпалар мен аумақтар · 2»",
+      "en": "Which of four exhibit labels is incorrect? Section «Tribes and territories · 2»"
+    },
+    "options": [
+      {
+        "ru": "Кангюи — группа саков в остроконечных головных уборах",
+        "kk": "Қаңлылар — шошақ бөрік киген сақтар тобы",
+        "en": "Kangju — Saka group known for pointed caps"
+      },
+      {
+        "ru": "Сарматы — племена западного Казахстана, известные античным авторам",
+        "kk": "Сарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "Sarmatians — tribes of western Kazakhstan described by classical authors"
+      },
+      {
+        "ru": "Усуни — объединение в Жетысу в долине Или",
+        "kk": "Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік",
+        "en": "Wusun — union in the Ili valley of Zhetysu"
+      },
+      {
+        "ru": "Хунну — держава во главе с шаньюем Модэ",
+        "kk": "Ғұндар — Мөде шаньюй басқарған держава",
+        "en": "Xiongnu — empire ruled by Modu Chanyu"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Кангюи — государство на среднем течении Сырдарьи. Тиграхауда — группа саков в остроконечных головных уборах.",
+      "kk": "Қаңлылар — Сырдарияның орта ағысындағы мемлекет. Тиграхауда — шошақ бөрік киген сақтар тобы.",
+      "en": "Kangju — state on the middle Syr Darya. Tigraxauda — Saka group known for pointed caps."
+    }
+  },
+  {
+    "id": "practice-history-4-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Племена и территории · 3»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Тайпалар мен аумақтар · 3»",
+      "en": "Which of four exhibit labels is incorrect? Section «Tribes and territories · 3»"
+    },
+    "options": [
+      {
+        "ru": "Сарматы — государство на среднем течении Сырдарьи",
+        "kk": "Сарматтар — Сырдарияның орта ағысындағы мемлекет",
+        "en": "Sarmatians — state on the middle Syr Darya"
+      },
+      {
+        "ru": "Хунну — держава во главе с шаньюем Модэ",
+        "kk": "Ғұндар — Мөде шаньюй басқарған держава",
+        "en": "Xiongnu — empire ruled by Modu Chanyu"
+      },
+      {
+        "ru": "Усуни — объединение в Жетысу в долине Или",
+        "kk": "Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік",
+        "en": "Wusun — union in the Ili valley of Zhetysu"
+      },
+      {
+        "ru": "Тиграхауда — группа саков в остроконечных головных уборах",
+        "kk": "Тиграхауда — шошақ бөрік киген сақтар тобы",
+        "en": "Tigraxauda — Saka group known for pointed caps"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сарматы — племена западного Казахстана, известные античным авторам. Кангюи — государство на среднем течении Сырдарьи.",
+      "kk": "Сарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары. Қаңлылар — Сырдарияның орта ағысындағы мемлекет.",
+      "en": "Sarmatians — tribes of western Kazakhstan described by classical authors. Kangju — state on the middle Syr Darya."
+    }
+  },
+  {
+    "id": "practice-history-4-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Племена и территории · 4»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Тайпалар мен аумақтар · 4»",
+      "en": "Which of four exhibit labels is incorrect? Section «Tribes and territories · 4»"
+    },
+    "options": [
+      {
+        "ru": "Хунну — государство на среднем течении Сырдарьи",
+        "kk": "Ғұндар — Сырдарияның орта ағысындағы мемлекет",
+        "en": "Xiongnu — state on the middle Syr Darya"
+      },
+      {
+        "ru": "Сарматы — племена западного Казахстана, известные античным авторам",
+        "kk": "Сарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "Sarmatians — tribes of western Kazakhstan described by classical authors"
+      },
+      {
+        "ru": "Тиграхауда — группа саков в остроконечных головных уборах",
+        "kk": "Тиграхауда — шошақ бөрік киген сақтар тобы",
+        "en": "Tigraxauda — Saka group known for pointed caps"
+      },
+      {
+        "ru": "Усуни — объединение в Жетысу в долине Или",
+        "kk": "Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік",
+        "en": "Wusun — union in the Ili valley of Zhetysu"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Хунну — держава во главе с шаньюем Модэ. Кангюи — государство на среднем течении Сырдарьи.",
+      "kk": "Ғұндар — Мөде шаньюй басқарған держава. Қаңлылар — Сырдарияның орта ағысындағы мемлекет.",
+      "en": "Xiongnu — empire ruled by Modu Chanyu. Kangju — state on the middle Syr Darya."
+    }
+  },
+  {
+    "id": "practice-history-4-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Племена и территории · 5»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Тайпалар мен аумақтар · 5»",
+      "en": "Which of four exhibit labels is incorrect? Section «Tribes and territories · 5»"
+    },
+    "options": [
+      {
+        "ru": "Тиграхауда — племена западного Казахстана, известные античным авторам",
+        "kk": "Тиграхауда — антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "Tigraxauda — tribes of western Kazakhstan described by classical authors"
+      },
+      {
+        "ru": "Хунну — держава во главе с шаньюем Модэ",
+        "kk": "Ғұндар — Мөде шаньюй басқарған держава",
+        "en": "Xiongnu — empire ruled by Modu Chanyu"
+      },
+      {
+        "ru": "Усуни — объединение в Жетысу в долине Или",
+        "kk": "Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік",
+        "en": "Wusun — union in the Ili valley of Zhetysu"
+      },
+      {
+        "ru": "Кангюи — государство на среднем течении Сырдарьи",
+        "kk": "Қаңлылар — Сырдарияның орта ағысындағы мемлекет",
+        "en": "Kangju — state on the middle Syr Darya"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Тиграхауда — группа саков в остроконечных головных уборах. Сарматы — племена западного Казахстана, известные античным авторам.",
+      "kk": "Тиграхауда — шошақ бөрік киген сақтар тобы. Сарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары.",
+      "en": "Tigraxauda — Saka group known for pointed caps. Sarmatians — tribes of western Kazakhstan described by classical authors."
+    }
+  }
+]

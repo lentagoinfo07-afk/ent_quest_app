@@ -57,6 +57,9 @@ void main() {
       for (var attempt = 0; attempt < 24; attempt++) {
         final qs = await course.questions(course.mock(seen, {'history'}));
         expect(qs, hasLength(20));
+        for (final q in qs.take(10)) {
+          expect(seen.add(q.id), isTrue);
+        }
         expect(qs.take(10).every((q) => q.context == null), isTrue);
         for (final pos in [10, 15]) {
           final block = qs.sublist(pos, pos + 5);
@@ -91,7 +94,9 @@ void main() {
         expect(
           ids,
           containsAll(
-            course.subjectIds('history').where((id) => id != 'his-6'),
+            course
+                .subjectIds('history')
+                .where((id) => id.startsWith('his-') && id != 'his-6'),
           ),
         );
       }

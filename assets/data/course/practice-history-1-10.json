@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-1-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «автор «Слов назидания»»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз ««Қара сөздердің» авторы»",
+      "en": "Identify the match «author of the Book of Words»"
+    },
+    "options": [
+      {
+        "ru": "Алихан Букейханов",
+        "kk": "Әлихан Бөкейхан",
+        "en": "Alikhan Bokeikhan"
+      },
+      {
+        "ru": "Модэ",
+        "kk": "Мөде",
+        "en": "Modu"
+      },
+      {
+        "ru": "Ибрай Алтынсарин",
+        "kk": "Ыбырай Алтынсарин",
+        "en": "Ybyrai Altynsarin"
+      },
+      {
+        "ru": "Абай Кунанбаев",
+        "kk": "Абай Құнанбайұлы",
+        "en": "Abai Kunanbaiuly"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Абай Кунанбаев — автор «Слов назидания».",
+      "kk": "Абай Құнанбайұлы — «Қара сөздердің» авторы.",
+      "en": "Abai Kunanbaiuly — author of the Book of Words."
+    }
+  },
+  {
+    "id": "practice-history-1-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «просветитель, открывший школу в Тургае в 1864 году»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «1864 жылы Торғайда мектеп ашқан ағартушы»",
+      "en": "Identify the match «educator who opened a school in Turgai in 1864»"
+    },
+    "options": [
+      {
+        "ru": "Ибрай Алтынсарин",
+        "kk": "Ыбырай Алтынсарин",
+        "en": "Ybyrai Altynsarin"
+      },
+      {
+        "ru": "Алихан Букейханов",
+        "kk": "Әлихан Бөкейхан",
+        "en": "Alikhan Bokeikhan"
+      },
+      {
+        "ru": "Абай Кунанбаев",
+        "kk": "Абай Құнанбайұлы",
+        "en": "Abai Kunanbaiuly"
+      },
+      {
+        "ru": "Юрий Гагарин",
+        "kk": "Юрий Гагарин",
+        "en": "Yuri Gagarin"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году.",
+      "kk": "Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы.",
+      "en": "Ybyrai Altynsarin — educator who opened a school in Turgai in 1864."
+    }
+  },
+  {
+    "id": "practice-history-1-10-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «председатель совета Алаш-Орда»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «Алашорда кеңесінің төрағасы»",
+      "en": "Identify the match «chairman of the Alash Orda council»"
+    },
+    "options": [
+      {
+        "ru": "Юрий Гагарин",
+        "kk": "Юрий Гагарин",
+        "en": "Yuri Gagarin"
+      },
+      {
+        "ru": "Алихан Букейханов",
+        "kk": "Әлихан Бөкейхан",
+        "en": "Alikhan Bokeikhan"
+      },
+      {
+        "ru": "Ибрай Алтынсарин",
+        "kk": "Ыбырай Алтынсарин",
+        "en": "Ybyrai Altynsarin"
+      },
+      {
+        "ru": "Модэ",
+        "kk": "Мөде",
+        "en": "Modu"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Алихан Букейханов — председатель совета Алаш-Орда.",
+      "kk": "Әлихан Бөкейхан — Алашорда кеңесінің төрағасы.",
+      "en": "Alikhan Bokeikhan — chairman of the Alash Orda council."
+    }
+  },
+  {
+    "id": "practice-history-1-10-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «первый космонавт, стартовавший на «Востоке-1»»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз ««Восток-1» кемесімен ұшқан тұңғыш ғарышкер»",
+      "en": "Identify the match «first human in space aboard Vostok 1»"
+    },
+    "options": [
+      {
+        "ru": "Алихан Букейханов",
+        "kk": "Әлихан Бөкейхан",
+        "en": "Alikhan Bokeikhan"
+      },
+      {
+        "ru": "Юрий Гагарин",
+        "kk": "Юрий Гагарин",
+        "en": "Yuri Gagarin"
+      },
+      {
+        "ru": "Модэ",
+        "kk": "Мөде",
+        "en": "Modu"
+      },
+      {
+        "ru": "Абай Кунанбаев",
+        "kk": "Абай Құнанбайұлы",
+        "en": "Abai Kunanbaiuly"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1».",
+      "kk": "Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер.",
+      "en": "Yuri Gagarin — first human in space aboard Vostok 1."
+    }
+  },
+  {
+    "id": "practice-history-1-10-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «шаньюй, объединивший племена хунну»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «ғұн тайпаларын біріктірген шаньюй»",
+      "en": "Identify the match «chanyu who united Xiongnu tribes»"
+    },
+    "options": [
+      {
+        "ru": "Ибрай Алтынсарин",
+        "kk": "Ыбырай Алтынсарин",
+        "en": "Ybyrai Altynsarin"
+      },
+      {
+        "ru": "Модэ",
+        "kk": "Мөде",
+        "en": "Modu"
+      },
+      {
+        "ru": "Юрий Гагарин",
+        "kk": "Юрий Гагарин",
+        "en": "Yuri Gagarin"
+      },
+      {
+        "ru": "Абай Кунанбаев",
+        "kk": "Абай Құнанбайұлы",
+        "en": "Abai Kunanbaiuly"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Модэ — шаньюй, объединивший племена хунну.",
+      "kk": "Мөде — ғұн тайпаларын біріктірген шаньюй.",
+      "en": "Modu — chanyu who united Xiongnu tribes."
+    }
+  }
+]

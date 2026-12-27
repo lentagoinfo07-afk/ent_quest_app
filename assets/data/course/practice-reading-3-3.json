@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-3-3-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки». Какой способ упомянут как прежний?",
+      "kk": "«Қайта өңдеу орны». Бұрынғы тәсіл қайсы?",
+      "en": "«Recycling station». Which approach was used before?"
+    },
+    "options": [
+      {
+        "ru": "фотографии подходящих отходов",
+        "kk": "жарамды қалдық суреттері",
+        "en": "pictures of accepted items"
+      },
+      {
+        "ru": "обязательное поле в форме",
+        "kk": "нысандағы міндетті жол",
+        "en": "a mandatory form field"
+      },
+      {
+        "ru": "памятка в блокноте",
+        "kk": "дәптердегі еске салу",
+        "en": "a notebook reminder"
+      },
+      {
+        "ru": "перечень материалов",
+        "kk": "материалдар тізімі",
+        "en": "a list of materials"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Проблема описана в начале. В контейнер для бумаги часто бросали упаковку с пластиком. Прежний способ — перечень материалов. На смену ему предложен новый — фотографии подходящих отходов.",
+      "kk": "Мәселе басында айтылған. Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Бұрынғы амал — материалдар тізімі. Жаңа ұсыныс — жарамды қалдық суреттері.",
+      "en": "The notice starts with the issue. People put plastic-lined packaging in the paper bin. The previous approach was a list of materials. Its proposed replacement is pictures of accepted items."
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки · Объявление",
+        "kk": "Қайта өңдеу орны · Хабарландыру",
+        "en": "Recycling station · Notice"
+      },
+      "body": {
+        "ru": "В контейнер для бумаги часто бросали упаковку с пластиком. Поэтому команда «Пункт переработки» приглашает помощников. В субботу в 10:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (перечень материалов). Теперь проверяется новая идея — фотографии подходящих отходов. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Сол себепті «Қайта өңдеу орны» тобы көмекшілерді шақырады. Сенбі күні сағат 10:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (материалдар тізімі). Енді жаңа ұсыныс сыналады. Ол — жарамды қалдық суреттері. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "People put plastic-lined packaging in the paper bin. That is why the team behind “Recycling station” is inviting volunteers. On Saturday at 10:00 the coordinator will demonstrate the new approach. Last season the team used a list of materials. The new proposal is pictures of accepted items. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-3-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки». Что можно сделать без регистрации?",
+      "kk": "«Қайта өңдеу орны». Тіркелмей не істеуге болады?",
+      "en": "«Recycling station». What can you do without registering?"
+    },
+    "options": [
+      {
+        "ru": "Снять лица крупным планом",
+        "kk": "Адамның жүзін жақыннан түсіру",
+        "en": "Photograph faces"
+      },
+      {
+        "ru": "Получить удостоверение",
+        "kk": "Куәлік алу",
+        "en": "Receive a certificate"
+      },
+      {
+        "ru": "Заполнить лист без инструктажа",
+        "kk": "Кіріспе сабақсыз парақ толтыру",
+        "en": "Record data without a briefing"
+      },
+      {
+        "ru": "Прийти на встречу",
+        "kk": "Кездесуге келу",
+        "en": "Attend the meeting"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки · Объявление",
+        "kk": "Қайта өңдеу орны · Хабарландыру",
+        "en": "Recycling station · Notice"
+      },
+      "body": {
+        "ru": "В контейнер для бумаги часто бросали упаковку с пластиком. Поэтому команда «Пункт переработки» приглашает помощников. В субботу в 10:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (перечень материалов). Теперь проверяется новая идея — фотографии подходящих отходов. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Сол себепті «Қайта өңдеу орны» тобы көмекшілерді шақырады. Сенбі күні сағат 10:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (материалдар тізімі). Енді жаңа ұсыныс сыналады. Ол — жарамды қалдық суреттері. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "People put plastic-lined packaging in the paper bin. That is why the team behind “Recycling station” is inviting volunteers. On Saturday at 10:00 the coordinator will demonstrate the new approach. Last season the team used a list of materials. The new proposal is pictures of accepted items. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-3-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки». Что именно отмечали в журнале?",
+      "kk": "«Қайта өңдеу орны». Журналда нақты нені белгіледі?",
+      "en": "«Recycling station». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "нарушения границ стоянки",
+        "kk": "тұрақ шегінен шығу",
+        "en": "parking boundary violations"
+      },
+      {
+        "ru": "примеси пластика",
+        "kk": "пластик қоспалары",
+        "en": "plastic contaminants"
+      },
+      {
+        "ru": "неверные повороты",
+        "kk": "қате бұрылыстар",
+        "en": "wrong turns"
+      },
+      {
+        "ru": "пропущенные пересадки",
+        "kk": "үлгермеген ауысулар",
+        "en": "missed connections"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Для этого выделили строку «примеси пластика».",
+      "kk": "Оған «пластик қоспалары» деген жол бөлінді.",
+      "en": "The dedicated line was for “plastic contaminants”."
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки · Записи группы",
+        "kk": "Қайта өңдеу орны · Топ жазбалары",
+        "en": "Recycling station · Team log"
+      },
+      "body": {
+        "ru": "Группа «Пункт переработки» решила проверить впечатления с помощью журнала. В контейнер для бумаги часто бросали упаковку с пластиком. В журнале была отдельная строка «примеси пластика». Сначала действовал прежний способ (перечень материалов). В ста наблюдениях отметку в этой строке поставили 31 раз. Затем появился новый вариант (фотографии подходящих отходов). На следующую сотню наблюдений пришлось 10 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Столовая одновременно заменила упаковку на бумажную. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Қайта өңдеу орны» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Журналда «пластик қоспалары» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (материалдар тізімі). Алғашқы жүз бақылаудың ішінде осы жолға 31 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жарамды қалдық суреттері). Келесі жүз бақылауда 10 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Асхана сол кезде қағаз қаптамаға көшті. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Recycling station” team checked its impressions against a log. People put plastic-lined packaging in the paper bin. The log had a separate line for “plastic contaminants”. The first method was a list of materials. In a hundred observations that line was marked 31 times. The team then introduced pictures of accepted items. In the next hundred observations there were 10 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The canteen switched to paper packaging at the same time. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-3-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки». Сколько отметок было после изменения?",
+      "kk": "«Қайта өңдеу орны». Өзгерістен кейін неше белгі болды?",
+      "en": "«Recycling station». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "10",
+        "kk": "10",
+        "en": "10"
+      },
+      {
+        "ru": "41",
+        "kk": "41",
+        "en": "41"
+      },
+      {
+        "ru": "31",
+        "kk": "31",
+        "en": "31"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Вторая сотня дала 10 отметок, первая — 31.",
+      "kk": "Екінші жүздікте 10, алғашқы жүздікте 31 белгі болды.",
+      "en": "The second hundred yielded 10 marks compared with 31 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки · Записи группы",
+        "kk": "Қайта өңдеу орны · Топ жазбалары",
+        "en": "Recycling station · Team log"
+      },
+      "body": {
+        "ru": "Группа «Пункт переработки» решила проверить впечатления с помощью журнала. В контейнер для бумаги часто бросали упаковку с пластиком. В журнале была отдельная строка «примеси пластика». Сначала действовал прежний способ (перечень материалов). В ста наблюдениях отметку в этой строке поставили 31 раз. Затем появился новый вариант (фотографии подходящих отходов). На следующую сотню наблюдений пришлось 10 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Столовая одновременно заменила упаковку на бумажную. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Қайта өңдеу орны» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Журналда «пластик қоспалары» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (материалдар тізімі). Алғашқы жүз бақылаудың ішінде осы жолға 31 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жарамды қалдық суреттері). Келесі жүз бақылауда 10 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Асхана сол кезде қағаз қаптамаға көшті. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Recycling station” team checked its impressions against a log. People put plastic-lined packaging in the paper bin. The log had a separate line for “plastic contaminants”. The first method was a list of materials. In a hundred observations that line was marked 31 times. The team then introduced pictures of accepted items. In the next hundred observations there were 10 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The canteen switched to paper packaging at the same time. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-3-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки». Что помешало доказать причину изменения?",
+      "kk": "«Қайта өңдеу орны». Өзгерістің себебін дәлелдеуге не кедергі болды?",
+      "en": "«Recycling station». What prevented a causal conclusion?"
+    },
+    "options": [
+      {
+        "ru": "размер стоянки",
+        "kk": "тұрақ көлемі",
+        "en": "parking area size"
+      },
+      {
+        "ru": "материал упаковки",
+        "kk": "қаптама материалы",
+        "en": "packaging material"
+      },
+      {
+        "ru": "присутствие экскурсовода",
+        "kk": "жетекшінің болуы",
+        "en": "presence of a guide"
+      },
+      {
+        "ru": "время ожидания автобуса",
+        "kk": "автобустың күту уақыты",
+        "en": "bus waiting time"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Столовая одновременно заменила упаковку на бумажную.",
+      "kk": "Асхана сол кезде қағаз қаптамаға көшті.",
+      "en": "The canteen switched to paper packaging at the same time."
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки · Записи группы",
+        "kk": "Қайта өңдеу орны · Топ жазбалары",
+        "en": "Recycling station · Team log"
+      },
+      "body": {
+        "ru": "Группа «Пункт переработки» решила проверить впечатления с помощью журнала. В контейнер для бумаги часто бросали упаковку с пластиком. В журнале была отдельная строка «примеси пластика». Сначала действовал прежний способ (перечень материалов). В ста наблюдениях отметку в этой строке поставили 31 раз. Затем появился новый вариант (фотографии подходящих отходов). На следующую сотню наблюдений пришлось 10 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Столовая одновременно заменила упаковку на бумажную. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Қайта өңдеу орны» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Журналда «пластик қоспалары» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (материалдар тізімі). Алғашқы жүз бақылаудың ішінде осы жолға 31 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жарамды қалдық суреттері). Келесі жүз бақылауда 10 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Асхана сол кезде қағаз қаптамаға көшті. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Recycling station” team checked its impressions against a log. People put plastic-lined packaging in the paper bin. The log had a separate line for “plastic contaminants”. The first method was a list of materials. In a hundred observations that line was marked 31 times. The team then introduced pictures of accepted items. In the next hundred observations there were 10 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The canteen switched to paper packaging at the same time. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

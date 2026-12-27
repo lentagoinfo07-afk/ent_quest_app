@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-4-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Степное хозяйство · 1»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Дала шаруашылығы · 1»",
+      "en": "Which of four exhibit labels is incorrect? Section «Steppe economy · 1»"
+    },
+    "options": [
+      {
+        "ru": "Караван — группа путников с вьючными животными",
+        "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы",
+        "en": "Caravan — group of travellers with pack animals"
+      },
+      {
+        "ru": "Жайлау — подведение воды к полям по каналам",
+        "kk": "Жайлау — егістікке арнамен су жеткізу",
+        "en": "Jailau — supplying fields with water through channels"
+      },
+      {
+        "ru": "Собирательство — сбор дикорастущих плодов",
+        "kk": "Терімшілік — жабайы жемістерді жинау",
+        "en": "Gathering — collecting wild fruit"
+      },
+      {
+        "ru": "Кыстау — защищённое место зимовки",
+        "kk": "Қыстау — қыста паналайтын ықтасын мекен",
+        "en": "Qystau — sheltered winter quarters"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Жайлау — летнее пастбище скотоводов. Орошение — подведение воды к полям по каналам.",
+      "kk": "Жайлау — малшылардың жазғы жайылымы. Суару — егістікке арнамен су жеткізу.",
+      "en": "Jailau — summer pasture. Irrigation — supplying fields with water through channels."
+    }
+  },
+  {
+    "id": "practice-history-4-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Степное хозяйство · 2»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Дала шаруашылығы · 2»",
+      "en": "Which of four exhibit labels is incorrect? Section «Steppe economy · 2»"
+    },
+    "options": [
+      {
+        "ru": "Караван — группа путников с вьючными животными",
+        "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы",
+        "en": "Caravan — group of travellers with pack animals"
+      },
+      {
+        "ru": "Кыстау — летнее пастбище скотоводов",
+        "kk": "Қыстау — малшылардың жазғы жайылымы",
+        "en": "Qystau — summer pasture"
+      },
+      {
+        "ru": "Орошение — подведение воды к полям по каналам",
+        "kk": "Суару — егістікке арнамен су жеткізу",
+        "en": "Irrigation — supplying fields with water through channels"
+      },
+      {
+        "ru": "Собирательство — сбор дикорастущих плодов",
+        "kk": "Терімшілік — жабайы жемістерді жинау",
+        "en": "Gathering — collecting wild fruit"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Кыстау — защищённое место зимовки. Жайлау — летнее пастбище скотоводов.",
+      "kk": "Қыстау — қыста паналайтын ықтасын мекен. Жайлау — малшылардың жазғы жайылымы.",
+      "en": "Qystau — sheltered winter quarters. Jailau — summer pasture."
+    }
+  },
+  {
+    "id": "practice-history-4-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Степное хозяйство · 3»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Дала шаруашылығы · 3»",
+      "en": "Which of four exhibit labels is incorrect? Section «Steppe economy · 3»"
+    },
+    "options": [
+      {
+        "ru": "Орошение — подведение воды к полям по каналам",
+        "kk": "Суару — егістікке арнамен су жеткізу",
+        "en": "Irrigation — supplying fields with water through channels"
+      },
+      {
+        "ru": "Собирательство — летнее пастбище скотоводов",
+        "kk": "Терімшілік — малшылардың жазғы жайылымы",
+        "en": "Gathering — summer pasture"
+      },
+      {
+        "ru": "Караван — группа путников с вьючными животными",
+        "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы",
+        "en": "Caravan — group of travellers with pack animals"
+      },
+      {
+        "ru": "Кыстау — защищённое место зимовки",
+        "kk": "Қыстау — қыста паналайтын ықтасын мекен",
+        "en": "Qystau — sheltered winter quarters"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Собирательство — сбор дикорастущих плодов. Жайлау — летнее пастбище скотоводов.",
+      "kk": "Терімшілік — жабайы жемістерді жинау. Жайлау — малшылардың жазғы жайылымы.",
+      "en": "Gathering — collecting wild fruit. Jailau — summer pasture."
+    }
+  },
+  {
+    "id": "practice-history-4-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Степное хозяйство · 4»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Дала шаруашылығы · 4»",
+      "en": "Which of four exhibit labels is incorrect? Section «Steppe economy · 4»"
+    },
+    "options": [
+      {
+        "ru": "Караван — группа путников с вьючными животными",
+        "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы",
+        "en": "Caravan — group of travellers with pack animals"
+      },
+      {
+        "ru": "Орошение — защищённое место зимовки",
+        "kk": "Суару — қыста паналайтын ықтасын мекен",
+        "en": "Irrigation — sheltered winter quarters"
+      },
+      {
+        "ru": "Жайлау — летнее пастбище скотоводов",
+        "kk": "Жайлау — малшылардың жазғы жайылымы",
+        "en": "Jailau — summer pasture"
+      },
+      {
+        "ru": "Собирательство — сбор дикорастущих плодов",
+        "kk": "Терімшілік — жабайы жемістерді жинау",
+        "en": "Gathering — collecting wild fruit"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Орошение — подведение воды к полям по каналам. Кыстау — защищённое место зимовки.",
+      "kk": "Суару — егістікке арнамен су жеткізу. Қыстау — қыста паналайтын ықтасын мекен.",
+      "en": "Irrigation — supplying fields with water through channels. Qystau — sheltered winter quarters."
+    }
+  },
+  {
+    "id": "practice-history-4-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Степное хозяйство · 5»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Дала шаруашылығы · 5»",
+      "en": "Which of four exhibit labels is incorrect? Section «Steppe economy · 5»"
+    },
+    "options": [
+      {
+        "ru": "Кыстау — защищённое место зимовки",
+        "kk": "Қыстау — қыста паналайтын ықтасын мекен",
+        "en": "Qystau — sheltered winter quarters"
+      },
+      {
+        "ru": "Караван — подведение воды к полям по каналам",
+        "kk": "Керуен — егістікке арнамен су жеткізу",
+        "en": "Caravan — supplying fields with water through channels"
+      },
+      {
+        "ru": "Жайлау — летнее пастбище скотоводов",
+        "kk": "Жайлау — малшылардың жазғы жайылымы",
+        "en": "Jailau — summer pasture"
+      },
+      {
+        "ru": "Собирательство — сбор дикорастущих плодов",
+        "kk": "Терімшілік — жабайы жемістерді жинау",
+        "en": "Gathering — collecting wild fruit"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Караван — группа путников с вьючными животными. Орошение — подведение воды к полям по каналам.",
+      "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы. Суару — егістікке арнамен су жеткізу.",
+      "en": "Caravan — group of travellers with pack animals. Irrigation — supplying fields with water through channels."
+    }
+  }
+]

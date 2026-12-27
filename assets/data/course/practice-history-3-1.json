@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-3-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «исследователь поселений по раскопкам / толща отложений со следами жизни людей»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «қоныстарды қазба арқылы зерттейтін маман / адам тіршілігінің іздері бар шөгінді қабаты»",
+      "en": "Match both descriptions in order «researcher who excavates settlements / deposit containing traces of human activity»"
+    },
+    "options": [
+      {
+        "ru": "Археолог / Культурный слой",
+        "kk": "Археолог / Мәдени қабат",
+        "en": "Archaeologist / Cultural layer"
+      },
+      {
+        "ru": "Культурный слой / Археолог",
+        "kk": "Мәдени қабат / Археолог",
+        "en": "Cultural layer / Archaeologist"
+      },
+      {
+        "ru": "Археолог / Очаг",
+        "kk": "Археолог / Ошақ",
+        "en": "Archaeologist / Hearth"
+      },
+      {
+        "ru": "Скребок / Культурный слой",
+        "kk": "Қырғыш / Мәдени қабат",
+        "en": "Scraper / Cultural layer"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Археолог — исследователь поселений по раскопкам. Культурный слой — толща отложений со следами жизни людей.",
+      "kk": "Археолог — қоныстарды қазба арқылы зерттейтін маман. Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты.",
+      "en": "Archaeologist — researcher who excavates settlements. Cultural layer — deposit containing traces of human activity."
+    }
+  },
+  {
+    "id": "practice-history-3-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «толща отложений со следами жизни людей / отход плавки руды»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «адам тіршілігінің іздері бар шөгінді қабаты / кен балқытудан қалған қалдық»",
+      "en": "Match both descriptions in order «deposit containing traces of human activity / waste left by ore smelting»"
+    },
+    "options": [
+      {
+        "ru": "Культурный слой / Шлак",
+        "kk": "Мәдени қабат / Қож",
+        "en": "Cultural layer / Slag"
+      },
+      {
+        "ru": "Шлак / Культурный слой",
+        "kk": "Қож / Мәдени қабат",
+        "en": "Slag / Cultural layer"
+      },
+      {
+        "ru": "Культурный слой / Очаг",
+        "kk": "Мәдени қабат / Ошақ",
+        "en": "Cultural layer / Hearth"
+      },
+      {
+        "ru": "Скребок / Шлак",
+        "kk": "Қырғыш / Қож",
+        "en": "Scraper / Slag"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Культурный слой — толща отложений со следами жизни людей. Шлак — отход плавки руды.",
+      "kk": "Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты. Қож — кен балқытудан қалған қалдық.",
+      "en": "Cultural layer — deposit containing traces of human activity. Slag — waste left by ore smelting."
+    }
+  },
+  {
+    "id": "practice-history-3-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «орудие для обработки шкур / исследователь поселений по раскопкам»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «тері өңдейтін құрал / қоныстарды қазба арқылы зерттейтін маман»",
+      "en": "Match both descriptions in order «tool for treating hides / researcher who excavates settlements»"
+    },
+    "options": [
+      {
+        "ru": "Скребок / Археолог",
+        "kk": "Қырғыш / Археолог",
+        "en": "Scraper / Archaeologist"
+      },
+      {
+        "ru": "Археолог / Скребок",
+        "kk": "Археолог / Қырғыш",
+        "en": "Archaeologist / Scraper"
+      },
+      {
+        "ru": "Скребок / Очаг",
+        "kk": "Қырғыш / Ошақ",
+        "en": "Scraper / Hearth"
+      },
+      {
+        "ru": "Шлак / Археолог",
+        "kk": "Қож / Археолог",
+        "en": "Slag / Archaeologist"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Скребок — орудие для обработки шкур. Археолог — исследователь поселений по раскопкам.",
+      "kk": "Қырғыш — тері өңдейтін құрал. Археолог — қоныстарды қазба арқылы зерттейтін маман.",
+      "en": "Scraper — tool for treating hides. Archaeologist — researcher who excavates settlements."
+    }
+  },
+  {
+    "id": "practice-history-3-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «место разведения огня в жилище / толща отложений со следами жизни людей»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «баспанада от жағатын орын / адам тіршілігінің іздері бар шөгінді қабаты»",
+      "en": "Match both descriptions in order «place for a fire inside a dwelling / deposit containing traces of human activity»"
+    },
+    "options": [
+      {
+        "ru": "Очаг / Культурный слой",
+        "kk": "Ошақ / Мәдени қабат",
+        "en": "Hearth / Cultural layer"
+      },
+      {
+        "ru": "Культурный слой / Очаг",
+        "kk": "Мәдени қабат / Ошақ",
+        "en": "Cultural layer / Hearth"
+      },
+      {
+        "ru": "Очаг / Археолог",
+        "kk": "Ошақ / Археолог",
+        "en": "Hearth / Archaeologist"
+      },
+      {
+        "ru": "Шлак / Культурный слой",
+        "kk": "Қож / Мәдени қабат",
+        "en": "Slag / Cultural layer"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Очаг — место разведения огня в жилище. Культурный слой — толща отложений со следами жизни людей.",
+      "kk": "Ошақ — баспанада от жағатын орын. Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты.",
+      "en": "Hearth — place for a fire inside a dwelling. Cultural layer — deposit containing traces of human activity."
+    }
+  },
+  {
+    "id": "practice-history-3-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «отход плавки руды / толща отложений со следами жизни людей»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «кен балқытудан қалған қалдық / адам тіршілігінің іздері бар шөгінді қабаты»",
+      "en": "Match both descriptions in order «waste left by ore smelting / deposit containing traces of human activity»"
+    },
+    "options": [
+      {
+        "ru": "Шлак / Культурный слой",
+        "kk": "Қож / Мәдени қабат",
+        "en": "Slag / Cultural layer"
+      },
+      {
+        "ru": "Шлак / Археолог",
+        "kk": "Қож / Археолог",
+        "en": "Slag / Archaeologist"
+      },
+      {
+        "ru": "Культурный слой / Шлак",
+        "kk": "Мәдени қабат / Қож",
+        "en": "Cultural layer / Slag"
+      },
+      {
+        "ru": "Скребок / Культурный слой",
+        "kk": "Қырғыш / Мәдени қабат",
+        "en": "Scraper / Cultural layer"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Шлак — отход плавки руды. Культурный слой — толща отложений со следами жизни людей.",
+      "kk": "Қож — кен балқытудан қалған қалдық. Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты.",
+      "en": "Slag — waste left by ore smelting. Cultural layer — deposit containing traces of human activity."
+    }
+  }
+]

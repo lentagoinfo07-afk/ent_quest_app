@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-3-7-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». Что команда хочет изменить по сравнению с прошлым сезоном?",
+      "kk": "«Керамика үйірмесі». Топ өткен маусыммен салыстырғанда нені жаңартқысы келеді?",
+      "en": "«Pottery club». What does the team plan to try instead of last season’s approach?"
+    },
+    "options": [
+      {
+        "ru": "открытый стеллаж",
+        "kk": "ашық сөре",
+        "en": "an open rack"
+      },
+      {
+        "ru": "защитный экран от солнца",
+        "kk": "күннен қорғайтын қалқан",
+        "en": "a sun shield"
+      },
+      {
+        "ru": "светящаяся отметка севера",
+        "kk": "солтүстікті көрсететін жарық белгі",
+        "en": "a luminous north marker"
+      },
+      {
+        "ru": "памятка на обороте",
+        "kk": "артқы беттегі түсіндірме",
+        "en": "instructions on the back"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Проблема описана в начале. Изделия трескались при сушке у окна. Прежний способ — открытый стеллаж. На смену ему предложен новый — защитный экран от солнца.",
+      "kk": "Мәселе басында айтылған. Терезе алдында кепкен бұйымдар жарылып кететін. Бұрынғы амал — ашық сөре. Жаңа ұсыныс — күннен қорғайтын қалқан.",
+      "en": "The notice starts with the issue. Pieces cracked while drying by the window. The previous approach was an open rack. Its proposed replacement is a sun shield."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики · Объявление",
+        "kk": "Керамика үйірмесі · Хабарландыру",
+        "en": "Pottery club · Notice"
+      },
+      "body": {
+        "ru": "Изделия трескались при сушке у окна. Поэтому команда «Кружок керамики» приглашает помощников. В субботу в 12:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (открытый стеллаж). Теперь проверяется новая идея — защитный экран от солнца. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Терезе алдында кепкен бұйымдар жарылып кететін. Сол себепті «Керамика үйірмесі» тобы көмекшілерді шақырады. Сенбі күні сағат 12:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (ашық сөре). Енді жаңа ұсыныс сыналады. Ол — күннен қорғайтын қалқан. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Pieces cracked while drying by the window. That is why the team behind “Pottery club” is inviting volunteers. On Saturday at 12:00 the coordinator will demonstrate the new approach. Last season the team used an open rack. The new proposal is a sun shield. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-7-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». Какое действие прямо запрещено?",
+      "kk": "«Керамика үйірмесі». Қай әрекетке тікелей тыйым салынған?",
+      "en": "«Pottery club». What is explicitly forbidden?"
+    },
+    "options": [
+      {
+        "ru": "Оставлять отзыв",
+        "kk": "Пікір қалдыру",
+        "en": "Giving feedback"
+      },
+      {
+        "ru": "Снимать лица",
+        "kk": "Адамдардың жүзін түсіру",
+        "en": "Photographing faces"
+      },
+      {
+        "ru": "Пройти инструктаж",
+        "kk": "Кіріспе сабақтан өту",
+        "en": "Taking the briefing"
+      },
+      {
+        "ru": "Прийти без записи",
+        "kk": "Тіркелмей келу",
+        "en": "Attending without registration"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики · Объявление",
+        "kk": "Керамика үйірмесі · Хабарландыру",
+        "en": "Pottery club · Notice"
+      },
+      "body": {
+        "ru": "Изделия трескались при сушке у окна. Поэтому команда «Кружок керамики» приглашает помощников. В субботу в 12:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (открытый стеллаж). Теперь проверяется новая идея — защитный экран от солнца. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Терезе алдында кепкен бұйымдар жарылып кететін. Сол себепті «Керамика үйірмесі» тобы көмекшілерді шақырады. Сенбі күні сағат 12:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (ашық сөре). Енді жаңа ұсыныс сыналады. Ол — күннен қорғайтын қалқан. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Pieces cracked while drying by the window. That is why the team behind “Pottery club” is inviting volunteers. On Saturday at 12:00 the coordinator will demonstrate the new approach. Last season the team used an open rack. The new proposal is a sun shield. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-7-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». Что именно отмечали в журнале?",
+      "kk": "«Керамика үйірмесі». Журналда нақты нені белгіледі?",
+      "en": "«Pottery club». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "пропуски названия села",
+        "kk": "ауыл атауының болмауы",
+        "en": "missing village names"
+      },
+      {
+        "ru": "трещины при сушке",
+        "kk": "кептіру кезіндегі жарықтар",
+        "en": "drying cracks"
+      },
+      {
+        "ru": "возвраты не на ту стойку",
+        "kk": "қате орынға қайтару",
+        "en": "returns to the wrong desk"
+      },
+      {
+        "ru": "конверты без года сбора",
+        "kk": "жылы жазылмаған қалталар",
+        "en": "envelopes without harvest years"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Для этого выделили строку «трещины при сушке».",
+      "kk": "Оған «кептіру кезіндегі жарықтар» деген жол бөлінді.",
+      "en": "The dedicated line was for “drying cracks”."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики · Записи группы",
+        "kk": "Керамика үйірмесі · Топ жазбалары",
+        "en": "Pottery club · Team log"
+      },
+      "body": {
+        "ru": "Группа «Кружок керамики» решила проверить впечатления с помощью журнала. Изделия трескались при сушке у окна. В журнале была отдельная строка «трещины при сушке». Сначала действовал прежний способ (открытый стеллаж). В ста наблюдениях отметку в этой строке поставили 33 раз. Затем появился новый вариант (защитный экран от солнца). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Во второй период почти каждый день шёл дождь. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Керамика үйірмесі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Терезе алдында кепкен бұйымдар жарылып кететін. Журналда «кептіру кезіндегі жарықтар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (ашық сөре). Алғашқы жүз бақылаудың ішінде осы жолға 33 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (күннен қорғайтын қалқан). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екінші кезеңде күн сайын дерлік жаңбыр жауды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Pottery club” team checked its impressions against a log. Pieces cracked while drying by the window. The log had a separate line for “drying cracks”. The first method was an open rack. In a hundred observations that line was marked 33 times. The team then introduced a sun shield. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. It rained almost every day during the second period. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-7-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». Сколько отметок было после изменения?",
+      "kk": "«Керамика үйірмесі». Өзгерістен кейін неше белгі болды?",
+      "en": "«Pottery club». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "40",
+        "kk": "40",
+        "en": "40"
+      },
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "33",
+        "kk": "33",
+        "en": "33"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Вторая сотня дала 7 отметок, первая — 33.",
+      "kk": "Екінші жүздікте 7, алғашқы жүздікте 33 белгі болды.",
+      "en": "The second hundred yielded 7 marks compared with 33 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики · Записи группы",
+        "kk": "Керамика үйірмесі · Топ жазбалары",
+        "en": "Pottery club · Team log"
+      },
+      "body": {
+        "ru": "Группа «Кружок керамики» решила проверить впечатления с помощью журнала. Изделия трескались при сушке у окна. В журнале была отдельная строка «трещины при сушке». Сначала действовал прежний способ (открытый стеллаж). В ста наблюдениях отметку в этой строке поставили 33 раз. Затем появился новый вариант (защитный экран от солнца). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Во второй период почти каждый день шёл дождь. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Керамика үйірмесі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Терезе алдында кепкен бұйымдар жарылып кететін. Журналда «кептіру кезіндегі жарықтар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (ашық сөре). Алғашқы жүз бақылаудың ішінде осы жолға 33 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (күннен қорғайтын қалқан). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екінші кезеңде күн сайын дерлік жаңбыр жауды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Pottery club” team checked its impressions against a log. Pieces cracked while drying by the window. The log had a separate line for “drying cracks”. The first method was an open rack. In a hundred observations that line was marked 33 times. The team then introduced a sun shield. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. It rained almost every day during the second period. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-7-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». Что помешало доказать причину изменения?",
+      "kk": "«Керамика үйірмесі». Өзгерістің себебін дәлелдеуге не кедергі болды?",
+      "en": "«Pottery club». What prevented a causal conclusion?"
+    },
+    "options": [
+      {
+        "ru": "опыт посетителей",
+        "kk": "келушілер тәжірибесі",
+        "en": "visitor experience"
+      },
+      {
+        "ru": "влажность воздуха",
+        "kk": "ауа ылғалдылығы",
+        "en": "air humidity"
+      },
+      {
+        "ru": "стаж сотрудников",
+        "kk": "қызметкерлер өтілі",
+        "en": "staff experience"
+      },
+      {
+        "ru": "доля новичков",
+        "kk": "жаңа қатысушылар үлесі",
+        "en": "share of newcomers"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Во второй период почти каждый день шёл дождь.",
+      "kk": "Екінші кезеңде күн сайын дерлік жаңбыр жауды.",
+      "en": "It rained almost every day during the second period."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики · Записи группы",
+        "kk": "Керамика үйірмесі · Топ жазбалары",
+        "en": "Pottery club · Team log"
+      },
+      "body": {
+        "ru": "Группа «Кружок керамики» решила проверить впечатления с помощью журнала. Изделия трескались при сушке у окна. В журнале была отдельная строка «трещины при сушке». Сначала действовал прежний способ (открытый стеллаж). В ста наблюдениях отметку в этой строке поставили 33 раз. Затем появился новый вариант (защитный экран от солнца). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Во второй период почти каждый день шёл дождь. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Керамика үйірмесі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Терезе алдында кепкен бұйымдар жарылып кететін. Журналда «кептіру кезіндегі жарықтар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (ашық сөре). Алғашқы жүз бақылаудың ішінде осы жолға 33 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (күннен қорғайтын қалқан). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Екінші кезеңде күн сайын дерлік жаңбыр жауды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Pottery club” team checked its impressions against a log. Pieces cracked while drying by the window. The log had a separate line for “drying cracks”. The first method was an open rack. In a hundred observations that line was marked 33 times. The team then introduced a sun shield. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. It rained almost every day during the second period. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

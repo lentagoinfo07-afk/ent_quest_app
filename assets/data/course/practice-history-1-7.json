@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-1-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «греческий автор рассказа о походе Кира против массагетов»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «Кирдің массагеттерге жорығын жазған грек авторы»",
+      "en": "Identify the match «Greek author who recounted the campaign against the Massagetae»"
+    },
+    "options": [
+      {
+        "ru": "Томирис",
+        "kk": "Тұмар",
+        "en": "Tomyris"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      },
+      {
+        "ru": "Алькей Маргулан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      },
+      {
+        "ru": "Сыма Цянь",
+        "kk": "Сыма Цянь",
+        "en": "Sima Qian"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Геродот — греческий автор рассказа о походе Кира против массагетов.",
+      "kk": "Геродот — Кирдің массагеттерге жорығын жазған грек авторы.",
+      "en": "Herodotus — Greek author who recounted the campaign against the Massagetae."
+    }
+  },
+  {
+    "id": "practice-history-1-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «китайский историк, писавший о хунну»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «ғұндар туралы жазған қытай тарихшысы»",
+      "en": "Identify the match «Chinese historian who wrote about the Xiongnu»"
+    },
+    "options": [
+      {
+        "ru": "Кир II",
+        "kk": "II Кир",
+        "en": "Cyrus II"
+      },
+      {
+        "ru": "Томирис",
+        "kk": "Тұмар",
+        "en": "Tomyris"
+      },
+      {
+        "ru": "Сыма Цянь",
+        "kk": "Сыма Цянь",
+        "en": "Sima Qian"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Сыма Цянь — китайский историк, писавший о хунну.",
+      "kk": "Сыма Цянь — ғұндар туралы жазған қытай тарихшысы.",
+      "en": "Sima Qian — Chinese historian who wrote about the Xiongnu."
+    }
+  },
+  {
+    "id": "practice-history-1-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «царица массагетов в античном рассказе»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «антикалық әңгімедегі массагет патшайымы»",
+      "en": "Identify the match «queen of the Massagetae in the classical account»"
+    },
+    "options": [
+      {
+        "ru": "Сыма Цянь",
+        "kk": "Сыма Цянь",
+        "en": "Sima Qian"
+      },
+      {
+        "ru": "Кир II",
+        "kk": "II Кир",
+        "en": "Cyrus II"
+      },
+      {
+        "ru": "Томирис",
+        "kk": "Тұмар",
+        "en": "Tomyris"
+      },
+      {
+        "ru": "Алькей Маргулан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Томирис — царица массагетов в античном рассказе.",
+      "kk": "Тұмар — антикалық әңгімедегі массагет патшайымы.",
+      "en": "Tomyris — queen of the Massagetae in the classical account."
+    }
+  },
+  {
+    "id": "practice-history-1-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «персидский царь, выступивший против массагетов»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «массагеттерге қарсы жорық жасаған парсы патшасы»",
+      "en": "Identify the match «Persian king who marched against the Massagetae»"
+    },
+    "options": [
+      {
+        "ru": "Томирис",
+        "kk": "Тұмар",
+        "en": "Tomyris"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      },
+      {
+        "ru": "Кир II",
+        "kk": "II Кир",
+        "en": "Cyrus II"
+      },
+      {
+        "ru": "Алькей Маргулан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Кир II — персидский царь, выступивший против массагетов.",
+      "kk": "II Кир — массагеттерге қарсы жорық жасаған парсы патшасы.",
+      "en": "Cyrus II — Persian king who marched against the Massagetae."
+    }
+  },
+  {
+    "id": "practice-history-1-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «казахстанский исследователь бронзового века Сарыарки»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым»",
+      "en": "Identify the match «Kazakh scholar of Bronze Age Saryarka»"
+    },
+    "options": [
+      {
+        "ru": "Кир II",
+        "kk": "II Кир",
+        "en": "Cyrus II"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      },
+      {
+        "ru": "Сыма Цянь",
+        "kk": "Сыма Цянь",
+        "en": "Sima Qian"
+      },
+      {
+        "ru": "Алькей Маргулан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Алькей Маргулан — казахстанский исследователь бронзового века Сарыарки.",
+      "kk": "Әлкей Марғұлан — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым.",
+      "en": "Alkey Margulan — Kazakh scholar of Bronze Age Saryarka."
+    }
+  }
+]

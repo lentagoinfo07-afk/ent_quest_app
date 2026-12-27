@@ -107,6 +107,7 @@ class _HomeScreenState extends State<HomeScreen> {
     bool unlocked(int i) =>
         history ||
         units[i].id.startsWith('$id-topic-') ||
+        units[i].id.startsWith('practice-') ||
         i <= currentIndex ||
         done(i);
     int stars(int i) {

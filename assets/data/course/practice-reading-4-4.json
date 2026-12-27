@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-4-4-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Велосипед жалдау». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Bicycle hire». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "цветные метки на столах",
+        "kk": "үстелдегі түрлі түсті белгілер",
+        "en": "colour markers on tables"
+      },
+      {
+        "ru": "план зала у входа",
+        "kk": "кіреберістегі зал сызбасы",
+        "en": "a floor plan at the entrance"
+      },
+      {
+        "ru": "схема в приложении",
+        "kk": "қосымшадағы сызба",
+        "en": "an in-app diagram"
+      },
+      {
+        "ru": "яркая разметка на асфальте",
+        "kk": "асфальттағы ашық түсті сызықтар",
+        "en": "bright pavement markings"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — яркая разметка на асфальте. Площадку расширили за счёт пустующей полосы.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (асфальттағы ашық түсті сызықтар). Бос жолақ есебінен тұрақ кеңейді.",
+      "en": "The writers wanted everyone to adopt bright pavement markings. An unused strip was added to the parking area."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов · Письма в редакцию",
+        "kk": "Велосипед жалдау · Редакцияға хаттар",
+        "en": "Bicycle hire · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Прокат велосипедов», описана такая ситуация. Прокатные велосипеды оставляли за пределами стоянки. Прежнее решение (схема в приложении) заменили новым (яркая разметка на асфальте). В отчёте показатель «нарушения границ стоянки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Площадку расширили за счёт пустующей полосы.\n\nВторое письмо пришло из проекта «Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (план зала у входа), во второй опробовали новый (цветные метки на столах). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «поиски дольше пяти минут» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Велосипед жалдау» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Бұрынғы шешімнің (қосымшадағы сызба) орнына жаңа тәсіл енгізілді (асфальттағы ашық түсті сызықтар). Есепте «тұрақ шегінен шығу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Бос жолақ есебінен тұрақ кеңейді.\n\nЕкінші хат «Тыныш кітапхана» жобасынан келді. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (кіреберістегі зал сызбасы), ал екінші топ жаңа нұсқаны сынады (үстелдегі түрлі түсті белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бес минуттан ұзақ іздеу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Bicycle hire”, described a problem. Rental bicycles were left outside the parking area. The club replaced an in-app diagram with bright pavement markings. The reported figure for “parking boundary violations” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. An unused strip was added to the parking area.\n\nThe second letter came from “Quiet library”. Readers spent a long time looking for quiet seats before exams. This team tested things differently. For one week they compared two approaches side by side. One group used a floor plan at the entrance while the other tried colour markers on tables. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “searches lasting over five minutes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-4-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов». О какой проблеме написали во втором письме?",
+      "kk": "«Велосипед жалдау». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Bicycle hire». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "На вечерних занятиях участники неверно ориентировали карту неба.",
+        "kk": "Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді.",
+        "en": "Participants held their star charts the wrong way round at night."
+      },
+      {
+        "ru": "Взрослые романы попадали на полку детских сказок.",
+        "kk": "Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді.",
+        "en": "Novels for adults ended up on the shelf for children's stories."
+      },
+      {
+        "ru": "Прокатные велосипеды оставляли за пределами стоянки.",
+        "kk": "Жалға алынған велосипедтерді тұрақтан тыс қалдыратын.",
+        "en": "Rental bicycles were left outside the parking area."
+      },
+      {
+        "ru": "Читатели долго искали тихие места перед экзаменом.",
+        "kk": "Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.",
+        "en": "Readers spent a long time looking for quiet seats before exams."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Читатели долго искали тихие места перед экзаменом.",
+      "kk": "Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.",
+      "en": "Readers spent a long time looking for quiet seats before exams."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов · Письма в редакцию",
+        "kk": "Велосипед жалдау · Редакцияға хаттар",
+        "en": "Bicycle hire · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Прокат велосипедов», описана такая ситуация. Прокатные велосипеды оставляли за пределами стоянки. Прежнее решение (схема в приложении) заменили новым (яркая разметка на асфальте). В отчёте показатель «нарушения границ стоянки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Площадку расширили за счёт пустующей полосы.\n\nВторое письмо пришло из проекта «Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (план зала у входа), во второй опробовали новый (цветные метки на столах). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «поиски дольше пяти минут» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Велосипед жалдау» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Бұрынғы шешімнің (қосымшадағы сызба) орнына жаңа тәсіл енгізілді (асфальттағы ашық түсті сызықтар). Есепте «тұрақ шегінен шығу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Бос жолақ есебінен тұрақ кеңейді.\n\nЕкінші хат «Тыныш кітапхана» жобасынан келді. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (кіреберістегі зал сызбасы), ал екінші топ жаңа нұсқаны сынады (үстелдегі түрлі түсті белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бес минуттан ұзақ іздеу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Bicycle hire”, described a problem. Rental bicycles were left outside the parking area. The club replaced an in-app diagram with bright pavement markings. The reported figure for “parking boundary violations” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. An unused strip was added to the parking area.\n\nThe second letter came from “Quiet library”. Readers spent a long time looking for quiet seats before exams. This team tested things differently. For one week they compared two approaches side by side. One group used a floor plan at the entrance while the other tried colour markers on tables. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “searches lasting over five minutes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-4-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Велосипед жалдау». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Bicycle hire». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "яркая разметка на асфальте",
+        "kk": "асфальттағы ашық түсті сызықтар",
+        "en": "bright pavement markings"
+      },
+      {
+        "ru": "схема в приложении",
+        "kk": "қосымшадағы сызба",
+        "en": "an in-app diagram"
+      },
+      {
+        "ru": "план зала у входа",
+        "kk": "кіреберістегі зал сызбасы",
+        "en": "a floor plan at the entrance"
+      },
+      {
+        "ru": "цветные метки на столах",
+        "kk": "үстелдегі түрлі түсті белгілер",
+        "en": "colour markers on tables"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — цветные метки на столах.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (үстелдегі түрлі түсті белгілер).",
+      "en": "After the exchange group one used colour markers on tables."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов · Письма в редакцию",
+        "kk": "Велосипед жалдау · Редакцияға хаттар",
+        "en": "Bicycle hire · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Прокат велосипедов», описана такая ситуация. Прокатные велосипеды оставляли за пределами стоянки. Прежнее решение (схема в приложении) заменили новым (яркая разметка на асфальте). В отчёте показатель «нарушения границ стоянки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Площадку расширили за счёт пустующей полосы.\n\nВторое письмо пришло из проекта «Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (план зала у входа), во второй опробовали новый (цветные метки на столах). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «поиски дольше пяти минут» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Велосипед жалдау» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Бұрынғы шешімнің (қосымшадағы сызба) орнына жаңа тәсіл енгізілді (асфальттағы ашық түсті сызықтар). Есепте «тұрақ шегінен шығу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Бос жолақ есебінен тұрақ кеңейді.\n\nЕкінші хат «Тыныш кітапхана» жобасынан келді. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (кіреберістегі зал сызбасы), ал екінші топ жаңа нұсқаны сынады (үстелдегі түрлі түсті белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бес минуттан ұзақ іздеу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Bicycle hire”, described a problem. Rental bicycles were left outside the parking area. The club replaced an in-app diagram with bright pavement markings. The reported figure for “parking boundary violations” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. An unused strip was added to the parking area.\n\nThe second letter came from “Quiet library”. Readers spent a long time looking for quiet seats before exams. This team tested things differently. For one week they compared two approaches side by side. One group used a floor plan at the entrance while the other tried colour markers on tables. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “searches lasting over five minutes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-4-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов». Что ограничивает вывод из второго письма?",
+      "kk": "«Велосипед жалдау». Екінші хаттың қорытындысын не шектейді?",
+      "en": "«Bicycle hire». What limits the conclusion of the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Отказ публиковать",
+        "kk": "Жариялаудан бас тарту",
+        "en": "Refusal to publish"
+      },
+      {
+        "ru": "Пропажа данных",
+        "kk": "Деректер жоғалды",
+        "en": "Missing records"
+      },
+      {
+        "ru": "Короткий период проверки",
+        "kk": "Сынақтың қысқа мерзімі",
+        "en": "Short observation period"
+      },
+      {
+        "ru": "Отсутствие сравнения",
+        "kk": "Салыстыру жоқ",
+        "en": "No comparison"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Две недели не показывают, сохранится ли результат через месяц.",
+      "kk": "Екі аптадан бір айдан кейінгі нәтиже анықталмайды.",
+      "en": "Two weeks do not establish whether the effect will last a month."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов · Письма в редакцию",
+        "kk": "Велосипед жалдау · Редакцияға хаттар",
+        "en": "Bicycle hire · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Прокат велосипедов», описана такая ситуация. Прокатные велосипеды оставляли за пределами стоянки. Прежнее решение (схема в приложении) заменили новым (яркая разметка на асфальте). В отчёте показатель «нарушения границ стоянки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Площадку расширили за счёт пустующей полосы.\n\nВторое письмо пришло из проекта «Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (план зала у входа), во второй опробовали новый (цветные метки на столах). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «поиски дольше пяти минут» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Велосипед жалдау» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Бұрынғы шешімнің (қосымшадағы сызба) орнына жаңа тәсіл енгізілді (асфальттағы ашық түсті сызықтар). Есепте «тұрақ шегінен шығу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Бос жолақ есебінен тұрақ кеңейді.\n\nЕкінші хат «Тыныш кітапхана» жобасынан келді. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (кіреберістегі зал сызбасы), ал екінші топ жаңа нұсқаны сынады (үстелдегі түрлі түсті белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бес минуттан ұзақ іздеу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Bicycle hire”, described a problem. Rental bicycles were left outside the parking area. The club replaced an in-app diagram with bright pavement markings. The reported figure for “parking boundary violations” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. An unused strip was added to the parking area.\n\nThe second letter came from “Quiet library”. Readers spent a long time looking for quiet seats before exams. This team tested things differently. For one week they compared two approaches side by side. One group used a floor plan at the entrance while the other tried colour markers on tables. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “searches lasting over five minutes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-4-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Велосипед жалдау». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Bicycle hire». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "число смен",
+        "kk": "ауысым саны",
+        "en": "number of shifts"
+      },
+      {
+        "ru": "контроль преподавателя",
+        "kk": "мұғалім бақылауы",
+        "en": "teacher supervision"
+      },
+      {
+        "ru": "размер стоянки",
+        "kk": "тұрақ көлемі",
+        "en": "parking area size"
+      },
+      {
+        "ru": "освещённость площадки",
+        "kk": "алаңның жарық деңгейі",
+        "en": "ambient light"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Площадку расширили за счёт пустующей полосы.",
+      "kk": "Бос жолақ есебінен тұрақ кеңейді.",
+      "en": "An unused strip was added to the parking area."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов · Письма в редакцию",
+        "kk": "Велосипед жалдау · Редакцияға хаттар",
+        "en": "Bicycle hire · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Прокат велосипедов», описана такая ситуация. Прокатные велосипеды оставляли за пределами стоянки. Прежнее решение (схема в приложении) заменили новым (яркая разметка на асфальте). В отчёте показатель «нарушения границ стоянки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Площадку расширили за счёт пустующей полосы.\n\nВторое письмо пришло из проекта «Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (план зала у входа), во второй опробовали новый (цветные метки на столах). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «поиски дольше пяти минут» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Велосипед жалдау» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Бұрынғы шешімнің (қосымшадағы сызба) орнына жаңа тәсіл енгізілді (асфальттағы ашық түсті сызықтар). Есепте «тұрақ шегінен шығу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Бос жолақ есебінен тұрақ кеңейді.\n\nЕкінші хат «Тыныш кітапхана» жобасынан келді. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (кіреберістегі зал сызбасы), ал екінші топ жаңа нұсқаны сынады (үстелдегі түрлі түсті белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бес минуттан ұзақ іздеу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Bicycle hire”, described a problem. Rental bicycles were left outside the parking area. The club replaced an in-app diagram with bright pavement markings. The reported figure for “parking boundary violations” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. An unused strip was added to the parking area.\n\nThe second letter came from “Quiet library”. Readers spent a long time looking for quiet seats before exams. This team tested things differently. For one week they compared two approaches side by side. One group used a floor plan at the entrance while the other tried colour markers on tables. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “searches lasting over five minutes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

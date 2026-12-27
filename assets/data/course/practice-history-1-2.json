@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-1-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «миниатюрная каменная вставка в составное орудие»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «құрама құралға салынатын ұсақ тас»",
+      "en": "Identify the match «small stone insert in a composite tool»"
+    },
+    "options": [
+      {
+        "ru": "Микролит",
+        "kk": "Микролит",
+        "en": "Microlith"
+      },
+      {
+        "ru": "Керамика",
+        "kk": "Керамика",
+        "en": "Ceramics"
+      },
+      {
+        "ru": "Литейная форма",
+        "kk": "Құю қалыбы",
+        "en": "Casting mould"
+      },
+      {
+        "ru": "Сверление",
+        "kk": "Бұрғылау",
+        "en": "Drilling"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Микролит — миниатюрная каменная вставка в составное орудие.",
+      "kk": "Микролит — құрама құралға салынатын ұсақ тас.",
+      "en": "Microlith — small stone insert in a composite tool."
+    }
+  },
+  {
+    "id": "practice-history-1-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «изделия из обожжённой глины»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «күйдірілген саздан жасалған бұйымдар»",
+      "en": "Identify the match «objects made of fired clay»"
+    },
+    "options": [
+      {
+        "ru": "Сверление",
+        "kk": "Бұрғылау",
+        "en": "Drilling"
+      },
+      {
+        "ru": "Керамика",
+        "kk": "Керамика",
+        "en": "Ceramics"
+      },
+      {
+        "ru": "Микролит",
+        "kk": "Микролит",
+        "en": "Microlith"
+      },
+      {
+        "ru": "Бронза",
+        "kk": "Қола",
+        "en": "Bronze"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Керамика — изделия из обожжённой глины.",
+      "kk": "Керамика — күйдірілген саздан жасалған бұйымдар.",
+      "en": "Ceramics — objects made of fired clay."
+    }
+  },
+  {
+    "id": "practice-history-1-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «сплав меди с оловом»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «мыс пен қалайы қорытпасы»",
+      "en": "Identify the match «alloy of copper and tin»"
+    },
+    "options": [
+      {
+        "ru": "Микролит",
+        "kk": "Микролит",
+        "en": "Microlith"
+      },
+      {
+        "ru": "Бронза",
+        "kk": "Қола",
+        "en": "Bronze"
+      },
+      {
+        "ru": "Керамика",
+        "kk": "Керамика",
+        "en": "Ceramics"
+      },
+      {
+        "ru": "Литейная форма",
+        "kk": "Құю қалыбы",
+        "en": "Casting mould"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Бронза — сплав меди с оловом.",
+      "kk": "Қола — мыс пен қалайы қорытпасы.",
+      "en": "Bronze — alloy of copper and tin."
+    }
+  },
+  {
+    "id": "practice-history-1-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «приспособление для придания расплаву очертаний предмета»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «балқымаға бұйымның пішінін беретін жабдық»",
+      "en": "Identify the match «device that shapes molten metal»"
+    },
+    "options": [
+      {
+        "ru": "Бронза",
+        "kk": "Қола",
+        "en": "Bronze"
+      },
+      {
+        "ru": "Литейная форма",
+        "kk": "Құю қалыбы",
+        "en": "Casting mould"
+      },
+      {
+        "ru": "Керамика",
+        "kk": "Керамика",
+        "en": "Ceramics"
+      },
+      {
+        "ru": "Сверление",
+        "kk": "Бұрғылау",
+        "en": "Drilling"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Литейная форма — приспособление для придания расплаву очертаний предмета.",
+      "kk": "Құю қалыбы — балқымаға бұйымның пішінін беретін жабдық.",
+      "en": "Casting mould — device that shapes molten metal."
+    }
+  },
+  {
+    "id": "practice-history-1-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «получение отверстия вращением инструмента»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «құралды айналдырып тесік жасау»",
+      "en": "Identify the match «making a hole by rotating a tool»"
+    },
+    "options": [
+      {
+        "ru": "Бронза",
+        "kk": "Қола",
+        "en": "Bronze"
+      },
+      {
+        "ru": "Сверление",
+        "kk": "Бұрғылау",
+        "en": "Drilling"
+      },
+      {
+        "ru": "Литейная форма",
+        "kk": "Құю қалыбы",
+        "en": "Casting mould"
+      },
+      {
+        "ru": "Микролит",
+        "kk": "Микролит",
+        "en": "Microlith"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Сверление — получение отверстия вращением инструмента.",
+      "kk": "Бұрғылау — құралды айналдырып тесік жасау.",
+      "en": "Drilling — making a hole by rotating a tool."
+    }
+  }
+]

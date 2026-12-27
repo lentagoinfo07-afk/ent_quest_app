@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-4-7-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». Что команда хочет изменить по сравнению с прошлым сезоном?",
+      "kk": "«Тұқым жәрмеңкесі». Топ өткен маусыммен салыстырғанда нені жаңартқысы келеді?",
+      "en": "«Seed fair». What does the team plan to try instead of last season’s approach?"
+    },
+    "options": [
+      {
+        "ru": "общая тетрадь",
+        "kk": "ортақ дәптер",
+        "en": "a shared notebook"
+      },
+      {
+        "ru": "стрелки на развилке",
+        "kk": "жол айрығындағы бағыттауыштар",
+        "en": "arrows at the fork"
+      },
+      {
+        "ru": "штамп на каждом конверте",
+        "kk": "әр қалтадағы мөр",
+        "en": "a stamp on each envelope"
+      },
+      {
+        "ru": "карта у старта",
+        "kk": "бастапқы нүктедегі карта",
+        "en": "a map at the start"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Проблема описана в начале. При обмене семенами терялись сведения о годе сбора. Прежний способ — общая тетрадь. На смену ему предложен новый — штамп на каждом конверте.",
+      "kk": "Мәселе басында айтылған. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Бұрынғы амал — ортақ дәптер. Жаңа ұсыныс — әр қалтадағы мөр.",
+      "en": "The notice starts with the issue. During seed swaps the harvest year was often lost. The previous approach was a shared notebook. Its proposed replacement is a stamp on each envelope."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян · Объявление",
+        "kk": "Тұқым жәрмеңкесі · Хабарландыру",
+        "en": "Seed fair · Notice"
+      },
+      "body": {
+        "ru": "При обмене семенами терялись сведения о годе сбора. Поэтому команда «Ярмарка семян» приглашает помощников. В субботу в 12:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (общая тетрадь). Теперь проверяется новая идея — штамп на каждом конверте. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Сол себепті «Тұқым жәрмеңкесі» тобы көмекшілерді шақырады. Сенбі күні сағат 12:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (ортақ дәптер). Енді жаңа ұсыныс сыналады. Ол — әр қалтадағы мөр. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "During seed swaps the harvest year was often lost. That is why the team behind “Seed fair” is inviting volunteers. On Saturday at 12:00 the coordinator will demonstrate the new approach. Last season the team used a shared notebook. The new proposal is a stamp on each envelope. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-7-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». Какое действие прямо запрещено?",
+      "kk": "«Тұқым жәрмеңкесі». Қай әрекетке тікелей тыйым салынған?",
+      "en": "«Seed fair». What is explicitly forbidden?"
+    },
+    "options": [
+      {
+        "ru": "Оставлять отзыв",
+        "kk": "Пікір қалдыру",
+        "en": "Giving feedback"
+      },
+      {
+        "ru": "Пройти инструктаж",
+        "kk": "Кіріспе сабақтан өту",
+        "en": "Taking the briefing"
+      },
+      {
+        "ru": "Снимать лица",
+        "kk": "Адамдардың жүзін түсіру",
+        "en": "Photographing faces"
+      },
+      {
+        "ru": "Прийти без записи",
+        "kk": "Тіркелмей келу",
+        "en": "Attending without registration"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян · Объявление",
+        "kk": "Тұқым жәрмеңкесі · Хабарландыру",
+        "en": "Seed fair · Notice"
+      },
+      "body": {
+        "ru": "При обмене семенами терялись сведения о годе сбора. Поэтому команда «Ярмарка семян» приглашает помощников. В субботу в 12:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (общая тетрадь). Теперь проверяется новая идея — штамп на каждом конверте. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Сол себепті «Тұқым жәрмеңкесі» тобы көмекшілерді шақырады. Сенбі күні сағат 12:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (ортақ дәптер). Енді жаңа ұсыныс сыналады. Ол — әр қалтадағы мөр. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "During seed swaps the harvest year was often lost. That is why the team behind “Seed fair” is inviting volunteers. On Saturday at 12:00 the coordinator will demonstrate the new approach. Last season the team used a shared notebook. The new proposal is a stamp on each envelope. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-7-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». Что именно отмечали в журнале?",
+      "kk": "«Тұқым жәрмеңкесі». Журналда нақты нені белгіледі?",
+      "en": "«Seed fair». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "поиски дольше пяти минут",
+        "kk": "бес минуттан ұзақ іздеу",
+        "en": "searches lasting over five minutes"
+      },
+      {
+        "ru": "конверты без года сбора",
+        "kk": "жылы жазылмаған қалталар",
+        "en": "envelopes without harvest years"
+      },
+      {
+        "ru": "запоздалые выходы",
+        "kk": "кеш шыққан көріністер",
+        "en": "late entrances"
+      },
+      {
+        "ru": "ошибки сортировки",
+        "kk": "сұрыптау қателері",
+        "en": "sorting mistakes"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Для этого выделили строку «конверты без года сбора».",
+      "kk": "Оған «жылы жазылмаған қалталар» деген жол бөлінді.",
+      "en": "The dedicated line was for “envelopes without harvest years”."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян · Записи группы",
+        "kk": "Тұқым жәрмеңкесі · Топ жазбалары",
+        "en": "Seed fair · Team log"
+      },
+      "body": {
+        "ru": "Группа «Ярмарка семян» решила проверить впечатления с помощью журнала. При обмене семенами терялись сведения о годе сбора. В журнале была отдельная строка «конверты без года сбора». Сначала действовал прежний способ (общая тетрадь). В ста наблюдениях отметку в этой строке поставили 37 раз. Затем появился новый вариант (штамп на каждом конверте). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. На ярмарку пришло меньше новых участников. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Тұқым жәрмеңкесі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Журналда «жылы жазылмаған қалталар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (ортақ дәптер). Алғашқы жүз бақылаудың ішінде осы жолға 37 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (әр қалтадағы мөр). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жәрмеңкеге жаңадан келгендер азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Seed fair” team checked its impressions against a log. During seed swaps the harvest year was often lost. The log had a separate line for “envelopes without harvest years”. The first method was a shared notebook. In a hundred observations that line was marked 37 times. The team then introduced a stamp on each envelope. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Fewer first-time participants attended the fair. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-7-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». Сколько отметок было после изменения?",
+      "kk": "«Тұқым жәрмеңкесі». Өзгерістен кейін неше белгі болды?",
+      "en": "«Seed fair». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "37",
+        "kk": "37",
+        "en": "37"
+      },
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      },
+      {
+        "ru": "43",
+        "kk": "43",
+        "en": "43"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Вторая сотня дала 6 отметок, первая — 37.",
+      "kk": "Екінші жүздікте 6, алғашқы жүздікте 37 белгі болды.",
+      "en": "The second hundred yielded 6 marks compared with 37 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян · Записи группы",
+        "kk": "Тұқым жәрмеңкесі · Топ жазбалары",
+        "en": "Seed fair · Team log"
+      },
+      "body": {
+        "ru": "Группа «Ярмарка семян» решила проверить впечатления с помощью журнала. При обмене семенами терялись сведения о годе сбора. В журнале была отдельная строка «конверты без года сбора». Сначала действовал прежний способ (общая тетрадь). В ста наблюдениях отметку в этой строке поставили 37 раз. Затем появился новый вариант (штамп на каждом конверте). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. На ярмарку пришло меньше новых участников. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Тұқым жәрмеңкесі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Журналда «жылы жазылмаған қалталар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (ортақ дәптер). Алғашқы жүз бақылаудың ішінде осы жолға 37 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (әр қалтадағы мөр). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жәрмеңкеге жаңадан келгендер азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Seed fair” team checked its impressions against a log. During seed swaps the harvest year was often lost. The log had a separate line for “envelopes without harvest years”. The first method was a shared notebook. In a hundred observations that line was marked 37 times. The team then introduced a stamp on each envelope. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Fewer first-time participants attended the fair. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-4-7-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». Что помешало доказать причину изменения?",
+      "kk": "«Тұқым жәрмеңкесі». Өзгерістің себебін дәлелдеуге не кедергі болды?",
+      "en": "«Seed fair». What prevented a causal conclusion?"
+    },
+    "options": [
+      {
+        "ru": "загруженность зала",
+        "kk": "залдың толуы",
+        "en": "room occupancy"
+      },
+      {
+        "ru": "доля новичков",
+        "kk": "жаңа қатысушылар үлесі",
+        "en": "share of newcomers"
+      },
+      {
+        "ru": "число репетиций",
+        "kk": "дайындық саны",
+        "en": "number of rehearsals"
+      },
+      {
+        "ru": "предварительная сортировка",
+        "kk": "алдын ала сұрыптау",
+        "en": "advance sorting"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "На ярмарку пришло меньше новых участников.",
+      "kk": "Жәрмеңкеге жаңадан келгендер азайды.",
+      "en": "Fewer first-time participants attended the fair."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян · Записи группы",
+        "kk": "Тұқым жәрмеңкесі · Топ жазбалары",
+        "en": "Seed fair · Team log"
+      },
+      "body": {
+        "ru": "Группа «Ярмарка семян» решила проверить впечатления с помощью журнала. При обмене семенами терялись сведения о годе сбора. В журнале была отдельная строка «конверты без года сбора». Сначала действовал прежний способ (общая тетрадь). В ста наблюдениях отметку в этой строке поставили 37 раз. Затем появился новый вариант (штамп на каждом конверте). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. На ярмарку пришло меньше новых участников. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Тұқым жәрмеңкесі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. Журналда «жылы жазылмаған қалталар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (ортақ дәптер). Алғашқы жүз бақылаудың ішінде осы жолға 37 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (әр қалтадағы мөр). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жәрмеңкеге жаңадан келгендер азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Seed fair” team checked its impressions against a log. During seed swaps the harvest year was often lost. The log had a separate line for “envelopes without harvest years”. The first method was a shared notebook. In a hundred observations that line was marked 37 times. The team then introduced a stamp on each envelope. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Fewer first-time participants attended the fair. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

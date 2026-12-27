@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-3-5-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». Из-за какой трудности пригласили помощников?",
+      "kk": "«Автобус торабы». Қандай қиындыққа байланысты көмекшілер шақырылды?",
+      "en": "«Bus interchange». Which difficulty prompted the call for volunteers?"
+    },
+    "options": [
+      {
+        "ru": "Пассажиры опаздывали на пересадку между двумя платформами.",
+        "kk": "Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін.",
+        "en": "Passengers missed connections between two platforms."
+      },
+      {
+        "ru": "Взрослые романы попадали на полку детских сказок.",
+        "kk": "Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді.",
+        "en": "Novels for adults ended up on the shelf for children's stories."
+      },
+      {
+        "ru": "На вечерних занятиях участники неверно ориентировали карту неба.",
+        "kk": "Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді.",
+        "en": "Participants held their star charts the wrong way round at night."
+      },
+      {
+        "ru": "Изделия трескались при сушке у окна.",
+        "kk": "Терезе алдында кепкен бұйымдар жарылып кететін.",
+        "en": "Pieces cracked while drying by the window."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Проблема описана в начале. Пассажиры опаздывали на пересадку между двумя платформами. Прежний способ — расписание на стене. На смену ему предложен новый — указатели времени в пути.",
+      "kk": "Мәселе басында айтылған. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Бұрынғы амал — қабырғадағы кесте. Жаңа ұсыныс — жол уақытын көрсететін белгілер.",
+      "en": "The notice starts with the issue. Passengers missed connections between two platforms. The previous approach was a wall timetable. Its proposed replacement is walking time signs."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел · Объявление",
+        "kk": "Автобус торабы · Хабарландыру",
+        "en": "Bus interchange · Notice"
+      },
+      "body": {
+        "ru": "Пассажиры опаздывали на пересадку между двумя платформами. Поэтому команда «Автобусный узел» приглашает помощников. В субботу в 11:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (расписание на стене). Теперь проверяется новая идея — указатели времени в пути. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Сол себепті «Автобус торабы» тобы көмекшілерді шақырады. Сенбі күні сағат 11:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (қабырғадағы кесте). Енді жаңа ұсыныс сыналады. Ол — жол уақытын көрсететін белгілер. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Passengers missed connections between two platforms. That is why the team behind “Bus interchange” is inviting volunteers. On Saturday at 11:00 the coordinator will demonstrate the new approach. Last season the team used a wall timetable. The new proposal is walking time signs. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-5-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». Как оставить отзыв без имени?",
+      "kk": "«Автобус торабы». Аты-жөнсіз пікірді қалай қалдырады?",
+      "en": "«Bus interchange». How can you leave anonymous feedback?"
+    },
+    "options": [
+      {
+        "ru": "Использовать ящик у выхода",
+        "kk": "Шығаберістегі жәшікке салу",
+        "en": "Use the exit box"
+      },
+      {
+        "ru": "Отправить снимок лица",
+        "kk": "Бет суретін жіберу",
+        "en": "Send a portrait"
+      },
+      {
+        "ru": "Записаться в журнал",
+        "kk": "Журналға жазылу",
+        "en": "Sign the log"
+      },
+      {
+        "ru": "Позвонить ведущему",
+        "kk": "Жүргізушіге хабарласу",
+        "en": "Phone the host"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел · Объявление",
+        "kk": "Автобус торабы · Хабарландыру",
+        "en": "Bus interchange · Notice"
+      },
+      "body": {
+        "ru": "Пассажиры опаздывали на пересадку между двумя платформами. Поэтому команда «Автобусный узел» приглашает помощников. В субботу в 11:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (расписание на стене). Теперь проверяется новая идея — указатели времени в пути. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Сол себепті «Автобус торабы» тобы көмекшілерді шақырады. Сенбі күні сағат 11:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (қабырғадағы кесте). Енді жаңа ұсыныс сыналады. Ол — жол уақытын көрсететін белгілер. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Passengers missed connections between two platforms. That is why the team behind “Bus interchange” is inviting volunteers. On Saturday at 11:00 the coordinator will demonstrate the new approach. Last season the team used a wall timetable. The new proposal is walking time signs. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-5-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». Что именно отмечали в журнале?",
+      "kk": "«Автобус торабы». Журналда нақты нені белгіледі?",
+      "en": "«Bus interchange». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "пропущенные пересадки",
+        "kk": "үлгермеген ауысулар",
+        "en": "missed connections"
+      },
+      {
+        "ru": "ошибки ориентации карты",
+        "kk": "картаны бағыттау қателері",
+        "en": "chart orientation errors"
+      },
+      {
+        "ru": "ошибки сортировки",
+        "kk": "сұрыптау қателері",
+        "en": "sorting mistakes"
+      },
+      {
+        "ru": "трещины при сушке",
+        "kk": "кептіру кезіндегі жарықтар",
+        "en": "drying cracks"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Для этого выделили строку «пропущенные пересадки».",
+      "kk": "Оған «үлгермеген ауысулар» деген жол бөлінді.",
+      "en": "The dedicated line was for “missed connections”."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел · Записи группы",
+        "kk": "Автобус торабы · Топ жазбалары",
+        "en": "Bus interchange · Team log"
+      },
+      "body": {
+        "ru": "Группа «Автобусный узел» решила проверить впечатления с помощью журнала. Пассажиры опаздывали на пересадку между двумя платформами. В журнале была отдельная строка «пропущенные пересадки». Сначала действовал прежний способ (расписание на стене). В ста наблюдениях отметку в этой строке поставили 32 раз. Затем появился новый вариант (указатели времени в пути). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Перевозчик увеличил время ожидания второго автобуса. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Автобус торабы» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Журналда «үлгермеген ауысулар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (қабырғадағы кесте). Алғашқы жүз бақылаудың ішінде осы жолға 32 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жол уақытын көрсететін белгілер). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Тасымалдаушы екінші автобустың күту уақытын ұзартты. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Bus interchange” team checked its impressions against a log. Passengers missed connections between two platforms. The log had a separate line for “missed connections”. The first method was a wall timetable. In a hundred observations that line was marked 32 times. The team then introduced walking time signs. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The operator made the second bus wait longer. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-5-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». Сколько отметок было после изменения?",
+      "kk": "«Автобус торабы». Өзгерістен кейін неше белгі болды?",
+      "en": "«Bus interchange». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      },
+      {
+        "ru": "38",
+        "kk": "38",
+        "en": "38"
+      },
+      {
+        "ru": "32",
+        "kk": "32",
+        "en": "32"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Вторая сотня дала 6 отметок, первая — 32.",
+      "kk": "Екінші жүздікте 6, алғашқы жүздікте 32 белгі болды.",
+      "en": "The second hundred yielded 6 marks compared with 32 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел · Записи группы",
+        "kk": "Автобус торабы · Топ жазбалары",
+        "en": "Bus interchange · Team log"
+      },
+      "body": {
+        "ru": "Группа «Автобусный узел» решила проверить впечатления с помощью журнала. Пассажиры опаздывали на пересадку между двумя платформами. В журнале была отдельная строка «пропущенные пересадки». Сначала действовал прежний способ (расписание на стене). В ста наблюдениях отметку в этой строке поставили 32 раз. Затем появился новый вариант (указатели времени в пути). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Перевозчик увеличил время ожидания второго автобуса. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Автобус торабы» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Журналда «үлгермеген ауысулар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (қабырғадағы кесте). Алғашқы жүз бақылаудың ішінде осы жолға 32 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жол уақытын көрсететін белгілер). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Тасымалдаушы екінші автобустың күту уақытын ұзартты. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Bus interchange” team checked its impressions against a log. Passengers missed connections between two platforms. The log had a separate line for “missed connections”. The first method was a wall timetable. In a hundred observations that line was marked 32 times. The team then introduced walking time signs. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The operator made the second bus wait longer. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-5-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». Почему первый день оставили?",
+      "kk": "«Автобус торабы». Бірінші күнді неге қалдырды?",
+      "en": "«Bus interchange». Why was the first day retained?"
+    },
+    "options": [
+      {
+        "ru": "Исключение не согласовали заранее",
+        "kk": "Алып тастау алдын ала келісілмеді",
+        "en": "No exclusion was agreed in advance"
+      },
+      {
+        "ru": "Других дней не было",
+        "kk": "Басқа күн болмады",
+        "en": "It was the only day"
+      },
+      {
+        "ru": "Журнал потеряли",
+        "kk": "Журнал жоғалды",
+        "en": "The log was lost"
+      },
+      {
+        "ru": "Все результаты равны",
+        "kk": "Нәтиже бірдей",
+        "en": "All results matched"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Редактор отверг изменение правил после сбора данных.",
+      "kk": "Редактор дерек жиналған соң ережені өзгертуді қолдамады.",
+      "en": "The editor opposed changing the rules after collection."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел · Записи группы",
+        "kk": "Автобус торабы · Топ жазбалары",
+        "en": "Bus interchange · Team log"
+      },
+      "body": {
+        "ru": "Группа «Автобусный узел» решила проверить впечатления с помощью журнала. Пассажиры опаздывали на пересадку между двумя платформами. В журнале была отдельная строка «пропущенные пересадки». Сначала действовал прежний способ (расписание на стене). В ста наблюдениях отметку в этой строке поставили 32 раз. Затем появился новый вариант (указатели времени в пути). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Перевозчик увеличил время ожидания второго автобуса. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Автобус торабы» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Журналда «үлгермеген ауысулар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (қабырғадағы кесте). Алғашқы жүз бақылаудың ішінде осы жолға 32 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (жол уақытын көрсететін белгілер). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Тасымалдаушы екінші автобустың күту уақытын ұзартты. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Bus interchange” team checked its impressions against a log. Passengers missed connections between two platforms. The log had a separate line for “missed connections”. The first method was a wall timetable. In a hundred observations that line was marked 32 times. The team then introduced walking time signs. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The operator made the second bus wait longer. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

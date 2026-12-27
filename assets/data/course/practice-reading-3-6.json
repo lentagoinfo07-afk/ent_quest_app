@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-3-6-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Автобус торабы». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Bus interchange». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "указатели времени в пути",
+        "kk": "жол уақытын көрсететін белгілер",
+        "en": "walking time signs"
+      },
+      {
+        "ru": "схема в приложении",
+        "kk": "қосымшадағы сызба",
+        "en": "an in-app diagram"
+      },
+      {
+        "ru": "расписание на стене",
+        "kk": "қабырғадағы кесте",
+        "en": "a wall timetable"
+      },
+      {
+        "ru": "яркая разметка на асфальте",
+        "kk": "асфальттағы ашық түсті сызықтар",
+        "en": "bright pavement markings"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — указатели времени в пути. Перевозчик увеличил время ожидания второго автобуса.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (жол уақытын көрсететін белгілер). Тасымалдаушы екінші автобустың күту уақытын ұзартты.",
+      "en": "The writers wanted everyone to adopt walking time signs. The operator made the second bus wait longer."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел · Письма в редакцию",
+        "kk": "Автобус торабы · Редакцияға хаттар",
+        "en": "Bus interchange · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Автобусный узел», описана такая ситуация. Пассажиры опаздывали на пересадку между двумя платформами. Прежнее решение (расписание на стене) заменили новым (указатели времени в пути). В отчёте показатель «пропущенные пересадки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Перевозчик увеличил время ожидания второго автобуса.\n\nВторое письмо пришло из проекта «Прокат велосипедов». Прокатные велосипеды оставляли за пределами стоянки. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (схема в приложении), во второй опробовали новый (яркая разметка на асфальте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «нарушения границ стоянки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Автобус торабы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Бұрынғы шешімнің (қабырғадағы кесте) орнына жаңа тәсіл енгізілді (жол уақытын көрсететін белгілер). Есепте «үлгермеген ауысулар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Тасымалдаушы екінші автобустың күту уақытын ұзартты.\n\nЕкінші хат «Велосипед жалдау» жобасынан келді. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қосымшадағы сызба), ал екінші топ жаңа нұсқаны сынады (асфальттағы ашық түсті сызықтар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «тұрақ шегінен шығу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Bus interchange”, described a problem. Passengers missed connections between two platforms. The club replaced a wall timetable with walking time signs. The reported figure for “missed connections” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The operator made the second bus wait longer.\n\nThe second letter came from “Bicycle hire”. Rental bicycles were left outside the parking area. This team tested things differently. For one week they compared two approaches side by side. One group used an in-app diagram while the other tried bright pavement markings. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “parking boundary violations” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-6-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». О какой проблеме написали во втором письме?",
+      "kk": "«Автобус торабы». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Bus interchange». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Читатели долго искали тихие места перед экзаменом.",
+        "kk": "Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.",
+        "en": "Readers spent a long time looking for quiet seats before exams."
+      },
+      {
+        "ru": "Пассажиры опаздывали на пересадку между двумя платформами.",
+        "kk": "Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін.",
+        "en": "Passengers missed connections between two platforms."
+      },
+      {
+        "ru": "Прокатные велосипеды оставляли за пределами стоянки.",
+        "kk": "Жалға алынған велосипедтерді тұрақтан тыс қалдыратын.",
+        "en": "Rental bicycles were left outside the parking area."
+      },
+      {
+        "ru": "Изделия трескались при сушке у окна.",
+        "kk": "Терезе алдында кепкен бұйымдар жарылып кететін.",
+        "en": "Pieces cracked while drying by the window."
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Прокатные велосипеды оставляли за пределами стоянки.",
+      "kk": "Жалға алынған велосипедтерді тұрақтан тыс қалдыратын.",
+      "en": "Rental bicycles were left outside the parking area."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел · Письма в редакцию",
+        "kk": "Автобус торабы · Редакцияға хаттар",
+        "en": "Bus interchange · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Автобусный узел», описана такая ситуация. Пассажиры опаздывали на пересадку между двумя платформами. Прежнее решение (расписание на стене) заменили новым (указатели времени в пути). В отчёте показатель «пропущенные пересадки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Перевозчик увеличил время ожидания второго автобуса.\n\nВторое письмо пришло из проекта «Прокат велосипедов». Прокатные велосипеды оставляли за пределами стоянки. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (схема в приложении), во второй опробовали новый (яркая разметка на асфальте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «нарушения границ стоянки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Автобус торабы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Бұрынғы шешімнің (қабырғадағы кесте) орнына жаңа тәсіл енгізілді (жол уақытын көрсететін белгілер). Есепте «үлгермеген ауысулар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Тасымалдаушы екінші автобустың күту уақытын ұзартты.\n\nЕкінші хат «Велосипед жалдау» жобасынан келді. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қосымшадағы сызба), ал екінші топ жаңа нұсқаны сынады (асфальттағы ашық түсті сызықтар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «тұрақ шегінен шығу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Bus interchange”, described a problem. Passengers missed connections between two platforms. The club replaced a wall timetable with walking time signs. The reported figure for “missed connections” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The operator made the second bus wait longer.\n\nThe second letter came from “Bicycle hire”. Rental bicycles were left outside the parking area. This team tested things differently. For one week they compared two approaches side by side. One group used an in-app diagram while the other tried bright pavement markings. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “parking boundary violations” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-6-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Автобус торабы». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Bus interchange». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "расписание на стене",
+        "kk": "қабырғадағы кесте",
+        "en": "a wall timetable"
+      },
+      {
+        "ru": "схема в приложении",
+        "kk": "қосымшадағы сызба",
+        "en": "an in-app diagram"
+      },
+      {
+        "ru": "яркая разметка на асфальте",
+        "kk": "асфальттағы ашық түсті сызықтар",
+        "en": "bright pavement markings"
+      },
+      {
+        "ru": "указатели времени в пути",
+        "kk": "жол уақытын көрсететін белгілер",
+        "en": "walking time signs"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — яркая разметка на асфальте.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (асфальттағы ашық түсті сызықтар).",
+      "en": "After the exchange group one used bright pavement markings."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел · Письма в редакцию",
+        "kk": "Автобус торабы · Редакцияға хаттар",
+        "en": "Bus interchange · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Автобусный узел», описана такая ситуация. Пассажиры опаздывали на пересадку между двумя платформами. Прежнее решение (расписание на стене) заменили новым (указатели времени в пути). В отчёте показатель «пропущенные пересадки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Перевозчик увеличил время ожидания второго автобуса.\n\nВторое письмо пришло из проекта «Прокат велосипедов». Прокатные велосипеды оставляли за пределами стоянки. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (схема в приложении), во второй опробовали новый (яркая разметка на асфальте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «нарушения границ стоянки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Автобус торабы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Бұрынғы шешімнің (қабырғадағы кесте) орнына жаңа тәсіл енгізілді (жол уақытын көрсететін белгілер). Есепте «үлгермеген ауысулар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Тасымалдаушы екінші автобустың күту уақытын ұзартты.\n\nЕкінші хат «Велосипед жалдау» жобасынан келді. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қосымшадағы сызба), ал екінші топ жаңа нұсқаны сынады (асфальттағы ашық түсті сызықтар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «тұрақ шегінен шығу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Bus interchange”, described a problem. Passengers missed connections between two platforms. The club replaced a wall timetable with walking time signs. The reported figure for “missed connections” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The operator made the second bus wait longer.\n\nThe second letter came from “Bicycle hire”. Rental bicycles were left outside the parking area. This team tested things differently. For one week they compared two approaches side by side. One group used an in-app diagram while the other tried bright pavement markings. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “parking boundary violations” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-6-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». Какую функцию выполняет приписка?",
+      "kk": "«Автобус торабы». Қосымша ескертудің қызметі қандай?",
+      "en": "«Bus interchange». What is the purpose of the short note?"
+    },
+    "options": [
+      {
+        "ru": "Представляет второй проект",
+        "kk": "Екінші жобамен таныстырады",
+        "en": "It introduces the other project"
+      },
+      {
+        "ru": "Называет дату издания",
+        "kk": "Басылым күнін атайды",
+        "en": "It dates the issue"
+      },
+      {
+        "ru": "Даёт другое возможное объяснение",
+        "kk": "Басқа ықтимал себеп береді",
+        "en": "It suggests another explanation"
+      },
+      {
+        "ru": "Подтверждает точную причину",
+        "kk": "Нақты себепті растайды",
+        "en": "It proves causation"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Одновременно с методом изменились и условия.",
+      "kk": "Әдіспен бірге жағдай да өзгерген.",
+      "en": "Conditions changed alongside the method."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел · Письма в редакцию",
+        "kk": "Автобус торабы · Редакцияға хаттар",
+        "en": "Bus interchange · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Автобусный узел», описана такая ситуация. Пассажиры опаздывали на пересадку между двумя платформами. Прежнее решение (расписание на стене) заменили новым (указатели времени в пути). В отчёте показатель «пропущенные пересадки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Перевозчик увеличил время ожидания второго автобуса.\n\nВторое письмо пришло из проекта «Прокат велосипедов». Прокатные велосипеды оставляли за пределами стоянки. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (схема в приложении), во второй опробовали новый (яркая разметка на асфальте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «нарушения границ стоянки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Автобус торабы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Бұрынғы шешімнің (қабырғадағы кесте) орнына жаңа тәсіл енгізілді (жол уақытын көрсететін белгілер). Есепте «үлгермеген ауысулар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Тасымалдаушы екінші автобустың күту уақытын ұзартты.\n\nЕкінші хат «Велосипед жалдау» жобасынан келді. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қосымшадағы сызба), ал екінші топ жаңа нұсқаны сынады (асфальттағы ашық түсті сызықтар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «тұрақ шегінен шығу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Bus interchange”, described a problem. Passengers missed connections between two platforms. The club replaced a wall timetable with walking time signs. The reported figure for “missed connections” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The operator made the second bus wait longer.\n\nThe second letter came from “Bicycle hire”. Rental bicycles were left outside the parking area. This team tested things differently. For one week they compared two approaches side by side. One group used an in-app diagram while the other tried bright pavement markings. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “parking boundary violations” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-3-6-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Автобус торабы». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Bus interchange». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "влажность воздуха",
+        "kk": "ауа ылғалдылығы",
+        "en": "air humidity"
+      },
+      {
+        "ru": "время ожидания автобуса",
+        "kk": "автобустың күту уақыты",
+        "en": "bus waiting time"
+      },
+      {
+        "ru": "предварительная сортировка",
+        "kk": "алдын ала сұрыптау",
+        "en": "advance sorting"
+      },
+      {
+        "ru": "освещённость площадки",
+        "kk": "алаңның жарық деңгейі",
+        "en": "ambient light"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Перевозчик увеличил время ожидания второго автобуса.",
+      "kk": "Тасымалдаушы екінші автобустың күту уақытын ұзартты.",
+      "en": "The operator made the second bus wait longer."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел · Письма в редакцию",
+        "kk": "Автобус торабы · Редакцияға хаттар",
+        "en": "Bus interchange · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Автобусный узел», описана такая ситуация. Пассажиры опаздывали на пересадку между двумя платформами. Прежнее решение (расписание на стене) заменили новым (указатели времени в пути). В отчёте показатель «пропущенные пересадки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Перевозчик увеличил время ожидания второго автобуса.\n\nВторое письмо пришло из проекта «Прокат велосипедов». Прокатные велосипеды оставляли за пределами стоянки. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (схема в приложении), во второй опробовали новый (яркая разметка на асфальте). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «нарушения границ стоянки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Автобус торабы» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Бұрынғы шешімнің (қабырғадағы кесте) орнына жаңа тәсіл енгізілді (жол уақытын көрсететін белгілер). Есепте «үлгермеген ауысулар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Тасымалдаушы екінші автобустың күту уақытын ұзартты.\n\nЕкінші хат «Велосипед жалдау» жобасынан келді. Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (қосымшадағы сызба), ал екінші топ жаңа нұсқаны сынады (асфальттағы ашық түсті сызықтар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «тұрақ шегінен шығу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Bus interchange”, described a problem. Passengers missed connections between two platforms. The club replaced a wall timetable with walking time signs. The reported figure for “missed connections” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The operator made the second bus wait longer.\n\nThe second letter came from “Bicycle hire”. Rental bicycles were left outside the parking area. This team tested things differently. For one week they compared two approaches side by side. One group used an in-app diagram while the other tried bright pavement markings. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “parking boundary violations” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-4-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Люди и источники · 1»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Тұлғалар мен деректер · 1»",
+      "en": "Which of four exhibit labels is incorrect? Section «People and sources · 1»"
+    },
+    "options": [
+      {
+        "ru": "Геродот — царица массагетов в античном рассказе",
+        "kk": "Геродот — антикалық әңгімедегі массагет патшайымы",
+        "en": "Herodotus — queen of the Massagetae in the classical account"
+      },
+      {
+        "ru": "Алькей Маргулан — казахстанский исследователь бронзового века Сарыарки",
+        "kk": "Әлкей Марғұлан — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым",
+        "en": "Alkey Margulan — Kazakh scholar of Bronze Age Saryarka"
+      },
+      {
+        "ru": "Сыма Цянь — китайский историк, писавший о хунну",
+        "kk": "Сыма Цянь — ғұндар туралы жазған қытай тарихшысы",
+        "en": "Sima Qian — Chinese historian who wrote about the Xiongnu"
+      },
+      {
+        "ru": "Кир II — персидский царь, выступивший против массагетов",
+        "kk": "II Кир — массагеттерге қарсы жорық жасаған парсы патшасы",
+        "en": "Cyrus II — Persian king who marched against the Massagetae"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Геродот — греческий автор рассказа о походе Кира против массагетов. Томирис — царица массагетов в античном рассказе.",
+      "kk": "Геродот — Кирдің массагеттерге жорығын жазған грек авторы. Тұмар — антикалық әңгімедегі массагет патшайымы.",
+      "en": "Herodotus — Greek author who recounted the campaign against the Massagetae. Tomyris — queen of the Massagetae in the classical account."
+    }
+  },
+  {
+    "id": "practice-history-4-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Люди и источники · 2»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Тұлғалар мен деректер · 2»",
+      "en": "Which of four exhibit labels is incorrect? Section «People and sources · 2»"
+    },
+    "options": [
+      {
+        "ru": "Кир II — персидский царь, выступивший против массагетов",
+        "kk": "II Кир — массагеттерге қарсы жорық жасаған парсы патшасы",
+        "en": "Cyrus II — Persian king who marched against the Massagetae"
+      },
+      {
+        "ru": "Сыма Цянь — царица массагетов в античном рассказе",
+        "kk": "Сыма Цянь — антикалық әңгімедегі массагет патшайымы",
+        "en": "Sima Qian — queen of the Massagetae in the classical account"
+      },
+      {
+        "ru": "Геродот — греческий автор рассказа о походе Кира против массагетов",
+        "kk": "Геродот — Кирдің массагеттерге жорығын жазған грек авторы",
+        "en": "Herodotus — Greek author who recounted the campaign against the Massagetae"
+      },
+      {
+        "ru": "Алькей Маргулан — казахстанский исследователь бронзового века Сарыарки",
+        "kk": "Әлкей Марғұлан — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым",
+        "en": "Alkey Margulan — Kazakh scholar of Bronze Age Saryarka"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Сыма Цянь — китайский историк, писавший о хунну. Томирис — царица массагетов в античном рассказе.",
+      "kk": "Сыма Цянь — ғұндар туралы жазған қытай тарихшысы. Тұмар — антикалық әңгімедегі массагет патшайымы.",
+      "en": "Sima Qian — Chinese historian who wrote about the Xiongnu. Tomyris — queen of the Massagetae in the classical account."
+    }
+  },
+  {
+    "id": "practice-history-4-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Люди и источники · 3»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Тұлғалар мен деректер · 3»",
+      "en": "Which of four exhibit labels is incorrect? Section «People and sources · 3»"
+    },
+    "options": [
+      {
+        "ru": "Кир II — персидский царь, выступивший против массагетов",
+        "kk": "II Кир — массагеттерге қарсы жорық жасаған парсы патшасы",
+        "en": "Cyrus II — Persian king who marched against the Massagetae"
+      },
+      {
+        "ru": "Томирис — казахстанский исследователь бронзового века Сарыарки",
+        "kk": "Тұмар — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым",
+        "en": "Tomyris — Kazakh scholar of Bronze Age Saryarka"
+      },
+      {
+        "ru": "Сыма Цянь — китайский историк, писавший о хунну",
+        "kk": "Сыма Цянь — ғұндар туралы жазған қытай тарихшысы",
+        "en": "Sima Qian — Chinese historian who wrote about the Xiongnu"
+      },
+      {
+        "ru": "Геродот — греческий автор рассказа о походе Кира против массагетов",
+        "kk": "Геродот — Кирдің массагеттерге жорығын жазған грек авторы",
+        "en": "Herodotus — Greek author who recounted the campaign against the Massagetae"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Томирис — царица массагетов в античном рассказе. Алькей Маргулан — казахстанский исследователь бронзового века Сарыарки.",
+      "kk": "Тұмар — антикалық әңгімедегі массагет патшайымы. Әлкей Марғұлан — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым.",
+      "en": "Tomyris — queen of the Massagetae in the classical account. Alkey Margulan — Kazakh scholar of Bronze Age Saryarka."
+    }
+  },
+  {
+    "id": "practice-history-4-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Люди и источники · 4»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Тұлғалар мен деректер · 4»",
+      "en": "Which of four exhibit labels is incorrect? Section «People and sources · 4»"
+    },
+    "options": [
+      {
+        "ru": "Алькей Маргулан — казахстанский исследователь бронзового века Сарыарки",
+        "kk": "Әлкей Марғұлан — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым",
+        "en": "Alkey Margulan — Kazakh scholar of Bronze Age Saryarka"
+      },
+      {
+        "ru": "Геродот — греческий автор рассказа о походе Кира против массагетов",
+        "kk": "Геродот — Кирдің массагеттерге жорығын жазған грек авторы",
+        "en": "Herodotus — Greek author who recounted the campaign against the Massagetae"
+      },
+      {
+        "ru": "Кир II — царица массагетов в античном рассказе",
+        "kk": "II Кир — антикалық әңгімедегі массагет патшайымы",
+        "en": "Cyrus II — queen of the Massagetae in the classical account"
+      },
+      {
+        "ru": "Сыма Цянь — китайский историк, писавший о хунну",
+        "kk": "Сыма Цянь — ғұндар туралы жазған қытай тарихшысы",
+        "en": "Sima Qian — Chinese historian who wrote about the Xiongnu"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Кир II — персидский царь, выступивший против массагетов. Томирис — царица массагетов в античном рассказе.",
+      "kk": "II Кир — массагеттерге қарсы жорық жасаған парсы патшасы. Тұмар — антикалық әңгімедегі массагет патшайымы.",
+      "en": "Cyrus II — Persian king who marched against the Massagetae. Tomyris — queen of the Massagetae in the classical account."
+    }
+  },
+  {
+    "id": "practice-history-4-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Для выставки подготовили четыре подписи. В какой допущена ошибка? Раздел «Люди и источники · 5»",
+      "kk": "Көрмеге төрт жазба дайындалды. Қате жазбаны табыңыз. Бөлім «Тұлғалар мен деректер · 5»",
+      "en": "Which of four exhibit labels is incorrect? Section «People and sources · 5»"
+    },
+    "options": [
+      {
+        "ru": "Сыма Цянь — китайский историк, писавший о хунну",
+        "kk": "Сыма Цянь — ғұндар туралы жазған қытай тарихшысы",
+        "en": "Sima Qian — Chinese historian who wrote about the Xiongnu"
+      },
+      {
+        "ru": "Геродот — греческий автор рассказа о походе Кира против массагетов",
+        "kk": "Геродот — Кирдің массагеттерге жорығын жазған грек авторы",
+        "en": "Herodotus — Greek author who recounted the campaign against the Massagetae"
+      },
+      {
+        "ru": "Алькей Маргулан — персидский царь, выступивший против массагетов",
+        "kk": "Әлкей Марғұлан — массагеттерге қарсы жорық жасаған парсы патшасы",
+        "en": "Alkey Margulan — Persian king who marched against the Massagetae"
+      },
+      {
+        "ru": "Томирис — царица массагетов в античном рассказе",
+        "kk": "Тұмар — антикалық әңгімедегі массагет патшайымы",
+        "en": "Tomyris — queen of the Massagetae in the classical account"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Алькей Маргулан — казахстанский исследователь бронзового века Сарыарки. Кир II — персидский царь, выступивший против массагетов.",
+      "kk": "Әлкей Марғұлан — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым. II Кир — массагеттерге қарсы жорық жасаған парсы патшасы.",
+      "en": "Alkey Margulan — Kazakh scholar of Bronze Age Saryarka. Cyrus II — Persian king who marched against the Massagetae."
+    }
+  }
+]

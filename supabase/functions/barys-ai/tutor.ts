@@ -40,7 +40,7 @@ export function validQuery(q: unknown): q is Query {
     typeof v.message === "string" && v.message.length <= 1000 &&
     (v.contextId == null ||
       (typeof v.contextId === "string" && v.contextId.length <= 80 &&
-        /^(?:(?:math|reading)-topic-\d+-q\d+|(?:his|math|read)-\d+|h5:\d+(?:–\d+)?(?::\d+)?)$/u
+        /^(?:practice-(?:history|math|reading)-[1-4]-\d{1,2}-q[1-5]|(?:math|reading)-topic-\d+-q\d+|(?:his|math|read)-\d+|h5:\d+(?:–\d+)?(?::\d+)?)$/u
           .test(
             v.contextId,
           ))) &&

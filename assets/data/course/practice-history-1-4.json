@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-1-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «летнее пастбище скотоводов»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «малшылардың жазғы жайылымы»",
+      "en": "Identify the match «summer pasture»"
+    },
+    "options": [
+      {
+        "ru": "Орошение",
+        "kk": "Суару",
+        "en": "Irrigation"
+      },
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Jailau"
+      },
+      {
+        "ru": "Караван",
+        "kk": "Керуен",
+        "en": "Caravan"
+      },
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Qystau"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Жайлау — летнее пастбище скотоводов.",
+      "kk": "Жайлау — малшылардың жазғы жайылымы.",
+      "en": "Jailau — summer pasture."
+    }
+  },
+  {
+    "id": "practice-history-1-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «защищённое место зимовки»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «қыста паналайтын ықтасын мекен»",
+      "en": "Identify the match «sheltered winter quarters»"
+    },
+    "options": [
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Qystau"
+      },
+      {
+        "ru": "Собирательство",
+        "kk": "Терімшілік",
+        "en": "Gathering"
+      },
+      {
+        "ru": "Караван",
+        "kk": "Керуен",
+        "en": "Caravan"
+      },
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Jailau"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Кыстау — защищённое место зимовки.",
+      "kk": "Қыстау — қыста паналайтын ықтасын мекен.",
+      "en": "Qystau — sheltered winter quarters."
+    }
+  },
+  {
+    "id": "practice-history-1-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «сбор дикорастущих плодов»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «жабайы жемістерді жинау»",
+      "en": "Identify the match «collecting wild fruit»"
+    },
+    "options": [
+      {
+        "ru": "Собирательство",
+        "kk": "Терімшілік",
+        "en": "Gathering"
+      },
+      {
+        "ru": "Орошение",
+        "kk": "Суару",
+        "en": "Irrigation"
+      },
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Qystau"
+      },
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Jailau"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Собирательство — сбор дикорастущих плодов.",
+      "kk": "Терімшілік — жабайы жемістерді жинау.",
+      "en": "Gathering — collecting wild fruit."
+    }
+  },
+  {
+    "id": "practice-history-1-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «подведение воды к полям по каналам»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «егістікке арнамен су жеткізу»",
+      "en": "Identify the match «supplying fields with water through channels»"
+    },
+    "options": [
+      {
+        "ru": "Орошение",
+        "kk": "Суару",
+        "en": "Irrigation"
+      },
+      {
+        "ru": "Караван",
+        "kk": "Керуен",
+        "en": "Caravan"
+      },
+      {
+        "ru": "Собирательство",
+        "kk": "Терімшілік",
+        "en": "Gathering"
+      },
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Qystau"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Орошение — подведение воды к полям по каналам.",
+      "kk": "Суару — егістікке арнамен су жеткізу.",
+      "en": "Irrigation — supplying fields with water through channels."
+    }
+  },
+  {
+    "id": "practice-history-1-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выберите соответствие описанию «группа путников с вьючными животными»",
+      "kk": "Сипаттамаға сәйкес жауапты табыңыз «жүк артқан көліктері бар жолаушылар тобы»",
+      "en": "Identify the match «group of travellers with pack animals»"
+    },
+    "options": [
+      {
+        "ru": "Караван",
+        "kk": "Керуен",
+        "en": "Caravan"
+      },
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Jailau"
+      },
+      {
+        "ru": "Собирательство",
+        "kk": "Терімшілік",
+        "en": "Gathering"
+      },
+      {
+        "ru": "Орошение",
+        "kk": "Суару",
+        "en": "Irrigation"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Караван — группа путников с вьючными животными.",
+      "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы.",
+      "en": "Caravan — group of travellers with pack animals."
+    }
+  }
+]

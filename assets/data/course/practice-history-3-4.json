@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-3-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «летнее пастбище скотоводов / сбор дикорастущих плодов»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «малшылардың жазғы жайылымы / жабайы жемістерді жинау»",
+      "en": "Match both descriptions in order «summer pasture / collecting wild fruit»"
+    },
+    "options": [
+      {
+        "ru": "Жайлау / Караван",
+        "kk": "Жайлау / Керуен",
+        "en": "Jailau / Caravan"
+      },
+      {
+        "ru": "Орошение / Собирательство",
+        "kk": "Суару / Терімшілік",
+        "en": "Irrigation / Gathering"
+      },
+      {
+        "ru": "Собирательство / Жайлау",
+        "kk": "Терімшілік / Жайлау",
+        "en": "Gathering / Jailau"
+      },
+      {
+        "ru": "Жайлау / Собирательство",
+        "kk": "Жайлау / Терімшілік",
+        "en": "Jailau / Gathering"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Жайлау — летнее пастбище скотоводов. Собирательство — сбор дикорастущих плодов.",
+      "kk": "Жайлау — малшылардың жазғы жайылымы. Терімшілік — жабайы жемістерді жинау.",
+      "en": "Jailau — summer pasture. Gathering — collecting wild fruit."
+    }
+  },
+  {
+    "id": "practice-history-3-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «защищённое место зимовки / группа путников с вьючными животными»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «қыста паналайтын ықтасын мекен / жүк артқан көліктері бар жолаушылар тобы»",
+      "en": "Match both descriptions in order «sheltered winter quarters / group of travellers with pack animals»"
+    },
+    "options": [
+      {
+        "ru": "Кыстау / Жайлау",
+        "kk": "Қыстау / Жайлау",
+        "en": "Qystau / Jailau"
+      },
+      {
+        "ru": "Орошение / Караван",
+        "kk": "Суару / Керуен",
+        "en": "Irrigation / Caravan"
+      },
+      {
+        "ru": "Караван / Кыстау",
+        "kk": "Керуен / Қыстау",
+        "en": "Caravan / Qystau"
+      },
+      {
+        "ru": "Кыстау / Караван",
+        "kk": "Қыстау / Керуен",
+        "en": "Qystau / Caravan"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Кыстау — защищённое место зимовки. Караван — группа путников с вьючными животными.",
+      "kk": "Қыстау — қыста паналайтын ықтасын мекен. Керуен — жүк артқан көліктері бар жолаушылар тобы.",
+      "en": "Qystau — sheltered winter quarters. Caravan — group of travellers with pack animals."
+    }
+  },
+  {
+    "id": "practice-history-3-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «сбор дикорастущих плодов / защищённое место зимовки»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «жабайы жемістерді жинау / қыста паналайтын ықтасын мекен»",
+      "en": "Match both descriptions in order «collecting wild fruit / sheltered winter quarters»"
+    },
+    "options": [
+      {
+        "ru": "Собирательство / Караван",
+        "kk": "Терімшілік / Керуен",
+        "en": "Gathering / Caravan"
+      },
+      {
+        "ru": "Жайлау / Кыстау",
+        "kk": "Жайлау / Қыстау",
+        "en": "Jailau / Qystau"
+      },
+      {
+        "ru": "Кыстау / Собирательство",
+        "kk": "Қыстау / Терімшілік",
+        "en": "Qystau / Gathering"
+      },
+      {
+        "ru": "Собирательство / Кыстау",
+        "kk": "Терімшілік / Қыстау",
+        "en": "Gathering / Qystau"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Собирательство — сбор дикорастущих плодов. Кыстау — защищённое место зимовки.",
+      "kk": "Терімшілік — жабайы жемістерді жинау. Қыстау — қыста паналайтын ықтасын мекен.",
+      "en": "Gathering — collecting wild fruit. Qystau — sheltered winter quarters."
+    }
+  },
+  {
+    "id": "practice-history-3-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «подведение воды к полям по каналам / сбор дикорастущих плодов»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «егістікке арнамен су жеткізу / жабайы жемістерді жинау»",
+      "en": "Match both descriptions in order «supplying fields with water through channels / collecting wild fruit»"
+    },
+    "options": [
+      {
+        "ru": "Жайлау / Собирательство",
+        "kk": "Жайлау / Терімшілік",
+        "en": "Jailau / Gathering"
+      },
+      {
+        "ru": "Орошение / Кыстау",
+        "kk": "Суару / Қыстау",
+        "en": "Irrigation / Qystau"
+      },
+      {
+        "ru": "Орошение / Собирательство",
+        "kk": "Суару / Терімшілік",
+        "en": "Irrigation / Gathering"
+      },
+      {
+        "ru": "Собирательство / Орошение",
+        "kk": "Терімшілік / Суару",
+        "en": "Gathering / Irrigation"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Орошение — подведение воды к полям по каналам. Собирательство — сбор дикорастущих плодов.",
+      "kk": "Суару — егістікке арнамен су жеткізу. Терімшілік — жабайы жемістерді жинау.",
+      "en": "Irrigation — supplying fields with water through channels. Gathering — collecting wild fruit."
+    }
+  },
+  {
+    "id": "practice-history-3-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сохраните порядок двух описаний «группа путников с вьючными животными / сбор дикорастущих плодов»",
+      "kk": "Екі сипаттаманың ретін сақтаңыз «жүк артқан көліктері бар жолаушылар тобы / жабайы жемістерді жинау»",
+      "en": "Match both descriptions in order «group of travellers with pack animals / collecting wild fruit»"
+    },
+    "options": [
+      {
+        "ru": "Караван / Кыстау",
+        "kk": "Керуен / Қыстау",
+        "en": "Caravan / Qystau"
+      },
+      {
+        "ru": "Орошение / Собирательство",
+        "kk": "Суару / Терімшілік",
+        "en": "Irrigation / Gathering"
+      },
+      {
+        "ru": "Караван / Собирательство",
+        "kk": "Керуен / Терімшілік",
+        "en": "Caravan / Gathering"
+      },
+      {
+        "ru": "Собирательство / Караван",
+        "kk": "Терімшілік / Керуен",
+        "en": "Gathering / Caravan"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Караван — группа путников с вьючными животными. Собирательство — сбор дикорастущих плодов.",
+      "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы. Терімшілік — жабайы жемістерді жинау.",
+      "en": "Caravan — group of travellers with pack animals. Gathering — collecting wild fruit."
+    }
+  }
+]

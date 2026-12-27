@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-2-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Усуни»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Үйсіндер»",
+      "en": "Which detail belongs on the card «Wusun»"
+    },
+    "options": [
+      {
+        "ru": "племена западного Казахстана, известные античным авторам",
+        "kk": "антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "tribes of western Kazakhstan described by classical authors"
+      },
+      {
+        "ru": "государство на среднем течении Сырдарьи",
+        "kk": "Сырдарияның орта ағысындағы мемлекет",
+        "en": "state on the middle Syr Darya"
+      },
+      {
+        "ru": "группа саков в остроконечных головных уборах",
+        "kk": "шошақ бөрік киген сақтар тобы",
+        "en": "Saka group known for pointed caps"
+      },
+      {
+        "ru": "объединение в Жетысу в долине Или",
+        "kk": "Жетісудағы Іле аңғарындағы бірлестік",
+        "en": "union in the Ili valley of Zhetysu"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Усуни — объединение в Жетысу в долине Или.",
+      "kk": "Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік.",
+      "en": "Wusun — union in the Ili valley of Zhetysu."
+    }
+  },
+  {
+    "id": "practice-history-2-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Кангюи»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Қаңлылар»",
+      "en": "Which detail belongs on the card «Kangju»"
+    },
+    "options": [
+      {
+        "ru": "племена западного Казахстана, известные античным авторам",
+        "kk": "антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "tribes of western Kazakhstan described by classical authors"
+      },
+      {
+        "ru": "группа саков в остроконечных головных уборах",
+        "kk": "шошақ бөрік киген сақтар тобы",
+        "en": "Saka group known for pointed caps"
+      },
+      {
+        "ru": "объединение в Жетысу в долине Или",
+        "kk": "Жетісудағы Іле аңғарындағы бірлестік",
+        "en": "union in the Ili valley of Zhetysu"
+      },
+      {
+        "ru": "государство на среднем течении Сырдарьи",
+        "kk": "Сырдарияның орта ағысындағы мемлекет",
+        "en": "state on the middle Syr Darya"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Кангюи — государство на среднем течении Сырдарьи.",
+      "kk": "Қаңлылар — Сырдарияның орта ағысындағы мемлекет.",
+      "en": "Kangju — state on the middle Syr Darya."
+    }
+  },
+  {
+    "id": "practice-history-2-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Сарматы»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Сарматтар»",
+      "en": "Which detail belongs on the card «Sarmatians»"
+    },
+    "options": [
+      {
+        "ru": "группа саков в остроконечных головных уборах",
+        "kk": "шошақ бөрік киген сақтар тобы",
+        "en": "Saka group known for pointed caps"
+      },
+      {
+        "ru": "держава во главе с шаньюем Модэ",
+        "kk": "Мөде шаньюй басқарған держава",
+        "en": "empire ruled by Modu Chanyu"
+      },
+      {
+        "ru": "государство на среднем течении Сырдарьи",
+        "kk": "Сырдарияның орта ағысындағы мемлекет",
+        "en": "state on the middle Syr Darya"
+      },
+      {
+        "ru": "племена западного Казахстана, известные античным авторам",
+        "kk": "антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "tribes of western Kazakhstan described by classical authors"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Сарматы — племена западного Казахстана, известные античным авторам.",
+      "kk": "Сарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары.",
+      "en": "Sarmatians — tribes of western Kazakhstan described by classical authors."
+    }
+  },
+  {
+    "id": "practice-history-2-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Хунну»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Ғұндар»",
+      "en": "Which detail belongs on the card «Xiongnu»"
+    },
+    "options": [
+      {
+        "ru": "государство на среднем течении Сырдарьи",
+        "kk": "Сырдарияның орта ағысындағы мемлекет",
+        "en": "state on the middle Syr Darya"
+      },
+      {
+        "ru": "племена западного Казахстана, известные античным авторам",
+        "kk": "антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "tribes of western Kazakhstan described by classical authors"
+      },
+      {
+        "ru": "группа саков в остроконечных головных уборах",
+        "kk": "шошақ бөрік киген сақтар тобы",
+        "en": "Saka group known for pointed caps"
+      },
+      {
+        "ru": "держава во главе с шаньюем Модэ",
+        "kk": "Мөде шаньюй басқарған держава",
+        "en": "empire ruled by Modu Chanyu"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Хунну — держава во главе с шаньюем Модэ.",
+      "kk": "Ғұндар — Мөде шаньюй басқарған держава.",
+      "en": "Xiongnu — empire ruled by Modu Chanyu."
+    }
+  },
+  {
+    "id": "practice-history-2-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «Тиграхауда»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «Тиграхауда»",
+      "en": "Which detail belongs on the card «Tigraxauda»"
+    },
+    "options": [
+      {
+        "ru": "племена западного Казахстана, известные античным авторам",
+        "kk": "антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "tribes of western Kazakhstan described by classical authors"
+      },
+      {
+        "ru": "держава во главе с шаньюем Модэ",
+        "kk": "Мөде шаньюй басқарған держава",
+        "en": "empire ruled by Modu Chanyu"
+      },
+      {
+        "ru": "объединение в Жетысу в долине Или",
+        "kk": "Жетісудағы Іле аңғарындағы бірлестік",
+        "en": "union in the Ili valley of Zhetysu"
+      },
+      {
+        "ru": "группа саков в остроконечных головных уборах",
+        "kk": "шошақ бөрік киген сақтар тобы",
+        "en": "Saka group known for pointed caps"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Тиграхауда — группа саков в остроконечных головных уборах.",
+      "kk": "Тиграхауда — шошақ бөрік киген сақтар тобы.",
+      "en": "Tigraxauda — Saka group known for pointed caps."
+    }
+  }
+]

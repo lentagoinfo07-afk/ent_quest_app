@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-2-12-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «16.12.1991»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «16.12.1991»",
+      "en": "Which detail belongs on the card «16.12.1991»"
+    },
+    "options": [
+      {
+        "ru": "введение тенге в обращение",
+        "kk": "теңгенің айналымға енгізілуі",
+        "en": "introduction of the tenge"
+      },
+      {
+        "ru": "принятие закона о независимости Казахстана",
+        "kk": "Қазақстанның тәуелсіздігі туралы заңның қабылдануы",
+        "en": "adoption of Kazakhstan’s independence law"
+      },
+      {
+        "ru": "принятие Конституции на всенародном референдуме",
+        "kk": "Конституцияның бүкілхалықтық референдумда қабылдануы",
+        "en": "adoption of the Constitution by popular referendum"
+      },
+      {
+        "ru": "вступление Казахстана в ООН",
+        "kk": "Қазақстанның БҰҰ-ға кіруі",
+        "en": "Kazakhstan joining the UN"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "16.12.1991 — принятие закона о независимости Казахстана.",
+      "kk": "16.12.1991 — Қазақстанның тәуелсіздігі туралы заңның қабылдануы.",
+      "en": "16.12.1991 — adoption of Kazakhstan’s independence law."
+    }
+  },
+  {
+    "id": "practice-history-2-12-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «02.03.1992»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «02.03.1992»",
+      "en": "Which detail belongs on the card «02.03.1992»"
+    },
+    "options": [
+      {
+        "ru": "принятие закона о независимости Казахстана",
+        "kk": "Қазақстанның тәуелсіздігі туралы заңның қабылдануы",
+        "en": "adoption of Kazakhstan’s independence law"
+      },
+      {
+        "ru": "вступление Казахстана в ООН",
+        "kk": "Қазақстанның БҰҰ-ға кіруі",
+        "en": "Kazakhstan joining the UN"
+      },
+      {
+        "ru": "принятие Конституции на всенародном референдуме",
+        "kk": "Конституцияның бүкілхалықтық референдумда қабылдануы",
+        "en": "adoption of the Constitution by popular referendum"
+      },
+      {
+        "ru": "принятие первой Конституции независимого Казахстана",
+        "kk": "тәуелсіз Қазақстанның алғашқы Конституциясының қабылдануы",
+        "en": "adoption of independent Kazakhstan’s first Constitution"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "02.03.1992 — вступление Казахстана в ООН.",
+      "kk": "02.03.1992 — Қазақстанның БҰҰ-ға кіруі.",
+      "en": "02.03.1992 — Kazakhstan joining the UN."
+    }
+  },
+  {
+    "id": "practice-history-2-12-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «28.01.1993»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «28.01.1993»",
+      "en": "Which detail belongs on the card «28.01.1993»"
+    },
+    "options": [
+      {
+        "ru": "вступление Казахстана в ООН",
+        "kk": "Қазақстанның БҰҰ-ға кіруі",
+        "en": "Kazakhstan joining the UN"
+      },
+      {
+        "ru": "принятие закона о независимости Казахстана",
+        "kk": "Қазақстанның тәуелсіздігі туралы заңның қабылдануы",
+        "en": "adoption of Kazakhstan’s independence law"
+      },
+      {
+        "ru": "принятие первой Конституции независимого Казахстана",
+        "kk": "тәуелсіз Қазақстанның алғашқы Конституциясының қабылдануы",
+        "en": "adoption of independent Kazakhstan’s first Constitution"
+      },
+      {
+        "ru": "введение тенге в обращение",
+        "kk": "теңгенің айналымға енгізілуі",
+        "en": "introduction of the tenge"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "28.01.1993 — принятие первой Конституции независимого Казахстана.",
+      "kk": "28.01.1993 — тәуелсіз Қазақстанның алғашқы Конституциясының қабылдануы.",
+      "en": "28.01.1993 — adoption of independent Kazakhstan’s first Constitution."
+    }
+  },
+  {
+    "id": "practice-history-2-12-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «15.11.1993»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «15.11.1993»",
+      "en": "Which detail belongs on the card «15.11.1993»"
+    },
+    "options": [
+      {
+        "ru": "вступление Казахстана в ООН",
+        "kk": "Қазақстанның БҰҰ-ға кіруі",
+        "en": "Kazakhstan joining the UN"
+      },
+      {
+        "ru": "принятие закона о независимости Казахстана",
+        "kk": "Қазақстанның тәуелсіздігі туралы заңның қабылдануы",
+        "en": "adoption of Kazakhstan’s independence law"
+      },
+      {
+        "ru": "введение тенге в обращение",
+        "kk": "теңгенің айналымға енгізілуі",
+        "en": "introduction of the tenge"
+      },
+      {
+        "ru": "принятие Конституции на всенародном референдуме",
+        "kk": "Конституцияның бүкілхалықтық референдумда қабылдануы",
+        "en": "adoption of the Constitution by popular referendum"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "15.11.1993 — введение тенге в обращение.",
+      "kk": "15.11.1993 — теңгенің айналымға енгізілуі.",
+      "en": "15.11.1993 — introduction of the tenge."
+    }
+  },
+  {
+    "id": "practice-history-2-12-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что следует указать в карточке «30.08.1995»",
+      "kk": "Карточкаға қай мәлімет сәйкес келеді «30.08.1995»",
+      "en": "Which detail belongs on the card «30.08.1995»"
+    },
+    "options": [
+      {
+        "ru": "принятие первой Конституции независимого Казахстана",
+        "kk": "тәуелсіз Қазақстанның алғашқы Конституциясының қабылдануы",
+        "en": "adoption of independent Kazakhstan’s first Constitution"
+      },
+      {
+        "ru": "вступление Казахстана в ООН",
+        "kk": "Қазақстанның БҰҰ-ға кіруі",
+        "en": "Kazakhstan joining the UN"
+      },
+      {
+        "ru": "принятие Конституции на всенародном референдуме",
+        "kk": "Конституцияның бүкілхалықтық референдумда қабылдануы",
+        "en": "adoption of the Constitution by popular referendum"
+      },
+      {
+        "ru": "принятие закона о независимости Казахстана",
+        "kk": "Қазақстанның тәуелсіздігі туралы заңның қабылдануы",
+        "en": "adoption of Kazakhstan’s independence law"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "30.08.1995 — принятие Конституции на всенародном референдуме.",
+      "kk": "30.08.1995 — Конституцияның бүкілхалықтық референдумда қабылдануы.",
+      "en": "30.08.1995 — adoption of the Constitution by popular referendum."
+    }
+  }
+]
