@@ -1,0 +1,122 @@
+[
+  {
+    "id": "reading-topic-4-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-4",
+    "lessonTitle": {
+      "kk": "Себеп пен салдар",
+      "ru": "Причина и следствие",
+      "en": "Cause and effect"
+    },
+    "tags": [
+      "Себеп пен салдар",
+      "Причина и следствие",
+      "Cause and effect"
+    ],
+    "prompt": {
+      "kk": "Автобус неге бағытын өзгертті?",
+      "ru": "Почему автобус изменил маршрут?",
+      "en": "Why did the bus change route?"
+    },
+    "context": {
+      "title": {
+        "kk": "Себеп пен салдар",
+        "ru": "Причина и следствие",
+        "en": "Cause and effect"
+      },
+      "body": {
+        "kk": "Жаңбырдан кейін көпірге апаратын жолды су басты. Сондықтан автобус басқа көшемен жүрді. Жол ұзарған соң жолаушылар вокзалға он минут кеш жетті.",
+        "ru": "После дождя затопило дорогу к мосту. Поэтому автобус поехал по другой улице. Путь стал длиннее, и пассажиры прибыли на вокзал на десять минут позже.",
+        "en": "Rain flooded the road to the bridge. The bus took another street. The longer route delayed passengers by ten minutes on their way to the station."
+      }
+    },
+    "options": [
+      {
+        "kk": "Көпір бұзылды",
+        "ru": "Мост разрушился",
+        "en": "Bridge collapse"
+      },
+      {
+        "kk": "Жолаушы аз болды",
+        "ru": "Было мало пассажиров",
+        "en": "Few passengers"
+      },
+      {
+        "kk": "Жолды су басты",
+        "ru": "Дорогу затопило",
+        "en": "Road flooding"
+      },
+      {
+        "kk": "Жанармай таусылды",
+        "ru": "Кончилось топливо",
+        "en": "No fuel"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Мәтіндегі дәлел: Жаңбырдан кейін көпірге апаратын жолды су басты.",
+      "ru": "Подсказка в тексте: После дождя затопило дорогу к мосту.",
+      "en": "Evidence: Rain flooded the road to the bridge."
+    }
+  },
+  {
+    "id": "reading-topic-4-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-4",
+    "lessonTitle": {
+      "kk": "Себеп пен салдар",
+      "ru": "Причина и следствие",
+      "en": "Cause and effect"
+    },
+    "tags": [
+      "Себеп пен салдар",
+      "Причина и следствие",
+      "Cause and effect"
+    ],
+    "prompt": {
+      "kk": "Айналма жолдың салдары қандай?",
+      "ru": "К чему привёл объезд?",
+      "en": "What was the result of the detour?"
+    },
+    "context": {
+      "title": {
+        "kk": "Себеп пен салдар",
+        "ru": "Причина и следствие",
+        "en": "Cause and effect"
+      },
+      "body": {
+        "kk": "Жаңбырдан кейін көпірге апаратын жолды су басты. Сондықтан автобус басқа көшемен жүрді. Жол ұзарған соң жолаушылар вокзалға он минут кеш жетті.",
+        "ru": "После дождя затопило дорогу к мосту. Поэтому автобус поехал по другой улице. Путь стал длиннее, и пассажиры прибыли на вокзал на десять минут позже.",
+        "en": "Rain flooded the road to the bridge. The bus took another street. The longer route delayed passengers by ten minutes on their way to the station."
+      }
+    },
+    "options": [
+      {
+        "kk": "Он минут кешікті",
+        "ru": "Опоздали на десять минут",
+        "en": "Ten-minute delay"
+      },
+      {
+        "kk": "Ерте келді",
+        "ru": "Приехали раньше",
+        "en": "Early arrival"
+      },
+      {
+        "kk": "Рейс тоқтады",
+        "ru": "Рейс отменили",
+        "en": "Cancelled trip"
+      },
+      {
+        "kk": "Жол қысқарды",
+        "ru": "Путь сократился",
+        "en": "Shorter route"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Мәтіндегі дәлел: Жол ұзарған соң жолаушылар вокзалға он минут кеш жетті.",
+      "ru": "Подсказка в тексте: Путь стал длиннее, и пассажиры прибыли на вокзал на десять минут позже.",
+      "en": "Evidence: The longer route delayed passengers by ten minutes on their way to the station."
+    }
+  }
+]

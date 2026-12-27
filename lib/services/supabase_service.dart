@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../config/app_config.dart';
 
@@ -50,36 +51,20 @@ class SupabaseService {
     );
   }
 
-  Future<void> signInWithEmail(String email, String password) async {
-    if (!isConfigured) {
-      throw StateError('Supabase keys not configured.');
+  Future<void> login(OAuthProvider provider) async {
+    if (!isConfigured ||
+        ![OAuthProvider.google, OAuthProvider.apple].contains(provider)) {
+      throw StateError('OAuth unavailable');
     }
-    await Supabase.instance.client.auth.signInWithPassword(
-      email: email.trim(),
-      password: password,
+    final opened = await Supabase.instance.client.auth.signInWithOAuth(
+      provider,
+      redirectTo: kIsWeb
+          ? Uri.base.queryParameters['admin'] == '1'
+                ? '${Uri.base.origin}/?admin=1'
+                : Uri.base.origin
+          : 'kz.qadam.app://login-callback/',
     );
-  }
-
-  Future<void> signUpWithEmail(
-    String email,
-    String password,
-    String displayName,
-  ) async {
-    if (!isConfigured) {
-      throw StateError('Supabase keys not configured.');
-    }
-    await Supabase.instance.client.auth.signUp(
-      email: email.trim(),
-      password: password,
-      data: {'full_name': displayName.trim()},
-    );
-  }
-
-  Future<void> signInWithGoogle() async {
-    if (!isConfigured) {
-      throw StateError('Supabase keys not configured.');
-    }
-    await Supabase.instance.client.auth.signInWithOAuth(OAuthProvider.google);
+    if (!opened) throw StateError('OAuth unavailable');
   }
 
   Future<void> signOut() async {

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "reading-topic-1-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-1",
+    "lessonTitle": {
+      "kk": "Негізгі ой",
+      "ru": "Главная мысль",
+      "en": "Main idea"
+    },
+    "tags": [
+      "Негізгі ой",
+      "Главная мысль",
+      "Main idea"
+    ],
+    "prompt": {
+      "kk": "Мәтіннің негізгі ойы қандай?",
+      "ru": "Какова главная мысль?",
+      "en": "What is the main idea?"
+    },
+    "context": {
+      "title": {
+        "kk": "Негізгі ой",
+        "ru": "Главная мысль",
+        "en": "Main idea"
+      },
+      "body": {
+        "kk": "Мектеп ауласында көлеңке аз еді. Оқушылар ағаш отырғызды. Алғашқы жазда көшеттерді кезекпен суарды. Бірнеше жылдан кейін балалар үзілісте сол ағаштардың саясында демалатын болды.",
+        "ru": "Во дворе школы почти не было тени. Ученики посадили деревья. Первое лето они по очереди поливали саженцы. Через несколько лет дети стали отдыхать на переменах в тени этих деревьев.",
+        "en": "The schoolyard had little shade. Pupils planted trees and took turns watering them that first summer. Years later, children spent breaks in the shade of those trees."
+      }
+    },
+    "options": [
+      {
+        "kk": "Аула кеңейді",
+        "ru": "Двор стал шире",
+        "en": "The yard grew wider"
+      },
+      {
+        "kk": "Бірлескен күтім ауланы өзгертті",
+        "ru": "Общий труд изменил двор",
+        "en": "Teamwork improved the yard"
+      },
+      {
+        "kk": "Жаз қысқа болды",
+        "ru": "Лето было коротким",
+        "en": "Summer was short"
+      },
+      {
+        "kk": "Үзіліс ұзарды",
+        "ru": "Перемены стали длиннее",
+        "en": "Breaks grew longer"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Мәтіндегі дәлел: Мектеп ауласында көлеңке аз еді. Оқушылар ағаш отырғызды. Алғашқы жазда көшеттерді кезекпен суарды. Бірнеше жылдан кейін балалар үзілісте сол ағаштардың саясында демалатын болды.",
+      "ru": "Подсказка в тексте: Во дворе школы почти не было тени. Ученики посадили деревья. Первое лето они по очереди поливали саженцы. Через несколько лет дети стали отдыхать на переменах в тени этих деревьев.",
+      "en": "Evidence: The schoolyard had little shade. Pupils planted trees and took turns watering them that first summer. Years later, children spent breaks in the shade of those trees."
+    }
+  },
+  {
+    "id": "reading-topic-1-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-1",
+    "lessonTitle": {
+      "kk": "Негізгі ой",
+      "ru": "Главная мысль",
+      "en": "Main idea"
+    },
+    "tags": [
+      "Негізгі ой",
+      "Главная мысль",
+      "Main idea"
+    ],
+    "prompt": {
+      "kk": "Балалар көшеттерге қалай күтім жасады?",
+      "ru": "Как дети ухаживали за саженцами?",
+      "en": "How did the pupils care for the trees?"
+    },
+    "context": {
+      "title": {
+        "kk": "Негізгі ой",
+        "ru": "Главная мысль",
+        "en": "Main idea"
+      },
+      "body": {
+        "kk": "Мектеп ауласында көлеңке аз еді. Оқушылар ағаш отырғызды. Алғашқы жазда көшеттерді кезекпен суарды. Бірнеше жылдан кейін балалар үзілісте сол ағаштардың саясында демалатын болды.",
+        "ru": "Во дворе школы почти не было тени. Ученики посадили деревья. Первое лето они по очереди поливали саженцы. Через несколько лет дети стали отдыхать на переменах в тени этих деревьев.",
+        "en": "The schoolyard had little shade. Pupils planted trees and took turns watering them that first summer. Years later, children spent breaks in the shade of those trees."
+      }
+    },
+    "options": [
+      {
+        "kk": "Бұтақтарын кесті",
+        "ru": "Обрезали ветви",
+        "en": "Pruned branches"
+      },
+      {
+        "kk": "Орнын ауыстырды",
+        "ru": "Пересаживали",
+        "en": "Moved them"
+      },
+      {
+        "kk": "Қоршау орнатты",
+        "ru": "Поставили ограду",
+        "en": "Built a fence"
+      },
+      {
+        "kk": "Кезекпен суарды",
+        "ru": "Поливали по очереди",
+        "en": "Took turns watering"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Мәтіндегі дәлел: Алғашқы жазда көшеттерді кезекпен суарды.",
+      "ru": "Подсказка в тексте: Первое лето они по очереди поливали саженцы.",
+      "en": "Evidence: Years later, children spent breaks in the shade of those trees."
+    }
+  }
+]

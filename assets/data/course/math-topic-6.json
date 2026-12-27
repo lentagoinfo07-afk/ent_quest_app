@@ -1,0 +1,98 @@
+[
+  {
+    "id": "math-topic-6-q1",
+    "subject": "math",
+    "lessonId": "math-topic-6",
+    "lessonTitle": {
+      "kk": "Периметр мен аудан",
+      "ru": "Периметр и площадь",
+      "en": "Perimeter and area"
+    },
+    "tags": [
+      "Периметр мен аудан",
+      "Периметр и площадь",
+      "Perimeter and area"
+    ],
+    "prompt": {
+      "kk": "Өлшемі 5 × 8 м бақтың периметрі неше метр?",
+      "ru": "Чему равен периметр сада 5 × 8 м в метрах?",
+      "en": "What is the perimeter in metres of a 5 × 8 m garden?"
+    },
+    "options": [
+      {
+        "kk": "26",
+        "ru": "26",
+        "en": "26"
+      },
+      {
+        "kk": "40",
+        "ru": "40",
+        "en": "40"
+      },
+      {
+        "kk": "13",
+        "ru": "13",
+        "en": "13"
+      },
+      {
+        "kk": "30",
+        "ru": "30",
+        "en": "30"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "2 × (5 + 8) = 26",
+      "ru": "2 × (5 + 8) = 26",
+      "en": "2 × (5 + 8) = 26"
+    }
+  },
+  {
+    "id": "math-topic-6-q2",
+    "subject": "math",
+    "lessonId": "math-topic-6",
+    "lessonTitle": {
+      "kk": "Периметр мен аудан",
+      "ru": "Периметр и площадь",
+      "en": "Perimeter and area"
+    },
+    "tags": [
+      "Периметр мен аудан",
+      "Периметр и площадь",
+      "Perimeter and area"
+    ],
+    "prompt": {
+      "kk": "Периметрі 30 м тіктөртбұрыштың бір қабырғасы 6 м. Ауданы неше м²?",
+      "ru": "Периметр прямоугольника 30 м, сторона 6 м. Найди площадь в м².",
+      "en": "A rectangle has perimeter 30 m and one side 6 m. Area in m²?"
+    },
+    "options": [
+      {
+        "kk": "90",
+        "ru": "90",
+        "en": "90"
+      },
+      {
+        "kk": "45",
+        "ru": "45",
+        "en": "45"
+      },
+      {
+        "kk": "54",
+        "ru": "54",
+        "en": "54"
+      },
+      {
+        "kk": "36",
+        "ru": "36",
+        "en": "36"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "(30 ÷ 2 − 6) × 6 = 54",
+      "ru": "(30 ÷ 2 − 6) × 6 = 54",
+      "en": "(30 ÷ 2 − 6) × 6 = 54"
+    }
+  }
+]

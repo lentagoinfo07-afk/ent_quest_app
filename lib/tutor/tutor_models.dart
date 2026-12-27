@@ -36,13 +36,14 @@ class TutorReply {
   const TutorReply({
     required this.text,
     this.source,
+    this.topic,
     this.quiz,
     this.contextId,
     this.blocked = false,
   });
 
   final String text;
-  final String? source;
+  final String? source, topic;
   final TutorQuiz? quiz;
   final String? contextId;
   final bool blocked;
@@ -50,6 +51,7 @@ class TutorReply {
   Map<String, dynamic> toJson() => {
     'text': text,
     'source': source,
+    if (topic != null) 'topic': topic,
     'quiz': quiz?.toJson(),
     'contextId': contextId,
     'blocked': blocked,
@@ -58,6 +60,7 @@ class TutorReply {
   factory TutorReply.fromJson(Map<String, dynamic> json) => TutorReply(
     text: json['text'],
     source: json['source'],
+    topic: json['topic'],
     quiz: json['quiz'] == null ? null : TutorQuiz.fromJson(json['quiz']),
     contextId: json['contextId'],
     blocked: json['blocked'] == true,

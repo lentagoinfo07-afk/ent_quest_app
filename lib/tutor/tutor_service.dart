@@ -22,7 +22,9 @@ class TutorService {
   }) async {
     bool allowed() =>
         !controller.mockExamActive && controller.tutorOwner == owner;
-    if (!allowed()) return null;
+    if (!allowed() || !const {'history', 'math', 'reading'}.contains(subject)) {
+      return null;
+    }
     action = TutorEngine.intentFor(action, message);
     var reply = await _engine.answer(
       subject: subject,
@@ -76,7 +78,12 @@ class TutorService {
               source.isNotEmpty &&
               source.length <= 400 &&
               result['contextId'] == id) {
-            reply = TutorReply(text: text, source: source, contextId: id);
+            reply = TutorReply(
+              text: text,
+              source: source,
+              contextId: id,
+              topic: reply.topic,
+            );
             online = true;
           }
         }

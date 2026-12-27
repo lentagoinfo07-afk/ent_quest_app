@@ -14,29 +14,45 @@ class _Greeting extends StatelessWidget {
     required this.kk,
     required this.online,
     required this.chooseTopic,
+    required this.subject,
   });
   final bool kk, online;
   final VoidCallback chooseTopic;
-
+  final String subject;
   @override
   Widget build(BuildContext context) {
-    final qc = context.qc;
-    final dark = Theme.of(context).brightness == Brightness.dark;
+    final text = switch (subject) {
+      'history' => kk ? 'Тарихты бірге талдайық' : 'Разберём историю',
+      'math' => kk ? 'Есепті бірге шығарайық' : 'Решим задачу',
+      _ => kk ? 'Мәтінді бірге талдайық' : 'Разберём текст',
+    };
     return SteppeLandscape(
       child: LayoutBuilder(
         builder: (context, box) {
-          final small = box.maxWidth < 340;
-          final figure = (box.maxWidth * .38).clamp(95.0, 146.0);
+          final size = box.maxWidth * .36;
           return Stack(
-            alignment: Alignment.centerRight,
             children: [
-              Padding(
-                padding: EdgeInsets.fromLTRB(
-                  small ? 16 : 20,
-                  20,
-                  figure + 12,
-                  22,
+              const Positioned.fill(
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      colors: [
+                        Color(0xff073e36),
+                        Color(0xf5095044),
+                        Color(0x25075044),
+                      ],
+                      stops: [0, .47, 1],
+                    ),
+                  ),
                 ),
+              ),
+              Positioned(
+                right: 3,
+                bottom: 8,
+                child: BarysMascot(mood: BarysMood.greeting, size: size),
+              ),
+              Padding(
+                padding: EdgeInsets.fromLTRB(18, 17, size - 2, 18),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -45,52 +61,50 @@ class _Greeting extends StatelessWidget {
                         Icon(
                           online
                               ? Icons.cloud_done_outlined
-                              : Icons.auto_stories_outlined,
-                          size: 15,
-                          color: qc.accentInk,
+                              : Icons.menu_book_rounded,
+                          size: 16,
+                          color: const Color(0xffc2efd9),
                         ),
                         const SizedBox(width: 6),
                         Flexible(
                           child: Text(
                             online
                                 ? (kk ? 'Онлайн көмек' : 'Онлайн-помощь')
-                                : (kk ? 'Qadam оқу базасы' : 'Материалы Qadam'),
-                            style: TextStyle(
-                              fontSize: 12,
-                              height: 1.2,
+                                : (kk ? 'Qadam сабақтары' : 'Уроки Qadam'),
+                            style: const TextStyle(
+                              color: Color(0xffd5f6e7),
+                              fontSize: 13,
                               fontWeight: FontWeight.w500,
-                              color: qc.accentInk,
                             ),
                           ),
                         ),
                       ],
                     ),
-                    const SizedBox(height: 12),
+                    const SizedBox(height: 10),
                     Text(
-                      kk ? 'Бүгін не\nүйренеміз?' : 'Что сегодня\nразберём?',
+                      text,
                       style: TextStyle(
-                        fontSize: small ? 23 : 27,
-                        height: 1.05,
-                        letterSpacing: -.9,
-                        fontWeight: FontWeight.w700,
-                        color: qc.ink,
+                        fontSize: box.maxWidth < 310 ? 21 : 25,
+                        fontWeight: FontWeight.w800,
+                        letterSpacing: -.7,
+                        height: 1.12,
+                        color: Colors.white,
                       ),
                     ),
                     const SizedBox(height: 16),
                     FilledButton(
+                      onPressed: chooseTopic,
                       style: FilledButton.styleFrom(
-                        foregroundColor: dark ? qc.canvas : Colors.white,
-                        backgroundColor: dark ? qc.accentInk : qc.accent,
-                        padding: EdgeInsets.symmetric(
-                          horizontal: small ? 12 : 16,
-                          vertical: 10,
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 13,
+                          vertical: 12,
                         ),
+                        backgroundColor: const Color(0xffd6fa93),
+                        foregroundColor: const Color(0xff103c2e),
                         shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.circular(14),
                         ),
-                        minimumSize: const Size(0, 44),
                       ),
-                      onPressed: chooseTopic,
                       child: Row(
                         mainAxisSize: MainAxisSize.min,
                         children: [
@@ -98,26 +112,18 @@ class _Greeting extends StatelessWidget {
                             child: Text(
                               kk ? 'Тақырыпты таңда' : 'Выбрать тему',
                               style: const TextStyle(
-                                fontWeight: FontWeight.w600,
                                 fontSize: 14,
-                                height: 1.2,
+                                fontWeight: FontWeight.w700,
                               ),
                             ),
                           ),
-                          if (!small) ...[
-                            const SizedBox(width: 6),
-                            const Icon(Icons.arrow_forward_rounded, size: 17),
-                          ],
+                          const SizedBox(width: 6),
+                          const Icon(Icons.arrow_forward_rounded, size: 17),
                         ],
                       ),
                     ),
                   ],
                 ),
-              ),
-              Positioned(
-                bottom: 6,
-                right: 8,
-                child: BarysMascot(mood: BarysMood.greeting, size: figure),
               ),
             ],
           );
@@ -143,7 +149,8 @@ class _Subjects extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 16),
       child: DecoratedBox(
         decoration: BoxDecoration(
-          border: Border(bottom: BorderSide(color: qc.border)),
+          color: qc.surfaceSoft,
+          borderRadius: BorderRadius.circular(16),
         ),
         child: Row(
           children: [
@@ -153,7 +160,7 @@ class _Subjects extends StatelessWidget {
                 child: Builder(
                   builder: (context) {
                     final selected = id == subject;
-                    final color = qc.subjectColor(id);
+                    final color = qc.accentInk;
                     return Semantics(
                       selected: selected,
                       button: true,
@@ -163,14 +170,13 @@ class _Subjects extends StatelessWidget {
                           duration: MediaQuery.disableAnimationsOf(context)
                               ? Duration.zero
                               : const Duration(milliseconds: 160),
-                          height: 48,
+                          height: 44,
                           alignment: Alignment.center,
                           decoration: BoxDecoration(
-                            border: Border(
-                              bottom: BorderSide(
-                                color: selected ? color : Colors.transparent,
-                                width: 2.5,
-                              ),
+                            color: selected ? qc.surface : Colors.transparent,
+                            borderRadius: BorderRadius.circular(14),
+                            border: Border.all(
+                              color: selected ? qc.border : Colors.transparent,
                             ),
                           ),
                           child: Padding(
@@ -239,11 +245,11 @@ class _TopicRow extends StatelessWidget {
               Expanded(
                 child: Text(
                   label,
-                  maxLines: 1,
+                  maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(
                     color: qc.accentInk,
-                    fontWeight: FontWeight.w500,
+                    fontWeight: FontWeight.w700,
                     fontSize: 14,
                   ),
                 ),
@@ -264,51 +270,96 @@ class _Actions extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final qc = context.qc;
-    Widget button(TutorAction action) {
-      final icon = switch (action) {
-        TutorAction.explain => Icons.lightbulb_outline_rounded,
-        TutorAction.mistake => Icons.manage_search_rounded,
-        TutorAction.example => Icons.edit_note_rounded,
-        TutorAction.quiz => Icons.fact_check_outlined,
-        TutorAction.summary => Icons.notes_rounded,
-        TutorAction.weak => Icons.insights_rounded,
-      };
-      final label = Text(
-        _actionLabel(action, kk),
-        style: TextStyle(
-          color: qc.ink,
-          fontSize: inline ? 13 : 16,
-          height: 1.24,
-          fontWeight: FontWeight.w500,
+    const order = [
+      TutorAction.explain,
+      TutorAction.quiz,
+      TutorAction.example,
+      TutorAction.summary,
+      TutorAction.mistake,
+      TutorAction.weak,
+    ];
+    Widget tile(TutorAction a) {
+      final (icon, color, hint) = switch (a) {
+        TutorAction.explain => (
+          Icons.lightbulb_outline_rounded,
+          qc.accentInk,
+          kk ? 'Қарапайым тілмен' : 'Простыми словами',
         ),
-      );
+        TutorAction.quiz => (
+          Icons.fact_check_outlined,
+          qc.math,
+          kk ? 'Бір сұраққа жауап бер' : 'Один вопрос с разбором',
+        ),
+        TutorAction.example => (
+          Icons.edit_note_rounded,
+          qc.history,
+          kk ? 'Шешу жолын көр' : 'Задача с решением',
+        ),
+        TutorAction.summary => (
+          Icons.notes_rounded,
+          qc.reading,
+          kk ? 'Ең маңызды ойлар' : 'Главное по теме',
+        ),
+        TutorAction.mistake => (
+          Icons.manage_search_rounded,
+          qc.danger,
+          kk ? 'Қай жерде қателестім?' : 'Где я ошибся?',
+        ),
+        TutorAction.weak => (
+          Icons.insights_rounded,
+          qc.accentInk,
+          kk ? 'Нені қайталау керек?' : 'Что ещё повторить?',
+        ),
+      };
       return Material(
-        color: inline ? qc.surfaceSoft : Colors.transparent,
-        borderRadius: BorderRadius.circular(inline ? 18 : 10),
+        color: qc.surface,
+        borderRadius: BorderRadius.circular(18),
+        clipBehavior: Clip.antiAlias,
         child: InkWell(
-          onTap: onTap == null ? null : () => onTap!(action),
-          borderRadius: BorderRadius.circular(inline ? 18 : 10),
-          child: Container(
-            constraints: BoxConstraints(minHeight: inline ? 40 : 52),
-            padding: EdgeInsets.symmetric(
-              horizontal: inline ? 12 : 4,
-              vertical: 8,
-            ),
-            child: Row(
-              mainAxisSize: inline ? MainAxisSize.min : MainAxisSize.max,
+          onTap: onTap == null ? null : () => onTap!(a),
+          child: Padding(
+            padding: const EdgeInsets.all(13),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Icon(icon, size: inline ? 18 : 22, color: qc.accentInk),
-                SizedBox(width: inline ? 8 : 16),
-                if (inline)
-                  label
-                else ...[
-                  Expanded(child: label),
-                  Icon(
-                    Icons.chevron_right_rounded,
-                    size: 21,
-                    color: qc.inkSubtle,
+                Row(
+                  children: [
+                    Container(
+                      width: 32,
+                      height: 32,
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(11),
+                        color: color.withValues(alpha: .11),
+                      ),
+                      child: Icon(icon, color: color, size: 20),
+                    ),
+                    const Spacer(),
+                    Icon(
+                      Icons.north_east_rounded,
+                      size: 15,
+                      color: qc.inkSubtle,
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 9),
+                Text(
+                  _actionLabel(a, kk),
+                  style: TextStyle(
+                    fontWeight: FontWeight.w700,
+                    fontSize: 14,
+                    color: qc.ink,
+                    height: 1.2,
                   ),
-                ],
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  hint,
+                  style: TextStyle(
+                    color: qc.inkMuted,
+                    fontSize: 12,
+                    height: 1.25,
+                  ),
+                ),
               ],
             ),
           ),
@@ -316,24 +367,104 @@ class _Actions extends StatelessWidget {
       );
     }
 
-    if (inline) {
-      return SingleChildScrollView(
-        scrollDirection: Axis.horizontal,
-        padding: const EdgeInsets.symmetric(horizontal: 16),
-        child: Row(
-          spacing: 8,
-          children: TutorAction.values.map(button).toList(),
-        ),
+    if (!inline) {
+      return Column(
+        children: [
+          for (int i = 0; i < order.length; i += 2)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: IntrinsicHeight(
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Expanded(child: tile(order[i])),
+                    const SizedBox(width: 10),
+                    Expanded(child: tile(order[i + 1])),
+                  ],
+                ),
+              ),
+            ),
+        ],
       );
     }
-    return Column(
-      children: [
-        for (final action in TutorAction.values) ...[
-          if (action != TutorAction.values.first)
-            Divider(height: 1, thickness: .75, indent: 42, color: qc.border),
-          button(action),
+    Future<void> more() async {
+      final action = await showModalBottomSheet<TutorAction>(
+        context: context,
+        backgroundColor: qc.canvas,
+        showDragHandle: true,
+        useSafeArea: true,
+        isScrollControlled: true,
+        builder: (ctx) => SafeArea(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  kk ? 'Барыстан сұра' : 'Спросить Барыса',
+                  style: TextStyle(
+                    color: qc.ink,
+                    fontSize: 20,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+                const SizedBox(height: 12),
+                TutorTheme(
+                  child: _Actions(kk: kk, onTap: (a) => Navigator.pop(ctx, a)),
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+      if (action != null && context.mounted) onTap?.call(action);
+    }
+
+    Widget quick(String label, IconData icon, VoidCallback callback) =>
+        Expanded(
+          child: TextButton(
+            onPressed: onTap == null ? null : callback,
+            style: TextButton.styleFrom(
+              backgroundColor: qc.accentSoft,
+              foregroundColor: qc.accentInk,
+              padding: const EdgeInsets.symmetric(horizontal: 9),
+              minimumSize: const Size(0, 42),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(14),
+              ),
+            ),
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Icon(icon, size: 17),
+                  const SizedBox(width: 6),
+                  Text(
+                    label,
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w700,
+                      fontSize: 13,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        );
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16),
+      child: Row(
+        children: [
+          quick(
+            _actionLabel(TutorAction.quiz, kk),
+            Icons.fact_check_outlined,
+            () => onTap?.call(TutorAction.quiz),
+          ),
+          const SizedBox(width: 9),
+          quick(kk ? 'Тағы' : 'Ещё действия', Icons.grid_view_rounded, more),
         ],
-      ],
+      ),
     );
   }
 }
@@ -348,7 +479,7 @@ class _QuestionBubble extends StatelessWidget {
       margin: const EdgeInsets.only(left: 36, top: 4, bottom: 10),
       padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 11),
       decoration: BoxDecoration(
-        color: context.qc.accentSoft,
+        color: context.qc.accent,
         borderRadius: const BorderRadius.only(
           topLeft: Radius.circular(18),
           topRight: Radius.circular(18),
@@ -359,6 +490,7 @@ class _QuestionBubble extends StatelessWidget {
       child: Text(
         text,
         style: const TextStyle(
+          color: Colors.white,
           fontSize: 15,
           height: 1.32,
           fontWeight: FontWeight.w600,
@@ -383,7 +515,12 @@ class _TurnView extends StatelessWidget {
       children: [
         _QuestionBubble(text: turn.question),
         Container(
-          padding: const EdgeInsets.only(top: 4, bottom: 24),
+          decoration: BoxDecoration(
+            color: qc.surface,
+            borderRadius: BorderRadius.circular(21),
+          ),
+          margin: const EdgeInsets.only(bottom: 16),
+          padding: const EdgeInsets.all(15),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
@@ -415,7 +552,7 @@ class _TurnView extends StatelessWidget {
                     ),
                 ],
               ),
-              const SizedBox(height: 7),
+              const SizedBox(height: 12),
               SelectableText(
                 turn.reply.text,
                 style: TextStyle(height: 1.42, fontSize: 16, color: qc.ink),
@@ -517,23 +654,36 @@ class _TurnView extends StatelessWidget {
                 ],
               ],
               if (turn.reply.source != null) ...[
-                const SizedBox(height: 13),
-                Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Icon(
-                      Icons.menu_book_outlined,
-                      size: 16,
-                      color: qc.inkMuted,
+                Divider(height: 24, color: qc.border),
+                ExpansionTile(
+                  key: ValueKey(turn.reply.source),
+                  tilePadding: EdgeInsets.zero,
+                  childrenPadding: const EdgeInsets.only(bottom: 7),
+                  minTileHeight: 36,
+                  shape: const Border(),
+                  collapsedShape: const Border(),
+                  leading: Icon(
+                    Icons.menu_book_outlined,
+                    size: 19,
+                    color: qc.accentInk,
+                  ),
+                  title: Text(
+                    isKk ? 'Дереккөз' : 'Источник',
+                    style: TextStyle(
+                      color: qc.accentInk,
+                      fontSize: 14,
+                      fontWeight: FontWeight.w600,
                     ),
-                    const SizedBox(width: 6),
-                    Expanded(
+                  ),
+                  children: [
+                    Align(
+                      alignment: Alignment.centerLeft,
                       child: Text(
                         turn.reply.source!,
                         style: TextStyle(
-                          fontSize: 12,
-                          height: 1.35,
                           color: qc.inkMuted,
+                          height: 1.45,
+                          fontSize: 13,
                         ),
                       ),
                     ),

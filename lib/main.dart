@@ -1,3 +1,6 @@
+import 'admin_web.dart';
+import 'package:flutter/foundation.dart';
+import 'screens/access.dart';
 import 'package:flutter/material.dart';
 import 'data/i18n.dart';
 import 'screens/exam_screen.dart';
@@ -16,9 +19,19 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final supabase = SupabaseService();
   await supabase.initialize();
-  final controller = QadamController(supabase: supabase);
-  await controller.init();
-  runApp(QadamApp(controller: controller));
+  final studio = kIsWeb && Uri.base.queryParameters['admin'] == '1';
+  if (studio &&
+      !supabase.isConfigured &&
+      const bool.fromEnvironment('QADAM_DEMO')) {
+    runApp(const AdminWeb());
+    return;
+  }
+  runApp(
+    Access(
+      service: supabase,
+      app: (c) => studio ? const AdminWeb() : QadamApp(controller: c),
+    ),
+  );
 }
 
 class QadamApp extends StatelessWidget {
@@ -72,6 +85,21 @@ class _MainShell extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final base = Theme.of(context);
+    return Theme(
+      data: controller.tabIndex == 0 && base.brightness == Brightness.light
+          ? base.copyWith(
+              extensions: [context.qc.home],
+              colorScheme: base.colorScheme.copyWith(
+                primary: context.qc.historyLip,
+              ),
+            )
+          : base,
+      child: Builder(builder: _buildShell),
+    );
+  }
+
+  Widget _buildShell(BuildContext context) {
     final qc = context.qc;
     final c = controller;
     final lang = c.lang;

@@ -4,20 +4,29 @@ import 'models.dart';
 
 class LessonRef {
   LessonRef(this.subject, this.lessonNumber, Map<String, dynamic> data)
-    : id = data['id'],
+    : inline = data['questions'],
+      media = data["media"] ?? <String, dynamic>{},
+      id = data['id'],
       title = LocalizedText.fromJson(data['title']),
       ids = List<String>.from(data['ids']);
+  final List? inline;
+  final Map<String, dynamic> media;
   final String subject, id;
   final int lessonNumber;
   final LocalizedText title;
   final List<String> ids;
 
-  Future<LessonItem> load() async {
+  Future<List> rawQuestions() async {
+    if (inline != null) return inline!;
     final raw = await rootBundle.loadString(
       'assets/data/course/$id.json',
       cache: false,
     );
-    final questions = (jsonDecode(raw) as List)
+    return jsonDecode(raw) as List;
+  }
+
+  Future<LessonItem> load() async {
+    final questions = (await rawQuestions())
         .map((q) => QuestionItem.fromJson(q))
         .toList();
     return LessonItem(
@@ -78,8 +87,10 @@ class ContentBundle {
     ].take(count).toList();
   }
 
-  List<String> mock(Set<String> seen) => [
-    for (final s in subjects) ...sample(subjectIds(s.id), s.entPoints, seen),
+  List<String> mock(Set<String> seen, [Set<String>? selected]) => [
+    for (final s in subjects)
+      if (selected == null || selected.contains(s.id))
+        ...sample(subjectIds(s.id), s.entPoints, seen),
   ];
 }
 
@@ -88,6 +99,10 @@ class ContentRepository {
     final data = jsonDecode(
       await rootBundle.loadString('assets/data/course/index.json'),
     );
+    return parse(data);
+  }
+
+  static ContentBundle parse(Map<String, dynamic> data) {
     return ContentBundle(
       [for (final s in data['subjects']) SubjectMeta.fromJson(s)],
       [for (final section in data['sections']) CourseSection(section)],

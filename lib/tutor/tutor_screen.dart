@@ -222,7 +222,7 @@ class _ChatState extends State<_Chat> {
       if (!valid || turn == null) return;
       if (!turn.reply.blocked && turn.reply.contextId != null) {
         focusId = turn.reply.contextId;
-        topicLabel = turn.reply.source;
+        topicLabel = topicName(turn) ?? topicLabel;
       }
       await history.add(owner, turn);
     } catch (_) {
@@ -239,12 +239,39 @@ class _ChatState extends State<_Chat> {
     }
   }
 
-  Future<void> chooseTopic() async {
+  String? topicName(TutorTurn? turn) {
+    final reply = turn?.reply;
+    if (reply == null) return null;
+    final lesson = c.content!.byQuestion[reply.contextId];
+    if (lesson != null) return lesson.title.of(lang);
+    if (reply.topic != null) return reply.topic;
+    if (reply.contextId?.startsWith('h5:') == true) {
+      final first = reply.text.split('\n').first;
+      if (first.startsWith('§')) return first;
+      return reply.source?.split(' · ').take(2).join(' · ');
+    }
+    return null;
+  }
+
+  Future<void> quickAction(TutorAction action) async {
+    if (focusId == null &&
+        [
+          TutorAction.explain,
+          TutorAction.summary,
+          TutorAction.example,
+        ].contains(action)) {
+      await chooseTopic(action);
+    } else {
+      await send(action);
+    }
+  }
+
+  Future<void> chooseTopic([TutorAction action = TutorAction.explain]) async {
     FocusScope.of(context).unfocus();
     final choice = await _pickTopic(context, c, subject, lang);
     if (!valid || choice == null) return;
     start(topic: choice.$1, label: choice.$2);
-    await send(TutorAction.explain);
+    await send(action);
   }
 
   Future<void> showHistory() async {
@@ -262,7 +289,7 @@ class _ChatState extends State<_Chat> {
       subject = item.subject;
       final last = turns.where((t) => t.reply.contextId != null).lastOrNull;
       focusId = last?.reply.contextId;
-      topicLabel = last?.reply.source;
+      topicLabel = topicName(last);
       error = null;
     });
     revealLastTurn();
@@ -310,7 +337,7 @@ class _ChatState extends State<_Chat> {
                   onPressed: ready
                       ? () => setState(() {
                           lang = kk ? 'ru' : 'kk';
-                          topicLabel = null;
+                          topicLabel = topicName(turns.lastOrNull);
                         })
                       : null,
                   child: Text(
@@ -326,7 +353,7 @@ class _ChatState extends State<_Chat> {
                 IconButton(
                   tooltip: kk ? 'Жаңа диалог' : 'Новый чат',
                   onPressed: ready ? () => start() : null,
-                  icon: const Icon(Icons.edit_square),
+                  icon: const Icon(Icons.add_comment_outlined),
                 ),
               ],
             ),
@@ -343,7 +370,7 @@ class _ChatState extends State<_Chat> {
             ),
             if (empty) const SizedBox(height: 8),
           ],
-          if (!empty && !compact)
+          if (!empty && !keyboard)
             _TopicRow(
               label: topicLabel ?? (kk ? 'Тақырыпты таңда' : 'Выбрать тему'),
               onTap: ready ? chooseTopic : null,
@@ -360,11 +387,12 @@ class _ChatState extends State<_Chat> {
                         _Greeting(
                           kk: kk,
                           online: c.supabase.tutorAvailable,
+                          subject: subject,
                           chooseTopic: chooseTopic,
                         ),
                         const SizedBox(height: 24),
                         Text(
-                          kk ? 'Жылдам көмек' : 'Быстрая помощь',
+                          kk ? 'Қалай көмектесейін?' : 'Чем помочь?',
                           style: TextStyle(
                             fontSize: 18,
                             height: 1.25,
@@ -374,7 +402,7 @@ class _ChatState extends State<_Chat> {
                           ),
                         ),
                         const SizedBox(height: 8),
-                        _Actions(kk: kk, onTap: send),
+                        _Actions(kk: kk, onTap: quickAction),
                       ],
                     ),
                   )
@@ -420,8 +448,8 @@ class _ChatState extends State<_Chat> {
               padding: const EdgeInsets.symmetric(horizontal: 14),
               child: Text(error!, style: TextStyle(color: qc.danger)),
             ),
-          if (!empty && !compact)
-            _Actions(kk: kk, onTap: ready ? send : null, inline: true),
+          if (!empty && !keyboard)
+            _Actions(kk: kk, onTap: ready ? quickAction : null, inline: true),
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
             child: TextField(
@@ -437,18 +465,18 @@ class _ChatState extends State<_Chat> {
                 filled: true,
                 fillColor: qc.surface,
                 counterText: '',
-                hintText: kk ? 'Сұрағыңды жаз…' : 'Задай вопрос…',
+                hintText: kk ? 'Сұрағыңды жаз…' : 'Напиши свой вопрос…',
                 hintStyle: TextStyle(color: qc.inkMuted),
                 contentPadding: const EdgeInsets.symmetric(
                   horizontal: 16,
                   vertical: 14,
                 ),
                 enabledBorder: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(28),
+                  borderRadius: BorderRadius.circular(19),
                   borderSide: BorderSide(color: qc.borderStrong),
                 ),
                 border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(28),
+                  borderRadius: BorderRadius.circular(19),
                 ),
                 suffixIcon: Padding(
                   padding: const EdgeInsets.all(5),
@@ -461,7 +489,7 @@ class _ChatState extends State<_Chat> {
                     onPressed: ready
                         ? () => send(TutorAction.explain, message: input.text)
                         : null,
-                    icon: const Icon(Icons.arrow_upward_rounded, size: 22),
+                    icon: const Icon(Icons.send_rounded, size: 22),
                   ),
                 ),
               ),

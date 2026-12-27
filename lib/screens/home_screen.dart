@@ -37,8 +37,37 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
+  Future<Map<String, dynamic>>? book;
+  String? bookLang;
+  int? chapterIndex = 0;
   @override
   Widget build(BuildContext context) {
+    final c = widget.controller;
+    if (bookLang != c.lang || book == null) {
+      bookLang = c.lang;
+      book = loadHistoryBook(c, c.lang == 'kk', () => mounted);
+    }
+    return FutureBuilder<Map<String, dynamic>>(
+      future: book,
+      builder: (context, snapshot) {
+        if (snapshot.hasError) return _home(context, [], retry: true);
+        if (!snapshot.hasData && c.activeSubject == 'history') {
+          return const Center(child: CircularProgressIndicator());
+        }
+        return _home(
+          context,
+          (snapshot.data?['items'] as List?)?.cast<Map<String, dynamic>>() ??
+              [],
+        );
+      },
+    );
+  }
+
+  Widget _home(
+    BuildContext context,
+    List<Map<String, dynamic>> all, {
+    bool retry = false,
+  }) {
     final qc = context.qc;
     final c = widget.controller;
     final bundle = c.content!;
@@ -52,18 +81,62 @@ class _HomeScreenState extends State<HomeScreen> {
       (l) => !c.completedLessons.containsKey(l.id),
       orElse: () => units.last,
     );
-    final count = lesson.ids.length;
-    final minutes = (count * .6).ceil();
-    bool unlocked(int i) =>
-        i <= units.indexOf(lesson) ||
-        c.completedLessons.containsKey(units[i].id);
-    final record = c.completedLessons[lesson.id];
 
-    final color = qc.subjectColor(id);
-    final lip = qc.subjectLip(id);
+    final chapters = id == 'history'
+        ? all.map((t) => t['chapter'] as String).toSet().toList()
+        : <String>[];
+    final chapter = chapterIndex != null && chapterIndex! < chapters.length
+        ? chapters[chapterIndex!]
+        : null;
+    final topics = all.where((t) => t['chapter'] == chapter).toList();
+    final history = topics.isNotEmpty;
+    bool read(Map<String, dynamic> t) =>
+        c.studiedHistory5.contains(t['number']);
+    final next = topics.indexWhere((t) => !read(t));
+    final currentIndex = history
+        ? (next < 0 ? topics.length - 1 : next)
+        : units.indexOf(lesson);
+    final current = history ? topics[currentIndex] : null;
+    final count = current == null
+        ? lesson.ids.length
+        : (current['quiz'] as List).length;
+    final minutes = (count * .6).ceil();
+    final length = history ? topics.length : units.length;
+    bool done(int i) =>
+        history ? read(topics[i]) : c.completedLessons.containsKey(units[i].id);
+    bool unlocked(int i) =>
+        history ||
+        units[i].id.startsWith('$id-topic-') ||
+        i <= currentIndex ||
+        done(i);
+    int stars(int i) {
+      if (!history) return c.completedLessons[units[i].id]?.stars ?? 0;
+      final t = topics[i];
+      final number = t['number'];
+      final n = (t['quiz'] as List).length;
+      final correct = List.generate(
+        n,
+        (j) => c.history5Answers['$number:$j'] == true,
+      ).where((v) => v).length;
+      return (correct * 3 / n).round();
+    }
+
+    void open(int i) {
+      if (history) {
+        openHistoryTopic(context, c, topics[i]);
+      } else {
+        openLesson(context, c, units[i]);
+      }
+    }
+
+    final multiline = history || id != 'history';
+    final orange =
+        id == 'history' && Theme.of(context).brightness == Brightness.light;
+    final color = orange ? qc.accent : qc.subjectColor(id);
+    final lip = orange ? qc.accentLip : qc.subjectLip(id);
     final parts = c.unlockedYurtParts;
     final errors = c.mistakes.length;
-    void start() => openLesson(context, c, lesson);
+    void start() => open(currentIndex);
     Widget badge(String text) => Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
       decoration: BoxDecoration(
@@ -88,11 +161,21 @@ class _HomeScreenState extends State<HomeScreen> {
                       child: Builder(
                         builder: (_) {
                           final active = id == subject.id;
-                          final done = c.completedLessonsForSubject(subject.id);
-                          final total = bundle.lessons
-                              .where((l) => l.subject == subject.id)
-                              .length;
-                          final shade = qc.subjectColor(subject.id);
+                          final topicTab =
+                              chapterIndex != null &&
+                              all.isNotEmpty &&
+                              subject.id == 'history';
+                          final done = topicTab
+                              ? all.where(read).length
+                              : c.completedLessonsForSubject(subject.id);
+                          final total = topicTab
+                              ? all.length
+                              : bundle.lessons
+                                    .where((l) => l.subject == subject.id)
+                                    .length;
+                          final shade = active
+                              ? color
+                              : qc.subjectColor(subject.id);
                           final ink = active ? Colors.white : qc.inkMuted;
                           return TactileButton(
                             lipHeight: 0,
@@ -100,9 +183,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             radius: 16,
                             padding: const EdgeInsets.symmetric(horizontal: 9),
                             backgroundColor: active ? shade : qc.surface,
-                            lipColor: active
-                                ? qc.subjectLip(subject.id)
-                                : qc.borderStrong,
+                            lipColor: active ? lip : qc.borderStrong,
                             borderColor: active ? shade : qc.border,
                             onPressed: () => c.setSubject(subject.id),
                             child: Column(
@@ -136,8 +217,14 @@ class _HomeScreenState extends State<HomeScreen> {
                                       child: FittedBox(
                                         fit: BoxFit.scaleDown,
                                         child: Text(
-                                          AppCopy.ptsShort(lang, subject.entPoints),
-                                          style: monoStyle(size: 11, color: ink),
+                                          AppCopy.ptsShort(
+                                            lang,
+                                            subject.entPoints,
+                                          ),
+                                          style: monoStyle(
+                                            size: 11,
+                                            color: ink,
+                                          ),
                                         ),
                                       ),
                                     ),
@@ -162,44 +249,24 @@ class _HomeScreenState extends State<HomeScreen> {
                 ],
               ),
               const SizedBox(height: 14),
-              if (id == 'history') ...[
-                TactileButton(
-                  lipHeight: 0,
-                  backgroundColor: qc.surface,
-                  lipColor: qc.borderStrong,
-                  borderColor: qc.border,
-                  onPressed: () => Navigator.push(
-                    context,
-                    MaterialPageRoute<void>(
-                      builder: (_) => History5Screen(controller: c),
+              if (retry && id == 'history')
+                TextButton.icon(
+                  onPressed: () => setState(() => book = null),
+                  icon: const Icon(Icons.refresh),
+                  label: Text(
+                    tr(
+                      'Тақырыптарды қайта жүктеу',
+                      'Загрузить темы заново',
+                      'Reload topics',
                     ),
                   ),
-                  child: Row(
-                    children: [
-                      Icon(Icons.menu_book_rounded, color: qc.history),
-                      const SizedBox(width: 10),
-                      Expanded(
-                        child: Text(
-                          tr(
-                            '5-сынып · Параграфтар',
-                            '5 класс · База параграфов',
-                            'Grade 5 · Textbook (RU)',
-                          ),
-                          style: const TextStyle(fontWeight: FontWeight.w700),
-                        ),
-                      ),
-                      Icon(Icons.chevron_right, color: qc.inkMuted),
-                    ],
-                  ),
                 ),
-                const SizedBox(height: 12),
-              ],
               AnimatedSwitcher(
                 duration: MediaQuery.disableAnimationsOf(context)
                     ? Duration.zero
                     : const Duration(milliseconds: 220),
                 child: Container(
-                  key: ValueKey(lesson.id),
+                  key: ValueKey(current?['number'] ?? lesson.id),
                   padding: const EdgeInsets.fromLTRB(15, 14, 15, 18),
                   decoration: BoxDecoration(
                     color: color,
@@ -221,7 +288,9 @@ class _HomeScreenState extends State<HomeScreen> {
                                     badge(
                                       AppCopy.lessonNum(
                                         lang,
-                                        lesson.lessonNumber,
+                                        history
+                                            ? currentIndex + 1
+                                            : lesson.lessonNumber,
                                       ),
                                     ),
                                     badge(AppCopy.subjectShort(lang, id)),
@@ -229,7 +298,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                 ),
                                 const SizedBox(height: 6),
                                 Text(
-                                  lesson.title.of(lang),
+                                  current?['title'] ?? lesson.title.of(lang),
                                   style: const TextStyle(
                                     color: Colors.white,
                                     fontSize: 19,
@@ -281,7 +350,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             const SizedBox(width: 6),
                             Flexible(
                               child: Text(
-                                record == null
+                                !done(currentIndex)
                                     ? tr(
                                         'Сабақты бастау',
                                         'Начать урок',
@@ -317,7 +386,11 @@ class _HomeScreenState extends State<HomeScreen> {
                 borderColor: qc.border,
                 child: Row(
                   children: [
-                    const BarysMascot(mood: BarysMood.greeting, interactive: false, size: 44),
+                    const BarysMascot(
+                      mood: BarysMood.greeting,
+                      interactive: false,
+                      size: 44,
+                    ),
                     const SizedBox(width: 10),
                     Expanded(
                       child: Column(
@@ -426,10 +499,10 @@ class _HomeScreenState extends State<HomeScreen> {
                           ? Duration.zero
                           : const Duration(milliseconds: 360),
                       child: Align(
-                        key: ValueKey(section.id),
+                        key: ValueKey(chapter ?? section.id),
                         alignment: Alignment.centerLeft,
                         child: Text(
-                          section.title.of(lang),
+                          chapter ?? section.title.of(lang),
                           style: TextStyle(
                             fontWeight: FontWeight.w700,
                             color: color,
@@ -439,55 +512,82 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     ),
                   ),
-                  TextButton(
-                    onPressed: () {
-                      final list = bundle.forSubject(id);
-                      showModalBottomSheet<void>(
-                        context: context,
-                        useSafeArea: true,
-                        builder: (sheet) => ListView.builder(
-                          padding: const EdgeInsets.symmetric(vertical: 18),
-                          itemCount: list.length,
-                          itemBuilder: (_, index) {
-                            final item = list[index];
-                            final done = item.lessons
-                                .where(
-                                  (l) => c.completedLessons.containsKey(l.id),
-                                )
-                                .length;
-                            return ListTile(
-                              selected: item == section,
-                              leading: Icon(
-                                c.complete(item)
-                                    ? Icons.check_circle
-                                    : Icons.menu_book_outlined,
-                              ),
-                              title: Text(item.title.of(lang)),
-                              trailing: Text('$done/${item.lessons.length}'),
-                              onTap: () {
-                                c.selectSection(item);
-                                Navigator.pop(sheet);
-                              },
-                            );
-                          },
-                        ),
-                      );
-                    },
-                    child: Text(tr('Бөлімдер', 'Все разделы', 'All sections')),
-                  ),
+                  if (chapters.isNotEmpty || bundle.forSubject(id).length > 1)
+                    TextButton(
+                      onPressed: () {
+                        final list = bundle.forSubject(id);
+                        showModalBottomSheet<void>(
+                          context: context,
+                          useSafeArea: true,
+                          builder: (sheet) => ListView.builder(
+                            padding: const EdgeInsets.symmetric(vertical: 18),
+                            itemCount: chapters.length + list.length,
+                            itemBuilder: (_, index) {
+                              if (index < chapters.length) {
+                                final group = all.where(
+                                  (t) => t['chapter'] == chapters[index],
+                                );
+                                final studied = group.where(read).length;
+                                final total = group.length;
+                                return ListTile(
+                                  selected: chapter == chapters[index],
+                                  leading: Icon(
+                                    studied == total
+                                        ? Icons.check_circle
+                                        : Icons.menu_book_outlined,
+                                  ),
+                                  title: Text(chapters[index]),
+                                  trailing: Text('$studied/$total'),
+                                  onTap: () {
+                                    setState(() => chapterIndex = index);
+                                    Navigator.pop(sheet);
+                                  },
+                                );
+                              }
+                              final item = list[index - chapters.length];
+                              final done = item.lessons
+                                  .where(
+                                    (l) => c.completedLessons.containsKey(l.id),
+                                  )
+                                  .length;
+                              return ListTile(
+                                selected: !history && item == section,
+                                leading: Icon(
+                                  c.complete(item)
+                                      ? Icons.check_circle
+                                      : Icons.menu_book_outlined,
+                                ),
+                                title: Text(item.title.of(lang)),
+                                trailing: Text('$done/${item.lessons.length}'),
+                                onTap: () {
+                                  if (id == 'history') {
+                                    setState(() => chapterIndex = null);
+                                  }
+                                  c.selectSection(item);
+                                  Navigator.pop(sheet);
+                                },
+                              );
+                            },
+                          ),
+                        );
+                      },
+                      child: Text(
+                        tr('Бөлімдер', 'Все разделы', 'All sections'),
+                      ),
+                    ),
                 ],
               ),
               const SizedBox(height: 8),
-              for (int i = 0; i < units.length; i++)
+              for (int i = 0; i < length; i++)
                 Stack(
                   clipBehavior: Clip.none,
                   children: [
-                    if (i < units.length - 1)
+                    if (i < length - 1)
                       Positioned(
                         left: 0,
                         top: 30,
                         width: 75,
-                        height: 76,
+                        height: multiline ? 94 : 76,
                         child: CustomPaint(
                           painter: ZigzagSegmentPainter(
                             fromX: i.isEven ? 33 : 55,
@@ -510,26 +610,24 @@ class _HomeScreenState extends State<HomeScreen> {
                                 ? qc.accentLip
                                 : qc.borderStrong,
                             icon: LessonGlyph(
-                              key: ValueKey(units[i].id),
+                              key: ValueKey(
+                                history ? topics[i]['number'] : units[i].id,
+                              ),
                               open: unlocked(i),
-                              done: c.completedLessons.containsKey(units[i].id),
+                              done: done(i),
                             ),
-                            onTap: unlocked(i)
-                                ? () => openLesson(context, c, units[i])
-                                : null,
+                            onTap: unlocked(i) ? () => open(i) : null,
                           ),
                           const SizedBox(width: 18),
                           Expanded(
                             child: TactileButton(
                               lipHeight: 0,
-                              height: 62,
+                              height: multiline ? 80 : 62,
                               radius: 18,
                               padding: const EdgeInsets.symmetric(
                                 horizontal: 12,
                               ),
-                              onPressed: unlocked(i)
-                                  ? () => openLesson(context, c, units[i])
-                                  : null,
+                              onPressed: unlocked(i) ? () => open(i) : null,
                               backgroundColor: qc.surface,
                               lipColor: qc.borderStrong,
                               borderColor: qc.border,
@@ -550,13 +648,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                       ),
                                       const Spacer(),
                                       if (unlocked(i))
-                                        StarsRow(
-                                          stars:
-                                              c
-                                                  .completedLessons[units[i].id]
-                                                  ?.stars ??
-                                              0,
-                                        )
+                                        StarsRow(stars: stars(i))
                                       else
                                         Text(
                                           tr('Жабық', 'Закрыт', 'Locked'),
@@ -569,8 +661,10 @@ class _HomeScreenState extends State<HomeScreen> {
                                   ),
                                   const SizedBox(height: 3),
                                   Text(
-                                    units[i].title.of(lang),
-                                    maxLines: 1,
+                                    history
+                                        ? topics[i]['title']
+                                        : units[i].title.of(lang),
+                                    maxLines: multiline ? 2 : 1,
                                     overflow: TextOverflow.ellipsis,
                                     style: TextStyle(
                                       fontSize: 15,
@@ -590,7 +684,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                   ],
                 ),
-              if (c.complete(section))
+              if (history ? next < 0 : c.complete(section))
                 OutlinedButton.icon(
                   onPressed: () => c.setTab(1),
                   icon: const Icon(Icons.fact_check_outlined),

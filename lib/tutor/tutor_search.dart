@@ -34,13 +34,7 @@ Future<List<_Entry>> _loadEntries(
   );
   final sections = await Future.wait(
     lessons.map((lesson) async {
-      final data =
-          jsonDecode(
-                await rootBundle.loadString(
-                  'assets/data/course/${lesson.id}.json',
-                ),
-              )
-              as List;
+      final data = await lesson.rawQuestions();
       return data.map((item) {
         final q = QuestionItem.fromJson(item);
         if (q.subject != subject || !lesson.ids.contains(q.id)) {
@@ -90,8 +84,8 @@ Future<List<_Entry>> _loadEntries(
       final group = "h5:${topic['number']}";
       final title = "§ ${topic['number']} · ${topic['title']}";
       final reference = kk
-          ? "5-сынып · § ${topic['number']} · ${topic['page']}-бет"
-          : "5 класс · § ${topic['number']} · с. ${topic['page']}";
+          ? "§ ${topic['number']} · ${topic['page']}-бет"
+          : "§ ${topic['number']} · с. ${topic['page']}";
       for (final (i, q) in (topic['quiz'] as List).indexed) {
         final options = List<String>.from(q['options']);
         final correct = options.indexOf(q['correct']);
@@ -120,7 +114,7 @@ Future<List<_Entry>> _loadEntries(
 
 final _word = RegExp(r'[\p{L}\p{N}]+', unicode: true);
 final _noise = RegExp(
-  r'^(как|како[йемгую].*|когда|почему|где|кто|что|про|мне|кем|это|был.*|год[ауыеов]*|век[еау]?|'
+  r'^(как|каков.*|како[йемгую].*|когда|почему|где|кто|что|про|мне|кем|это|был.*|год[ауыеов]*|век[еау]?|'
   r'расскаж.*|приведи|объясн.*|просты.*|словами|пример.*|конспект.*|кратк.*|дай|'
   r'проверь|меня|задай|тест.*|подробн.*|пожалуйста|покаж.*|разбери|ошибк.*|'
   r'случил.*|произошл.*|состоял.*|такой|такая|сколько|қанша|неше|болды|болған|'

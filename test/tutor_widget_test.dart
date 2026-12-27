@@ -185,11 +185,33 @@ void main() {
       expect(reply.blocked, isFalse);
       expect(reply.contextId, startsWith('h5:1'));
       expect(reply.source, contains('§ 1'));
+      expect(find.text(reply.topic!), findsOneWidget);
+      expect(find.text(reply.source!), findsNothing);
+      await _tap(t, find.text('Дереккөз'));
+      expect(find.text(reply.source!), findsOneWidget);
+      await _tap(t, find.text('Тағы'));
+      expect(find.text('Қысқаша конспект'), findsOneWidget);
+      await _tap(t, find.text('Қысқаша конспект'));
       expect(
-        t.widget<SelectableText>(find.byType(SelectableText)).data,
-        reply.text,
+        c.tutorHistory.turns(c.tutorOwner).last.reply.contextId,
+        startsWith('h5:1'),
       );
       await t.pumpWidget(const SizedBox());
     },
   );
+  testWidgets('Topic picker opens before the first explanation', (t) async {
+    final c = await _setup(t);
+    c.tabIndex = 2;
+    await t.pumpWidget(QadamApp(controller: c));
+    await t.pump();
+    await _tap(t, find.text('Түсіндір'));
+    expect(c.tutorHistory.turns(c.tutorOwner), isEmpty);
+    await _tap(t, find.byType(ListTile).first);
+    final reply = c.tutorHistory.turns(c.tutorOwner).single.reply;
+    expect(
+      t.widget<SelectableText>(find.byType(SelectableText)).data,
+      reply.text,
+    );
+    await t.pumpWidget(const SizedBox());
+  });
 }

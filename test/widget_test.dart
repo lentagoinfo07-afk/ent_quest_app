@@ -80,7 +80,7 @@ void main() {
       await restored.resetAllProgress();
       expect(restored.studiedHistory5, isEmpty);
       expect(restored.history5Answers, isEmpty);
-    expect(restored.dailyAnswers, isEmpty);
+      expect(restored.dailyAnswers, isEmpty);
     },
   );
 
@@ -178,16 +178,24 @@ void main() {
   );
 
   test(
-    'bundles 8 lessons x 5 items and 40 unique exam items (20+10+10)',
+    'bundles topic and review lessons and samples 40 unique exam items (20+10+10)',
     () async {
       final bundle = await ContentRepository.load();
 
       expect(bundle.subjects.length, 3);
-      expect(bundle.lessons.length, 8);
+      expect(bundle.lessons.where((l) => l.subject == 'math'), hasLength(12));
+      expect(bundle.lessons.where((l) => l.subject == 'reading'), hasLength(8));
+      expect(bundle.byQuestion, hasLength(72));
       for (final lesson in bundle.lessons) {
         final loaded = await lesson.load();
         expect(loaded.questions.map((q) => q.id), lesson.ids);
-        expect(loaded.questions.length, 5);
+        expect(loaded.questions.length, lesson.id.contains('-topic-') ? 2 : 5);
+        for (final q in loaded.questions) {
+          for (final lang in ['kk', 'ru', 'en']) {
+            expect(q.options.map((o) => o.of(lang)).toSet(), hasLength(4));
+            expect(q.explanation.of(lang), isNotEmpty);
+          }
+        }
       }
 
       final examQuestions = await bundle.questions(bundle.mock({}));

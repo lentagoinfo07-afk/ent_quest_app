@@ -33,6 +33,7 @@ function call(
     quota?: string;
     lock?: boolean;
     selection?: unknown;
+    safe?: boolean;
   } = {},
 ) {
   const calls: string[] = [];
@@ -66,6 +67,17 @@ function call(
         !body.store && body.max_output_tokens <= 250 &&
           body.text.format.strict && !String(init.body).includes("mock-id"),
       );
+      if (body.text.format.name.endsWith("hint")) {
+        const input = JSON.parse(body.input);
+        assert(
+          Object.keys(input).every((k) =>
+            ["lang", "subject", "prompt", "passage", "candidate"].includes(k)
+          ),
+        );
+        assert(
+          input.prompt && !input.options && !input.explanation && !input.answer,
+        );
+      }
       result = {
         status: "completed",
         output: [{
@@ -73,7 +85,9 @@ function call(
           content: [{
             type: "output_text",
             text: JSON.stringify(
-              options.selection ?? { selection: "his-1", aid: "term" },
+              body.text.format.name === "review_hint"
+                ? { safe: options.safe }
+                : options.selection ?? { selection: "his-1", aid: "term" },
             ),
           }],
         }],
@@ -95,7 +109,7 @@ function call(
 Deno.test("Server packages only bilingual course and grade-five material", () => {
   for (const lang of ["kk", "ru"] as const) {
     const inLanguage = corpus.filter((e) => e.lang === lang);
-    assert(inLanguage.length === 142);
+    assert(inLanguage.length === 174);
     for (const row of inLanguage) {
       assert(!prohibited(row.explanation) && !prohibited(row.prompt), row.id);
       const q = {
@@ -228,5 +242,55 @@ Deno.test("Reject forged provider text, cross-subject IDs and fabricated referen
     const response = await call({ selection }).request(base);
     const body = await response.json();
     assert(body.blocked && !body.text.includes("not evidence") && !body.source);
+  }
+});
+
+Deno.test("Hints require verified question IDs, safe generation, review and a final mock check", async () => {
+  const q = {
+    ...base,
+    action: "hint",
+    message: "",
+    subject: "math",
+    contextId: "math-topic-1-q1",
+  };
+  const hint = "Жеңілдікті қай бағадан есептейсің?";
+  assert(
+    !validQuery({ ...q, picked: "600" }) &&
+      !validQuery({ ...q, message: "solve" }),
+  );
+  for (const row of corpus.filter((r) => r.options)) {
+    assert(
+      validQuery({
+        ...q,
+        subject: row.subject,
+        lang: row.lang,
+        contextId: row.id,
+      }),
+      row.id,
+    );
+  }
+  for (const safe of [true, false]) {
+    const { request, calls } = call({ selection: { hint }, safe });
+    const result = await (await request(q)).json();
+    assert(
+      safe
+        ? result.hint === hint && calls.at(-1)?.endsWith("barys_check")
+        : result.blocked && !result.hint,
+    );
+  }
+  const locked = call({ selection: { hint }, safe: true, lock: true });
+  assert((await (await locked.request(q)).json()).blocked);
+  for (
+    const leak of [
+      "Жауапты бірден айтайын ба?",
+      "Жаңа баға 600 теңге ме?",
+      "Тас қырғышты қарастырдың ба?",
+    ]
+  ) {
+    const { request, calls } = call({ selection: { hint: leak }, safe: true });
+    const result =
+      await (await request({ ...q, subject: "history", contextId: "h5:1:0" }))
+        .json();
+    assert(result.blocked && !result.hint && calls.length === 3);
   }
 });

@@ -1,12 +1,143 @@
+import '../data/i18n.dart';
+import '../data/history_topics.dart';
 import '../widgets/tactile_widgets.dart';
-import '../widgets/option_button.dart';
-import '../widgets/barys_mascot.dart';
-import 'dart:convert';
+import '../widgets/lesson_runner.dart';
+import '../data/models.dart';
+import '../widgets/lesson_results.dart';
+import 'study.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import '../state/qadam_controller.dart';
 import '../theme/qadam_theme.dart';
 import '../tutor/tutor_entry.dart';
+
+Future<Map<String, dynamic>> loadHistoryBook(
+  QadamController controller,
+  bool kk,
+  bool Function() active,
+) async {
+  final data = await historyBook(controller.content?.lessons ?? [], kk);
+  final counts = <String, int>{};
+  for (final topic in data['items'] as List) {
+    topic['lessonNumber'] = counts.update(
+      topic['chapter'],
+      (n) => n + 1,
+      ifAbsent: () => 1,
+    );
+  }
+  if (active()) {
+    controller.restoreHistory5Topics({
+      for (final item in data['items'] as List)
+        item['number'] as String: (item['quiz'] as List).length,
+    });
+  }
+  return data;
+}
+
+List<_Question> _topicQuiz(Map<String, dynamic> t) => [
+  for (final e in (t['quiz'] as List).indexed)
+    _Question(
+      t['number'],
+      t['lessonNumber'],
+      t['chapter'],
+      e.$1,
+      (t['quiz'] as List).length,
+      e.$2,
+      t['answer'],
+    ),
+];
+void _startTest(
+  BuildContext context,
+  QadamController controller,
+  String title,
+  List<_Question> questions,
+) {
+  final flat = FlatControls.of(context);
+  final test = _Test(
+    controller: controller,
+    title: title,
+    questions: questions,
+  );
+  Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (_) => flat ? FlatControls(child: test) : test,
+    ),
+  );
+}
+
+void openHistoryTopic(
+  BuildContext context,
+  QadamController c,
+  Map<String, dynamic> topic,
+) {
+  final kk = c.lang == 'kk';
+  final quiz = _topicQuiz(topic);
+  final String number = topic['number'];
+
+  final media =
+      c.historyMedia[historyMediaId(number)]?['media']?[kk ? 'kk' : 'ru'];
+  final description = (media?['description'] as String?)?.trim() ?? '';
+  final read = c.studiedHistory5.contains(number);
+  final score = quiz.where((q) => c.history5Answers[q.id] == true).length;
+  final flat = FlatControls.of(context);
+  final test = _Test(controller: c, title: topic['title'], questions: quiz);
+  final lesson = StudyPage(
+    lang: kk ? 'kk' : 'ru',
+    subject: 'history',
+    heading: topic['title'],
+    label: AppCopy.lessonNum(c.lang, topic['lessonNumber']),
+    video: media?['video'] ?? '',
+    count: quiz.length,
+    repeat: read,
+    blocks: [
+      if (description.isNotEmpty)
+        (kk ? 'Негізгі ақпарат' : 'Основной материал', description),
+      if (description != topic['answer'])
+        (topic['question'] as String, topic['answer'] as String),
+    ],
+    quiz: flat ? FlatControls(child: test) : test,
+    afterNotes: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        AskBarysButton(
+          controller: c,
+          subject: 'history',
+          contextId: topic['contextId'] ?? 'h5:$number',
+        ),
+        const SizedBox(height: 8),
+        Row(
+          children: [
+            Icon(
+              read ? Icons.check_circle_rounded : Icons.quiz_outlined,
+              size: 19,
+              color: context.qc.accentInk,
+            ),
+            const SizedBox(width: 8),
+            Expanded(
+              child: Text(
+                read
+                    ? (kk
+                          ? 'Оқылды · Дұрыс жауаптар: $score/${quiz.length}'
+                          : 'Прочитано · Верно: $score/${quiz.length}')
+                    : (kk
+                          ? 'Тесттен кейін «Оқылды» белгісі қойылады.'
+                          : 'После теста тема будет отмечена как прочитанная.'),
+                style: TextStyle(fontSize: 13, color: context.qc.inkMuted),
+              ),
+            ),
+          ],
+        ),
+      ],
+    ),
+  );
+  Navigator.push(
+    context,
+    MaterialPageRoute<void>(
+      builder: (_) => flat ? FlatControls(child: lesson) : lesson,
+    ),
+  );
+}
 
 class History5Screen extends StatefulWidget {
   const History5Screen({super.key, required this.controller});
@@ -17,28 +148,19 @@ class History5Screen extends StatefulWidget {
 
 class _History5ScreenState extends State<History5Screen> {
   bool get kk => widget.controller.lang == 'kk';
-  late final book = rootBundle
-      .loadString(
-        kk ? 'assets/data/history5_kk.json' : 'assets/data/history5.json',
-      )
-      .then((raw) {
-        final data = jsonDecode(raw) as Map<String, dynamic>;
-        if (mounted) {
-          widget.controller.restoreHistory5Topics({
-            for (final item in data['items'] as List)
-              item['number'] as String: (item['quiz'] as List).length,
-          });
-        }
-        return data;
-      });
+  late final book = loadHistoryBook(widget.controller, kk, () => mounted);
   String query = '';
   bool remaining = false;
 
   bool matches(Map<String, dynamic> item) {
-    final number = int.tryParse(query.replaceAll('§', '').trim());
-    if (number != null) {
-      final limits = (item['number'] as String).split('–').map(int.parse);
-      return number >= limits.first && number <= limits.last;
+    final number = int.tryParse(query.trim());
+    if (number != null) return item['lessonNumber'] == number;
+    if (AppCopy.lessonNum(
+          widget.controller.lang,
+          item['lessonNumber'],
+        ).toLowerCase() ==
+        query) {
+      return true;
     }
     return ['chapter', 'title', 'question', 'answer'].any(
       (key) => item[key]
@@ -59,194 +181,8 @@ class _History5ScreenState extends State<History5Screen> {
     super.dispose();
   }
 
-  void start(String title, List<_Question> questions) {
-    final flat = FlatControls.of(context);
-    final test = _Test(
-      controller: widget.controller,
-      title: title,
-      questions: questions,
-    );
-    Navigator.push(
-      context,
-      MaterialPageRoute<void>(
-        builder: (_) => flat ? FlatControls(child: test) : test,
-      ),
-    );
-  }
-
-  void openTopic(Map<String, dynamic> topic, List<_Question> quiz) {
-    final c = widget.controller;
-    final qc = context.qc;
-    final String number = topic['number'];
-
-    final read = c.studiedHistory5.contains(number);
-    final score = quiz.where((q) => c.history5Answers[q.id] == true).length;
-    showModalBottomSheet<void>(
-      context: context,
-      elevation: FlatControls.of(context) ? 0 : null,
-      useSafeArea: true,
-      isScrollControlled: true,
-      backgroundColor: qc.surface,
-      constraints: const BoxConstraints(maxWidth: 460),
-      shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(26)),
-      ),
-      builder: (sheet) => SafeArea(
-        top: false,
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.fromLTRB(20, 10, 20, 20),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Row(
-                children: [
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                      horizontal: 11,
-                      vertical: 6,
-                    ),
-                    decoration: BoxDecoration(
-                      color: qc.historySoft,
-                      borderRadius: BorderRadius.circular(10),
-                    ),
-                    child: Text(
-                      '§ $number',
-                      style: monoStyle(size: 14, color: qc.history),
-                    ),
-                  ),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: Text(
-                      kk ? "${topic['page']}-бет" : "Стр. ${topic['page']}",
-                      style: TextStyle(color: qc.inkMuted),
-                    ),
-                  ),
-                  IconButton(
-                    onPressed: () => Navigator.pop(sheet),
-                    tooltip: MaterialLocalizations.of(sheet).closeButtonTooltip,
-                    icon: const Icon(Icons.close_rounded),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 8),
-              Text(
-                topic['title'],
-                style: TextStyle(
-                  fontSize: 23,
-                  height: 1.2,
-                  fontWeight: FontWeight.w800,
-                  color: qc.ink,
-                ),
-              ),
-              const SizedBox(height: 18),
-              Container(
-                padding: const EdgeInsets.all(16),
-                decoration: BoxDecoration(
-                  color: qc.canvas,
-                  borderRadius: BorderRadius.circular(16),
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      topic['question'],
-                      style: TextStyle(
-                        color: qc.ink,
-                        fontSize: 16,
-                        height: 1.35,
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    Text(
-                      topic['answer'],
-                      style: TextStyle(
-                        fontSize: 15,
-                        height: 1.5,
-                        color: qc.inkMuted,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-                    AskBarysButton(
-                      controller: c,
-                      subject: 'history',
-                      contextId: 'h5:$number',
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 18),
-              Row(
-                children: [
-                  Icon(
-                    read ? Icons.check_circle_rounded : Icons.quiz_outlined,
-                    size: 19,
-                    color: read ? qc.accent : qc.inkMuted,
-                  ),
-                  const SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      read
-                          ? (kk ? 'Оқылды' : 'Прочитано')
-                          : (kk
-                                ? 'Тест аяқталғанда «Оқылды» белгісі қойылады'
-                                : 'После теста параграф отметится как прочитанный'),
-                      style: TextStyle(
-                        fontSize: 13,
-                        color: read ? qc.accentInk : qc.inkMuted,
-                        fontWeight: FontWeight.w600,
-                      ),
-                    ),
-                  ),
-                  if (read)
-                    Text(
-                      kk
-                          ? 'Дұрыс: $score/${quiz.length}'
-                          : 'Верно: $score/${quiz.length}',
-                      style: monoStyle(size: 13, color: qc.inkMuted),
-                    ),
-                ],
-              ),
-              const SizedBox(height: 14),
-              TactileButton(
-                lipHeight: 0,
-                backgroundColor: qc.accent,
-                lipColor: qc.accentLip,
-                onPressed: () {
-                  Navigator.pop(sheet);
-                  start('§ $number', quiz);
-                },
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    Icon(
-                      read ? Icons.replay_rounded : Icons.play_arrow_rounded,
-                      color: Colors.white,
-                    ),
-                    const SizedBox(width: 6),
-                    Flexible(
-                      child: Text(
-                        read
-                            ? (kk ? 'Қайта тапсыру' : 'Пройти ещё раз')
-                            : (kk ? 'Тестті бастау' : 'Начать тест'),
-                        style: const TextStyle(
-                          color: Colors.white,
-                          fontSize: 16,
-                          fontWeight: FontWeight.bold,
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-
+  void start(String title, List<_Question> questions) =>
+      _startTest(context, widget.controller, title, questions);
   @override
   Widget build(BuildContext context) {
     final c = widget.controller;
@@ -265,9 +201,7 @@ class _History5ScreenState extends State<History5Screen> {
                     const BackButton(),
                     Expanded(
                       child: Text(
-                        kk
-                            ? 'Қазақстан тарихы · 5-сынып'
-                            : 'История Казахстана · 5 класс',
+                        kk ? 'Қазақстан тарихы' : 'История Казахстана',
                         style: const TextStyle(
                           fontSize: 16,
                           fontWeight: FontWeight.bold,
@@ -298,7 +232,9 @@ class _History5ScreenState extends State<History5Screen> {
                             controller: search,
                             autofocus: true,
                             decoration: InputDecoration(
-                              hintText: kk ? '§ немесе тақырып' : '§ или тема',
+                              hintText: kk
+                                  ? 'Сабақ нөмірі немесе тақырып'
+                                  : 'Номер урока или тема',
                               filled: true,
                               fillColor: qc.surface,
                               border: OutlineInputBorder(
@@ -344,17 +280,7 @@ class _History5ScreenState extends State<History5Screen> {
                           .toSet()
                           .toList();
                       final chapter = chapters[chapterIndex];
-                      final bank = [
-                        for (final t in all)
-                          for (final e in (t['quiz'] as List).indexed)
-                            _Question(
-                              t['number'],
-                              t['chapter'],
-                              e.$1,
-                              (t['quiz'] as List).length,
-                              e.$2,
-                            ),
-                      ];
+                      final bank = [for (final t in all) ..._topicQuiz(t)];
                       final test = bank
                           .where((q) => q.chapter == chapter)
                           .toList();
@@ -392,12 +318,14 @@ class _History5ScreenState extends State<History5Screen> {
                                   decoration: BoxDecoration(
                                     color: qc.history,
                                     borderRadius: BorderRadius.circular(22),
-                                    boxShadow: flat ? null : [
-                                      BoxShadow(
-                                        color: qc.historyLip,
-                                        offset: const Offset(0, 5),
-                                      ),
-                                    ],
+                                    boxShadow: flat
+                                        ? null
+                                        : [
+                                            BoxShadow(
+                                              color: qc.historyLip,
+                                              offset: const Offset(0, 5),
+                                            ),
+                                          ],
                                   ),
                                   child: Column(
                                     children: [
@@ -503,7 +431,9 @@ class _History5ScreenState extends State<History5Screen> {
                                         lipColor: qc.borderStrong,
                                         borderColor: qc.border,
                                         onPressed: () => start(
-                                          kk ? '5-сынып' : '5 класс',
+                                          kk
+                                              ? 'Қазақстан тарихы'
+                                              : 'История Казахстана',
                                           bank,
                                         ),
                                         child: FittedBox(
@@ -549,7 +479,7 @@ class _History5ScreenState extends State<History5Screen> {
                                   children: [
                                     Expanded(
                                       child: Text(
-                                        kk ? 'Параграфтар' : 'Параграфы',
+                                        kk ? 'Тақырыптар' : 'Темы',
                                         style: const TextStyle(
                                           fontSize: 17,
                                           fontWeight: FontWeight.bold,
@@ -654,8 +584,13 @@ class _History5ScreenState extends State<History5Screen> {
                                                             .play_arrow_rounded,
                                                   color: Colors.white,
                                                 ),
-                                                onTap: () =>
-                                                    start('§ $number', quiz),
+                                                onTap: () => start(
+                                                  AppCopy.lessonNum(
+                                                    c.lang,
+                                                    t['lessonNumber'],
+                                                  ),
+                                                  quiz,
+                                                ),
                                               ),
                                               const SizedBox(width: 12),
                                               Expanded(
@@ -670,7 +605,11 @@ class _History5ScreenState extends State<History5Screen> {
                                                   lipColor: qc.borderStrong,
                                                   borderColor: qc.border,
                                                   onPressed: () =>
-                                                      openTopic(t, quiz),
+                                                      openHistoryTopic(
+                                                        context,
+                                                        c,
+                                                        t,
+                                                      ),
                                                   child: Column(
                                                     mainAxisAlignment:
                                                         MainAxisAlignment
@@ -682,7 +621,10 @@ class _History5ScreenState extends State<History5Screen> {
                                                       Row(
                                                         children: [
                                                           Text(
-                                                            '§ $number',
+                                                            AppCopy.lessonNum(
+                                                              c.lang,
+                                                              t['lessonNumber'],
+                                                            ),
                                                             style: monoStyle(
                                                               size: 12,
                                                               color: shade,
@@ -737,7 +679,10 @@ class _History5ScreenState extends State<History5Screen> {
                                   },
                                 ),
                               Text(
-                                data['edition'],
+                                (kk
+                                        ? 'Ежелгі тарих дереккөзі · '
+                                        : 'Источник по древней истории · ') +
+                                    data['edition'],
                                 textAlign: TextAlign.center,
                                 style: TextStyle(
                                   color: qc.inkMuted,
@@ -785,37 +730,44 @@ class _History5ScreenState extends State<History5Screen> {
   }
 }
 
-class _Action extends StatelessWidget {
-  const _Action(this.label, this.onPressed);
-  final String label;
-  final VoidCallback? onPressed;
-  @override
-  Widget build(BuildContext context) => TactileButton(
-    backgroundColor: context.qc.accent,
-    lipColor: context.qc.accentLip,
-    onPressed: onPressed,
-    child: Text(
-      label,
-      style: TextStyle(
-        fontSize: 16,
-        fontWeight: FontWeight.bold,
-        color: onPressed == null ? context.qc.inkMuted : Colors.white,
-      ),
-    ),
-  );
-}
-
 class _Question {
   _Question(
     this.number,
+    this.lessonNumber,
     this.chapter,
     this.index,
     this.total,
     Map<String, dynamic> data,
-  ) : id = '$number:$index',
+    String notes,
+  ) : explanation = data['explanation'] ?? notes,
+      passage = data['passage'],
+      passageTitle = data['passageTitle'],
+      id = '$number:$index',
+      contextId = data['contextId'],
       prompt = data['prompt'],
       correct = data['correct'],
       options = List<String>.from(data['options']);
+  final int lessonNumber;
+  final String explanation;
+  final String? contextId, passage, passageTitle;
+  QuestionItem asQuestion(String lang) {
+    LocalizedText text(String value) => LocalizedText.fromJson({lang: value});
+    return QuestionItem(
+      id: contextId ?? 'h5:$id',
+      subject: 'history',
+      prompt: text(prompt),
+      options: options.map(text).toList(),
+      correctIndex: options.indexOf(correct),
+      explanation: text(explanation),
+      context: passage == null
+          ? null
+          : ContextExcerpt(
+              title: text(passageTitle ?? chapter),
+              body: text(passage!),
+            ),
+    );
+  }
+
   final int index, total;
   final String number, chapter, id, prompt, correct;
   final List<String> options;
@@ -836,6 +788,7 @@ class _Test extends StatefulWidget {
 
 class _TestState extends State<_Test> {
   late List<_Question> questions;
+  bool reviewing = false;
   final wrong = <_Question>[];
   final picked = <String, String>{};
   int index = 0;
@@ -875,536 +828,49 @@ class _TestState extends State<_Test> {
 
   @override
   Widget build(BuildContext context) {
-    final qc = context.qc;
     final total = questions.length;
-    final kk = widget.controller.lang == "kk";
     if (index == total) {
-      return _Results(
+      return LessonResults(
         controller: widget.controller,
-        kk: kk,
+        subject: 'history',
         title: widget.title,
         total: total,
-        wrong: wrong,
-        picked: picked,
-        retry: () => setState(() => prepare(wrong)),
-        restart: () => setState(() => prepare(widget.questions)),
+        review: reviewing,
+        errors: [
+          for (final error in wrong)
+            (
+              question: error.asQuestion(widget.controller.lang),
+              picked: picked[error.id]!,
+            ),
+        ],
+        retry: () => setState(() {
+          reviewing = true;
+          prepare(wrong);
+        }),
+        restart: () => setState(() {
+          reviewing = false;
+          prepare(widget.questions);
+        }),
       );
     }
     final q = questions[index];
-    final checked = choice != null;
-    final right = checked && choice == q.correct;
-    return Scaffold(
-      backgroundColor: qc.canvas,
-      body: SafeArea(
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 460),
-            child: Column(
-              children: [
-                Row(
-                  children: [
-                    const CloseButton(),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            widget.title,
-                            style: const TextStyle(
-                              fontSize: 13,
-                              fontWeight: FontWeight.w600,
-                            ),
-                          ),
-                          const SizedBox(height: 5),
-                          TweenAnimationBuilder<double>(
-                            duration: MediaQuery.disableAnimationsOf(context)
-                                ? Duration.zero
-                                : const Duration(milliseconds: 300),
-                            tween: Tween(
-                              begin: 0,
-                              end: (index + (checked ? 1 : 0)) / total,
-                            ),
-                            builder: (_, value, child) =>
-                                LinearProgressIndicator(
-                                  value: value,
-                                  color: qc.history,
-                                  backgroundColor: qc.surfaceSoft,
-                                  minHeight: 8,
-                                  borderRadius: BorderRadius.circular(9),
-                                ),
-                          ),
-                        ],
-                      ),
-                    ),
-                    Padding(
-                      padding: const EdgeInsets.all(14),
-                      child: Text(
-                        '${index + 1} / $total',
-                        style: monoStyle(size: 12, color: qc.inkMuted),
-                      ),
-                    ),
-                  ],
-                ),
-                const Divider(height: 1),
-                Expanded(
-                  child: ListView(
-                    key: ValueKey(q.id),
-                    padding: const EdgeInsets.all(16),
-                    children: [
-                      Align(
-                        alignment: Alignment.centerLeft,
-                        child: Container(
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 12,
-                            vertical: 6,
-                          ),
-                          decoration: BoxDecoration(
-                            color: qc.historySoft,
-                            borderRadius: BorderRadius.circular(14),
-                          ),
-                          child: Text(
-                            kk
-                                ? 'Қазақстан тарихы · § ${q.number}'
-                                : 'История Казахстана · § ${q.number}',
-                            style: TextStyle(
-                              color: qc.history,
-                              fontWeight: FontWeight.w700,
-                              fontSize: 13,
-                            ),
-                          ),
-                        ),
-                      ),
-                      const SizedBox(height: 16),
-                      Text(
-                        q.prompt,
-                        style: const TextStyle(
-                          fontSize: 20,
-                          height: 1.28,
-                          fontWeight: FontWeight.w700,
-                        ),
-                      ),
-                      const SizedBox(height: 22),
-                      for (final (i, option) in q.options.indexed) ...[
-                        OptionButton(
-                          index: i,
-                          label: option,
-                          selected: !checked && selected == option,
-                          isCorrectAnswer: checked && option == q.correct,
-                          isWrongPicked: checked && !right && choice == option,
-                          onTap: checked
-                              ? null
-                              : () => setState(() => selected = option),
-                        ),
-                        const SizedBox(height: 11),
-                      ],
-                    ],
-                  ),
-                ),
-                Container(
-                  padding: const EdgeInsets.all(16),
-                  decoration: BoxDecoration(
-                    color: checked
-                        ? (right ? qc.accentSoft : qc.dangerSoft)
-                        : qc.surface,
-                    border: Border(top: BorderSide(color: qc.border)),
-                  ),
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      if (checked) ...[
-                        Row(
-                          children: [
-                            BarysMascot(
-                              mood: right
-                                  ? BarysMood.celebrating
-                                  : BarysMood.sad,
-                              size: 56,
-                            ),
-                            const SizedBox(width: 12),
-                            Expanded(
-                              child: Text(
-                                right
-                                    ? (kk ? 'Дұрыс!' : 'Верно!')
-                                    : (kk
-                                          ? 'Дұрыс жауап — ${q.correct}'
-                                          : 'Правильный ответ — ${q.correct}'),
-                                style: TextStyle(
-                                  fontSize: 16,
-                                  fontWeight: FontWeight.bold,
-                                  color: right ? qc.accentInk : qc.danger,
-                                ),
-                              ),
-                            ),
-                          ],
-                        ),
-                        if (!right)
-                          AskBarysButton(
-                            controller: widget.controller,
-                            subject: 'history',
-                            contextId: 'h5:${q.id}',
-                            mistake: true,
-                            picked: choice,
-                          ),
-                        const SizedBox(height: 12),
-                      ],
-                      if (!checked)
-                        _Action(
-                          kk ? 'Тексеру' : 'Проверить',
-                          selected == null ? null : () => answer(q, selected!),
-                        )
-                      else
-                        _Action(
-                          index + 1 == total
-                              ? (kk ? 'Нәтижені көру' : 'Посмотреть результат')
-                              : (kk ? 'Келесі' : 'Дальше'),
-                          () => setState(() {
-                            index++;
-                            selected = null;
-                            choice = null;
-                          }),
-                        ),
-                    ],
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _Results extends StatelessWidget {
-  const _Results({
-    required this.controller,
-    required this.kk,
-    required this.title,
-    required this.total,
-    required this.wrong,
-    required this.picked,
-    required this.retry,
-    required this.restart,
-  });
-  final QadamController controller;
-  final bool kk;
-  final String title;
-  final int total;
-  final List<_Question> wrong;
-  final Map<String, String> picked;
-  final VoidCallback retry, restart;
-
-  @override
-  Widget build(BuildContext context) {
-    final qc = context.qc;
-    final score = total - wrong.length;
-    final flat = FlatControls.of(context);
-    final perfect = wrong.isEmpty;
-    final still = MediaQuery.disableAnimationsOf(context);
-    void close() => Navigator.pop(context);
-    return Scaffold(
-      backgroundColor: qc.canvas,
-      body: SafeArea(
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 460),
-            child: Column(
-              children: [
-                Row(
-                  children: [
-                    const BackButton(),
-                    Expanded(
-                      child: Text(
-                        kk ? 'Тест нәтижесі' : 'Результат теста',
-                        style: const TextStyle(
-                          fontSize: 18,
-                          fontWeight: FontWeight.w700,
-                        ),
-                      ),
-                    ),
-                    Padding(
-                      padding: const EdgeInsets.only(right: 16),
-                      child: Text(
-                        title,
-                        style: TextStyle(
-                          fontSize: 13,
-                          fontWeight: FontWeight.w600,
-                          color: qc.inkMuted,
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-                const Divider(height: 1),
-                Expanded(
-                  child: ListView(
-                    padding: const EdgeInsets.fromLTRB(14, 16, 14, 24),
-                    children: [
-                      Container(
-                        padding: const EdgeInsets.fromLTRB(18, 16, 14, 19),
-                        decoration: BoxDecoration(
-                          color: qc.history,
-                          borderRadius: BorderRadius.circular(22),
-                          boxShadow: flat ? null : [
-                            BoxShadow(
-                              color: qc.historyLip,
-                              offset: const Offset(0, 5),
-                            ),
-                          ],
-                        ),
-                        child: Column(
-                          children: [
-                            Row(
-                              children: [
-                                Expanded(
-                                  child: Column(
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                    children: [
-                                      Text(
-                                        kk
-                                            ? 'Дұрыс жауаптар'
-                                            : 'Верных ответов',
-                                        style: const TextStyle(
-                                          color: Colors.white,
-                                          fontSize: 15,
-                                          fontWeight: FontWeight.w600,
-                                        ),
-                                      ),
-                                      const SizedBox(height: 6),
-                                      FittedBox(
-                                        child: Text.rich(
-                                          TextSpan(
-                                            children: [
-                                              TextSpan(
-                                                text: '$score',
-                                                style: const TextStyle(
-                                                  fontSize: 52,
-                                                  fontWeight: FontWeight.w800,
-                                                ),
-                                              ),
-                                              TextSpan(
-                                                text: ' / $total',
-                                                style: const TextStyle(
-                                                  fontSize: 27,
-                                                  fontWeight: FontWeight.w600,
-                                                  color: Colors.white70,
-                                                ),
-                                              ),
-                                            ],
-                                          ),
-                                          style: const TextStyle(
-                                            color: Colors.white,
-                                            height: 1.12,
-                                          ),
-                                        ),
-                                      ),
-                                      const SizedBox(height: 8),
-                                      Text(
-                                        perfect
-                                            ? (kk ? 'Тамаша!' : 'Без ошибок!')
-                                            : (kk
-                                                  ? 'Қате саны: ${wrong.length}'
-                                                  : 'Ошибок: ${wrong.length}'),
-                                        style: const TextStyle(
-                                          color: Colors.white,
-                                          fontWeight: FontWeight.w600,
-                                        ),
-                                      ),
-                                    ],
-                                  ),
-                                ),
-                                BarysMascot(
-                                  mood: perfect
-                                      ? BarysMood.celebrating
-                                      : BarysMood.greeting,
-                                  size: 118,
-                                ),
-                              ],
-                            ),
-                            const SizedBox(height: 12),
-                            TweenAnimationBuilder<double>(
-                              duration: still
-                                  ? Duration.zero
-                                  : const Duration(milliseconds: 650),
-                              curve: Curves.easeOutCubic,
-                              tween: Tween(begin: 0, end: score / total),
-                              builder: (_, value, child) =>
-                                  LinearProgressIndicator(
-                                    value: value,
-                                    color: Colors.white,
-                                    backgroundColor: Colors.white24,
-                                    minHeight: 8,
-                                    borderRadius: BorderRadius.circular(8),
-                                  ),
-                            ),
-                          ],
-                        ),
-                      ),
-                      const SizedBox(height: 26),
-                      if (!perfect)
-                        Text(
-                          kk ? 'Қателерді талдау' : 'Разбор ошибок',
-                          style: const TextStyle(
-                            fontSize: 19,
-                            fontWeight: FontWeight.w700,
-                          ),
-                        ),
-                      for (final error in wrong)
-                        Container(
-                          margin: const EdgeInsets.only(top: 14, bottom: 4),
-                          padding: const EdgeInsets.all(15),
-                          decoration: BoxDecoration(
-                            color: qc.surface,
-                            borderRadius: BorderRadius.circular(18),
-                            border: Border.all(color: qc.border, width: 1.5),
-                            boxShadow: flat ? null : [
-                              BoxShadow(
-                                color: qc.borderStrong,
-                                offset: const Offset(0, 4),
-                              ),
-                            ],
-                          ),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(
-                                '§ ${error.number}',
-                                style: monoStyle(size: 12, color: qc.history),
-                              ),
-                              const SizedBox(height: 5),
-                              Text(
-                                error.prompt,
-                                style: const TextStyle(
-                                  fontSize: 16,
-                                  fontWeight: FontWeight.w600,
-                                  height: 1.3,
-                                ),
-                              ),
-                              const SizedBox(height: 8),
-                              for (final correct in [false, true])
-                                Container(
-                                  margin: const EdgeInsets.only(top: 7),
-                                  padding: const EdgeInsets.symmetric(
-                                    horizontal: 10,
-                                    vertical: 9,
-                                  ),
-                                  decoration: BoxDecoration(
-                                    color: correct
-                                        ? qc.accentSoft
-                                        : qc.dangerSoft,
-                                    borderRadius: BorderRadius.circular(12),
-                                  ),
-                                  child: Row(
-                                    children: [
-                                      Icon(
-                                        correct
-                                            ? Icons.check_circle_rounded
-                                            : Icons.cancel_rounded,
-                                        color: correct ? qc.accent : qc.danger,
-                                        size: 21,
-                                      ),
-                                      const SizedBox(width: 10),
-                                      Expanded(
-                                        child: Column(
-                                          crossAxisAlignment:
-                                              CrossAxisAlignment.start,
-                                          children: [
-                                            Text(
-                                              correct
-                                                  ? (kk
-                                                        ? 'Дұрыс жауап'
-                                                        : 'Правильный ответ')
-                                                  : (kk
-                                                        ? 'Сенің жауабың'
-                                                        : 'Ваш ответ'),
-                                              style: TextStyle(
-                                                fontSize: 12,
-                                                color: qc.inkMuted,
-                                              ),
-                                            ),
-                                            Text(
-                                              correct
-                                                  ? error.correct
-                                                  : picked[error.id]!,
-                                              style: const TextStyle(
-                                                fontSize: 15,
-                                                fontWeight: FontWeight.w600,
-                                              ),
-                                            ),
-                                          ],
-                                        ),
-                                      ),
-                                    ],
-                                  ),
-                                ),
-                              const SizedBox(height: 8),
-                              AskBarysButton(
-                                controller: controller,
-                                subject: 'history',
-                                contextId: 'h5:${error.id}',
-                                mistake: true,
-                                picked: picked[error.id],
-                              ),
-                            ],
-                          ),
-                        ),
-                      if (perfect)
-                        Center(
-                          child: Icon(
-                            Icons.emoji_events_rounded,
-                            color: qc.amber,
-                            size: 72,
-                          ),
-                        ),
-                    ],
-                  ),
-                ),
-                Container(
-                  padding: const EdgeInsets.fromLTRB(14, 12, 14, 10),
-                  decoration: BoxDecoration(
-                    color: qc.surface,
-                    border: Border(top: BorderSide(color: qc.border)),
-                  ),
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      _Action(
-                        perfect
-                            ? (kk ? 'Параграфтарға оралу' : 'К параграфам')
-                            : (kk
-                                  ? 'Қателерді қайталау · ${wrong.length}'
-                                  : 'Повторить ошибки · ${wrong.length}'),
-                        perfect ? close : retry,
-                      ),
-                      const SizedBox(height: 8),
-                      TactileButton(
-                        onPressed: restart,
-                        backgroundColor: qc.surface,
-                        lipColor: qc.borderStrong,
-                        borderColor: qc.border,
-                        child: Row(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: [
-                            const Icon(Icons.replay_rounded, size: 19),
-                            const SizedBox(width: 8),
-                            Text(
-                              kk ? 'Қайта тапсыру' : 'Пройти заново',
-                              style: const TextStyle(
-                                fontWeight: FontWeight.bold,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
+    final controller = widget.controller;
+    return LessonRunner(
+      key: ValueKey(q.id),
+      controller: controller,
+      question: q.asQuestion(controller.lang),
+      index: index,
+      total: total,
+      lessonNumber: q.lessonNumber,
+      selected: selected == null ? null : q.options.indexOf(selected!),
+      checked: choice != null,
+      onSelect: (i) => setState(() => selected = q.options[i]),
+      onCheck: () => answer(q, selected!),
+      onNext: () => setState(() {
+        index++;
+        selected = null;
+        choice = null;
+      }),
     );
   }
 }

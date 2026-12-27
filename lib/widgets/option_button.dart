@@ -10,10 +10,12 @@ class OptionButton extends StatelessWidget {
     required this.isCorrectAnswer,
     required this.isWrongPicked,
     required this.onTap,
+    this.showWrongPick = false,
   });
 
   final int index;
   final String label;
+  final bool showWrongPick;
   final bool selected;
   final bool isCorrectAnswer;
   final bool isWrongPicked;
@@ -22,76 +24,95 @@ class OptionButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final qc = context.qc;
-    final flat = FlatControls.of(context);
-    var bg = qc.surface;
-    var border = qc.border;
-    var lip = qc.borderStrong;
-    var keyBg = qc.surfaceSoft;
-    var keyInk = qc.inkMuted;
 
-    if (selected) {
-      bg = qc.mathSoft;
-      border = qc.math;
-      lip = qc.mathLip;
-      keyBg = qc.math;
-      keyInk = Colors.white;
-    } else if (isCorrectAnswer) {
-      bg = qc.accentSoft;
-      border = qc.accent;
-      lip = qc.accentLip;
-      keyBg = qc.accent;
-      keyInk = Colors.white;
-    } else if (isWrongPicked) {
-      bg = qc.dangerSoft;
-      border = qc.danger;
-      lip = qc.dangerLip;
-      keyBg = qc.danger;
-      keyInk = Colors.white;
-    }
-
-    return GestureDetector(
-      onTap: onTap,
-      child: Container(
-        padding: EdgeInsets.only(bottom: flat ? 0 : 3),
+    final active = selected || isCorrectAnswer || isWrongPicked;
+    final color = isCorrectAnswer
+        ? qc.accent
+        : isWrongPicked
+        ? qc.danger
+        : qc.math;
+    final radius = BorderRadius.circular(18);
+    return Semantics(
+      checked: selected || isWrongPicked || (isCorrectAnswer && !showWrongPick),
+      inMutuallyExclusiveGroup: true,
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 160),
         decoration: BoxDecoration(
-          color: flat ? null : lip,
-          borderRadius: BorderRadius.circular(16),
-        ),
-        child: Container(
-          constraints: const BoxConstraints(minHeight: 56),
-          padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 11),
-          decoration: BoxDecoration(
-            color: bg,
-            borderRadius: BorderRadius.circular(15),
-            border: Border.all(color: border, width: 1.5),
+          color: active
+              ? Color.alphaBlend(color.withValues(alpha: .09), qc.surface)
+              : qc.surface,
+          borderRadius: radius,
+          border: Border.all(
+            color: active ? color : qc.border,
+            width: active ? 2 : 1,
           ),
-          child: Row(
-            children: [
-              Container(
-                width: 28,
-                height: 28,
-                decoration: BoxDecoration(
-                  color: keyBg,
-                  borderRadius: BorderRadius.circular(8),
-                ),
-                alignment: Alignment.center,
-                child: Text(
-                  '${index + 1}',
-                  style: monoStyle(size: 12, color: keyInk),
-                ),
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Text(
-                  label,
-                  style: const TextStyle(
-                    fontSize: 15,
-                    fontWeight: FontWeight.w500,
-                    height: 1.3,
+          boxShadow: FlatControls.of(context)
+              ? null
+              : [
+                  BoxShadow(
+                    color: Colors.black.withValues(alpha: .035),
+                    blurRadius: 10,
+                    offset: const Offset(0, 3),
                   ),
-                ),
+                ],
+        ),
+        child: Material(
+          type: MaterialType.transparency,
+          child: InkWell(
+            borderRadius: radius,
+            onTap: onTap,
+            child: Container(
+              constraints: const BoxConstraints(minHeight: 60),
+              padding: EdgeInsets.symmetric(
+                horizontal: active ? 11 : 12,
+                vertical: active ? 10 : 11,
               ),
-            ],
+              child: Row(
+                children: [
+                  CircleAvatar(
+                    radius: 17,
+                    backgroundColor: active ? color : qc.surfaceSoft,
+                    child: Text(
+                      String.fromCharCode(65 + index),
+                      style: TextStyle(
+                        fontSize: 15,
+                        fontWeight: FontWeight.w700,
+                        color: active
+                            ? ThemeData.estimateBrightnessForColor(color) ==
+                                      Brightness.dark
+                                  ? Colors.white
+                                  : Colors.black
+                            : qc.inkMuted,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: Text(
+                      label,
+                      style: TextStyle(
+                        color: qc.ink,
+                        fontSize: 16,
+                        height: 1.38,
+                        fontWeight: active ? FontWeight.w700 : FontWeight.w500,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  Icon(
+                    isCorrectAnswer
+                        ? Icons.check_circle_rounded
+                        : isWrongPicked
+                        ? Icons.cancel_rounded
+                        : selected
+                        ? Icons.radio_button_checked_rounded
+                        : Icons.radio_button_unchecked_rounded,
+                    color: active ? color : qc.borderStrong,
+                    size: 22,
+                  ),
+                ],
+              ),
+            ),
           ),
         ),
       ),

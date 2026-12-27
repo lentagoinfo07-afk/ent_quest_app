@@ -18,7 +18,7 @@ export interface Evidence {
 export interface Query {
   lang: Lang;
   subject: Subject;
-  action: "explain" | "example" | "summary" | "mistake";
+  action: "hint" | "explain" | "example" | "summary" | "mistake";
   message: string;
   contextId?: string | null;
   picked?: string | null;
@@ -33,14 +33,17 @@ export function validQuery(q: unknown): q is Query {
     (v.lang === "kk" || v.lang === "ru") &&
     (v.subject === "history" || v.subject === "math" ||
       v.subject === "reading") &&
-    (v.action === "explain" || v.action === "summary" ||
+    ((v.action === "hint" && !!v.contextId && v.message === "" &&
+      !("picked" in v)) ||
+      v.action === "explain" || v.action === "summary" ||
       v.action === "example" || v.action === "mistake") &&
     typeof v.message === "string" && v.message.length <= 1000 &&
     (v.contextId == null ||
       (typeof v.contextId === "string" && v.contextId.length <= 80 &&
-        /^(?:(?:his|math|read)-\d+|h5:\d+(?:–\d+)?(?::\d+)?)$/u.test(
-          v.contextId,
-        ))) &&
+        /^(?:(?:math|reading)-topic-\d+-q\d+|(?:his|math|read)-\d+|h5:\d+(?:–\d+)?(?::\d+)?)$/u
+          .test(
+            v.contextId,
+          ))) &&
     (v.picked == null ||
       (typeof v.picked === "string" && v.picked.length <= 500));
 }

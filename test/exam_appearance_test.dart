@@ -1,3 +1,5 @@
+import 'package:ent_quest_app/data/models.dart';
+import 'package:ent_quest_app/widgets/question_card.dart';
 import 'package:ent_quest_app/screens/exam_screen.dart';
 import 'package:ent_quest_app/screens/history5_screen.dart';
 import 'package:ent_quest_app/services/supabase_service.dart';
@@ -68,6 +70,9 @@ Future<void> _tap(WidgetTester t, Finder target) async {
 void main() {
   testWidgets('Test cards and nested practice controls stay flat', (t) async {
     final controller = await _mountExam(t);
+    expect(find.text('undefined'), findsNothing);
+    expect(find.text('20'), findsWidgets);
+    expect(find.text('10'), findsAtLeastNWidgets(2));
     Future<void> tap(Finder target) => _tap(t, target);
 
     void expectFlat() {
@@ -94,21 +99,42 @@ void main() {
     Navigator.of(t.element(find.byType(BottomSheet))).pop();
     await t.pump();
     await t.pump(const Duration(milliseconds: 500));
-    await tap(find.text('5-сынып · Қазақстан тарихы'));
+    await tap(find.text('Қазақстан тарихы тақырыптары'));
     await t.pump();
     expect(find.byType(History5Screen), findsOneWidget);
     expectFlat();
     await tap(find.byType(TactileCircleNode).first);
+    expect(find.byType(QuestionCard), findsOneWidget);
+    expect(find.text('1-сабақ'), findsOneWidget);
+    expect(
+      t.widget<AskBarysButton>(find.byType(AskBarysButton)).subject,
+      'history',
+    );
+    expect(find.textContaining('§'), findsNothing);
     expect(find.byType(OptionButton), findsNWidgets(4));
+    await tap(find.byType(OptionButton).first);
+    await tap(find.text('Тексеру'));
+    final answers = t.widgetList<OptionButton>(find.byType(OptionButton));
+    expect(answers.where((option) => option.isCorrectAnswer), hasLength(1));
+    expect(answers.every((option) => option.onTap == null), isTrue);
+    await tap(find.text('Келесі'));
+    expect(find.byType(QuestionCard), findsOneWidget);
+    expect(
+      t
+          .widgetList<OptionButton>(find.byType(OptionButton))
+          .every((o) => !o.selected),
+      isTrue,
+    );
     expectFlat();
     await tap(find.byType(CloseButton));
     await tap(find.byType(BackButton));
     await tap(find.text('Жылдам жаттығу'));
     await t.pump();
     expect(find.text('1/5 · 0'), findsOneWidget);
+    expect(find.byType(AskBarysButton), findsOneWidget);
     expect(controller.mockExamActive, isFalse);
     expectFlat();
-    await tap(find.byType(TactileButton).first);
+    await tap(find.byType(OptionButton).first);
     expect(find.text('1/5 · 1'), findsOneWidget);
     expectFlat();
     await tap(find.text('Аяқтау'));
@@ -144,6 +170,13 @@ void main() {
     await tap('Аяқтау');
     await tap('Тестті аяқтау');
     expect(controller.mockExamActive, isFalse);
+    final restored = ExamResult.fromJson(controller.lastExamResult!.toJson());
+    expect(restored.subjectTotals, {'history': 20, 'math': 10, 'reading': 10});
+    expect(restored.subjectSkipped, restored.subjectTotals);
+    for (final id in restored.subjectTotals.keys) {
+      expect(restored.incorrectFor(id), 0);
+    }
+    expect(find.text('Пәндер бойынша'), findsOneWidget);
     await tap('Жауаптарды талдау');
     expect(find.byType(AskBarysButton), findsNWidgets(40));
     await tap('Қайта тапсыру');

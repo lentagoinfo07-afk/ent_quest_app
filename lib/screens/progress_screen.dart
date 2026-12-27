@@ -85,6 +85,96 @@ class _ProgressScreenState extends State<ProgressScreen> {
           ),
           const SizedBox(height: 18),
           Container(
+            padding: const EdgeInsets.all(17),
+            decoration: _surface(qc),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  tr('Әдет трекері', 'Трекер привычки', 'Habit tracker'),
+                  style: const TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                const SizedBox(height: 6),
+                Text(
+                  tr(
+                    'Күніне ${c.dailyGoal} сұрақ',
+                    'По ${c.dailyGoal} вопросов в день',
+                    '${c.dailyGoal} questions a day',
+                  ),
+                ),
+                const SizedBox(height: 14),
+                Row(
+                  children: [
+                    for (final d in dates.skip(dates.length - 7))
+                      Expanded(
+                        child: Builder(
+                          builder: (context) {
+                            final n = count(d) ?? 0;
+                            final done = n >= c.dailyGoal;
+                            return Tooltip(
+                              message: '${short(d)} · $n / ${c.dailyGoal}',
+                              child: Column(
+                                children: [
+                                  SizedBox.square(
+                                    dimension: 30,
+                                    child: Stack(
+                                      alignment: Alignment.center,
+                                      children: [
+                                        CircularProgressIndicator(
+                                          value: (n / math.max(1, c.dailyGoal))
+                                              .clamp(0, 1),
+                                          color: qc.accent,
+                                          backgroundColor: qc.border,
+                                          strokeWidth: 3,
+                                        ),
+                                        if (done)
+                                          Icon(
+                                            Icons.check_rounded,
+                                            color: qc.accent,
+                                            size: 18,
+                                          )
+                                        else
+                                          Text(
+                                            '$n',
+                                            style: const TextStyle(
+                                              fontSize: 11,
+                                            ),
+                                          ),
+                                      ],
+                                    ),
+                                  ),
+                                  const SizedBox(height: 7),
+                                  Text(
+                                    '${d.day}',
+                                    style: TextStyle(
+                                      color: qc.inkMuted,
+                                      fontSize: 12,
+                                    ),
+                                  ),
+                                ],
+                              ),
+                            );
+                          },
+                        ),
+                      ),
+                  ],
+                ),
+                const SizedBox(height: 12),
+                Text(
+                  '${tr('Мақсат орындалған күндер', 'Дней с выполненной целью', 'Days on target')}  ·  ${dates.skip(dates.length - 7).where((d) => (count(d) ?? 0) >= c.dailyGoal).length}/7',
+                  style: TextStyle(
+                    color: qc.accentInk,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 14),
+          Container(
             padding: const EdgeInsets.fromLTRB(10, 19, 10, 10),
             decoration: _surface(qc),
             child: Column(
