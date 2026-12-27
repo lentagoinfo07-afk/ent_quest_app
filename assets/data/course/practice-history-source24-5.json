@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source24-5-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка источников о хунну\nК какой позиции относится описание?\nСыма Цянь описал отношения с соседями.",
+      "kk": "Ғұндар туралы дерек тізбегі\nСипаттама қай атауға сәйкес келеді?\nСыма Цянь көрші елдермен қатынастарды баяндады.",
+      "en": "Sources on the Xiongnu\nWhich entry fits the description?\nSima Qian recorded relations with neighbours."
+    },
+    "options": [
+      {
+        "ru": "Хроника",
+        "kk": "Жылнама",
+        "en": "Chronicle"
+      },
+      {
+        "ru": "Комментарий",
+        "kk": "Түсініктеме",
+        "en": "Commentary"
+      },
+      {
+        "ru": "Отчёт о раскопках",
+        "kk": "Археологиялық есеп",
+        "en": "Field report"
+      },
+      {
+        "ru": "Перевод",
+        "kk": "Аударма",
+        "en": "Translation"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Хроника — Сыма Цянь описал отношения с соседями.",
+      "kk": "Жылнама — Сыма Цянь көрші елдермен қатынастарды баяндады.",
+      "en": "Chronicle — Sima Qian recorded relations with neighbours."
+    }
+  },
+  {
+    "id": "practice-history-source24-5-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка источников о хунну\nК какой позиции относится описание?\nСодержание передали на другом языке.",
+      "kk": "Ғұндар туралы дерек тізбегі\nСипаттама қай атауға сәйкес келеді?\nМәтін басқа тілде берілді.",
+      "en": "Sources on the Xiongnu\nWhich entry fits the description?\nThe text was rendered in another language."
+    },
+    "options": [
+      {
+        "ru": "Перевод",
+        "kk": "Аударма",
+        "en": "Translation"
+      },
+      {
+        "ru": "Отчёт о раскопках",
+        "kk": "Археологиялық есеп",
+        "en": "Field report"
+      },
+      {
+        "ru": "Хроника",
+        "kk": "Жылнама",
+        "en": "Chronicle"
+      },
+      {
+        "ru": "Комментарий",
+        "kk": "Түсініктеме",
+        "en": "Commentary"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Перевод — Содержание передали на другом языке.",
+      "kk": "Аударма — Мәтін басқа тілде берілді.",
+      "en": "Translation — The text was rendered in another language."
+    }
+  },
+  {
+    "id": "practice-history-source24-5-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка источников о хунну\nК какой позиции относится описание?\nУчёный истолковал древнее название.",
+      "kk": "Ғұндар туралы дерек тізбегі\nСипаттама қай атауға сәйкес келеді?\nЗерттеуші көне атаудың мағынасын талдады.",
+      "en": "Sources on the Xiongnu\nWhich entry fits the description?\nA scholar interpreted an old name."
+    },
+    "options": [
+      {
+        "ru": "Комментарий",
+        "kk": "Түсініктеме",
+        "en": "Commentary"
+      },
+      {
+        "ru": "Хроника",
+        "kk": "Жылнама",
+        "en": "Chronicle"
+      },
+      {
+        "ru": "Перевод",
+        "kk": "Аударма",
+        "en": "Translation"
+      },
+      {
+        "ru": "Отчёт о раскопках",
+        "kk": "Археологиялық есеп",
+        "en": "Field report"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Комментарий — Учёный истолковал древнее название.",
+      "kk": "Түсініктеме — Зерттеуші көне атаудың мағынасын талдады.",
+      "en": "Commentary — A scholar interpreted an old name."
+    }
+  },
+  {
+    "id": "practice-history-source24-5-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка источников о хунну\nК какой позиции относится описание?\nОписаны найденные в поле предметы.",
+      "kk": "Ғұндар туралы дерек тізбегі\nСипаттама қай атауға сәйкес келеді?\nДалалық зерттеуде табылған бұйымдар сипатталды.",
+      "en": "Sources on the Xiongnu\nWhich entry fits the description?\nObjects found in fieldwork were described."
+    },
+    "options": [
+      {
+        "ru": "Перевод",
+        "kk": "Аударма",
+        "en": "Translation"
+      },
+      {
+        "ru": "Комментарий",
+        "kk": "Түсініктеме",
+        "en": "Commentary"
+      },
+      {
+        "ru": "Отчёт о раскопках",
+        "kk": "Археологиялық есеп",
+        "en": "Field report"
+      },
+      {
+        "ru": "Хроника",
+        "kk": "Жылнама",
+        "en": "Chronicle"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Отчёт о раскопках — Описаны найденные в поле предметы.",
+      "kk": "Археологиялық есеп — Далалық зерттеуде табылған бұйымдар сипатталды.",
+      "en": "Field report — Objects found in fieldwork were described."
+    }
+  },
+  {
+    "id": "practice-history-source24-5-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка источников о хунну\nУстановите соответствие.\n1. Хроника\n2. Комментарий\n3. Перевод\nA. Содержание передали на другом языке.\nB. Учёный истолковал древнее название.\nC. Сыма Цянь описал отношения с соседями.",
+      "kk": "Ғұндар туралы дерек тізбегі\nСәйкестікті анықтаңыз.\n1. Жылнама\n2. Түсініктеме\n3. Аударма\nA. Мәтін басқа тілде берілді.\nB. Зерттеуші көне атаудың мағынасын талдады.\nC. Сыма Цянь көрші елдермен қатынастарды баяндады.",
+      "en": "Sources on the Xiongnu\nMatch the two lists.\n1. Chronicle\n2. Commentary\n3. Translation\nA. The text was rendered in another language.\nB. A scholar interpreted an old name.\nC. Sima Qian recorded relations with neighbours."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Хроника — Сыма Цянь описал отношения с соседями.\nПеревод — Содержание передали на другом языке.\nКомментарий — Учёный истолковал древнее название.",
+      "kk": "Жылнама — Сыма Цянь көрші елдермен қатынастарды баяндады.\nАударма — Мәтін басқа тілде берілді.\nТүсініктеме — Зерттеуші көне атаудың мағынасын талдады.",
+      "en": "Chronicle — Sima Qian recorded relations with neighbours.\nTranslation — The text was rendered in another language.\nCommentary — A scholar interpreted an old name."
+    }
+  },
+  {
+    "id": "practice-history-source24-5-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка источников о хунну\nУстановите соответствие.\n1. Перевод\n2. Отчёт о раскопках\n3. Комментарий\nA. Учёный истолковал древнее название.\nB. Содержание передали на другом языке.\nC. Описаны найденные в поле предметы.",
+      "kk": "Ғұндар туралы дерек тізбегі\nСәйкестікті анықтаңыз.\n1. Аударма\n2. Археологиялық есеп\n3. Түсініктеме\nA. Зерттеуші көне атаудың мағынасын талдады.\nB. Мәтін басқа тілде берілді.\nC. Далалық зерттеуде табылған бұйымдар сипатталды.",
+      "en": "Sources on the Xiongnu\nMatch the two lists.\n1. Translation\n2. Field report\n3. Commentary\nA. A scholar interpreted an old name.\nB. The text was rendered in another language.\nC. Objects found in fieldwork were described."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Перевод — Содержание передали на другом языке.\nКомментарий — Учёный истолковал древнее название.\nОтчёт о раскопках — Описаны найденные в поле предметы.",
+      "kk": "Аударма — Мәтін басқа тілде берілді.\nТүсініктеме — Зерттеуші көне атаудың мағынасын талдады.\nАрхеологиялық есеп — Далалық зерттеуде табылған бұйымдар сипатталды.",
+      "en": "Translation — The text was rendered in another language.\nCommentary — A scholar interpreted an old name.\nField report — Objects found in fieldwork were described."
+    }
+  },
+  {
+    "id": "practice-history-source24-5-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка источников о хунну\nУстановите соответствие.\n1. Комментарий\n2. Хроника\n3. Отчёт о раскопках\nA. Сыма Цянь описал отношения с соседями.\nB. Описаны найденные в поле предметы.\nC. Учёный истолковал древнее название.",
+      "kk": "Ғұндар туралы дерек тізбегі\nСәйкестікті анықтаңыз.\n1. Түсініктеме\n2. Жылнама\n3. Археологиялық есеп\nA. Сыма Цянь көрші елдермен қатынастарды баяндады.\nB. Далалық зерттеуде табылған бұйымдар сипатталды.\nC. Зерттеуші көне атаудың мағынасын талдады.",
+      "en": "Sources on the Xiongnu\nMatch the two lists.\n1. Commentary\n2. Chronicle\n3. Field report\nA. Sima Qian recorded relations with neighbours.\nB. Objects found in fieldwork were described.\nC. A scholar interpreted an old name."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Комментарий — Учёный истолковал древнее название.\nОтчёт о раскопках — Описаны найденные в поле предметы.\nХроника — Сыма Цянь описал отношения с соседями.",
+      "kk": "Түсініктеме — Зерттеуші көне атаудың мағынасын талдады.\nАрхеологиялық есеп — Далалық зерттеуде табылған бұйымдар сипатталды.\nЖылнама — Сыма Цянь көрші елдермен қатынастарды баяндады.",
+      "en": "Commentary — A scholar interpreted an old name.\nField report — Objects found in fieldwork were described.\nChronicle — Sima Qian recorded relations with neighbours."
+    }
+  },
+  {
+    "id": "practice-history-source24-5-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка источников о хунну\nУстановите соответствие.\n1. Отчёт о раскопках\n2. Перевод\n3. Хроника\nA. Описаны найденные в поле предметы.\nB. Содержание передали на другом языке.\nC. Сыма Цянь описал отношения с соседями.",
+      "kk": "Ғұндар туралы дерек тізбегі\nСәйкестікті анықтаңыз.\n1. Археологиялық есеп\n2. Аударма\n3. Жылнама\nA. Далалық зерттеуде табылған бұйымдар сипатталды.\nB. Мәтін басқа тілде берілді.\nC. Сыма Цянь көрші елдермен қатынастарды баяндады.",
+      "en": "Sources on the Xiongnu\nMatch the two lists.\n1. Field report\n2. Translation\n3. Chronicle\nA. Objects found in fieldwork were described.\nB. The text was rendered in another language.\nC. Sima Qian recorded relations with neighbours."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Отчёт о раскопках — Описаны найденные в поле предметы.\nХроника — Сыма Цянь описал отношения с соседями.\nПеревод — Содержание передали на другом языке.",
+      "kk": "Археологиялық есеп — Далалық зерттеуде табылған бұйымдар сипатталды.\nЖылнама — Сыма Цянь көрші елдермен қатынастарды баяндады.\nАударма — Мәтін басқа тілде берілді.",
+      "en": "Field report — Objects found in fieldwork were described.\nChronicle — Sima Qian recorded relations with neighbours.\nTranslation — The text was rendered in another language."
+    }
+  },
+  {
+    "id": "practice-history-source24-5-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка источников о хунну\nВ какой строке нарушено соответствие?\n1. Комментарий — Учёный истолковал древнее название.\n2. Перевод — Содержание передали на другом языке.\n3. Хроника — Учёный истолковал древнее название.\n4. Отчёт о раскопках — Описаны найденные в поле предметы.",
+      "kk": "Ғұндар туралы дерек тізбегі\nҚай жолдағы сәйкестік қате?\n1. Түсініктеме — Зерттеуші көне атаудың мағынасын талдады.\n2. Аударма — Мәтін басқа тілде берілді.\n3. Жылнама — Зерттеуші көне атаудың мағынасын талдады.\n4. Археологиялық есеп — Далалық зерттеуде табылған бұйымдар сипатталды.",
+      "en": "Sources on the Xiongnu\nWhich entry is mismatched?\n1. Commentary — A scholar interpreted an old name.\n2. Translation — The text was rendered in another language.\n3. Chronicle — A scholar interpreted an old name.\n4. Field report — Objects found in fieldwork were described."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Хроника — Сыма Цянь описал отношения с соседями.\nКомментарий — Учёный истолковал древнее название.",
+      "kk": "Жылнама — Сыма Цянь көрші елдермен қатынастарды баяндады.\nТүсініктеме — Зерттеуші көне атаудың мағынасын талдады.",
+      "en": "Chronicle — Sima Qian recorded relations with neighbours.\nCommentary — A scholar interpreted an old name."
+    }
+  },
+  {
+    "id": "practice-history-source24-5-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка источников о хунну\nВ какой строке нарушено соответствие?\n1. Отчёт о раскопках — Описаны найденные в поле предметы.\n2. Комментарий — Учёный истолковал древнее название.\n3. Хроника — Сыма Цянь описал отношения с соседями.\n4. Перевод — Описаны найденные в поле предметы.",
+      "kk": "Ғұндар туралы дерек тізбегі\nҚай жолдағы сәйкестік қате?\n1. Археологиялық есеп — Далалық зерттеуде табылған бұйымдар сипатталды.\n2. Түсініктеме — Зерттеуші көне атаудың мағынасын талдады.\n3. Жылнама — Сыма Цянь көрші елдермен қатынастарды баяндады.\n4. Аударма — Далалық зерттеуде табылған бұйымдар сипатталды.",
+      "en": "Sources on the Xiongnu\nWhich entry is mismatched?\n1. Field report — Objects found in fieldwork were described.\n2. Commentary — A scholar interpreted an old name.\n3. Chronicle — Sima Qian recorded relations with neighbours.\n4. Translation — Objects found in fieldwork were described."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Перевод — Содержание передали на другом языке.\nОтчёт о раскопках — Описаны найденные в поле предметы.",
+      "kk": "Аударма — Мәтін басқа тілде берілді.\nАрхеологиялық есеп — Далалық зерттеуде табылған бұйымдар сипатталды.",
+      "en": "Translation — The text was rendered in another language.\nField report — Objects found in fieldwork were described."
+    }
+  },
+  {
+    "id": "practice-history-source24-5-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка источников о хунну\nВ какой строке нарушено соответствие?\n1. Отчёт о раскопках — Описаны найденные в поле предметы.\n2. Хроника — Сыма Цянь описал отношения с соседями.\n3. Комментарий — Сыма Цянь описал отношения с соседями.\n4. Перевод — Содержание передали на другом языке.",
+      "kk": "Ғұндар туралы дерек тізбегі\nҚай жолдағы сәйкестік қате?\n1. Археологиялық есеп — Далалық зерттеуде табылған бұйымдар сипатталды.\n2. Жылнама — Сыма Цянь көрші елдермен қатынастарды баяндады.\n3. Түсініктеме — Сыма Цянь көрші елдермен қатынастарды баяндады.\n4. Аударма — Мәтін басқа тілде берілді.",
+      "en": "Sources on the Xiongnu\nWhich entry is mismatched?\n1. Field report — Objects found in fieldwork were described.\n2. Chronicle — Sima Qian recorded relations with neighbours.\n3. Commentary — Sima Qian recorded relations with neighbours.\n4. Translation — The text was rendered in another language."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Комментарий — Учёный истолковал древнее название.\nХроника — Сыма Цянь описал отношения с соседями.",
+      "kk": "Түсініктеме — Зерттеуші көне атаудың мағынасын талдады.\nЖылнама — Сыма Цянь көрші елдермен қатынастарды баяндады.",
+      "en": "Commentary — A scholar interpreted an old name.\nChronicle — Sima Qian recorded relations with neighbours."
+    }
+  },
+  {
+    "id": "practice-history-source24-5-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка источников о хунну\nВ какой строке нарушено соответствие?\n1. Отчёт о раскопках — Содержание передали на другом языке.\n2. Комментарий — Учёный истолковал древнее название.\n3. Хроника — Сыма Цянь описал отношения с соседями.\n4. Перевод — Содержание передали на другом языке.",
+      "kk": "Ғұндар туралы дерек тізбегі\nҚай жолдағы сәйкестік қате?\n1. Археологиялық есеп — Мәтін басқа тілде берілді.\n2. Түсініктеме — Зерттеуші көне атаудың мағынасын талдады.\n3. Жылнама — Сыма Цянь көрші елдермен қатынастарды баяндады.\n4. Аударма — Мәтін басқа тілде берілді.",
+      "en": "Sources on the Xiongnu\nWhich entry is mismatched?\n1. Field report — The text was rendered in another language.\n2. Commentary — A scholar interpreted an old name.\n3. Chronicle — Sima Qian recorded relations with neighbours.\n4. Translation — The text was rendered in another language."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Отчёт о раскопках — Описаны найденные в поле предметы.\nПеревод — Содержание передали на другом языке.",
+      "kk": "Археологиялық есеп — Далалық зерттеуде табылған бұйымдар сипатталды.\nАударма — Мәтін басқа тілде берілді.",
+      "en": "Field report — Objects found in fieldwork were described.\nTranslation — The text was rendered in another language."
+    }
+  }
+]

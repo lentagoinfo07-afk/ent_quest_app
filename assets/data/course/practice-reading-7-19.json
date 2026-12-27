@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-7-19-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Шахматный турнир · студия». Кто покажет изменения?",
+      "kk": "«Хабарландыру · Шахмат турнирі · студия». Өзгерістерді кім көрсетеді?",
+      "en": "«Notice · Chess tournament · studio». Who will present the changes?"
+    },
+    "options": [
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      },
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "После вступления изменения покажет Лаура.",
+      "kk": "Кіріспеден кейін өзгерістерді Лаура көрсетеді.",
+      "en": "Laura presents the changes after the opening."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Шахматный турнир · студия",
+        "kk": "Хабарландыру · Шахмат турнирі · студия",
+        "en": "Notice · Chess tournament · studio"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Шахматный турнир». В старой программе остались две строки: «балкон» и «15:00». Пожалуйста, зачеркните их. Теперь место встречи — фойе. Двери откроются в 14:00, а обсуждение начнётся в 16:00. Сначала выступит Айша. Затем Лаура покажет, как изменился проект. Зере запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Шахмат турнирі» жобасының ашық кездесуі өтеді. Ескі бағдарламада «балкон» және «15:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — кіреберіс зал. Есіктің ашылу уақыты — 14:00, ал талқылаудың басталуы — 16:00. Алдымен Айша сөз сөйлейді. Содан кейін Лаура жобаның қалай өзгергенін көрсетеді. Зере залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “Chess tournament” takes place on Saturday. The old programme still says “balcony” and “15:00”. Please cross out both lines. The new meeting place is the lobby. Doors open at 14:00 and discussion starts at 16:00. First Aisha will speak. Then Laura will show how the project changed. Zere will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-19-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Шахматный турнир · студия». Где состоится встреча?",
+      "kk": "«Хабарландыру · Шахмат турнирі · студия». Кездесу қайда өтеді?",
+      "en": "«Notice · Chess tournament · studio». Where will the meeting take place?"
+    },
+    "options": [
+      {
+        "ru": "студия",
+        "kk": "студия",
+        "en": "studio"
+      },
+      {
+        "ru": "балкон",
+        "kk": "балкон",
+        "en": "balcony"
+      },
+      {
+        "ru": "медиатека",
+        "kk": "медиатека",
+        "en": "media library"
+      },
+      {
+        "ru": "фойе",
+        "kk": "кіреберіс зал",
+        "en": "lobby"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "В исправленной программе указано новое место — фойе.",
+      "kk": "Түзетілген бағдарламадағы орын — кіреберіс зал.",
+      "en": "The revised venue is the lobby."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Шахматный турнир · студия",
+        "kk": "Хабарландыру · Шахмат турнирі · студия",
+        "en": "Notice · Chess tournament · studio"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Шахматный турнир». В старой программе остались две строки: «балкон» и «15:00». Пожалуйста, зачеркните их. Теперь место встречи — фойе. Двери откроются в 14:00, а обсуждение начнётся в 16:00. Сначала выступит Айша. Затем Лаура покажет, как изменился проект. Зере запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Шахмат турнирі» жобасының ашық кездесуі өтеді. Ескі бағдарламада «балкон» және «15:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — кіреберіс зал. Есіктің ашылу уақыты — 14:00, ал талқылаудың басталуы — 16:00. Алдымен Айша сөз сөйлейді. Содан кейін Лаура жобаның қалай өзгергенін көрсетеді. Зере залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “Chess tournament” takes place on Saturday. The old programme still says “balcony” and “15:00”. Please cross out both lines. The new meeting place is the lobby. Doors open at 14:00 and discussion starts at 16:00. First Aisha will speak. Then Laura will show how the project changed. Zere will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-19-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выбор пастбища. Четыре участка». Какой фрагмент теперь звучит первым?",
+      "kk": "«Жайылым таңдау. Төрт алқаптың сипаттамасы». Енді қай үзінді бірінші естіледі?",
+      "en": "«Choosing pasture». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Участок C",
+        "kk": "Алқап C",
+        "en": "Plot C"
+      },
+      {
+        "ru": "Участок B",
+        "kk": "Алқап B",
+        "en": "Plot B"
+      },
+      {
+        "ru": "Участок A",
+        "kk": "Алқап A",
+        "en": "Plot A"
+      },
+      {
+        "ru": "Участок D",
+        "kk": "Алқап D",
+        "en": "Plot D"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первоначальный выбор «Участок D» заменили на «Участок C».",
+      "kk": "Алғашқы «Алқап D» жазбасын «Алқап C» алмастырды.",
+      "en": "The initial choice “Plot D” was replaced by “Plot C”."
+    },
+    "context": {
+      "title": {
+        "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы",
+        "ru": "Выбор пастбища. Четыре участка",
+        "en": "Choosing pasture"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Участок C». Раньше первой шла запись «Участок D».\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Алқап C» жазбасы ашады. Бұрын алдымен «Алқап D» берілетін.\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Plot C” will open the programme. Originally “Plot D” came first.\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-19-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выбор пастбища. Четыре участка». Какой фрагмент относится к записи «Участок A»?",
+      "kk": "«Жайылым таңдау. Төрт алқаптың сипаттамасы». «Алқап A» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Choosing pasture». Which detail belongs to “Plot A”?"
+    },
+    "options": [
+      {
+        "ru": "Много травы и родник, открыт ветру.",
+        "kk": "Шөбі мол, бұлағы бар, желден ашық.",
+        "en": "Abundant grass and spring, exposed."
+      },
+      {
+        "ru": "Есть вода и укрытие, трава вытоптана.",
+        "kk": "Суы бар, ықтасын, шөбі тапталған.",
+        "en": "Water and shelter, trampled grass."
+      },
+      {
+        "ru": "Травы много, водоём пересох.",
+        "kk": "Шөбі мол, су көзі кеуіп қалған.",
+        "en": "Much grass, dry pond."
+      },
+      {
+        "ru": "Мало воды и травы, закрыт от ветра.",
+        "kk": "Суы да, шөбі де аз, желден қорғалған.",
+        "en": "Little water and grass, sheltered."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Участок A — Много травы и родник, открыт ветру.",
+      "kk": "Алқап A — Шөбі мол, бұлағы бар, желден ашық.",
+      "en": "Plot A — Abundant grass and spring, exposed."
+    },
+    "context": {
+      "title": {
+        "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы",
+        "ru": "Выбор пастбища. Четыре участка",
+        "en": "Choosing pasture"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Участок C». Раньше первой шла запись «Участок D».\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Алқап C» жазбасы ашады. Бұрын алдымен «Алқап D» берілетін.\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Plot C” will open the programme. Originally “Plot D” came first.\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-19-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выбор пастбища. Четыре участка». Где можно найти все записи вместе?",
+      "kk": "«Жайылым таңдау. Төрт алқаптың сипаттамасы». Барлық жазбаны бірге қайдан табуға болады?",
+      "en": "«Choosing pasture». Where can all the entries be found together?"
+    },
+    "options": [
+      {
+        "ru": "В приложении",
+        "kk": "Қосымшада",
+        "en": "In the appendix"
+      },
+      {
+        "ru": "В сноске",
+        "kk": "Сілтемеде",
+        "en": "In a footnote"
+      },
+      {
+        "ru": "В указателе имён",
+        "kk": "Есімдер көрсеткішінде",
+        "en": "In the name index"
+      },
+      {
+        "ru": "В заголовке",
+        "kk": "Тақырыпта",
+        "en": "In the heading"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В конце текста дано место полного списка.",
+      "kk": "Толық тізімнің орны мәтін соңында көрсетілген.",
+      "en": "The final paragraph identifies the appendix."
+    },
+    "context": {
+      "title": {
+        "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы",
+        "ru": "Выбор пастбища. Четыре участка",
+        "en": "Choosing pasture"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Участок C». Раньше первой шла запись «Участок D».\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Алқап C» жазбасы ашады. Бұрын алдымен «Алқап D» берілетін.\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Plot C” will open the programme. Originally “Plot D” came first.\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

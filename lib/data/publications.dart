@@ -75,6 +75,8 @@ class Publications {
             original != null && listEquals(original['ids'] as List, ids);
         list.add(<String, dynamic>{
           ...patch,
+          if (original?['historyTopic'] != null)
+            'historyTopic': original['historyTopic'],
           for (final key in ['levels', 'domains', 'passages', 'skills'])
             if (unchanged && !patch.containsKey(key) && original[key] != null)
               key: original[key],

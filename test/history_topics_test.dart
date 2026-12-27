@@ -26,7 +26,7 @@ void main() {
     },
   );
   test(
-    '48 bilingual topics append five contextual questions after the original quiz',
+    '48 bilingual topics retain five case questions and add two exercises',
     () async {
       final course = await ContentRepository.load();
       expect(course.historyCases, hasLength(48));
@@ -36,8 +36,17 @@ void main() {
         final used = <String>{};
         for (final topic in topics) {
           final quiz = topic['quiz'] as List;
-          expect(quiz.length, greaterThanOrEqualTo(8));
-          final caseQuestions = quiz.sublist(quiz.length - 5);
+          expect(quiz.length, greaterThanOrEqualTo(10));
+          final caseQuestions = quiz.sublist(quiz.length - 7, quiz.length - 2);
+          for (final q in quiz.skip(quiz.length - 2)) {
+            expect(q['practice'], true);
+            expect(q['options'], contains(q['correct']));
+            expect(q['passage'], topic['caseBody']);
+            expect(
+              course.byQuestion[q['contextId']]!.historyTopic,
+              topic['number'],
+            );
+          }
           expect(caseQuestions.map((q) => q['prompt']).toSet(), hasLength(5));
           for (final q in caseQuestions) {
             expect(used.add(q['contextId']), isTrue);

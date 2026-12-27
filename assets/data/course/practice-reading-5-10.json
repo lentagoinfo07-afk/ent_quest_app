@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-5-10-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Аударма үйірмесі». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Translation club». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "журнал у двери",
+        "kk": "есік жанындағы журнал",
+        "en": "a log by the door"
+      },
+      {
+        "ru": "личные заметки",
+        "kk": "жеке жазбалар",
+        "en": "personal notes"
+      },
+      {
+        "ru": "общий словарь группы",
+        "kk": "топтың ортақ сөздігі",
+        "en": "a shared glossary"
+      },
+      {
+        "ru": "поворотные таблички у грядок",
+        "kk": "жүйек жанындағы бұрылмалы тақтайшалар",
+        "en": "rotating signs beside the beds"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — общий словарь группы. Новые главы редактировал один человек вместо трёх.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (топтың ортақ сөздігі). Жаңа тарауларды үш адамның орнына бір адам өңдеді.",
+      "en": "The writers wanted everyone to adopt a shared glossary. One person edited the new chapters instead of three."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода · Письма в редакцию",
+        "kk": "Аударма үйірмесі · Редакцияға хаттар",
+        "en": "Translation club · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Кружок перевода», описана такая ситуация. Один термин переводили по-разному в соседних главах. Прежнее решение (личные заметки) заменили новым (общий словарь группы). В отчёте показатель «расхождения в терминах» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Новые главы редактировал один человек вместо трёх.\n\nВторое письмо пришло из проекта «Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (журнал у двери), во второй опробовали новый (поворотные таблички у грядок). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «повторные поливы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Аударма үйірмесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Көршілес тарауларда бір термин әртүрлі аударылатын. Бұрынғы шешімнің (жеке жазбалар) орнына жаңа тәсіл енгізілді (топтың ортақ сөздігі). Есепте «терминдердегі алшақтық» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\nЕкінші хат «Мектеп жылыжайы» жобасынан келді. Кезекшілер кейде бір жүйекті екі рет суаратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (есік жанындағы журнал), ал екінші топ жаңа нұсқаны сынады (жүйек жанындағы бұрылмалы тақтайшалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қайта суару» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Translation club”, described a problem. The same term was translated differently in adjacent chapters. The club replaced personal notes with a shared glossary. The reported figure for “terminology inconsistencies” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. One person edited the new chapters instead of three.\n\nThe second letter came from “School greenhouse”. Monitors sometimes watered the same beds twice. This team tested things differently. For one week they compared two approaches side by side. One group used a log by the door while the other tried rotating signs beside the beds. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “duplicate watering rounds” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-10-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». О какой проблеме написали во втором письме?",
+      "kk": "«Аударма үйірмесі». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Translation club». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Дежурные иногда поливали одни и те же грядки дважды.",
+        "kk": "Кезекшілер кейде бір жүйекті екі рет суаратын.",
+        "en": "Monitors sometimes watered the same beds twice."
+      },
+      {
+        "ru": "Один термин переводили по-разному в соседних главах.",
+        "kk": "Көршілес тарауларда бір термин әртүрлі аударылатын.",
+        "en": "The same term was translated differently in adjacent chapters."
+      },
+      {
+        "ru": "Курьеры ошибались при выборе подъезда.",
+        "kk": "Жеткізушілер кіреберісті жиі шатастыратын.",
+        "en": "Couriers went to the wrong entrances."
+      },
+      {
+        "ru": "Новички возвращали коньки на стойку выдачи и задерживали очередь.",
+        "kk": "Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді.",
+        "en": "Beginners returned skates to the collection desk and held up the queue."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Дежурные иногда поливали одни и те же грядки дважды.",
+      "kk": "Кезекшілер кейде бір жүйекті екі рет суаратын.",
+      "en": "Monitors sometimes watered the same beds twice."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода · Письма в редакцию",
+        "kk": "Аударма үйірмесі · Редакцияға хаттар",
+        "en": "Translation club · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Кружок перевода», описана такая ситуация. Один термин переводили по-разному в соседних главах. Прежнее решение (личные заметки) заменили новым (общий словарь группы). В отчёте показатель «расхождения в терминах» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Новые главы редактировал один человек вместо трёх.\n\nВторое письмо пришло из проекта «Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (журнал у двери), во второй опробовали новый (поворотные таблички у грядок). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «повторные поливы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Аударма үйірмесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Көршілес тарауларда бір термин әртүрлі аударылатын. Бұрынғы шешімнің (жеке жазбалар) орнына жаңа тәсіл енгізілді (топтың ортақ сөздігі). Есепте «терминдердегі алшақтық» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\nЕкінші хат «Мектеп жылыжайы» жобасынан келді. Кезекшілер кейде бір жүйекті екі рет суаратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (есік жанындағы журнал), ал екінші топ жаңа нұсқаны сынады (жүйек жанындағы бұрылмалы тақтайшалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қайта суару» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Translation club”, described a problem. The same term was translated differently in adjacent chapters. The club replaced personal notes with a shared glossary. The reported figure for “terminology inconsistencies” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. One person edited the new chapters instead of three.\n\nThe second letter came from “School greenhouse”. Monitors sometimes watered the same beds twice. This team tested things differently. For one week they compared two approaches side by side. One group used a log by the door while the other tried rotating signs beside the beds. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “duplicate watering rounds” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-10-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Аударма үйірмесі». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Translation club». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "поворотные таблички у грядок",
+        "kk": "жүйек жанындағы бұрылмалы тақтайшалар",
+        "en": "rotating signs beside the beds"
+      },
+      {
+        "ru": "журнал у двери",
+        "kk": "есік жанындағы журнал",
+        "en": "a log by the door"
+      },
+      {
+        "ru": "общий словарь группы",
+        "kk": "топтың ортақ сөздігі",
+        "en": "a shared glossary"
+      },
+      {
+        "ru": "личные заметки",
+        "kk": "жеке жазбалар",
+        "en": "personal notes"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — поворотные таблички у грядок.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (жүйек жанындағы бұрылмалы тақтайшалар).",
+      "en": "After the exchange group one used rotating signs beside the beds."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода · Письма в редакцию",
+        "kk": "Аударма үйірмесі · Редакцияға хаттар",
+        "en": "Translation club · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Кружок перевода», описана такая ситуация. Один термин переводили по-разному в соседних главах. Прежнее решение (личные заметки) заменили новым (общий словарь группы). В отчёте показатель «расхождения в терминах» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Новые главы редактировал один человек вместо трёх.\n\nВторое письмо пришло из проекта «Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (журнал у двери), во второй опробовали новый (поворотные таблички у грядок). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «повторные поливы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Аударма үйірмесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Көршілес тарауларда бір термин әртүрлі аударылатын. Бұрынғы шешімнің (жеке жазбалар) орнына жаңа тәсіл енгізілді (топтың ортақ сөздігі). Есепте «терминдердегі алшақтық» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\nЕкінші хат «Мектеп жылыжайы» жобасынан келді. Кезекшілер кейде бір жүйекті екі рет суаратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (есік жанындағы журнал), ал екінші топ жаңа нұсқаны сынады (жүйек жанындағы бұрылмалы тақтайшалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қайта суару» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Translation club”, described a problem. The same term was translated differently in adjacent chapters. The club replaced personal notes with a shared glossary. The reported figure for “terminology inconsistencies” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. One person edited the new chapters instead of three.\n\nThe second letter came from “School greenhouse”. Monitors sometimes watered the same beds twice. This team tested things differently. For one week they compared two approaches side by side. One group used a log by the door while the other tried rotating signs beside the beds. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “duplicate watering rounds” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-10-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». Зачем группы поменялись способами?",
+      "kk": "«Аударма үйірмесі». Топтар неліктен әдістерін алмастырды?",
+      "en": "«Translation club». Why did the groups swap methods?"
+    },
+    "options": [
+      {
+        "ru": "Проверить влияние опыта",
+        "kk": "Тәжірибе әсерін тексеру",
+        "en": "To check the effect of experience"
+      },
+      {
+        "ru": "Сократить число участников",
+        "kk": "Қатысушыларды азайту",
+        "en": "To reduce group sizes"
+      },
+      {
+        "ru": "Заменить редактора",
+        "kk": "Редакторды ауыстыру",
+        "en": "To replace the editor"
+      },
+      {
+        "ru": "Скрыть ошибку",
+        "kk": "Қатені жасыру",
+        "en": "To hide an error"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сравнивали методы в обеих группах, чтобы отделить эффект метода от опыта группы.",
+      "kk": "Әдіс ықпалын топ тәжірибесінен ажырату үшін екі топта да салыстырды.",
+      "en": "Both groups tried both methods to distinguish experience from the method itself."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода · Письма в редакцию",
+        "kk": "Аударма үйірмесі · Редакцияға хаттар",
+        "en": "Translation club · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Кружок перевода», описана такая ситуация. Один термин переводили по-разному в соседних главах. Прежнее решение (личные заметки) заменили новым (общий словарь группы). В отчёте показатель «расхождения в терминах» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Новые главы редактировал один человек вместо трёх.\n\nВторое письмо пришло из проекта «Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (журнал у двери), во второй опробовали новый (поворотные таблички у грядок). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «повторные поливы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Аударма үйірмесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Көршілес тарауларда бір термин әртүрлі аударылатын. Бұрынғы шешімнің (жеке жазбалар) орнына жаңа тәсіл енгізілді (топтың ортақ сөздігі). Есепте «терминдердегі алшақтық» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\nЕкінші хат «Мектеп жылыжайы» жобасынан келді. Кезекшілер кейде бір жүйекті екі рет суаратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (есік жанындағы журнал), ал екінші топ жаңа нұсқаны сынады (жүйек жанындағы бұрылмалы тақтайшалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қайта суару» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Translation club”, described a problem. The same term was translated differently in adjacent chapters. The club replaced personal notes with a shared glossary. The reported figure for “terminology inconsistencies” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. One person edited the new chapters instead of three.\n\nThe second letter came from “School greenhouse”. Monitors sometimes watered the same beds twice. This team tested things differently. For one week they compared two approaches side by side. One group used a log by the door while the other tried rotating signs beside the beds. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “duplicate watering rounds” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-10-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Аударма үйірмесі». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Translation club». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "число редакторов",
+        "kk": "редакторлар саны",
+        "en": "number of editors"
+      },
+      {
+        "ru": "присутствие экскурсовода",
+        "kk": "жетекшінің болуы",
+        "en": "presence of a guide"
+      },
+      {
+        "ru": "география заказов",
+        "kk": "тапсырыстар аумағы",
+        "en": "delivery area"
+      },
+      {
+        "ru": "число снимков",
+        "kk": "суреттер саны",
+        "en": "number of photographs"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Новые главы редактировал один человек вместо трёх.",
+      "kk": "Жаңа тарауларды үш адамның орнына бір адам өңдеді.",
+      "en": "One person edited the new chapters instead of three."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода · Письма в редакцию",
+        "kk": "Аударма үйірмесі · Редакцияға хаттар",
+        "en": "Translation club · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Кружок перевода», описана такая ситуация. Один термин переводили по-разному в соседних главах. Прежнее решение (личные заметки) заменили новым (общий словарь группы). В отчёте показатель «расхождения в терминах» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Новые главы редактировал один человек вместо трёх.\n\nВторое письмо пришло из проекта «Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (журнал у двери), во второй опробовали новый (поворотные таблички у грядок). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «повторные поливы» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Аударма үйірмесі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Көршілес тарауларда бір термин әртүрлі аударылатын. Бұрынғы шешімнің (жеке жазбалар) орнына жаңа тәсіл енгізілді (топтың ортақ сөздігі). Есепте «терминдердегі алшақтық» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\nЕкінші хат «Мектеп жылыжайы» жобасынан келді. Кезекшілер кейде бір жүйекті екі рет суаратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (есік жанындағы журнал), ал екінші топ жаңа нұсқаны сынады (жүйек жанындағы бұрылмалы тақтайшалар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «қайта суару» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Translation club”, described a problem. The same term was translated differently in adjacent chapters. The club replaced personal notes with a shared glossary. The reported figure for “terminology inconsistencies” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. One person edited the new chapters instead of three.\n\nThe second letter came from “School greenhouse”. Monitors sometimes watered the same beds twice. This team tested things differently. For one week they compared two approaches side by side. One group used a log by the door while the other tried rotating signs beside the beds. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “duplicate watering rounds” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

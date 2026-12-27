@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-9-12-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов / Экомаршрут». О чём участники опроса ещё не знали?",
+      "kk": "«Велосипед жалдау / Экобағыт». Сауалнамаға қатысқандар нені әлі білмеді?",
+      "en": "«Bicycle hire / Nature walk». Which proposal was unknown to respondents?"
+    },
+    "options": [
+      {
+        "ru": "выдача многоразовых мешков",
+        "kk": "көп рет қолданылатын қаптарды тарату",
+        "en": "distribution of reusable bags"
+      },
+      {
+        "ru": "яркая разметка на асфальте",
+        "kk": "асфальттағы ашық түсті сызықтар",
+        "en": "bright pavement markings"
+      },
+      {
+        "ru": "схема в приложении",
+        "kk": "қосымшадағы сызба",
+        "en": "an in-app diagram"
+      },
+      {
+        "ru": "плакат на старте",
+        "kk": "бастапқы жердегі плакат",
+        "en": "a poster at the start"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Отзывы касались первого предложения «плакат на старте». Позднее добавили «выдача многоразовых мешков».",
+      "kk": "Пікірлер алғашқы «бастапқы жердегі плакат» ұсынысына қатысты. Кейін «көп рет қолданылатын қаптарды тарату» қосылды.",
+      "en": "Comments concerned “a poster at the start”. Later the team added “distribution of reusable bags”."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов / Экомаршрут",
+        "kk": "Велосипед жалдау / Экобағыт",
+        "en": "Bicycle hire / Nature walk"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Прокат велосипедов». Прокатные велосипеды оставляли за пределами стоянки. В графе «Было» значится «схема в приложении», а в графе «Стало» — «яркая разметка на асфальте». Команда вела учёт по показателю «нарушения границ стоянки». Число случаев за первую неделю — 20, за вторую — 8. На полях есть ещё одна пометка. Площадку расширили за счёт пустующей полосы.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. Здесь предложили сразу два решения. Первое — плакат на старте. Второе — выдача многоразовых мешков. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 4. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Велосипед жалдау». Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. «Бұрын» деген бағанда «қосымшадағы сызба», ал «Қазір» деген бағанда «асфальттағы ашық түсті сызықтар» деп жазылған. Топ «тұрақ шегінен шығу» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бос жолақ есебінен тұрақ кеңейді.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы жердегі плакат. Екіншісі — көп рет қолданылатын қаптарды тарату. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 4 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Bicycle hire”. Rental bicycles were left outside the parking area. The original approach was “an in-app diagram”. Its replacement was “bright pavement markings”. The team tracked the indicator “parking boundary violations”. They counted 20 cases in the first week and 8 in the next. One further note appears in the margin. An unused strip was added to the parking area.\n\n“Nature walk”. Walkers left litter near the spring. Two solutions were proposed. The first was a poster at the start. The second was distribution of reusable bags. Both are still under discussion. The file contains 4 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-12-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов / Экомаршрут». Сколько отзывов лежало в папке?",
+      "kk": "«Велосипед жалдау / Экобағыт». Бумада қанша пікір болды?",
+      "en": "«Bicycle hire / Nature walk». How many comments were in the file?"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "28",
+        "kk": "28",
+        "en": "28"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 20 / 8 / 4",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 20 / 8 / 4",
+      "en": "First week / second week / comments — 20 / 8 / 4"
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов / Экомаршрут",
+        "kk": "Велосипед жалдау / Экобағыт",
+        "en": "Bicycle hire / Nature walk"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Прокат велосипедов». Прокатные велосипеды оставляли за пределами стоянки. В графе «Было» значится «схема в приложении», а в графе «Стало» — «яркая разметка на асфальте». Команда вела учёт по показателю «нарушения границ стоянки». Число случаев за первую неделю — 20, за вторую — 8. На полях есть ещё одна пометка. Площадку расширили за счёт пустующей полосы.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. Здесь предложили сразу два решения. Первое — плакат на старте. Второе — выдача многоразовых мешков. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 4. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Велосипед жалдау». Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. «Бұрын» деген бағанда «қосымшадағы сызба», ал «Қазір» деген бағанда «асфальттағы ашық түсті сызықтар» деп жазылған. Топ «тұрақ шегінен шығу» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бос жолақ есебінен тұрақ кеңейді.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы жердегі плакат. Екіншісі — көп рет қолданылатын қаптарды тарату. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 4 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Bicycle hire”. Rental bicycles were left outside the parking area. The original approach was “an in-app diagram”. Its replacement was “bright pavement markings”. The team tracked the indicator “parking boundary violations”. They counted 20 cases in the first week and 8 in the next. One further note appears in the margin. An unused strip was added to the parking area.\n\n“Nature walk”. Walkers left litter near the spring. Two solutions were proposed. The first was a poster at the start. The second was distribution of reusable bags. Both are still under discussion. The file contains 4 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-12-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов / Экомаршрут». Что считали каждую неделю?",
+      "kk": "«Велосипед жалдау / Экобағыт». Апта сайын нені есептеген?",
+      "en": "«Bicycle hire / Nature walk». What did the team count each week?"
+    },
+    "options": [
+      {
+        "ru": "конверты без года сбора",
+        "kk": "жылы жазылмаған қалталар",
+        "en": "envelopes without harvest years"
+      },
+      {
+        "ru": "находки мусора у воды",
+        "kk": "су маңынан табылған қоқыс",
+        "en": "pieces of litter near water"
+      },
+      {
+        "ru": "нарушения границ стоянки",
+        "kk": "тұрақ шегінен шығу",
+        "en": "parking boundary violations"
+      },
+      {
+        "ru": "записи без имени дарителя",
+        "kk": "сыйлаушының аты жоқ жазбалар",
+        "en": "records without donor names"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В первом отчёте указан показатель «нарушения границ стоянки».",
+      "kk": "Алғашқы есепте «тұрақ шегінен шығу» көрсеткіші берілген.",
+      "en": "The first report specifies “parking boundary violations”."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов / Экомаршрут",
+        "kk": "Велосипед жалдау / Экобағыт",
+        "en": "Bicycle hire / Nature walk"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Прокат велосипедов». Прокатные велосипеды оставляли за пределами стоянки. В графе «Было» значится «схема в приложении», а в графе «Стало» — «яркая разметка на асфальте». Команда вела учёт по показателю «нарушения границ стоянки». Число случаев за первую неделю — 20, за вторую — 8. На полях есть ещё одна пометка. Площадку расширили за счёт пустующей полосы.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. Здесь предложили сразу два решения. Первое — плакат на старте. Второе — выдача многоразовых мешков. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 4. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Велосипед жалдау». Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. «Бұрын» деген бағанда «қосымшадағы сызба», ал «Қазір» деген бағанда «асфальттағы ашық түсті сызықтар» деп жазылған. Топ «тұрақ шегінен шығу» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бос жолақ есебінен тұрақ кеңейді.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы жердегі плакат. Екіншісі — көп рет қолданылатын қаптарды тарату. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 4 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Bicycle hire”. Rental bicycles were left outside the parking area. The original approach was “an in-app diagram”. Its replacement was “bright pavement markings”. The team tracked the indicator “parking boundary violations”. They counted 20 cases in the first week and 8 in the next. One further note appears in the margin. An unused strip was added to the parking area.\n\n“Nature walk”. Walkers left litter near the spring. Two solutions were proposed. The first was a poster at the start. The second was distribution of reusable bags. Both are still under discussion. The file contains 4 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-12-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов / Экомаршрут». Зачем автор оставляет место рядом с итогами?",
+      "kk": "«Велосипед жалдау / Экобағыт». Автор қорытындының қасына неге бос орын қалдырады?",
+      "en": "«Bicycle hire / Nature walk». Why leave space beside the results?"
+    },
+    "options": [
+      {
+        "ru": "Для рейтинга команд",
+        "kk": "Топтар рейтингі үшін",
+        "en": "To rank the teams"
+      },
+      {
+        "ru": "Для подписи фотографа",
+        "kk": "Фотографтың қолы үшін",
+        "en": "For a photographer’s signature"
+      },
+      {
+        "ru": "Для продолжения проверки",
+        "kk": "Тексеруді жалғастыру үшін",
+        "en": "To continue the investigation"
+      },
+      {
+        "ru": "Для списка участников",
+        "kk": "Қатысушылар тізімі үшін",
+        "en": "To list participants"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Обе строки содержат предложения по проверке.",
+      "kk": "Екі жолда да тексеру ұсыныстары бар.",
+      "en": "Both lines suggest further tests."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов / Экомаршрут",
+        "kk": "Велосипед жалдау / Экобағыт",
+        "en": "Bicycle hire / Nature walk"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Прокат велосипедов». Прокатные велосипеды оставляли за пределами стоянки. В графе «Было» значится «схема в приложении», а в графе «Стало» — «яркая разметка на асфальте». Команда вела учёт по показателю «нарушения границ стоянки». Число случаев за первую неделю — 20, за вторую — 8. На полях есть ещё одна пометка. Площадку расширили за счёт пустующей полосы.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. Здесь предложили сразу два решения. Первое — плакат на старте. Второе — выдача многоразовых мешков. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 4. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Велосипед жалдау». Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. «Бұрын» деген бағанда «қосымшадағы сызба», ал «Қазір» деген бағанда «асфальттағы ашық түсті сызықтар» деп жазылған. Топ «тұрақ шегінен шығу» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бос жолақ есебінен тұрақ кеңейді.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы жердегі плакат. Екіншісі — көп рет қолданылатын қаптарды тарату. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 4 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Bicycle hire”. Rental bicycles were left outside the parking area. The original approach was “an in-app diagram”. Its replacement was “bright pavement markings”. The team tracked the indicator “parking boundary violations”. They counted 20 cases in the first week and 8 in the next. One further note appears in the margin. An unused strip was added to the parking area.\n\n“Nature walk”. Walkers left litter near the spring. Two solutions were proposed. The first was a poster at the start. The second was distribution of reusable bags. Both are still under discussion. The file contains 4 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-12-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Прокат велосипедов / Экомаршрут». Зачем учитель предложил обменяться папками?",
+      "kk": "«Велосипед жалдау / Экобағыт». Мұғалім бумаларды алмастыруды не үшін ұсынды?",
+      "en": "«Bicycle hire / Nature walk». Why did the teacher suggest exchanging folders?"
+    },
+    "options": [
+      {
+        "ru": "Для исправления даты",
+        "kk": "Күнді түзету үшін",
+        "en": "To correct a date"
+      },
+      {
+        "ru": "Для выбора победителя",
+        "kk": "Жеңімпазды таңдау үшін",
+        "en": "To select a winner"
+      },
+      {
+        "ru": "Чтобы проверить общую оценку по двум отчётам",
+        "kk": "Жалпы бағаны екі есеппен тексеру үшін",
+        "en": "To test the claim against both reports"
+      },
+      {
+        "ru": "Для подсчёта гостей",
+        "kk": "Қонақтарды санау үшін",
+        "en": "To count visitors"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Нужно было оценить фразу об успехе.",
+      "kk": "Табыс туралы сөйлемді бағалау қажет болды.",
+      "en": "The class had to evaluate a claim of success."
+    },
+    "context": {
+      "title": {
+        "ru": "Прокат велосипедов / Экомаршрут",
+        "kk": "Велосипед жалдау / Экобағыт",
+        "en": "Bicycle hire / Nature walk"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Прокат велосипедов». Прокатные велосипеды оставляли за пределами стоянки. В графе «Было» значится «схема в приложении», а в графе «Стало» — «яркая разметка на асфальте». Команда вела учёт по показателю «нарушения границ стоянки». Число случаев за первую неделю — 20, за вторую — 8. На полях есть ещё одна пометка. Площадку расширили за счёт пустующей полосы.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. Здесь предложили сразу два решения. Первое — плакат на старте. Второе — выдача многоразовых мешков. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 4. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Велосипед жалдау». Жалға алынған велосипедтерді тұрақтан тыс қалдыратын. «Бұрын» деген бағанда «қосымшадағы сызба», ал «Қазір» деген бағанда «асфальттағы ашық түсті сызықтар» деп жазылған. Топ «тұрақ шегінен шығу» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бос жолақ есебінен тұрақ кеңейді.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы жердегі плакат. Екіншісі — көп рет қолданылатын қаптарды тарату. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 4 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Bicycle hire”. Rental bicycles were left outside the parking area. The original approach was “an in-app diagram”. Its replacement was “bright pavement markings”. The team tracked the indicator “parking boundary violations”. They counted 20 cases in the first week and 8 in the next. One further note appears in the margin. An unused strip was added to the parking area.\n\n“Nature walk”. Walkers left litter near the spring. Two solutions were proposed. The first was a poster at the start. The second was distribution of reusable bags. Both are still under discussion. The file contains 4 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

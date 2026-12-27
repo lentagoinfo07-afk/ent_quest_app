@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-7-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Расшифровка древнетюркского письма Вильгельмом Томсеном\n2. Начало государства Караханидов по школьной периодизации\n3. Устав о сибирских киргизах и реформа в Среднем жузе\n4. Сражение Жангира с джунгарами у Орбулака",
+      "kk": "Қай оқиға ең кейін болды?\n1. Вильгельм Томсеннің көне түркі жазуын оқуы\n2. Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n3. Сібір қырғыздары туралы жарғы және Орта жүздегі реформа\n4. Жәңгірдің Орбұлақта жоңғарлармен шайқасы",
+      "en": "Which event came last?\n1. Vilhelm Thomsen’s decipherment of the Old Turkic script\n2. Start of the Karakhanid state in the school timeline\n3. Siberian Kirghiz charter and reform in the Middle Zhuz\n4. Zhangir’s battle against the Dzungars at Orbulak"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "942 — Начало государства Караханидов по школьной периодизации. 1643 — Сражение Жангира с джунгарами у Орбулака. 1822 — Устав о сибирских киргизах и реформа в Среднем жузе. 1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном.",
+      "kk": "942 — Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы. 1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы. 1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа. 1893 — Вильгельм Томсеннің көне түркі жазуын оқуы.",
+      "en": "942 — Start of the Karakhanid state in the school timeline. 1643 — Zhangir’s battle against the Dzungars at Orbulak. 1822 — Siberian Kirghiz charter and reform in the Middle Zhuz. 1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script."
+    }
+  },
+  {
+    "id": "practice-history-7-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Оренбургский устав и реформа в Младшем жузе\n2. Выход первого номера газеты «Қазақ»\n3. Вступление Тауке на ханский престол\n4. Принятие ислама как государственной религии Караханидами",
+      "kk": "Қай оқиға ең кейін болды?\n1. Орынбор жарғысы және Кіші жүздегі реформа\n2. «Қазақ» газетінің алғашқы санының шығуы\n3. Тәукенің хан тағына отыруы\n4. Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+      "en": "Which event came last?\n1. Orenburg charter and reform in the Junior Zhuz\n2. First issue of the newspaper Qazaq\n3. Accession of Tauke Khan\n4. Adoption of Islam as the Karakhanid state religion"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "960 — Принятие ислама как государственной религии Караханидами. 1680 — Вступление Тауке на ханский престол. 1824 — Оренбургский устав и реформа в Младшем жузе. 1913 — Выход первого номера газеты «Қазақ».",
+      "kk": "960 — Қарахан мемлекетінде исламның мемлекеттік дінге айналуы. 1680 — Тәукенің хан тағына отыруы. 1824 — Орынбор жарғысы және Кіші жүздегі реформа. 1913 — «Қазақ» газетінің алғашқы санының шығуы.",
+      "en": "960 — Adoption of Islam as the Karakhanid state religion. 1680 — Accession of Tauke Khan. 1824 — Orenburg charter and reform in the Junior Zhuz. 1913 — First issue of the newspaper Qazaq."
+    }
+  },
+  {
+    "id": "practice-history-7-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Рождение исследователя Шокана Уалиханова\n2. Начало бедствия «Ақтабан шұбырынды»\n3. Начало правления Узбек-хана в Золотой Орде\n4. Восстание после июньского указа о тыловых работах",
+      "kk": "Қай оқиға ең кейін болды?\n1. Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n2. «Ақтабан шұбырынды» апатының басталуы\n3. Алтын Ордада Өзбек хан билігінің басталуы\n4. Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+      "en": "Which event came last?\n1. Birth of the scholar Shokan Ualikhanov\n2. Onset of the Great Disaster\n3. Start of Uzbek Khan’s reign in the Golden Horde\n4. Revolt after the June decree on rear labour"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1312 — Начало правления Узбек-хана в Золотой Орде. 1723 — Начало бедствия «Ақтабан шұбырынды». 1835 — Рождение исследователя Шокана Уалиханова. 1916 — Восстание после июньского указа о тыловых работах.",
+      "kk": "1312 — Алтын Ордада Өзбек хан билігінің басталуы. 1723 — «Ақтабан шұбырынды» апатының басталуы. 1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі. 1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс.",
+      "en": "1312 — Start of Uzbek Khan’s reign in the Golden Horde. 1723 — Onset of the Great Disaster. 1835 — Birth of the scholar Shokan Ualikhanov. 1916 — Revolt after the June decree on rear labour."
+    }
+  },
+  {
+    "id": "practice-history-7-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Решение Второго Всеказахского съезда об Алаш-Орде\n2. Собрание представителей жузов в Ордабасы\n3. Поход Тохтамыша с захватом Москвы\n4. Начало восстания под руководством Кенесары",
+      "kk": "Қай оқиға ең кейін болды?\n1. Екінші жалпықазақ съезінің Алашорда туралы шешімі\n2. Ордабасыда жүз өкілдерінің бас қосуы\n3. Тоқтамыстың Мәскеуді басып алған жорығы\n4. Кенесары бастаған көтерілістің басталуы",
+      "en": "Which event came last?\n1. Decision on Alash Orda by the Second All-Kazakh Congress\n2. Assembly of representatives of the zhuzes at Ordabasy\n3. Tokhtamysh’s capture of Moscow\n4. Start of the revolt led by Kenesary"
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1382 — Поход Тохтамыша с захватом Москвы. 1726 — Собрание представителей жузов в Ордабасы. 1837 — Начало восстания под руководством Кенесары. 1917 — Решение Второго Всеказахского съезда об Алаш-Орде.",
+      "kk": "1382 — Тоқтамыстың Мәскеуді басып алған жорығы. 1726 — Ордабасыда жүз өкілдерінің бас қосуы. 1837 — Кенесары бастаған көтерілістің басталуы. 1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі.",
+      "en": "1382 — Tokhtamysh’s capture of Moscow. 1726 — Assembly of representatives of the zhuzes at Ordabasy. 1837 — Start of the revolt led by Kenesary. 1917 — Decision on Alash Orda by the Second All-Kazakh Congress."
+    }
+  },
+  {
+    "id": "practice-history-7-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n2. Рождение педагога Ибрая Алтынсарина\n3. Учреждение Казревкома\n4. Избрание Абылая ханом в Туркестане",
+      "kk": "Қай оқиға ең кейін болды?\n1. Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n2. Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n3. Қазревкомның құрылуы\n4. Түркістанда Абылайдың хан сайлануы",
+      "en": "Which event came last?\n1. Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n2. Birth of the educator Ybyrai Altynsarin\n3. Establishment of Kazrevkom\n4. Election of Abylai as khan in Turkestan"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1428 — Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке. 1771 — Избрание Абылая ханом в Туркестане. 1841 — Рождение педагога Ибрая Алтынсарина. 1919 — Учреждение Казревкома.",
+      "kk": "1428 — Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы. 1771 — Түркістанда Абылайдың хан сайлануы. 1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі. 1919 — Қазревкомның құрылуы.",
+      "en": "1428 — Start of Abulkhair’s rule in eastern Dasht-i Qipchaq. 1771 — Election of Abylai as khan in Turkestan. 1841 — Birth of the educator Ybyrai Altynsarin. 1919 — Establishment of Kazrevkom."
+    }
+  }
+]

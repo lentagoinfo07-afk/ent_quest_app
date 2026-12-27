@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time6-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Начало государства Караханидов по школьной периодизации\n2. Принятие ислама как государственной религии Караханидами\n3. Традиционная дата рождения аль-Фараби\n4. Начало правления Узбек-хана в Золотой Орде",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n2. Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n3. Әл-Фарабидің дәстүрлі туған жылы\n4. Алтын Ордада Өзбек хан билігінің басталуы",
+      "en": "Which is second in chronological order?\n1. Start of the Karakhanid state in the school timeline\n2. Adoption of Islam as the Karakhanid state religion\n3. Traditional birth date of al-Farabi\n4. Start of Uzbek Khan’s reign in the Golden Horde"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби\n942 — Начало государства Караханидов по школьной периодизации\n960 — Принятие ислама как государственной религии Караханидами\n1312 — Начало правления Узбек-хана в Золотой Орде",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы\n942 — Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n960 — Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n1312 — Алтын Ордада Өзбек хан билігінің басталуы",
+      "en": "870 — Traditional birth date of al-Farabi\n942 — Start of the Karakhanid state in the school timeline\n960 — Adoption of Islam as the Karakhanid state religion\n1312 — Start of Uzbek Khan’s reign in the Golden Horde"
+    }
+  },
+  {
+    "id": "practice-history-time6-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие было предпоследним?\n1. Поход Тохтамыша с захватом Москвы\n2. Принятие ислама как государственной религии Караханидами\n3. Начало правления Узбек-хана в Золотой Орде\n4. Начало государства Караханидов по школьной периодизации",
+      "kk": "Соңғысының алдында қай оқиға болды?\n1. Тоқтамыстың Мәскеуді басып алған жорығы\n2. Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n3. Алтын Ордада Өзбек хан билігінің басталуы\n4. Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы",
+      "en": "Which event was next to last?\n1. Tokhtamysh’s capture of Moscow\n2. Adoption of Islam as the Karakhanid state religion\n3. Start of Uzbek Khan’s reign in the Golden Horde\n4. Start of the Karakhanid state in the school timeline"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "942 — Начало государства Караханидов по школьной периодизации\n960 — Принятие ислама как государственной религии Караханидами\n1312 — Начало правления Узбек-хана в Золотой Орде\n1382 — Поход Тохтамыша с захватом Москвы",
+      "kk": "942 — Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n960 — Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n1312 — Алтын Ордада Өзбек хан билігінің басталуы\n1382 — Тоқтамыстың Мәскеуді басып алған жорығы",
+      "en": "942 — Start of the Karakhanid state in the school timeline\n960 — Adoption of Islam as the Karakhanid state religion\n1312 — Start of Uzbek Khan’s reign in the Golden Horde\n1382 — Tokhtamysh’s capture of Moscow"
+    }
+  },
+  {
+    "id": "practice-history-time6-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Поход Тохтамыша с захватом Москвы\n2. Традиционная дата рождения аль-Фараби\n3. Начало правления Узбек-хана в Золотой Орде\n4. Принятие ислама как государственной религии Караханидами",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Тоқтамыстың Мәскеуді басып алған жорығы\n2. Әл-Фарабидің дәстүрлі туған жылы\n3. Алтын Ордада Өзбек хан билігінің басталуы\n4. Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+      "en": "Which is second in chronological order?\n1. Tokhtamysh’s capture of Moscow\n2. Traditional birth date of al-Farabi\n3. Start of Uzbek Khan’s reign in the Golden Horde\n4. Adoption of Islam as the Karakhanid state religion"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби\n960 — Принятие ислама как государственной религии Караханидами\n1312 — Начало правления Узбек-хана в Золотой Орде\n1382 — Поход Тохтамыша с захватом Москвы",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы\n960 — Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n1312 — Алтын Ордада Өзбек хан билігінің басталуы\n1382 — Тоқтамыстың Мәскеуді басып алған жорығы",
+      "en": "870 — Traditional birth date of al-Farabi\n960 — Adoption of Islam as the Karakhanid state religion\n1312 — Start of Uzbek Khan’s reign in the Golden Horde\n1382 — Tokhtamysh’s capture of Moscow"
+    }
+  },
+  {
+    "id": "practice-history-time6-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие было предпоследним?\n1. Начало государства Караханидов по школьной периодизации\n2. Традиционная дата рождения аль-Фараби\n3. Поход Тохтамыша с захватом Москвы\n4. Начало правления Узбек-хана в Золотой Орде",
+      "kk": "Соңғысының алдында қай оқиға болды?\n1. Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n2. Әл-Фарабидің дәстүрлі туған жылы\n3. Тоқтамыстың Мәскеуді басып алған жорығы\n4. Алтын Ордада Өзбек хан билігінің басталуы",
+      "en": "Which event was next to last?\n1. Start of the Karakhanid state in the school timeline\n2. Traditional birth date of al-Farabi\n3. Tokhtamysh’s capture of Moscow\n4. Start of Uzbek Khan’s reign in the Golden Horde"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби\n942 — Начало государства Караханидов по школьной периодизации\n1312 — Начало правления Узбек-хана в Золотой Орде\n1382 — Поход Тохтамыша с захватом Москвы",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы\n942 — Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n1312 — Алтын Ордада Өзбек хан билігінің басталуы\n1382 — Тоқтамыстың Мәскеуді басып алған жорығы",
+      "en": "870 — Traditional birth date of al-Farabi\n942 — Start of the Karakhanid state in the school timeline\n1312 — Start of Uzbek Khan’s reign in the Golden Horde\n1382 — Tokhtamysh’s capture of Moscow"
+    }
+  },
+  {
+    "id": "practice-history-time6-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Традиционная дата рождения аль-Фараби\n2. Начало государства Караханидов по школьной периодизации\n3. Принятие ислама как государственной религии Караханидами\n4. Поход Тохтамыша с захватом Москвы",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Әл-Фарабидің дәстүрлі туған жылы\n2. Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n3. Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n4. Тоқтамыстың Мәскеуді басып алған жорығы",
+      "en": "Which is second in chronological order?\n1. Traditional birth date of al-Farabi\n2. Start of the Karakhanid state in the school timeline\n3. Adoption of Islam as the Karakhanid state religion\n4. Tokhtamysh’s capture of Moscow"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби\n942 — Начало государства Караханидов по школьной периодизации\n960 — Принятие ислама как государственной религии Караханидами\n1382 — Поход Тохтамыша с захватом Москвы",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы\n942 — Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n960 — Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n1382 — Тоқтамыстың Мәскеуді басып алған жорығы",
+      "en": "870 — Traditional birth date of al-Farabi\n942 — Start of the Karakhanid state in the school timeline\n960 — Adoption of Islam as the Karakhanid state religion\n1382 — Tokhtamysh’s capture of Moscow"
+    }
+  }
+]

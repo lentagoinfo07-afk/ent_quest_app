@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-11-1-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Мастерская ремонта · мастерская». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Жөндеу шеберханасы · шеберхана». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Repair workshop · workshop». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      },
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В письме назван гость — Мира.",
+      "kk": "Хатта қонақтың есімі аталған — Мира.",
+      "en": "The letter credits guest Mira."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Мастерская ремонта · мастерская",
+        "kk": "Хат · Жөндеу шеберханасы · шеберхана",
+        "en": "Letter · Repair workshop · workshop"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Мастерская ремонта». В подписи к снимку перепутаны роли. Автор фотографии — Лаура. На переднем плане стоит Аслан, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Мира. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Жөндеу шеберханасы» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Лаура. Алдыңғы қатарда Аслан тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Мира есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Repair workshop”. The caption mixes up several roles. The photographer is Laura. The person in the foreground is Aslan, with a timetable on the board behind them. The words below the photograph are those of our guest Mira. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-1-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Мастерская ремонта · мастерская». Кого указать как фотографа?",
+      "kk": "«Хат · Жөндеу шеберханасы · шеберхана». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Repair workshop · workshop». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      },
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Автор кадра — Лаура.",
+      "kk": "Сурет авторы — Лаура.",
+      "en": "The picture was taken by Laura."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Мастерская ремонта · мастерская",
+        "kk": "Хат · Жөндеу шеберханасы · шеберхана",
+        "en": "Letter · Repair workshop · workshop"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Мастерская ремонта». В подписи к снимку перепутаны роли. Автор фотографии — Лаура. На переднем плане стоит Аслан, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Мира. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Жөндеу шеберханасы» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Лаура. Алдыңғы қатарда Аслан тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Мира есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Repair workshop”. The caption mixes up several roles. The photographer is Laura. The person in the foreground is Aslan, with a timetable on the board behind them. The words below the photograph are those of our guest Mira. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-1-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». Что теперь вынесено на обложку?",
+      "kk": "«Жөндеу шеберханасы». Мұқабада қазір қай жазба бар?",
+      "en": "«Repair workshop». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первоначальный выбор «Первое решение» заменили на «Проблема».",
+      "kk": "Алғашқы «Алғашқы шешім» жазбасын «Мәселе» алмастырды.",
+      "en": "The initial choice “First solution” was replaced by “Problem”."
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта",
+        "kk": "Жөндеу шеберханасы",
+        "en": "Repair workshop"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Первое решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Проблема».\nПроблема — После занятия отвёртки оставляли на чужих столах.\nПервое решение — номера на ящиках\nВторое решение — одинаковые метки на столе и инструменте\nИзменение условий — Преподаватель начал проверять столы перед уходом каждой группы.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Алғашқы шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Мәселе» деп жазылған.\nМәселе — Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді.\nАлғашқы шешім — жәшік нөмірлері\nЕкінші шешім — үстел мен құралдағы бірдей таңбалар\nЖағдайдың өзгеруі — Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “First solution”, but after discussion it moved inside. The cover now reads “Problem”.\nProblem — After class screwdrivers were often left on the wrong workbench.\nFirst solution — numbered drawers\nSecond solution — matching marks on tools and benches\nChange in conditions — The teacher began checking benches before each group left.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-1-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». Какой фрагмент относится к записи «Изменение условий»?",
+      "kk": "«Жөндеу шеберханасы». «Жағдайдың өзгеруі» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Repair workshop». Which detail belongs to “Change in conditions”?"
+    },
+    "options": [
+      {
+        "ru": "одинаковые метки на столе и инструменте",
+        "kk": "үстел мен құралдағы бірдей таңбалар",
+        "en": "matching marks on tools and benches"
+      },
+      {
+        "ru": "После занятия отвёртки оставляли на чужих столах.",
+        "kk": "Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді.",
+        "en": "After class screwdrivers were often left on the wrong workbench."
+      },
+      {
+        "ru": "номера на ящиках",
+        "kk": "жәшік нөмірлері",
+        "en": "numbered drawers"
+      },
+      {
+        "ru": "Преподаватель начал проверять столы перед уходом каждой группы.",
+        "kk": "Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады.",
+        "en": "The teacher began checking benches before each group left."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Изменение условий — Преподаватель начал проверять столы перед уходом каждой группы.",
+      "kk": "Жағдайдың өзгеруі — Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады.",
+      "en": "Change in conditions — The teacher began checking benches before each group left."
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта",
+        "kk": "Жөндеу шеберханасы",
+        "en": "Repair workshop"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Первое решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Проблема».\nПроблема — После занятия отвёртки оставляли на чужих столах.\nПервое решение — номера на ящиках\nВторое решение — одинаковые метки на столе и инструменте\nИзменение условий — Преподаватель начал проверять столы перед уходом каждой группы.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Алғашқы шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Мәселе» деп жазылған.\nМәселе — Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді.\nАлғашқы шешім — жәшік нөмірлері\nЕкінші шешім — үстел мен құралдағы бірдей таңбалар\nЖағдайдың өзгеруі — Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “First solution”, but after discussion it moved inside. The cover now reads “Problem”.\nProblem — After class screwdrivers were often left on the wrong workbench.\nFirst solution — numbered drawers\nSecond solution — matching marks on tools and benches\nChange in conditions — The teacher began checking benches before each group left.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-1-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Мастерская ремонта». Как обозначена запись со словами «одинаковые метки на столе и инструменте»?",
+      "kk": "«Жөндеу шеберханасы». «үстел мен құралдағы бірдей таңбалар» деген сөздер қай жазбада берілген?",
+      "en": "«Repair workshop». Which label accompanies “matching marks on tools and benches”?"
+    },
+    "options": [
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Второе решение — одинаковые метки на столе и инструменте",
+      "kk": "Екінші шешім — үстел мен құралдағы бірдей таңбалар",
+      "en": "Second solution — matching marks on tools and benches"
+    },
+    "context": {
+      "title": {
+        "ru": "Мастерская ремонта",
+        "kk": "Жөндеу шеберханасы",
+        "en": "Repair workshop"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Первое решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Проблема».\nПроблема — После занятия отвёртки оставляли на чужих столах.\nПервое решение — номера на ящиках\nВторое решение — одинаковые метки на столе и инструменте\nИзменение условий — Преподаватель начал проверять столы перед уходом каждой группы.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Алғашқы шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Мәселе» деп жазылған.\nМәселе — Сабақтан кейін бұрауыштарды өзге үстелге қалдырып жүрді.\nАлғашқы шешім — жәшік нөмірлері\nЕкінші шешім — үстел мен құралдағы бірдей таңбалар\nЖағдайдың өзгеруі — Мұғалім әр топ кетпес бұрын үстелдерді тексере бастады.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “First solution”, but after discussion it moved inside. The cover now reads “Problem”.\nProblem — After class screwdrivers were often left on the wrong workbench.\nFirst solution — numbered drawers\nSecond solution — matching marks on tools and benches\nChange in conditions — The teacher began checking benches before each group left.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

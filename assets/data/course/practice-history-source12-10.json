@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source12-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена\nК какой позиции относится описание?\nОстриг овец и передал шерсть мастеру.",
+      "kk": "Айырбас жолы\nСипаттама қай атауға сәйкес келеді?\nҚой қырқып, жүнін шеберге берді.",
+      "en": "Exchange chain\nWhich entry fits the description?\nSheared sheep and supplied wool."
+    },
+    "options": [
+      {
+        "ru": "Гончар",
+        "kk": "Құмырашы",
+        "en": "Potter"
+      },
+      {
+        "ru": "Скотовод",
+        "kk": "Малшы",
+        "en": "Herder"
+      },
+      {
+        "ru": "Валяльщик",
+        "kk": "Киізші",
+        "en": "Felt maker"
+      },
+      {
+        "ru": "Земледелец",
+        "kk": "Егінші",
+        "en": "Farmer"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Скотовод — Остриг овец и передал шерсть мастеру.",
+      "kk": "Малшы — Қой қырқып, жүнін шеберге берді.",
+      "en": "Herder — Sheared sheep and supplied wool."
+    }
+  },
+  {
+    "id": "practice-history-source12-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена\nК какой позиции относится описание?\nСмочил шерсть и свалял войлок.",
+      "kk": "Айырбас жолы\nСипаттама қай атауға сәйкес келеді?\nЖүнді сулап, басып, киіз жасады.",
+      "en": "Exchange chain\nWhich entry fits the description?\nPressed wet wool into felt."
+    },
+    "options": [
+      {
+        "ru": "Скотовод",
+        "kk": "Малшы",
+        "en": "Herder"
+      },
+      {
+        "ru": "Валяльщик",
+        "kk": "Киізші",
+        "en": "Felt maker"
+      },
+      {
+        "ru": "Земледелец",
+        "kk": "Егінші",
+        "en": "Farmer"
+      },
+      {
+        "ru": "Гончар",
+        "kk": "Құмырашы",
+        "en": "Potter"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Валяльщик — Смочил шерсть и свалял войлок.",
+      "kk": "Киізші — Жүнді сулап, басып, киіз жасады.",
+      "en": "Felt maker — Pressed wet wool into felt."
+    }
+  },
+  {
+    "id": "practice-history-source12-10-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена\nК какой позиции относится описание?\nОтдал зерно за войлок.",
+      "kk": "Айырбас жолы\nСипаттама қай атауға сәйкес келеді?\nКиізге астық берді.",
+      "en": "Exchange chain\nWhich entry fits the description?\nTraded grain for felt."
+    },
+    "options": [
+      {
+        "ru": "Валяльщик",
+        "kk": "Киізші",
+        "en": "Felt maker"
+      },
+      {
+        "ru": "Гончар",
+        "kk": "Құмырашы",
+        "en": "Potter"
+      },
+      {
+        "ru": "Земледелец",
+        "kk": "Егінші",
+        "en": "Farmer"
+      },
+      {
+        "ru": "Скотовод",
+        "kk": "Малшы",
+        "en": "Herder"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Земледелец — Отдал зерно за войлок.",
+      "kk": "Егінші — Киізге астық берді.",
+      "en": "Farmer — Traded grain for felt."
+    }
+  },
+  {
+    "id": "practice-history-source12-10-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена\nК какой позиции относится описание?\nИзготовил глиняную ёмкость для зерна.",
+      "kk": "Айырбас жолы\nСипаттама қай атауға сәйкес келеді?\nАстық сақтайтын саз ыдыс жасады.",
+      "en": "Exchange chain\nWhich entry fits the description?\nMade a clay storage jar."
+    },
+    "options": [
+      {
+        "ru": "Земледелец",
+        "kk": "Егінші",
+        "en": "Farmer"
+      },
+      {
+        "ru": "Скотовод",
+        "kk": "Малшы",
+        "en": "Herder"
+      },
+      {
+        "ru": "Гончар",
+        "kk": "Құмырашы",
+        "en": "Potter"
+      },
+      {
+        "ru": "Валяльщик",
+        "kk": "Киізші",
+        "en": "Felt maker"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Гончар — Изготовил глиняную ёмкость для зерна.",
+      "kk": "Құмырашы — Астық сақтайтын саз ыдыс жасады.",
+      "en": "Potter — Made a clay storage jar."
+    }
+  },
+  {
+    "id": "practice-history-source12-10-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена\nУстановите соответствие.\n1. Скотовод\n2. Земледелец\n3. Валяльщик\nA. Остриг овец и передал шерсть мастеру.\nB. Отдал зерно за войлок.\nC. Смочил шерсть и свалял войлок.",
+      "kk": "Айырбас жолы\nСәйкестікті анықтаңыз.\n1. Малшы\n2. Егінші\n3. Киізші\nA. Қой қырқып, жүнін шеберге берді.\nB. Киізге астық берді.\nC. Жүнді сулап, басып, киіз жасады.",
+      "en": "Exchange chain\nMatch the two lists.\n1. Herder\n2. Farmer\n3. Felt maker\nA. Sheared sheep and supplied wool.\nB. Traded grain for felt.\nC. Pressed wet wool into felt."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Скотовод — Остриг овец и передал шерсть мастеру.\nВаляльщик — Смочил шерсть и свалял войлок.\nЗемледелец — Отдал зерно за войлок.",
+      "kk": "Малшы — Қой қырқып, жүнін шеберге берді.\nКиізші — Жүнді сулап, басып, киіз жасады.\nЕгінші — Киізге астық берді.",
+      "en": "Herder — Sheared sheep and supplied wool.\nFelt maker — Pressed wet wool into felt.\nFarmer — Traded grain for felt."
+    }
+  },
+  {
+    "id": "practice-history-source12-10-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена\nУстановите соответствие.\n1. Валяльщик\n2. Гончар\n3. Земледелец\nA. Отдал зерно за войлок.\nB. Смочил шерсть и свалял войлок.\nC. Изготовил глиняную ёмкость для зерна.",
+      "kk": "Айырбас жолы\nСәйкестікті анықтаңыз.\n1. Киізші\n2. Құмырашы\n3. Егінші\nA. Киізге астық берді.\nB. Жүнді сулап, басып, киіз жасады.\nC. Астық сақтайтын саз ыдыс жасады.",
+      "en": "Exchange chain\nMatch the two lists.\n1. Felt maker\n2. Potter\n3. Farmer\nA. Traded grain for felt.\nB. Pressed wet wool into felt.\nC. Made a clay storage jar."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Валяльщик — Смочил шерсть и свалял войлок.\nЗемледелец — Отдал зерно за войлок.\nГончар — Изготовил глиняную ёмкость для зерна.",
+      "kk": "Киізші — Жүнді сулап, басып, киіз жасады.\nЕгінші — Киізге астық берді.\nҚұмырашы — Астық сақтайтын саз ыдыс жасады.",
+      "en": "Felt maker — Pressed wet wool into felt.\nFarmer — Traded grain for felt.\nPotter — Made a clay storage jar."
+    }
+  },
+  {
+    "id": "practice-history-source12-10-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена\nУстановите соответствие.\n1. Земледелец\n2. Скотовод\n3. Гончар\nA. Отдал зерно за войлок.\nB. Остриг овец и передал шерсть мастеру.\nC. Изготовил глиняную ёмкость для зерна.",
+      "kk": "Айырбас жолы\nСәйкестікті анықтаңыз.\n1. Егінші\n2. Малшы\n3. Құмырашы\nA. Киізге астық берді.\nB. Қой қырқып, жүнін шеберге берді.\nC. Астық сақтайтын саз ыдыс жасады.",
+      "en": "Exchange chain\nMatch the two lists.\n1. Farmer\n2. Herder\n3. Potter\nA. Traded grain for felt.\nB. Sheared sheep and supplied wool.\nC. Made a clay storage jar."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Земледелец — Отдал зерно за войлок.\nГончар — Изготовил глиняную ёмкость для зерна.\nСкотовод — Остриг овец и передал шерсть мастеру.",
+      "kk": "Егінші — Киізге астық берді.\nҚұмырашы — Астық сақтайтын саз ыдыс жасады.\nМалшы — Қой қырқып, жүнін шеберге берді.",
+      "en": "Farmer — Traded grain for felt.\nPotter — Made a clay storage jar.\nHerder — Sheared sheep and supplied wool."
+    }
+  },
+  {
+    "id": "practice-history-source12-10-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена\nУстановите соответствие.\n1. Гончар\n2. Валяльщик\n3. Скотовод\nA. Остриг овец и передал шерсть мастеру.\nB. Изготовил глиняную ёмкость для зерна.\nC. Смочил шерсть и свалял войлок.",
+      "kk": "Айырбас жолы\nСәйкестікті анықтаңыз.\n1. Құмырашы\n2. Киізші\n3. Малшы\nA. Қой қырқып, жүнін шеберге берді.\nB. Астық сақтайтын саз ыдыс жасады.\nC. Жүнді сулап, басып, киіз жасады.",
+      "en": "Exchange chain\nMatch the two lists.\n1. Potter\n2. Felt maker\n3. Herder\nA. Sheared sheep and supplied wool.\nB. Made a clay storage jar.\nC. Pressed wet wool into felt."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Гончар — Изготовил глиняную ёмкость для зерна.\nСкотовод — Остриг овец и передал шерсть мастеру.\nВаляльщик — Смочил шерсть и свалял войлок.",
+      "kk": "Құмырашы — Астық сақтайтын саз ыдыс жасады.\nМалшы — Қой қырқып, жүнін шеберге берді.\nКиізші — Жүнді сулап, басып, киіз жасады.",
+      "en": "Potter — Made a clay storage jar.\nHerder — Sheared sheep and supplied wool.\nFelt maker — Pressed wet wool into felt."
+    }
+  },
+  {
+    "id": "practice-history-source12-10-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена\nВ какой строке нарушено соответствие?\n1. Земледелец — Отдал зерно за войлок.\n2. Гончар — Изготовил глиняную ёмкость для зерна.\n3. Валяльщик — Смочил шерсть и свалял войлок.\n4. Скотовод — Отдал зерно за войлок.",
+      "kk": "Айырбас жолы\nҚай жолдағы сәйкестік қате?\n1. Егінші — Киізге астық берді.\n2. Құмырашы — Астық сақтайтын саз ыдыс жасады.\n3. Киізші — Жүнді сулап, басып, киіз жасады.\n4. Малшы — Киізге астық берді.",
+      "en": "Exchange chain\nWhich entry is mismatched?\n1. Farmer — Traded grain for felt.\n2. Potter — Made a clay storage jar.\n3. Felt maker — Pressed wet wool into felt.\n4. Herder — Traded grain for felt."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Скотовод — Остриг овец и передал шерсть мастеру.\nЗемледелец — Отдал зерно за войлок.",
+      "kk": "Малшы — Қой қырқып, жүнін шеберге берді.\nЕгінші — Киізге астық берді.",
+      "en": "Herder — Sheared sheep and supplied wool.\nFarmer — Traded grain for felt."
+    }
+  },
+  {
+    "id": "practice-history-source12-10-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена\nВ какой строке нарушено соответствие?\n1. Земледелец — Отдал зерно за войлок.\n2. Гончар — Изготовил глиняную ёмкость для зерна.\n3. Валяльщик — Изготовил глиняную ёмкость для зерна.\n4. Скотовод — Остриг овец и передал шерсть мастеру.",
+      "kk": "Айырбас жолы\nҚай жолдағы сәйкестік қате?\n1. Егінші — Киізге астық берді.\n2. Құмырашы — Астық сақтайтын саз ыдыс жасады.\n3. Киізші — Астық сақтайтын саз ыдыс жасады.\n4. Малшы — Қой қырқып, жүнін шеберге берді.",
+      "en": "Exchange chain\nWhich entry is mismatched?\n1. Farmer — Traded grain for felt.\n2. Potter — Made a clay storage jar.\n3. Felt maker — Made a clay storage jar.\n4. Herder — Sheared sheep and supplied wool."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Валяльщик — Смочил шерсть и свалял войлок.\nГончар — Изготовил глиняную ёмкость для зерна.",
+      "kk": "Киізші — Жүнді сулап, басып, киіз жасады.\nҚұмырашы — Астық сақтайтын саз ыдыс жасады.",
+      "en": "Felt maker — Pressed wet wool into felt.\nPotter — Made a clay storage jar."
+    }
+  },
+  {
+    "id": "practice-history-source12-10-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена\nВ какой строке нарушено соответствие?\n1. Валяльщик — Смочил шерсть и свалял войлок.\n2. Скотовод — Остриг овец и передал шерсть мастеру.\n3. Гончар — Изготовил глиняную ёмкость для зерна.\n4. Земледелец — Остриг овец и передал шерсть мастеру.",
+      "kk": "Айырбас жолы\nҚай жолдағы сәйкестік қате?\n1. Киізші — Жүнді сулап, басып, киіз жасады.\n2. Малшы — Қой қырқып, жүнін шеберге берді.\n3. Құмырашы — Астық сақтайтын саз ыдыс жасады.\n4. Егінші — Қой қырқып, жүнін шеберге берді.",
+      "en": "Exchange chain\nWhich entry is mismatched?\n1. Felt maker — Pressed wet wool into felt.\n2. Herder — Sheared sheep and supplied wool.\n3. Potter — Made a clay storage jar.\n4. Farmer — Sheared sheep and supplied wool."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Земледелец — Отдал зерно за войлок.\nСкотовод — Остриг овец и передал шерсть мастеру.",
+      "kk": "Егінші — Киізге астық берді.\nМалшы — Қой қырқып, жүнін шеберге берді.",
+      "en": "Farmer — Traded grain for felt.\nHerder — Sheared sheep and supplied wool."
+    }
+  },
+  {
+    "id": "practice-history-source12-10-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена\nВ какой строке нарушено соответствие?\n1. Гончар — Смочил шерсть и свалял войлок.\n2. Валяльщик — Смочил шерсть и свалял войлок.\n3. Земледелец — Отдал зерно за войлок.\n4. Скотовод — Остриг овец и передал шерсть мастеру.",
+      "kk": "Айырбас жолы\nҚай жолдағы сәйкестік қате?\n1. Құмырашы — Жүнді сулап, басып, киіз жасады.\n2. Киізші — Жүнді сулап, басып, киіз жасады.\n3. Егінші — Киізге астық берді.\n4. Малшы — Қой қырқып, жүнін шеберге берді.",
+      "en": "Exchange chain\nWhich entry is mismatched?\n1. Potter — Pressed wet wool into felt.\n2. Felt maker — Pressed wet wool into felt.\n3. Farmer — Traded grain for felt.\n4. Herder — Sheared sheep and supplied wool."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Гончар — Изготовил глиняную ёмкость для зерна.\nВаляльщик — Смочил шерсть и свалял войлок.",
+      "kk": "Құмырашы — Астық сақтайтын саз ыдыс жасады.\nКиізші — Жүнді сулап, басып, киіз жасады.",
+      "en": "Potter — Made a clay storage jar.\nFelt maker — Pressed wet wool into felt."
+    }
+  }
+]

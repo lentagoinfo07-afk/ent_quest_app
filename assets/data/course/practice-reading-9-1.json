@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-9-1-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Дневник · Театр теней · студия». Кто первым выступил перед зрителями?",
+      "kk": "«Күнделік · Көлеңке театры · студия». Көрермен алдында бірінші кім сөйледі?",
+      "en": "«Diary · Shadow theatre · studio». Who spoke first?"
+    },
+    "options": [
+      {
+        "ru": "Олжас",
+        "kk": "Олжас",
+        "en": "Olzhas"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В журнале первым стоит имя Зере.",
+      "kk": "Журналдағы бірінші есім — Зере.",
+      "en": "The log lists Zere first."
+    },
+    "context": {
+      "title": {
+        "ru": "Дневник · Театр теней · студия",
+        "kk": "Күнделік · Көлеңке театры · студия",
+        "en": "Diary · Shadow theatre · studio"
+      },
+      "body": {
+        "ru": "Сегодня я впервые отвечаю за звук на встрече «Театр теней». В 11:00 мы с командой проверили микрофоны. Из первого ряда поступило сообщение о неполадке. Его автор — Дана. На замену кабеля ушёл час. Зрителей впустили в 12:00. Я думал, что первым на сцену выйдет Дамир, но ведущий передал слово другому участнику. Это был наш фотограф. В журнале выступлений теперь такой порядок: Зере, Дамир, Олжас. Завтра я подпишу записи по журналу.",
+        "kk": "Бүгін «Көлеңке театры» кездесуінде дыбысқа алғаш рет мен жауап бердім. Сағат 11:00 болғанда топпен бірге микрофондарды тексердік. Алдыңғы қатардағы ақауды Дана байқады. Сымды ауыстыруға бір сағат кетті. Сағат 12:00 болғанда көрермендерді кіргіздік. Сахнаға бірінші болып Дамир шығады деп ойладым. Бірақ жүргізуші сөзді басқа қатысушыға берді. Ол біздің фотограф еді. Журналдағы рет енді мынадай: Зере, Дамир, Олжас. Ертең әр дыбыс жазбасына осы журнал бойынша атау беремін.",
+        "en": "Today I managed sound for “Shadow theatre” for the first time. At 11:00 our team tested the microphones. Dana noticed a fault in the front row. It took an hour to replace the cable. We let the audience in at 12:00. I expected Damir to take the stage first but the host invited our photographer instead. The running order in the log now reads Zere, Damir, Olzhas. Tomorrow I will use the log to label the recordings."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-1-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Дневник · Театр теней · студия». От кого поступило сообщение о неполадке?",
+      "kk": "«Күнделік · Көлеңке театры · студия». Ақауды кім байқады?",
+      "en": "«Diary · Shadow theatre · studio». Who noticed the fault?"
+    },
+    "options": [
+      {
+        "ru": "Олжас",
+        "kk": "Олжас",
+        "en": "Olzhas"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "О проблеме сообщил участник по имени Дана.",
+      "kk": "Ақауды байқаған адам — Дана.",
+      "en": "The account attributes the discovery to Dana."
+    },
+    "context": {
+      "title": {
+        "ru": "Дневник · Театр теней · студия",
+        "kk": "Күнделік · Көлеңке театры · студия",
+        "en": "Diary · Shadow theatre · studio"
+      },
+      "body": {
+        "ru": "Сегодня я впервые отвечаю за звук на встрече «Театр теней». В 11:00 мы с командой проверили микрофоны. Из первого ряда поступило сообщение о неполадке. Его автор — Дана. На замену кабеля ушёл час. Зрителей впустили в 12:00. Я думал, что первым на сцену выйдет Дамир, но ведущий передал слово другому участнику. Это был наш фотограф. В журнале выступлений теперь такой порядок: Зере, Дамир, Олжас. Завтра я подпишу записи по журналу.",
+        "kk": "Бүгін «Көлеңке театры» кездесуінде дыбысқа алғаш рет мен жауап бердім. Сағат 11:00 болғанда топпен бірге микрофондарды тексердік. Алдыңғы қатардағы ақауды Дана байқады. Сымды ауыстыруға бір сағат кетті. Сағат 12:00 болғанда көрермендерді кіргіздік. Сахнаға бірінші болып Дамир шығады деп ойладым. Бірақ жүргізуші сөзді басқа қатысушыға берді. Ол біздің фотограф еді. Журналдағы рет енді мынадай: Зере, Дамир, Олжас. Ертең әр дыбыс жазбасына осы журнал бойынша атау беремін.",
+        "en": "Today I managed sound for “Shadow theatre” for the first time. At 11:00 our team tested the microphones. Dana noticed a fault in the front row. It took an hour to replace the cable. We let the audience in at 12:00. I expected Damir to take the stage first but the host invited our photographer instead. The running order in the log now reads Zere, Damir, Olzhas. Tomorrow I will use the log to label the recordings."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-1-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анализ Великого переселения». Что теперь вынесено на обложку?",
+      "kk": "«Ұлы қоныс аударуды талдау». Мұқабада қазір қай жазба бар?",
+      "en": "«Analysing the Great Migration». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "III",
+        "kk": "III",
+        "en": "III"
+      },
+      {
+        "ru": "II",
+        "kk": "II",
+        "en": "II"
+      },
+      {
+        "ru": "I",
+        "kk": "I",
+        "en": "I"
+      },
+      {
+        "ru": "IV",
+        "kk": "IV",
+        "en": "IV"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первоначальный выбор «I» заменили на «II».",
+      "kk": "Алғашқы «I» жазбасын «II» алмастырды.",
+      "en": "The initial choice “I” was replaced by “II”."
+    },
+    "context": {
+      "title": {
+        "kk": "Ұлы қоныс аударуды талдау",
+        "ru": "Анализ Великого переселения",
+        "en": "Analysing the Great Migration"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «I» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «II».\nI — В конце IV века гунны продвинулись на запад.\nII — Усилились переселения других групп.\nIII — Изменились политические границы в Европе.\nIV — Историк сопоставил карты разных периодов.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «I» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «II» деп жазылған.\nI — IV ғасырдың соңында ғұндар батысқа жылжыды.\nII — Басқа топтардың көші күшейді.\nIII — Еуропадағы саяси шекаралар өзгерді.\nIV — Тарихшы әр кезеңнің картасын салыстырды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді. Редактор келесі шығарылымда белгіленген сөздердің мағынасын түсіндіріп, әрқайсысына жеке мысал келтіруге уәде берді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “I”, but after discussion it moved inside. The cover now reads “II”.\nI — Huns moved west in the late fourth century.\nII — Other groups migrated more actively.\nIII — Political borders in Europe changed.\nIV — A historian compared maps from different periods.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-1-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анализ Великого переселения». Какой фрагмент относится к записи «IV»?",
+      "kk": "«Ұлы қоныс аударуды талдау». «IV» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Analysing the Great Migration». Which detail belongs to “IV”?"
+    },
+    "options": [
+      {
+        "ru": "В конце IV века гунны продвинулись на запад.",
+        "kk": "IV ғасырдың соңында ғұндар батысқа жылжыды.",
+        "en": "Huns moved west in the late fourth century."
+      },
+      {
+        "ru": "Изменились политические границы в Европе.",
+        "kk": "Еуропадағы саяси шекаралар өзгерді.",
+        "en": "Political borders in Europe changed."
+      },
+      {
+        "ru": "Историк сопоставил карты разных периодов.",
+        "kk": "Тарихшы әр кезеңнің картасын салыстырды.",
+        "en": "A historian compared maps from different periods."
+      },
+      {
+        "ru": "Усилились переселения других групп.",
+        "kk": "Басқа топтардың көші күшейді.",
+        "en": "Other groups migrated more actively."
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "IV — Историк сопоставил карты разных периодов.",
+      "kk": "IV — Тарихшы әр кезеңнің картасын салыстырды.",
+      "en": "IV — A historian compared maps from different periods."
+    },
+    "context": {
+      "title": {
+        "kk": "Ұлы қоныс аударуды талдау",
+        "ru": "Анализ Великого переселения",
+        "en": "Analysing the Great Migration"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «I» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «II».\nI — В конце IV века гунны продвинулись на запад.\nII — Усилились переселения других групп.\nIII — Изменились политические границы в Европе.\nIV — Историк сопоставил карты разных периодов.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «I» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «II» деп жазылған.\nI — IV ғасырдың соңында ғұндар батысқа жылжыды.\nII — Басқа топтардың көші күшейді.\nIII — Еуропадағы саяси шекаралар өзгерді.\nIV — Тарихшы әр кезеңнің картасын салыстырды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді. Редактор келесі шығарылымда белгіленген сөздердің мағынасын түсіндіріп, әрқайсысына жеке мысал келтіруге уәде берді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “I”, but after discussion it moved inside. The cover now reads “II”.\nI — Huns moved west in the late fourth century.\nII — Other groups migrated more actively.\nIII — Political borders in Europe changed.\nIV — A historian compared maps from different periods.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-1-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анализ Великого переселения». Для чего в тексте использован цвет?",
+      "kk": "«Ұлы қоныс аударуды талдау». Мәтінде түс не үшін қолданылған?",
+      "en": "«Analysing the Great Migration». What does colour indicate in this edition?"
+    },
+    "options": [
+      {
+        "ru": "Хронологию событий",
+        "kk": "Оқиғалар ретін",
+        "en": "Chronology"
+      },
+      {
+        "ru": "Сомнение в точности",
+        "kk": "Дәлдігіне күмәнді",
+        "en": "Doubt about accuracy"
+      },
+      {
+        "ru": "Читатели попросили разъяснить слова",
+        "kk": "Оқырмандар сөздерді түсіндіруді сұрады",
+        "en": "Readers asked for clarification"
+      },
+      {
+        "ru": "Важность записи",
+        "kk": "Жазба маңызын",
+        "en": "Importance"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Редактор выделил слова по просьбе аудитории.",
+      "kk": "Редактор оқырман өтініші бойынша сөздерді белгіледі.",
+      "en": "Readers wanted the marked words explained."
+    },
+    "context": {
+      "title": {
+        "kk": "Ұлы қоныс аударуды талдау",
+        "ru": "Анализ Великого переселения",
+        "en": "Analysing the Great Migration"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «I» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «II».\nI — В конце IV века гунны продвинулись на запад.\nII — Усилились переселения других групп.\nIII — Изменились политические границы в Европе.\nIV — Историк сопоставил карты разных периодов.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «I» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «II» деп жазылған.\nI — IV ғасырдың соңында ғұндар батысқа жылжыды.\nII — Басқа топтардың көші күшейді.\nIII — Еуропадағы саяси шекаралар өзгерді.\nIV — Тарихшы әр кезеңнің картасын салыстырды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді. Редактор келесі шығарылымда белгіленген сөздердің мағынасын түсіндіріп, әрқайсысына жеке мысал келтіруге уәде берді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “I”, but after discussion it moved inside. The cover now reads “II”.\nI — Huns moved west in the late fourth century.\nII — Other groups migrated more actively.\nIII — Political borders in Europe changed.\nIV — A historian compared maps from different periods.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

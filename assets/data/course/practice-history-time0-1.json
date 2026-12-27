@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time0-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "1538 — Начало ханствования Хакназара\nЛет до события: 986. Какое событие пропущено?",
+      "kk": "1538 — Хақназар хан билігінің басталуы\nОқиғаға дейінгі жыл саны: 986. Қай оқиға түсіп қалған?",
+      "en": "1538 — Beginning of Haqnazar Khan’s rule\nYears before the event: 986. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Разделение Тюркского каганата на западную и восточную части",
+        "kk": "Түрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+        "en": "Division into the Western and Eastern Turkic khaganates"
+      },
+      {
+        "ru": "Возникновение Тюркского каганата",
+        "kk": "Түрік қағанатының құрылуы",
+        "en": "Formation of the Turkic Khaganate"
+      },
+      {
+        "ru": "Начало Тюргешского каганата",
+        "kk": "Түргеш қағанатының құрылуы",
+        "en": "Rise of the Turgesh Khaganate"
+      },
+      {
+        "ru": "Битва у Атлаха на Таласе",
+        "kk": "Талас бойындағы Атлах шайқасы",
+        "en": "Battle of Atlakh on the Talas"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "552 — Возникновение Тюркского каганата\n1538 — Начало ханствования Хакназара",
+      "kk": "552 — Түрік қағанатының құрылуы\n1538 — Хақназар хан билігінің басталуы",
+      "en": "552 — Formation of the Turkic Khaganate\n1538 — Beginning of Haqnazar Khan’s rule"
+    }
+  },
+  {
+    "id": "practice-history-time0-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "1643 — Сражение Жангира с джунгарами у Орбулака\nЛет до события: 1040. Какое событие пропущено?",
+      "kk": "1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы\nОқиғаға дейінгі жыл саны: 1040. Қай оқиға түсіп қалған?",
+      "en": "1643 — Zhangir’s battle against the Dzungars at Orbulak\nYears before the event: 1040. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало Тюргешского каганата",
+        "kk": "Түргеш қағанатының құрылуы",
+        "en": "Rise of the Turgesh Khaganate"
+      },
+      {
+        "ru": "Разделение Тюркского каганата на западную и восточную части",
+        "kk": "Түрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+        "en": "Division into the Western and Eastern Turkic khaganates"
+      },
+      {
+        "ru": "Битва у Атлаха на Таласе",
+        "kk": "Талас бойындағы Атлах шайқасы",
+        "en": "Battle of Atlakh on the Talas"
+      },
+      {
+        "ru": "Начало власти карлуков в Жетысу",
+        "kk": "Жетісуда қарлұқтар билігінің басталуы",
+        "en": "Beginning of Karluk rule in Zhetysu"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "603 — Разделение Тюркского каганата на западную и восточную части\n1643 — Сражение Жангира с джунгарами у Орбулака",
+      "kk": "603 — Түрік қағанатының батыс және шығыс бөліктерге бөлінуі\n1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы",
+      "en": "603 — Division into the Western and Eastern Turkic khaganates\n1643 — Zhangir’s battle against the Dzungars at Orbulak"
+    }
+  },
+  {
+    "id": "practice-history-time0-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "1680 — Вступление Тауке на ханский престол\nЛет до события: 976. Какое событие пропущено?",
+      "kk": "1680 — Тәукенің хан тағына отыруы\nОқиғаға дейінгі жыл саны: 976. Қай оқиға түсіп қалған?",
+      "en": "1680 — Accession of Tauke Khan\nYears before the event: 976. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало Тюргешского каганата",
+        "kk": "Түргеш қағанатының құрылуы",
+        "en": "Rise of the Turgesh Khaganate"
+      },
+      {
+        "ru": "Начало власти карлуков в Жетысу",
+        "kk": "Жетісуда қарлұқтар билігінің басталуы",
+        "en": "Beginning of Karluk rule in Zhetysu"
+      },
+      {
+        "ru": "Битва у Атлаха на Таласе",
+        "kk": "Талас бойындағы Атлах шайқасы",
+        "en": "Battle of Atlakh on the Talas"
+      },
+      {
+        "ru": "Возникновение Тюркского каганата",
+        "kk": "Түрік қағанатының құрылуы",
+        "en": "Formation of the Turkic Khaganate"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "704 — Начало Тюргешского каганата\n1680 — Вступление Тауке на ханский престол",
+      "kk": "704 — Түргеш қағанатының құрылуы\n1680 — Тәукенің хан тағына отыруы",
+      "en": "704 — Rise of the Turgesh Khaganate\n1680 — Accession of Tauke Khan"
+    }
+  },
+  {
+    "id": "practice-history-time0-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "1723 — Начало бедствия «Ақтабан шұбырынды»\nЛет до события: 972. Какое событие пропущено?",
+      "kk": "1723 — «Ақтабан шұбырынды» апатының басталуы\nОқиғаға дейінгі жыл саны: 972. Қай оқиға түсіп қалған?",
+      "en": "1723 — Onset of the Great Disaster\nYears before the event: 972. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Битва у Атлаха на Таласе",
+        "kk": "Талас бойындағы Атлах шайқасы",
+        "en": "Battle of Atlakh on the Talas"
+      },
+      {
+        "ru": "Возникновение Тюркского каганата",
+        "kk": "Түрік қағанатының құрылуы",
+        "en": "Formation of the Turkic Khaganate"
+      },
+      {
+        "ru": "Начало власти карлуков в Жетысу",
+        "kk": "Жетісуда қарлұқтар билігінің басталуы",
+        "en": "Beginning of Karluk rule in Zhetysu"
+      },
+      {
+        "ru": "Разделение Тюркского каганата на западную и восточную части",
+        "kk": "Түрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+        "en": "Division into the Western and Eastern Turkic khaganates"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "751 — Битва у Атлаха на Таласе\n1723 — Начало бедствия «Ақтабан шұбырынды»",
+      "kk": "751 — Талас бойындағы Атлах шайқасы\n1723 — «Ақтабан шұбырынды» апатының басталуы",
+      "en": "751 — Battle of Atlakh on the Talas\n1723 — Onset of the Great Disaster"
+    }
+  },
+  {
+    "id": "practice-history-time0-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "1726 — Собрание представителей жузов в Ордабасы\nЛет до события: 970. Какое событие пропущено?",
+      "kk": "1726 — Ордабасыда жүз өкілдерінің бас қосуы\nОқиғаға дейінгі жыл саны: 970. Қай оқиға түсіп қалған?",
+      "en": "1726 — Assembly of representatives of the zhuzes at Ordabasy\nYears before the event: 970. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало власти карлуков в Жетысу",
+        "kk": "Жетісуда қарлұқтар билігінің басталуы",
+        "en": "Beginning of Karluk rule in Zhetysu"
+      },
+      {
+        "ru": "Разделение Тюркского каганата на западную и восточную части",
+        "kk": "Түрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+        "en": "Division into the Western and Eastern Turkic khaganates"
+      },
+      {
+        "ru": "Возникновение Тюркского каганата",
+        "kk": "Түрік қағанатының құрылуы",
+        "en": "Formation of the Turkic Khaganate"
+      },
+      {
+        "ru": "Начало Тюргешского каганата",
+        "kk": "Түргеш қағанатының құрылуы",
+        "en": "Rise of the Turgesh Khaganate"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "756 — Начало власти карлуков в Жетысу\n1726 — Собрание представителей жузов в Ордабасы",
+      "kk": "756 — Жетісуда қарлұқтар билігінің басталуы\n1726 — Ордабасыда жүз өкілдерінің бас қосуы",
+      "en": "756 — Beginning of Karluk rule in Zhetysu\n1726 — Assembly of representatives of the zhuzes at Ordabasy"
+    }
+  }
+]

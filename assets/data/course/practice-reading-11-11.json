@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-11-11-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Кружок керамики · внутренний двор». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Керамика үйірмесі · ішкі аула». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Pottery club · courtyard». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "В письме назван гость — Дана.",
+      "kk": "Хатта қонақтың есімі аталған — Дана.",
+      "en": "The letter credits guest Dana."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Кружок керамики · внутренний двор",
+        "kk": "Хат · Керамика үйірмесі · ішкі аула",
+        "en": "Letter · Pottery club · courtyard"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Кружок керамики». В подписи к снимку перепутаны роли. Автор фотографии — Зере. На переднем плане стоит Дамир, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Дана. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Керамика үйірмесі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Зере. Алдыңғы қатарда Дамир тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Дана есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Pottery club”. The caption mixes up several roles. The photographer is Zere. The person in the foreground is Damir, with a timetable on the board behind them. The words below the photograph are those of our guest Dana. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-11-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Кружок керамики · внутренний двор». Кого указать как фотографа?",
+      "kk": "«Хат · Керамика үйірмесі · ішкі аула». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Pottery club · courtyard». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Автор кадра — Зере.",
+      "kk": "Сурет авторы — Зере.",
+      "en": "The picture was taken by Zere."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Кружок керамики · внутренний двор",
+        "kk": "Хат · Керамика үйірмесі · ішкі аула",
+        "en": "Letter · Pottery club · courtyard"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Кружок керамики». В подписи к снимку перепутаны роли. Автор фотографии — Зере. На переднем плане стоит Дамир, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Дана. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Керамика үйірмесі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Зере. Алдыңғы қатарда Дамир тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Дана есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Pottery club”. The caption mixes up several roles. The photographer is Zere. The person in the foreground is Damir, with a timetable on the board behind them. The words below the photograph are those of our guest Dana. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-11-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». Какой фрагмент теперь звучит первым?",
+      "kk": "«Керамика үйірмесі». Енді қай үзінді бірінші естіледі?",
+      "en": "«Pottery club». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первоначальный выбор «Проблема» заменили на «Изменение условий».",
+      "kk": "Алғашқы «Мәселе» жазбасын «Жағдайдың өзгеруі» алмастырды.",
+      "en": "The initial choice “Problem” was replaced by “Change in conditions”."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики",
+        "kk": "Керамика үйірмесі",
+        "en": "Pottery club"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Изменение условий». Раньше первой шла запись «Проблема».\nПроблема — Изделия трескались при сушке у окна.\nПервое решение — открытый стеллаж\nВторое решение — защитный экран от солнца\nИзменение условий — Во второй период почти каждый день шёл дождь.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе. В следующем выпуске редактор обещал ответить на вопросы о значении выделенных слов и привести примеры.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Жағдайдың өзгеруі» жазбасы ашады. Бұрын алдымен «Мәселе» берілетін.\nМәселе — Терезе алдында кепкен бұйымдар жарылып кететін.\nАлғашқы шешім — ашық сөре\nЕкінші шешім — күннен қорғайтын қалқан\nЖағдайдың өзгеруі — Екінші кезеңде күн сайын дерлік жаңбыр жауды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Change in conditions” will open the programme. Originally “Problem” came first.\nProblem — Pieces cracked while drying by the window.\nFirst solution — an open rack\nSecond solution — a sun shield\nChange in conditions — It rained almost every day during the second period.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-11-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». Какой фрагмент относится к записи «Первое решение»?",
+      "kk": "«Керамика үйірмесі». «Алғашқы шешім» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Pottery club». Which detail belongs to “First solution”?"
+    },
+    "options": [
+      {
+        "ru": "Изделия трескались при сушке у окна.",
+        "kk": "Терезе алдында кепкен бұйымдар жарылып кететін.",
+        "en": "Pieces cracked while drying by the window."
+      },
+      {
+        "ru": "защитный экран от солнца",
+        "kk": "күннен қорғайтын қалқан",
+        "en": "a sun shield"
+      },
+      {
+        "ru": "Во второй период почти каждый день шёл дождь.",
+        "kk": "Екінші кезеңде күн сайын дерлік жаңбыр жауды.",
+        "en": "It rained almost every day during the second period."
+      },
+      {
+        "ru": "открытый стеллаж",
+        "kk": "ашық сөре",
+        "en": "an open rack"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первое решение — открытый стеллаж",
+      "kk": "Алғашқы шешім — ашық сөре",
+      "en": "First solution — an open rack"
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики",
+        "kk": "Керамика үйірмесі",
+        "en": "Pottery club"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Изменение условий». Раньше первой шла запись «Проблема».\nПроблема — Изделия трескались при сушке у окна.\nПервое решение — открытый стеллаж\nВторое решение — защитный экран от солнца\nИзменение условий — Во второй период почти каждый день шёл дождь.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе. В следующем выпуске редактор обещал ответить на вопросы о значении выделенных слов и привести примеры.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Жағдайдың өзгеруі» жазбасы ашады. Бұрын алдымен «Мәселе» берілетін.\nМәселе — Терезе алдында кепкен бұйымдар жарылып кететін.\nАлғашқы шешім — ашық сөре\nЕкінші шешім — күннен қорғайтын қалқан\nЖағдайдың өзгеруі — Екінші кезеңде күн сайын дерлік жаңбыр жауды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Change in conditions” will open the programme. Originally “Problem” came first.\nProblem — Pieces cracked while drying by the window.\nFirst solution — an open rack\nSecond solution — a sun shield\nChange in conditions — It rained almost every day during the second period.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-11-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики». Где можно найти все записи вместе?",
+      "kk": "«Керамика үйірмесі». Барлық жазбаны бірге қайдан табуға болады?",
+      "en": "«Pottery club». Where can all the entries be found together?"
+    },
+    "options": [
+      {
+        "ru": "В заголовке",
+        "kk": "Тақырыпта",
+        "en": "In the heading"
+      },
+      {
+        "ru": "В указателе имён",
+        "kk": "Есімдер көрсеткішінде",
+        "en": "In the name index"
+      },
+      {
+        "ru": "В сноске",
+        "kk": "Сілтемеде",
+        "en": "In a footnote"
+      },
+      {
+        "ru": "В приложении",
+        "kk": "Қосымшада",
+        "en": "In the appendix"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "В конце текста дано место полного списка.",
+      "kk": "Толық тізімнің орны мәтін соңында көрсетілген.",
+      "en": "The final paragraph identifies the appendix."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики",
+        "kk": "Керамика үйірмесі",
+        "en": "Pottery club"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Изменение условий». Раньше первой шла запись «Проблема».\nПроблема — Изделия трескались при сушке у окна.\nПервое решение — открытый стеллаж\nВторое решение — защитный экран от солнца\nИзменение условий — Во второй период почти каждый день шёл дождь.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе. В следующем выпуске редактор обещал ответить на вопросы о значении выделенных слов и привести примеры.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Жағдайдың өзгеруі» жазбасы ашады. Бұрын алдымен «Мәселе» берілетін.\nМәселе — Терезе алдында кепкен бұйымдар жарылып кететін.\nАлғашқы шешім — ашық сөре\nЕкінші шешім — күннен қорғайтын қалқан\nЖағдайдың өзгеруі — Екінші кезеңде күн сайын дерлік жаңбыр жауды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Change in conditions” will open the programme. Originally “Problem” came first.\nProblem — Pieces cracked while drying by the window.\nFirst solution — an open rack\nSecond solution — a sun shield\nChange in conditions — It rained almost every day during the second period.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

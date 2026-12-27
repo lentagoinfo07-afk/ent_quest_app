@@ -68,11 +68,14 @@ void main() {
         )).contextId,
         'his-9',
       );
+      final abylai = await ask(message: 'Абылай хан кім?');
+      expect(abylai.source, contains('Qadam'));
+      expect(abylai.text, contains('1771'));
       for (final message in [
         'Қазақ хандығы 2099 жылы құрылды ма?',
         'Абай қашан туды?',
         'Когда родился Абай?',
-        'Абылай хан кім?',
+        'Бұрындық хан кім?',
       ]) {
         final answer = await ask(message: message, context: 'his-1');
         expect(answer.source, isNull, reason: message);

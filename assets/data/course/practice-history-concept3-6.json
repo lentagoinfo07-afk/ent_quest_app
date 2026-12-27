@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept3-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. государство на среднем течении Сырдарьи\n2. племена западного Казахстана, известные античным авторам\n3. группа саков в остроконечных головных уборах",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. Сырдарияның орта ағысындағы мемлекет\n2. антикалық авторлар жазған Батыс Қазақстан тайпалары\n3. шошақ бөрік киген сақтар тобы",
+      "en": "Which entry has no definition in this list?\n1. state on the middle Syr Darya\n2. tribes of western Kazakhstan described by classical authors\n3. Saka group known for pointed caps"
+    },
+    "options": [
+      {
+        "ru": "Кангюи",
+        "kk": "Қаңлылар",
+        "en": "Kangju"
+      },
+      {
+        "ru": "Усуни",
+        "kk": "Үйсіндер",
+        "en": "Wusun"
+      },
+      {
+        "ru": "Сарматы",
+        "kk": "Сарматтар",
+        "en": "Sarmatians"
+      },
+      {
+        "ru": "Тиграхауда",
+        "kk": "Тиграхауда",
+        "en": "Tigraxauda"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Усуни — объединение в Жетысу в долине Или\nКангюи — государство на среднем течении Сырдарьи\nСарматы — племена западного Казахстана, известные античным авторам\nТиграхауда — группа саков в остроконечных головных уборах",
+      "kk": "Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік\nҚаңлылар — Сырдарияның орта ағысындағы мемлекет\nСарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары\nТиграхауда — шошақ бөрік киген сақтар тобы",
+      "en": "Wusun — union in the Ili valley of Zhetysu\nKangju — state on the middle Syr Darya\nSarmatians — tribes of western Kazakhstan described by classical authors\nTigraxauda — Saka group known for pointed caps"
+    }
+  },
+  {
+    "id": "practice-history-concept3-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. племена западного Казахстана, известные античным авторам\n2. держава во главе с шаньюем Модэ\n3. объединение в Жетысу в долине Или",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. антикалық авторлар жазған Батыс Қазақстан тайпалары\n2. Мөде шаньюй басқарған держава\n3. Жетісудағы Іле аңғарындағы бірлестік",
+      "en": "Which entry has no definition in this list?\n1. tribes of western Kazakhstan described by classical authors\n2. empire ruled by Modu Chanyu\n3. union in the Ili valley of Zhetysu"
+    },
+    "options": [
+      {
+        "ru": "Усуни",
+        "kk": "Үйсіндер",
+        "en": "Wusun"
+      },
+      {
+        "ru": "Сарматы",
+        "kk": "Сарматтар",
+        "en": "Sarmatians"
+      },
+      {
+        "ru": "Хунну",
+        "kk": "Ғұндар",
+        "en": "Xiongnu"
+      },
+      {
+        "ru": "Кангюи",
+        "kk": "Қаңлылар",
+        "en": "Kangju"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Кангюи — государство на среднем течении Сырдарьи\nСарматы — племена западного Казахстана, известные античным авторам\nХунну — держава во главе с шаньюем Модэ\nУсуни — объединение в Жетысу в долине Или",
+      "kk": "Қаңлылар — Сырдарияның орта ағысындағы мемлекет\nСарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары\nҒұндар — Мөде шаньюй басқарған держава\nҮйсіндер — Жетісудағы Іле аңғарындағы бірлестік",
+      "en": "Kangju — state on the middle Syr Darya\nSarmatians — tribes of western Kazakhstan described by classical authors\nXiongnu — empire ruled by Modu Chanyu\nWusun — union in the Ili valley of Zhetysu"
+    }
+  },
+  {
+    "id": "practice-history-concept3-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. держава во главе с шаньюем Модэ\n2. группа саков в остроконечных головных уборах\n3. государство на среднем течении Сырдарьи",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. Мөде шаньюй басқарған держава\n2. шошақ бөрік киген сақтар тобы\n3. Сырдарияның орта ағысындағы мемлекет",
+      "en": "Which entry has no definition in this list?\n1. empire ruled by Modu Chanyu\n2. Saka group known for pointed caps\n3. state on the middle Syr Darya"
+    },
+    "options": [
+      {
+        "ru": "Кангюи",
+        "kk": "Қаңлылар",
+        "en": "Kangju"
+      },
+      {
+        "ru": "Хунну",
+        "kk": "Ғұндар",
+        "en": "Xiongnu"
+      },
+      {
+        "ru": "Тиграхауда",
+        "kk": "Тиграхауда",
+        "en": "Tigraxauda"
+      },
+      {
+        "ru": "Сарматы",
+        "kk": "Сарматтар",
+        "en": "Sarmatians"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Сарматы — племена западного Казахстана, известные античным авторам\nХунну — держава во главе с шаньюем Модэ\nТиграхауда — группа саков в остроконечных головных уборах\nКангюи — государство на среднем течении Сырдарьи",
+      "kk": "Сарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары\nҒұндар — Мөде шаньюй басқарған держава\nТиграхауда — шошақ бөрік киген сақтар тобы\nҚаңлылар — Сырдарияның орта ағысындағы мемлекет",
+      "en": "Sarmatians — tribes of western Kazakhstan described by classical authors\nXiongnu — empire ruled by Modu Chanyu\nTigraxauda — Saka group known for pointed caps\nKangju — state on the middle Syr Darya"
+    }
+  },
+  {
+    "id": "practice-history-concept3-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. группа саков в остроконечных головных уборах\n2. объединение в Жетысу в долине Или\n3. племена западного Казахстана, известные античным авторам",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. шошақ бөрік киген сақтар тобы\n2. Жетісудағы Іле аңғарындағы бірлестік\n3. антикалық авторлар жазған Батыс Қазақстан тайпалары",
+      "en": "Which entry has no definition in this list?\n1. Saka group known for pointed caps\n2. union in the Ili valley of Zhetysu\n3. tribes of western Kazakhstan described by classical authors"
+    },
+    "options": [
+      {
+        "ru": "Сарматы",
+        "kk": "Сарматтар",
+        "en": "Sarmatians"
+      },
+      {
+        "ru": "Усуни",
+        "kk": "Үйсіндер",
+        "en": "Wusun"
+      },
+      {
+        "ru": "Тиграхауда",
+        "kk": "Тиграхауда",
+        "en": "Tigraxauda"
+      },
+      {
+        "ru": "Хунну",
+        "kk": "Ғұндар",
+        "en": "Xiongnu"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Хунну — держава во главе с шаньюем Модэ\nТиграхауда — группа саков в остроконечных головных уборах\nУсуни — объединение в Жетысу в долине Или\nСарматы — племена западного Казахстана, известные античным авторам",
+      "kk": "Ғұндар — Мөде шаньюй басқарған держава\nТиграхауда — шошақ бөрік киген сақтар тобы\nҮйсіндер — Жетісудағы Іле аңғарындағы бірлестік\nСарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары",
+      "en": "Xiongnu — empire ruled by Modu Chanyu\nTigraxauda — Saka group known for pointed caps\nWusun — union in the Ili valley of Zhetysu\nSarmatians — tribes of western Kazakhstan described by classical authors"
+    }
+  },
+  {
+    "id": "practice-history-concept3-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. объединение в Жетысу в долине Или\n2. государство на среднем течении Сырдарьи\n3. держава во главе с шаньюем Модэ",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. Жетісудағы Іле аңғарындағы бірлестік\n2. Сырдарияның орта ағысындағы мемлекет\n3. Мөде шаньюй басқарған держава",
+      "en": "Which entry has no definition in this list?\n1. union in the Ili valley of Zhetysu\n2. state on the middle Syr Darya\n3. empire ruled by Modu Chanyu"
+    },
+    "options": [
+      {
+        "ru": "Хунну",
+        "kk": "Ғұндар",
+        "en": "Xiongnu"
+      },
+      {
+        "ru": "Кангюи",
+        "kk": "Қаңлылар",
+        "en": "Kangju"
+      },
+      {
+        "ru": "Усуни",
+        "kk": "Үйсіндер",
+        "en": "Wusun"
+      },
+      {
+        "ru": "Тиграхауда",
+        "kk": "Тиграхауда",
+        "en": "Tigraxauda"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Тиграхауда — группа саков в остроконечных головных уборах\nУсуни — объединение в Жетысу в долине Или\nКангюи — государство на среднем течении Сырдарьи\nХунну — держава во главе с шаньюем Модэ",
+      "kk": "Тиграхауда — шошақ бөрік киген сақтар тобы\nҮйсіндер — Жетісудағы Іле аңғарындағы бірлестік\nҚаңлылар — Сырдарияның орта ағысындағы мемлекет\nҒұндар — Мөде шаньюй басқарған держава",
+      "en": "Tigraxauda — Saka group known for pointed caps\nWusun — union in the Ili valley of Zhetysu\nKangju — state on the middle Syr Darya\nXiongnu — empire ruled by Modu Chanyu"
+    }
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time2-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало правления Узбек-хана в Золотой Орде\nПервый Всемирный курултай казахов в Алматы",
+      "kk": "Осы екі оқиғаның арасында не болды?\nАлтын Ордада Өзбек хан билігінің басталуы\nАлматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+      "en": "Which event took place between these two?\nStart of Uzbek Khan’s reign in the Golden Horde\nFirst World Congress of Kazakhs in Almaty"
+    },
+    "options": [
+      {
+        "ru": "Принятие ислама как государственной религии Караханидами",
+        "kk": "Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+        "en": "Adoption of Islam as the Karakhanid state religion"
+      },
+      {
+        "ru": "Начало власти карлуков в Жетысу",
+        "kk": "Жетісуда қарлұқтар билігінің басталуы",
+        "en": "Beginning of Karluk rule in Zhetysu"
+      },
+      {
+        "ru": "Разделение Тюркского каганата на западную и восточную части",
+        "kk": "Түрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+        "en": "Division into the Western and Eastern Turkic khaganates"
+      },
+      {
+        "ru": "Рождение педагога Ибрая Алтынсарина",
+        "kk": "Ағартушы Ыбырай Алтынсариннің дүниеге келуі",
+        "en": "Birth of the educator Ybyrai Altynsarin"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1312 — Начало правления Узбек-хана в Золотой Орде\n1841 — Рождение педагога Ибрая Алтынсарина\n1992 — Первый Всемирный курултай казахов в Алматы",
+      "kk": "1312 — Алтын Ордада Өзбек хан билігінің басталуы\n1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n1992 — Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+      "en": "1312 — Start of Uzbek Khan’s reign in the Golden Horde\n1841 — Birth of the educator Ybyrai Altynsarin\n1992 — First World Congress of Kazakhs in Almaty"
+    }
+  },
+  {
+    "id": "practice-history-time2-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nПоход Тохтамыша с захватом Москвы\nАкмола становится столицей вместо Алматы",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТоқтамыстың Мәскеуді басып алған жорығы\nАлматының орнына Ақмоланың астана болуы",
+      "en": "Which event took place between these two?\nTokhtamysh’s capture of Moscow\nAkmola replacing Almaty as capital"
+    },
+    "options": [
+      {
+        "ru": "Председательство Казахстана в ОБСЕ",
+        "kk": "Қазақстанның ЕҚЫҰ-ға төрағалығы",
+        "en": "Kazakhstan chairing the OSCE"
+      },
+      {
+        "ru": "Проведение седьмых зимних Азиатских игр",
+        "kk": "Жетінші қысқы Азия ойындарының өтуі",
+        "en": "Hosting the seventh Asian Winter Games"
+      },
+      {
+        "ru": "Международная выставка ЭКСПО в Астане",
+        "kk": "Астанадағы халықаралық ЭКСПО көрмесі",
+        "en": "International EXPO in Astana"
+      },
+      {
+        "ru": "Рождение поэта Шакарима Кудайбердыулы",
+        "kk": "Ақын Шәкәрім Құдайбердіұлының дүниеге келуі",
+        "en": "Birth of the poet Shakarim Kudaiberdiuly"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1382 — Поход Тохтамыша с захватом Москвы\n1858 — Рождение поэта Шакарима Кудайбердыулы\n1997 — Акмола становится столицей вместо Алматы",
+      "kk": "1382 — Тоқтамыстың Мәскеуді басып алған жорығы\n1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n1997 — Алматының орнына Ақмоланың астана болуы",
+      "en": "1382 — Tokhtamysh’s capture of Moscow\n1858 — Birth of the poet Shakarim Kudaiberdiuly\n1997 — Akmola replacing Almaty as capital"
+    }
+  },
+  {
+    "id": "practice-history-time2-10-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало правления Абулхаира в Восточном Дешт-и-Кыпчаке\nПредседательство Казахстана в ОБСЕ",
+      "kk": "Осы екі оқиғаның арасында не болды?\nШығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\nҚазақстанның ЕҚЫҰ-ға төрағалығы",
+      "en": "Which event took place between these two?\nStart of Abulkhair’s rule in eastern Dasht-i Qipchaq\nKazakhstan chairing the OSCE"
+    },
+    "options": [
+      {
+        "ru": "Проведение седьмых зимних Азиатских игр",
+        "kk": "Жетінші қысқы Азия ойындарының өтуі",
+        "en": "Hosting the seventh Asian Winter Games"
+      },
+      {
+        "ru": "Начало Тюргешского каганата",
+        "kk": "Түргеш қағанатының құрылуы",
+        "en": "Rise of the Turgesh Khaganate"
+      },
+      {
+        "ru": "Возникновение Тюркского каганата",
+        "kk": "Түрік қағанатының құрылуы",
+        "en": "Formation of the Turkic Khaganate"
+      },
+      {
+        "ru": "Рождение будущего лидера Алаш Алихана Букейхана",
+        "kk": "Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+        "en": "Birth of future Alash leader Alikhan Bokeikhan"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1428 — Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n1866 — Рождение будущего лидера Алаш Алихана Букейхана\n2010 — Председательство Казахстана в ОБСЕ",
+      "kk": "1428 — Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n2010 — Қазақстанның ЕҚЫҰ-ға төрағалығы",
+      "en": "1428 — Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n1866 — Birth of future Alash leader Alikhan Bokeikhan\n2010 — Kazakhstan chairing the OSCE"
+    }
+  },
+  {
+    "id": "practice-history-time2-10-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало ханствования Хакназара\nПроведение седьмых зимних Азиатских игр",
+      "kk": "Осы екі оқиғаның арасында не болды?\nХақназар хан билігінің басталуы\nЖетінші қысқы Азия ойындарының өтуі",
+      "en": "Which event took place between these two?\nBeginning of Haqnazar Khan’s rule\nHosting the seventh Asian Winter Games"
+    },
+    "options": [
+      {
+        "ru": "Начало правления Узбек-хана в Золотой Орде",
+        "kk": "Алтын Ордада Өзбек хан билігінің басталуы",
+        "en": "Start of Uzbek Khan’s reign in the Golden Horde"
+      },
+      {
+        "ru": "Начало Тюргешского каганата",
+        "kk": "Түргеш қағанатының құрылуы",
+        "en": "Rise of the Turgesh Khaganate"
+      },
+      {
+        "ru": "Начало власти карлуков в Жетысу",
+        "kk": "Жетісуда қарлұқтар билігінің басталуы",
+        "en": "Beginning of Karluk rule in Zhetysu"
+      },
+      {
+        "ru": "Расшифровка древнетюркского письма Вильгельмом Томсеном",
+        "kk": "Вильгельм Томсеннің көне түркі жазуын оқуы",
+        "en": "Vilhelm Thomsen’s decipherment of the Old Turkic script"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1538 — Начало ханствования Хакназара\n1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном\n2011 — Проведение седьмых зимних Азиатских игр",
+      "kk": "1538 — Хақназар хан билігінің басталуы\n1893 — Вильгельм Томсеннің көне түркі жазуын оқуы\n2011 — Жетінші қысқы Азия ойындарының өтуі",
+      "en": "1538 — Beginning of Haqnazar Khan’s rule\n1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script\n2011 — Hosting the seventh Asian Winter Games"
+    }
+  },
+  {
+    "id": "practice-history-time2-10-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nСражение Жангира с джунгарами у Орбулака\nМеждународная выставка ЭКСПО в Астане",
+      "kk": "Осы екі оқиғаның арасында не болды?\nЖәңгірдің Орбұлақта жоңғарлармен шайқасы\nАстанадағы халықаралық ЭКСПО көрмесі",
+      "en": "Which event took place between these two?\nZhangir’s battle against the Dzungars at Orbulak\nInternational EXPO in Astana"
+    },
+    "options": [
+      {
+        "ru": "Начало ханствования Хакназара",
+        "kk": "Хақназар хан билігінің басталуы",
+        "en": "Beginning of Haqnazar Khan’s rule"
+      },
+      {
+        "ru": "Начало власти карлуков в Жетысу",
+        "kk": "Жетісуда қарлұқтар билігінің басталуы",
+        "en": "Beginning of Karluk rule in Zhetysu"
+      },
+      {
+        "ru": "Принятие ислама как государственной религии Караханидами",
+        "kk": "Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+        "en": "Adoption of Islam as the Karakhanid state religion"
+      },
+      {
+        "ru": "Выход первого номера газеты «Қазақ»",
+        "kk": "«Қазақ» газетінің алғашқы санының шығуы",
+        "en": "First issue of the newspaper Qazaq"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1643 — Сражение Жангира с джунгарами у Орбулака\n1913 — Выход первого номера газеты «Қазақ»\n2017 — Международная выставка ЭКСПО в Астане",
+      "kk": "1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n1913 — «Қазақ» газетінің алғашқы санының шығуы\n2017 — Астанадағы халықаралық ЭКСПО көрмесі",
+      "en": "1643 — Zhangir’s battle against the Dzungars at Orbulak\n1913 — First issue of the newspaper Qazaq\n2017 — International EXPO in Astana"
+    }
+  }
+]

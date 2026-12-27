@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-9-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку. Выберите две позиции в порядке описаний.\n1. Серпом убрали урожай.\n2. Мастер сделал прочный серп.",
+      "kk": "Темір дәуіріне өту. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. Орақпен егін орды.\n2. Шебер берік орақ жасады.",
+      "en": "Transition to iron. Select the two labels in the order described.\n1. The sickle harvested crops.\n2. A sturdy sickle was made."
+    },
+    "options": [
+      {
+        "ru": "Технология / Изделие",
+        "kk": "Технология / Өнім",
+        "en": "Technology / Product"
+      },
+      {
+        "ru": "Применение / Сырьё",
+        "kk": "Қолданыс / Шикізат",
+        "en": "Use / Raw material"
+      },
+      {
+        "ru": "Применение / Изделие",
+        "kk": "Қолданыс / Өнім",
+        "en": "Use / Product"
+      },
+      {
+        "ru": "Изделие / Применение",
+        "kk": "Өнім / Қолданыс",
+        "en": "Product / Use"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Применение — Серпом убрали урожай.\nИзделие — Мастер сделал прочный серп.",
+      "kk": "Қолданыс — Орақпен егін орды.\nӨнім — Шебер берік орақ жасады.",
+      "en": "Use — The sickle harvested crops.\nProduct — A sturdy sickle was made."
+    },
+    "context": {
+      "title": {
+        "kk": "Темір дәуіріне өту",
+        "ru": "Переход к железному веку",
+        "en": "Transition to iron"
+      },
+      "body": {
+        "kk": "Шикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.",
+        "ru": "Сырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.",
+        "en": "Raw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops."
+      }
+    }
+  },
+  {
+    "id": "practice-history-9-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку. Выберите описания в порядке указанных позиций.\n1. Сырьё\n2. Технология",
+      "kk": "Темір дәуіріне өту. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. Шикізат\n2. Технология",
+      "en": "Transition to iron. Match the descriptions in the given order.\n1. Raw material\n2. Technology"
+    },
+    "options": [
+      {
+        "ru": "Мастер сделал прочный серп. / Кузнец куёт нагретый металл.",
+        "kk": "Шебер берік орақ жасады. / Ұста металды қыздырып соғады.",
+        "en": "A sturdy sickle was made. / A smith forges heated metal."
+      },
+      {
+        "ru": "Руды железа встречаются во многих районах. / Серпом убрали урожай.",
+        "kk": "Темір кені көп аймақта кездеседі. / Орақпен егін орды.",
+        "en": "Iron ores occur widely. / The sickle harvested crops."
+      },
+      {
+        "ru": "Руды железа встречаются во многих районах. / Кузнец куёт нагретый металл.",
+        "kk": "Темір кені көп аймақта кездеседі. / Ұста металды қыздырып соғады.",
+        "en": "Iron ores occur widely. / A smith forges heated metal."
+      },
+      {
+        "ru": "Кузнец куёт нагретый металл. / Руды железа встречаются во многих районах.",
+        "kk": "Ұста металды қыздырып соғады. / Темір кені көп аймақта кездеседі.",
+        "en": "A smith forges heated metal. / Iron ores occur widely."
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Сырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.",
+      "kk": "Шикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.",
+      "en": "Raw material — Iron ores occur widely.\nTechnology — A smith forges heated metal."
+    },
+    "context": {
+      "title": {
+        "kk": "Темір дәуіріне өту",
+        "ru": "Переход к железному веку",
+        "en": "Transition to iron"
+      },
+      "body": {
+        "kk": "Шикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.",
+        "ru": "Сырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.",
+        "en": "Raw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops."
+      }
+    }
+  }
+]

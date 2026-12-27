@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept2-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Кыстау — защищённое место зимовки\n2. Караван — группа путников с вьючными животными\n3. Жайлау — подведение воды к полям по каналам\n4. Собирательство — сбор дикорастущих плодов",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Қыстау — қыста паналайтын ықтасын мекен\n2. Керуен — жүк артқан көліктері бар жолаушылар тобы\n3. Жайлау — егістікке арнамен су жеткізу\n4. Терімшілік — жабайы жемістерді жинау",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Qystau — sheltered winter quarters\n2. Caravan — group of travellers with pack animals\n3. Jailau — supplying fields with water through channels\n4. Gathering — collecting wild fruit"
+    },
+    "options": [
+      {
+        "ru": "сбор дикорастущих плодов",
+        "kk": "жабайы жемістерді жинау",
+        "en": "collecting wild fruit"
+      },
+      {
+        "ru": "подведение воды к полям по каналам",
+        "kk": "егістікке арнамен су жеткізу",
+        "en": "supplying fields with water through channels"
+      },
+      {
+        "ru": "группа путников с вьючными животными",
+        "kk": "жүк артқан көліктері бар жолаушылар тобы",
+        "en": "group of travellers with pack animals"
+      },
+      {
+        "ru": "защищённое место зимовки",
+        "kk": "қыста паналайтын ықтасын мекен",
+        "en": "sheltered winter quarters"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Жайлау — летнее пастбище скотоводов\nОрошение — подведение воды к полям по каналам",
+      "kk": "Жайлау — малшылардың жазғы жайылымы\nСуару — егістікке арнамен су жеткізу",
+      "en": "Jailau — summer pasture\nIrrigation — supplying fields with water through channels"
+    }
+  },
+  {
+    "id": "practice-history-concept2-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Собирательство — сбор дикорастущих плодов\n2. Жайлау — летнее пастбище скотоводов\n3. Орошение — подведение воды к полям по каналам\n4. Кыстау — группа путников с вьючными животными",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Терімшілік — жабайы жемістерді жинау\n2. Жайлау — малшылардың жазғы жайылымы\n3. Суару — егістікке арнамен су жеткізу\n4. Қыстау — жүк артқан көліктері бар жолаушылар тобы",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Gathering — collecting wild fruit\n2. Jailau — summer pasture\n3. Irrigation — supplying fields with water through channels\n4. Qystau — group of travellers with pack animals"
+    },
+    "options": [
+      {
+        "ru": "подведение воды к полям по каналам",
+        "kk": "егістікке арнамен су жеткізу",
+        "en": "supplying fields with water through channels"
+      },
+      {
+        "ru": "группа путников с вьючными животными",
+        "kk": "жүк артқан көліктері бар жолаушылар тобы",
+        "en": "group of travellers with pack animals"
+      },
+      {
+        "ru": "летнее пастбище скотоводов",
+        "kk": "малшылардың жазғы жайылымы",
+        "en": "summer pasture"
+      },
+      {
+        "ru": "сбор дикорастущих плодов",
+        "kk": "жабайы жемістерді жинау",
+        "en": "collecting wild fruit"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Кыстау — защищённое место зимовки\nКараван — группа путников с вьючными животными",
+      "kk": "Қыстау — қыста паналайтын ықтасын мекен\nКеруен — жүк артқан көліктері бар жолаушылар тобы",
+      "en": "Qystau — sheltered winter quarters\nCaravan — group of travellers with pack animals"
+    }
+  },
+  {
+    "id": "practice-history-concept2-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Собирательство — летнее пастбище скотоводов\n2. Кыстау — защищённое место зимовки\n3. Караван — группа путников с вьючными животными\n4. Орошение — подведение воды к полям по каналам",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Терімшілік — малшылардың жазғы жайылымы\n2. Қыстау — қыста паналайтын ықтасын мекен\n3. Керуен — жүк артқан көліктері бар жолаушылар тобы\n4. Суару — егістікке арнамен су жеткізу",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Gathering — summer pasture\n2. Qystau — sheltered winter quarters\n3. Caravan — group of travellers with pack animals\n4. Irrigation — supplying fields with water through channels"
+    },
+    "options": [
+      {
+        "ru": "защищённое место зимовки",
+        "kk": "қыста паналайтын ықтасын мекен",
+        "en": "sheltered winter quarters"
+      },
+      {
+        "ru": "группа путников с вьючными животными",
+        "kk": "жүк артқан көліктері бар жолаушылар тобы",
+        "en": "group of travellers with pack animals"
+      },
+      {
+        "ru": "летнее пастбище скотоводов",
+        "kk": "малшылардың жазғы жайылымы",
+        "en": "summer pasture"
+      },
+      {
+        "ru": "подведение воды к полям по каналам",
+        "kk": "егістікке арнамен су жеткізу",
+        "en": "supplying fields with water through channels"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Собирательство — сбор дикорастущих плодов\nЖайлау — летнее пастбище скотоводов",
+      "kk": "Терімшілік — жабайы жемістерді жинау\nЖайлау — малшылардың жазғы жайылымы",
+      "en": "Gathering — collecting wild fruit\nJailau — summer pasture"
+    }
+  },
+  {
+    "id": "practice-history-concept2-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Караван — группа путников с вьючными животными\n2. Орошение — защищённое место зимовки\n3. Жайлау — летнее пастбище скотоводов\n4. Собирательство — сбор дикорастущих плодов",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Керуен — жүк артқан көліктері бар жолаушылар тобы\n2. Суару — қыста паналайтын ықтасын мекен\n3. Жайлау — малшылардың жазғы жайылымы\n4. Терімшілік — жабайы жемістерді жинау",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Caravan — group of travellers with pack animals\n2. Irrigation — sheltered winter quarters\n3. Jailau — summer pasture\n4. Gathering — collecting wild fruit"
+    },
+    "options": [
+      {
+        "ru": "группа путников с вьючными животными",
+        "kk": "жүк артқан көліктері бар жолаушылар тобы",
+        "en": "group of travellers with pack animals"
+      },
+      {
+        "ru": "сбор дикорастущих плодов",
+        "kk": "жабайы жемістерді жинау",
+        "en": "collecting wild fruit"
+      },
+      {
+        "ru": "защищённое место зимовки",
+        "kk": "қыста паналайтын ықтасын мекен",
+        "en": "sheltered winter quarters"
+      },
+      {
+        "ru": "летнее пастбище скотоводов",
+        "kk": "малшылардың жазғы жайылымы",
+        "en": "summer pasture"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Орошение — подведение воды к полям по каналам\nКыстау — защищённое место зимовки",
+      "kk": "Суару — егістікке арнамен су жеткізу\nҚыстау — қыста паналайтын ықтасын мекен",
+      "en": "Irrigation — supplying fields with water through channels\nQystau — sheltered winter quarters"
+    }
+  },
+  {
+    "id": "practice-history-concept2-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Жайлау — летнее пастбище скотоводов\n2. Орошение — подведение воды к полям по каналам\n3. Кыстау — защищённое место зимовки\n4. Караван — сбор дикорастущих плодов",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Жайлау — малшылардың жазғы жайылымы\n2. Суару — егістікке арнамен су жеткізу\n3. Қыстау — қыста паналайтын ықтасын мекен\n4. Керуен — жабайы жемістерді жинау",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Jailau — summer pasture\n2. Irrigation — supplying fields with water through channels\n3. Qystau — sheltered winter quarters\n4. Caravan — collecting wild fruit"
+    },
+    "options": [
+      {
+        "ru": "летнее пастбище скотоводов",
+        "kk": "малшылардың жазғы жайылымы",
+        "en": "summer pasture"
+      },
+      {
+        "ru": "подведение воды к полям по каналам",
+        "kk": "егістікке арнамен су жеткізу",
+        "en": "supplying fields with water through channels"
+      },
+      {
+        "ru": "сбор дикорастущих плодов",
+        "kk": "жабайы жемістерді жинау",
+        "en": "collecting wild fruit"
+      },
+      {
+        "ru": "защищённое место зимовки",
+        "kk": "қыста паналайтын ықтасын мекен",
+        "en": "sheltered winter quarters"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Караван — группа путников с вьючными животными\nСобирательство — сбор дикорастущих плодов",
+      "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы\nТерімшілік — жабайы жемістерді жинау",
+      "en": "Caravan — group of travellers with pack animals\nGathering — collecting wild fruit"
+    }
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time6-5-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Рождение педагога Ибрая Алтынсарина\n2. Рождение исследователя Шокана Уалиханова\n3. Рождение поэта Шакарима Кудайбердыулы\n4. Начало восстания под руководством Кенесары",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n2. Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n3. Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n4. Кенесары бастаған көтерілістің басталуы",
+      "en": "Which is second in chronological order?\n1. Birth of the educator Ybyrai Altynsarin\n2. Birth of the scholar Shokan Ualikhanov\n3. Birth of the poet Shakarim Kudaiberdiuly\n4. Start of the revolt led by Kenesary"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1835 — Рождение исследователя Шокана Уалиханова\n1837 — Начало восстания под руководством Кенесары\n1841 — Рождение педагога Ибрая Алтынсарина\n1858 — Рождение поэта Шакарима Кудайбердыулы",
+      "kk": "1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n1837 — Кенесары бастаған көтерілістің басталуы\n1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі",
+      "en": "1835 — Birth of the scholar Shokan Ualikhanov\n1837 — Start of the revolt led by Kenesary\n1841 — Birth of the educator Ybyrai Altynsarin\n1858 — Birth of the poet Shakarim Kudaiberdiuly"
+    }
+  },
+  {
+    "id": "practice-history-time6-5-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие было предпоследним?\n1. Начало восстания под руководством Кенесары\n2. Рождение будущего лидера Алаш Алихана Букейхана\n3. Рождение педагога Ибрая Алтынсарина\n4. Рождение поэта Шакарима Кудайбердыулы",
+      "kk": "Соңғысының алдында қай оқиға болды?\n1. Кенесары бастаған көтерілістің басталуы\n2. Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n3. Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n4. Ақын Шәкәрім Құдайбердіұлының дүниеге келуі",
+      "en": "Which event was next to last?\n1. Start of the revolt led by Kenesary\n2. Birth of future Alash leader Alikhan Bokeikhan\n3. Birth of the educator Ybyrai Altynsarin\n4. Birth of the poet Shakarim Kudaiberdiuly"
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1837 — Начало восстания под руководством Кенесары\n1841 — Рождение педагога Ибрая Алтынсарина\n1858 — Рождение поэта Шакарима Кудайбердыулы\n1866 — Рождение будущего лидера Алаш Алихана Букейхана",
+      "kk": "1837 — Кенесары бастаған көтерілістің басталуы\n1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+      "en": "1837 — Start of the revolt led by Kenesary\n1841 — Birth of the educator Ybyrai Altynsarin\n1858 — Birth of the poet Shakarim Kudaiberdiuly\n1866 — Birth of future Alash leader Alikhan Bokeikhan"
+    }
+  },
+  {
+    "id": "practice-history-time6-5-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Рождение исследователя Шокана Уалиханова\n2. Рождение поэта Шакарима Кудайбердыулы\n3. Рождение педагога Ибрая Алтынсарина\n4. Рождение будущего лидера Алаш Алихана Букейхана",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n2. Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n3. Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n4. Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+      "en": "Which is second in chronological order?\n1. Birth of the scholar Shokan Ualikhanov\n2. Birth of the poet Shakarim Kudaiberdiuly\n3. Birth of the educator Ybyrai Altynsarin\n4. Birth of future Alash leader Alikhan Bokeikhan"
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1835 — Рождение исследователя Шокана Уалиханова\n1841 — Рождение педагога Ибрая Алтынсарина\n1858 — Рождение поэта Шакарима Кудайбердыулы\n1866 — Рождение будущего лидера Алаш Алихана Букейхана",
+      "kk": "1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+      "en": "1835 — Birth of the scholar Shokan Ualikhanov\n1841 — Birth of the educator Ybyrai Altynsarin\n1858 — Birth of the poet Shakarim Kudaiberdiuly\n1866 — Birth of future Alash leader Alikhan Bokeikhan"
+    }
+  },
+  {
+    "id": "practice-history-time6-5-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие было предпоследним?\n1. Рождение поэта Шакарима Кудайбердыулы\n2. Рождение будущего лидера Алаш Алихана Букейхана\n3. Начало восстания под руководством Кенесары\n4. Рождение исследователя Шокана Уалиханова",
+      "kk": "Соңғысының алдында қай оқиға болды?\n1. Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n2. Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n3. Кенесары бастаған көтерілістің басталуы\n4. Зерттеуші Шоқан Уәлихановтың дүниеге келуі",
+      "en": "Which event was next to last?\n1. Birth of the poet Shakarim Kudaiberdiuly\n2. Birth of future Alash leader Alikhan Bokeikhan\n3. Start of the revolt led by Kenesary\n4. Birth of the scholar Shokan Ualikhanov"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1835 — Рождение исследователя Шокана Уалиханова\n1837 — Начало восстания под руководством Кенесары\n1858 — Рождение поэта Шакарима Кудайбердыулы\n1866 — Рождение будущего лидера Алаш Алихана Букейхана",
+      "kk": "1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n1837 — Кенесары бастаған көтерілістің басталуы\n1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+      "en": "1835 — Birth of the scholar Shokan Ualikhanov\n1837 — Start of the revolt led by Kenesary\n1858 — Birth of the poet Shakarim Kudaiberdiuly\n1866 — Birth of future Alash leader Alikhan Bokeikhan"
+    }
+  },
+  {
+    "id": "practice-history-time6-5-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Рождение исследователя Шокана Уалиханова\n2. Рождение педагога Ибрая Алтынсарина\n3. Рождение будущего лидера Алаш Алихана Букейхана\n4. Начало восстания под руководством Кенесары",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n2. Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n3. Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n4. Кенесары бастаған көтерілістің басталуы",
+      "en": "Which is second in chronological order?\n1. Birth of the scholar Shokan Ualikhanov\n2. Birth of the educator Ybyrai Altynsarin\n3. Birth of future Alash leader Alikhan Bokeikhan\n4. Start of the revolt led by Kenesary"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1835 — Рождение исследователя Шокана Уалиханова\n1837 — Начало восстания под руководством Кенесары\n1841 — Рождение педагога Ибрая Алтынсарина\n1866 — Рождение будущего лидера Алаш Алихана Букейхана",
+      "kk": "1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n1837 — Кенесары бастаған көтерілістің басталуы\n1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+      "en": "1835 — Birth of the scholar Shokan Ualikhanov\n1837 — Start of the revolt led by Kenesary\n1841 — Birth of the educator Ybyrai Altynsarin\n1866 — Birth of future Alash leader Alikhan Bokeikhan"
+    }
+  }
+]

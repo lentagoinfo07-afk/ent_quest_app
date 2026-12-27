@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-7-15-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Бюро находок · читальный зал». Кто покажет изменения?",
+      "kk": "«Хабарландыру · Табылған заттар бөлімі · оқу залы». Өзгерістерді кім көрсетеді?",
+      "en": "«Notice · Lost property desk · reading room». Who will present the changes?"
+    },
+    "options": [
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      },
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "После вступления изменения покажет Мира.",
+      "kk": "Кіріспеден кейін өзгерістерді Мира көрсетеді.",
+      "en": "Mira presents the changes after the opening."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Бюро находок · читальный зал",
+        "kk": "Хабарландыру · Табылған заттар бөлімі · оқу залы",
+        "en": "Notice · Lost property desk · reading room"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Бюро находок». В старой программе остались две строки: «мастерская» и «13:00». Пожалуйста, зачеркните их. Теперь место встречи — медиатека. Двери откроются в 12:00, а обсуждение начнётся в 14:00. Сначала выступит Тимур. Затем Мира покажет, как изменился проект. Зере запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Табылған заттар бөлімі» жобасының ашық кездесуі өтеді. Ескі бағдарламада «шеберхана» және «13:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — медиатека. Есіктің ашылу уақыты — 12:00, ал талқылаудың басталуы — 14:00. Алдымен Тимур сөз сөйлейді. Содан кейін Мира жобаның қалай өзгергенін көрсетеді. Зере залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “Lost property desk” takes place on Saturday. The old programme still says “workshop” and “13:00”. Please cross out both lines. The new meeting place is the media library. Doors open at 12:00 and discussion starts at 14:00. First Timur will speak. Then Mira will show how the project changed. Zere will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-15-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Бюро находок · читальный зал». Где состоится встреча?",
+      "kk": "«Хабарландыру · Табылған заттар бөлімі · оқу залы». Кездесу қайда өтеді?",
+      "en": "«Notice · Lost property desk · reading room». Where will the meeting take place?"
+    },
+    "options": [
+      {
+        "ru": "медиатека",
+        "kk": "медиатека",
+        "en": "media library"
+      },
+      {
+        "ru": "балкон",
+        "kk": "балкон",
+        "en": "balcony"
+      },
+      {
+        "ru": "мастерская",
+        "kk": "шеберхана",
+        "en": "workshop"
+      },
+      {
+        "ru": "читальный зал",
+        "kk": "оқу залы",
+        "en": "reading room"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В исправленной программе указано новое место — медиатека.",
+      "kk": "Түзетілген бағдарламадағы орын — медиатека.",
+      "en": "The revised venue is the media library."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Бюро находок · читальный зал",
+        "kk": "Хабарландыру · Табылған заттар бөлімі · оқу залы",
+        "en": "Notice · Lost property desk · reading room"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Бюро находок». В старой программе остались две строки: «мастерская» и «13:00». Пожалуйста, зачеркните их. Теперь место встречи — медиатека. Двери откроются в 12:00, а обсуждение начнётся в 14:00. Сначала выступит Тимур. Затем Мира покажет, как изменился проект. Зере запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Табылған заттар бөлімі» жобасының ашық кездесуі өтеді. Ескі бағдарламада «шеберхана» және «13:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — медиатека. Есіктің ашылу уақыты — 12:00, ал талқылаудың басталуы — 14:00. Алдымен Тимур сөз сөйлейді. Содан кейін Мира жобаның қалай өзгергенін көрсетеді. Зере залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “Lost property desk” takes place on Saturday. The old programme still says “workshop” and “13:00”. Please cross out both lines. The new meeting place is the media library. Doors open at 12:00 and discussion starts at 14:00. First Timur will speak. Then Mira will show how the project changed. Zere will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-15-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Сопоставление двух курганов». Какой фрагмент теперь звучит первым?",
+      "kk": "«Екі қорғанды салыстыру». Енді қай үзінді бірінші естіледі?",
+      "en": "«Comparing two mounds». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Объект А",
+        "kk": "А нысаны",
+        "en": "Site A"
+      },
+      {
+        "ru": "План",
+        "kk": "Жоспар",
+        "en": "Plan"
+      },
+      {
+        "ru": "Каталог",
+        "kk": "Каталог",
+        "en": "Catalogue"
+      },
+      {
+        "ru": "Объект Б",
+        "kk": "Ә нысаны",
+        "en": "Site B"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первоначальный выбор «Каталог» заменили на «Объект А».",
+      "kk": "Алғашқы «Каталог» жазбасын «А нысаны» алмастырды.",
+      "en": "The initial choice “Catalogue” was replaced by “Site A”."
+    },
+    "context": {
+      "title": {
+        "kk": "Екі қорғанды салыстыру",
+        "ru": "Сопоставление двух курганов",
+        "en": "Comparing two mounds"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Объект А». Раньше первой шла запись «Каталог».\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «А нысаны» жазбасы ашады. Бұрын алдымен «Каталог» берілетін.\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Site A” will open the programme. Originally “Catalogue” came first.\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-15-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Сопоставление двух курганов». Какой фрагмент относится к записи «План»?",
+      "kk": "«Екі қорғанды салыстыру». «Жоспар» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Comparing two mounds». Which detail belongs to “Plan”?"
+    },
+    "options": [
+      {
+        "ru": "Показаны длина и направление каменных рядов.",
+        "kk": "Тас қатарларының ұзындығы мен бағыты сызылған.",
+        "en": "Shows length and direction of stone rows."
+      },
+      {
+        "ru": "В Центральном Казахстане от насыпи отходят длинные ряды камней.",
+        "kk": "Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.",
+        "en": "Long stone rows extend from a mound in Central Kazakhstan."
+      },
+      {
+        "ru": "Записаны масса и форма каждого украшения.",
+        "kk": "Әр әшекейдің салмағы мен пішіні жазылған.",
+        "en": "Lists weight and shape of each ornament."
+      },
+      {
+        "ru": "В сакском погребении у Иссыка найдены золотые украшения одежды.",
+        "kk": "Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.",
+        "en": "Gold clothing ornaments came from an Issyk burial."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "План — Показаны длина и направление каменных рядов.",
+      "kk": "Жоспар — Тас қатарларының ұзындығы мен бағыты сызылған.",
+      "en": "Plan — Shows length and direction of stone rows."
+    },
+    "context": {
+      "title": {
+        "kk": "Екі қорғанды салыстыру",
+        "ru": "Сопоставление двух курганов",
+        "en": "Comparing two mounds"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Объект А». Раньше первой шла запись «Каталог».\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «А нысаны» жазбасы ашады. Бұрын алдымен «Каталог» берілетін.\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Site A” will open the programme. Originally “Catalogue” came first.\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-15-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Сопоставление двух курганов». Как обозначена запись со словами «В сакском погребении у Иссыка найдены золотые украшения одежды.»?",
+      "kk": "«Екі қорғанды салыстыру». «Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.» деген сөздер қай жазбада берілген?",
+      "en": "«Comparing two mounds». Which label accompanies “Gold clothing ornaments came from an Issyk burial.”?"
+    },
+    "options": [
+      {
+        "ru": "Объект Б",
+        "kk": "Ә нысаны",
+        "en": "Site B"
+      },
+      {
+        "ru": "Объект А",
+        "kk": "А нысаны",
+        "en": "Site A"
+      },
+      {
+        "ru": "Каталог",
+        "kk": "Каталог",
+        "en": "Catalogue"
+      },
+      {
+        "ru": "План",
+        "kk": "Жоспар",
+        "en": "Plan"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Объект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.",
+      "kk": "Ә нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.",
+      "en": "Site B — Gold clothing ornaments came from an Issyk burial."
+    },
+    "context": {
+      "title": {
+        "kk": "Екі қорғанды салыстыру",
+        "ru": "Сопоставление двух курганов",
+        "en": "Comparing two mounds"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Объект А». Раньше первой шла запись «Каталог».\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «А нысаны» жазбасы ашады. Бұрын алдымен «Каталог» берілетін.\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Site A” will open the programme. Originally “Catalogue” came first.\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

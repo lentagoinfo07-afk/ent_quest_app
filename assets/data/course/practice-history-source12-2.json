@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source12-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nК какой позиции относится описание?\nРуды железа встречаются во многих районах.",
+      "kk": "Темір дәуіріне өту\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nСипаттама қай атауға сәйкес келеді?\nТемір кені көп аймақта кездеседі.",
+      "en": "Transition to iron\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops.\nWhich entry fits the description?\nIron ores occur widely."
+    },
+    "options": [
+      {
+        "ru": "Сырьё",
+        "kk": "Шикізат",
+        "en": "Raw material"
+      },
+      {
+        "ru": "Изделие",
+        "kk": "Өнім",
+        "en": "Product"
+      },
+      {
+        "ru": "Применение",
+        "kk": "Қолданыс",
+        "en": "Use"
+      },
+      {
+        "ru": "Технология",
+        "kk": "Технология",
+        "en": "Technology"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сырьё — Руды железа встречаются во многих районах.",
+      "kk": "Шикізат — Темір кені көп аймақта кездеседі.",
+      "en": "Raw material — Iron ores occur widely."
+    }
+  },
+  {
+    "id": "practice-history-source12-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nК какой позиции относится описание?\nКузнец куёт нагретый металл.",
+      "kk": "Темір дәуіріне өту\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nСипаттама қай атауға сәйкес келеді?\nҰста металды қыздырып соғады.",
+      "en": "Transition to iron\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops.\nWhich entry fits the description?\nA smith forges heated metal."
+    },
+    "options": [
+      {
+        "ru": "Технология",
+        "kk": "Технология",
+        "en": "Technology"
+      },
+      {
+        "ru": "Применение",
+        "kk": "Қолданыс",
+        "en": "Use"
+      },
+      {
+        "ru": "Сырьё",
+        "kk": "Шикізат",
+        "en": "Raw material"
+      },
+      {
+        "ru": "Изделие",
+        "kk": "Өнім",
+        "en": "Product"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Технология — Кузнец куёт нагретый металл.",
+      "kk": "Технология — Ұста металды қыздырып соғады.",
+      "en": "Technology — A smith forges heated metal."
+    }
+  },
+  {
+    "id": "practice-history-source12-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nК какой позиции относится описание?\nМастер сделал прочный серп.",
+      "kk": "Темір дәуіріне өту\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nСипаттама қай атауға сәйкес келеді?\nШебер берік орақ жасады.",
+      "en": "Transition to iron\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops.\nWhich entry fits the description?\nA sturdy sickle was made."
+    },
+    "options": [
+      {
+        "ru": "Технология",
+        "kk": "Технология",
+        "en": "Technology"
+      },
+      {
+        "ru": "Применение",
+        "kk": "Қолданыс",
+        "en": "Use"
+      },
+      {
+        "ru": "Изделие",
+        "kk": "Өнім",
+        "en": "Product"
+      },
+      {
+        "ru": "Сырьё",
+        "kk": "Шикізат",
+        "en": "Raw material"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Изделие — Мастер сделал прочный серп.",
+      "kk": "Өнім — Шебер берік орақ жасады.",
+      "en": "Product — A sturdy sickle was made."
+    }
+  },
+  {
+    "id": "practice-history-source12-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nК какой позиции относится описание?\nСерпом убрали урожай.",
+      "kk": "Темір дәуіріне өту\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nСипаттама қай атауға сәйкес келеді?\nОрақпен егін орды.",
+      "en": "Transition to iron\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops.\nWhich entry fits the description?\nThe sickle harvested crops."
+    },
+    "options": [
+      {
+        "ru": "Изделие",
+        "kk": "Өнім",
+        "en": "Product"
+      },
+      {
+        "ru": "Сырьё",
+        "kk": "Шикізат",
+        "en": "Raw material"
+      },
+      {
+        "ru": "Применение",
+        "kk": "Қолданыс",
+        "en": "Use"
+      },
+      {
+        "ru": "Технология",
+        "kk": "Технология",
+        "en": "Technology"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Применение — Серпом убрали урожай.",
+      "kk": "Қолданыс — Орақпен егін орды.",
+      "en": "Use — The sickle harvested crops."
+    }
+  },
+  {
+    "id": "practice-history-source12-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nУстановите соответствие.\n1. Сырьё\n2. Изделие\n3. Технология\nA. Кузнец куёт нагретый металл.\nB. Мастер сделал прочный серп.\nC. Руды железа встречаются во многих районах.",
+      "kk": "Темір дәуіріне өту\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nСәйкестікті анықтаңыз.\n1. Шикізат\n2. Өнім\n3. Технология\nA. Ұста металды қыздырып соғады.\nB. Шебер берік орақ жасады.\nC. Темір кені көп аймақта кездеседі.",
+      "en": "Transition to iron\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops.\nMatch the two lists.\n1. Raw material\n2. Product\n3. Technology\nA. A smith forges heated metal.\nB. A sturdy sickle was made.\nC. Iron ores occur widely."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Сырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.",
+      "kk": "Шикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.",
+      "en": "Raw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made."
+    }
+  },
+  {
+    "id": "practice-history-source12-2-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nУстановите соответствие.\n1. Технология\n2. Применение\n3. Изделие\nA. Кузнец куёт нагретый металл.\nB. Серпом убрали урожай.\nC. Мастер сделал прочный серп.",
+      "kk": "Темір дәуіріне өту\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nСәйкестікті анықтаңыз.\n1. Технология\n2. Қолданыс\n3. Өнім\nA. Ұста металды қыздырып соғады.\nB. Орақпен егін орды.\nC. Шебер берік орақ жасады.",
+      "en": "Transition to iron\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops.\nMatch the two lists.\n1. Technology\n2. Use\n3. Product\nA. A smith forges heated metal.\nB. The sickle harvested crops.\nC. A sturdy sickle was made."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Технология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.",
+      "kk": "Технология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.",
+      "en": "Technology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops."
+    }
+  },
+  {
+    "id": "practice-history-source12-2-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nУстановите соответствие.\n1. Изделие\n2. Сырьё\n3. Применение\nA. Руды железа встречаются во многих районах.\nB. Серпом убрали урожай.\nC. Мастер сделал прочный серп.",
+      "kk": "Темір дәуіріне өту\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nСәйкестікті анықтаңыз.\n1. Өнім\n2. Шикізат\n3. Қолданыс\nA. Темір кені көп аймақта кездеседі.\nB. Орақпен егін орды.\nC. Шебер берік орақ жасады.",
+      "en": "Transition to iron\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops.\nMatch the two lists.\n1. Product\n2. Raw material\n3. Use\nA. Iron ores occur widely.\nB. The sickle harvested crops.\nC. A sturdy sickle was made."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Изделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nСырьё — Руды железа встречаются во многих районах.",
+      "kk": "Өнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nШикізат — Темір кені көп аймақта кездеседі.",
+      "en": "Product — A sturdy sickle was made.\nUse — The sickle harvested crops.\nRaw material — Iron ores occur widely."
+    }
+  },
+  {
+    "id": "practice-history-source12-2-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nУстановите соответствие.\n1. Применение\n2. Технология\n3. Сырьё\nA. Серпом убрали урожай.\nB. Кузнец куёт нагретый металл.\nC. Руды железа встречаются во многих районах.",
+      "kk": "Темір дәуіріне өту\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nСәйкестікті анықтаңыз.\n1. Қолданыс\n2. Технология\n3. Шикізат\nA. Орақпен егін орды.\nB. Ұста металды қыздырып соғады.\nC. Темір кені көп аймақта кездеседі.",
+      "en": "Transition to iron\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops.\nMatch the two lists.\n1. Use\n2. Technology\n3. Raw material\nA. The sickle harvested crops.\nB. A smith forges heated metal.\nC. Iron ores occur widely."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Применение — Серпом убрали урожай.\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.",
+      "kk": "Қолданыс — Орақпен егін орды.\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.",
+      "en": "Use — The sickle harvested crops.\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal."
+    }
+  },
+  {
+    "id": "practice-history-source12-2-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nВ какой строке нарушено соответствие?\n1. Технология — Кузнец куёт нагретый металл.\n2. Применение — Серпом убрали урожай.\n3. Сырьё — Мастер сделал прочный серп.\n4. Изделие — Мастер сделал прочный серп.",
+      "kk": "Темір дәуіріне өту\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nҚай жолдағы сәйкестік қате?\n1. Технология — Ұста металды қыздырып соғады.\n2. Қолданыс — Орақпен егін орды.\n3. Шикізат — Шебер берік орақ жасады.\n4. Өнім — Шебер берік орақ жасады.",
+      "en": "Transition to iron\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops.\nWhich entry is mismatched?\n1. Technology — A smith forges heated metal.\n2. Use — The sickle harvested crops.\n3. Raw material — A sturdy sickle was made.\n4. Product — A sturdy sickle was made."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Сырьё — Руды железа встречаются во многих районах.\nИзделие — Мастер сделал прочный серп.",
+      "kk": "Шикізат — Темір кені көп аймақта кездеседі.\nӨнім — Шебер берік орақ жасады.",
+      "en": "Raw material — Iron ores occur widely.\nProduct — A sturdy sickle was made."
+    }
+  },
+  {
+    "id": "practice-history-source12-2-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nВ какой строке нарушено соответствие?\n1. Технология — Серпом убрали урожай.\n2. Применение — Серпом убрали урожай.\n3. Сырьё — Руды железа встречаются во многих районах.\n4. Изделие — Мастер сделал прочный серп.",
+      "kk": "Темір дәуіріне өту\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nҚай жолдағы сәйкестік қате?\n1. Технология — Орақпен егін орды.\n2. Қолданыс — Орақпен егін орды.\n3. Шикізат — Темір кені көп аймақта кездеседі.\n4. Өнім — Шебер берік орақ жасады.",
+      "en": "Transition to iron\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops.\nWhich entry is mismatched?\n1. Technology — The sickle harvested crops.\n2. Use — The sickle harvested crops.\n3. Raw material — Iron ores occur widely.\n4. Product — A sturdy sickle was made."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Технология — Кузнец куёт нагретый металл.\nПрименение — Серпом убрали урожай.",
+      "kk": "Технология — Ұста металды қыздырып соғады.\nҚолданыс — Орақпен егін орды.",
+      "en": "Technology — A smith forges heated metal.\nUse — The sickle harvested crops."
+    }
+  },
+  {
+    "id": "practice-history-source12-2-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nВ какой строке нарушено соответствие?\n1. Применение — Серпом убрали урожай.\n2. Технология — Кузнец куёт нагретый металл.\n3. Изделие — Руды железа встречаются во многих районах.\n4. Сырьё — Руды железа встречаются во многих районах.",
+      "kk": "Темір дәуіріне өту\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nҚай жолдағы сәйкестік қате?\n1. Қолданыс — Орақпен егін орды.\n2. Технология — Ұста металды қыздырып соғады.\n3. Өнім — Темір кені көп аймақта кездеседі.\n4. Шикізат — Темір кені көп аймақта кездеседі.",
+      "en": "Transition to iron\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops.\nWhich entry is mismatched?\n1. Use — The sickle harvested crops.\n2. Technology — A smith forges heated metal.\n3. Product — Iron ores occur widely.\n4. Raw material — Iron ores occur widely."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Изделие — Мастер сделал прочный серп.\nСырьё — Руды железа встречаются во многих районах.",
+      "kk": "Өнім — Шебер берік орақ жасады.\nШикізат — Темір кені көп аймақта кездеседі.",
+      "en": "Product — A sturdy sickle was made.\nRaw material — Iron ores occur widely."
+    }
+  },
+  {
+    "id": "practice-history-source12-2-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Переход к железному веку\nСырьё — Руды железа встречаются во многих районах.\nТехнология — Кузнец куёт нагретый металл.\nИзделие — Мастер сделал прочный серп.\nПрименение — Серпом убрали урожай.\nВ какой строке нарушено соответствие?\n1. Изделие — Мастер сделал прочный серп.\n2. Технология — Кузнец куёт нагретый металл.\n3. Сырьё — Руды железа встречаются во многих районах.\n4. Применение — Кузнец куёт нагретый металл.",
+      "kk": "Темір дәуіріне өту\nШикізат — Темір кені көп аймақта кездеседі.\nТехнология — Ұста металды қыздырып соғады.\nӨнім — Шебер берік орақ жасады.\nҚолданыс — Орақпен егін орды.\nҚай жолдағы сәйкестік қате?\n1. Өнім — Шебер берік орақ жасады.\n2. Технология — Ұста металды қыздырып соғады.\n3. Шикізат — Темір кені көп аймақта кездеседі.\n4. Қолданыс — Ұста металды қыздырып соғады.",
+      "en": "Transition to iron\nRaw material — Iron ores occur widely.\nTechnology — A smith forges heated metal.\nProduct — A sturdy sickle was made.\nUse — The sickle harvested crops.\nWhich entry is mismatched?\n1. Product — A sturdy sickle was made.\n2. Technology — A smith forges heated metal.\n3. Raw material — Iron ores occur widely.\n4. Use — A smith forges heated metal."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Применение — Серпом убрали урожай.\nТехнология — Кузнец куёт нагретый металл.",
+      "kk": "Қолданыс — Орақпен егін орды.\nТехнология — Ұста металды қыздырып соғады.",
+      "en": "Use — The sickle harvested crops.\nTechnology — A smith forges heated metal."
+    }
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-10-6-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода / Обмен книгами». Какое предложение уже получило отзывы?",
+      "kk": "«Аударма үйірмесі / Кітап алмасу». Қай ұсынысқа пікір берілді?",
+      "en": "«Translation club / Book exchange». Which proposal has received feedback?"
+    },
+    "options": [
+      {
+        "ru": "корзины с образцами книг",
+        "kk": "кітап үлгілері бар себеттер",
+        "en": "baskets with sample books"
+      },
+      {
+        "ru": "наклейки на полках",
+        "kk": "сөрелердегі жапсырмалар",
+        "en": "shelf labels"
+      },
+      {
+        "ru": "общий словарь группы",
+        "kk": "топтың ортақ сөздігі",
+        "en": "a shared glossary"
+      },
+      {
+        "ru": "личные заметки",
+        "kk": "жеке жазбалар",
+        "en": "personal notes"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Отзывы касались первого предложения «наклейки на полках». Позднее добавили «корзины с образцами книг».",
+      "kk": "Пікірлер алғашқы «сөрелердегі жапсырмалар» ұсынысына қатысты. Кейін «кітап үлгілері бар себеттер» қосылды.",
+      "en": "Comments concerned “shelf labels”. Later the team added “baskets with sample books”."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода / Обмен книгами",
+        "kk": "Аударма үйірмесі / Кітап алмасу",
+        "en": "Translation club / Book exchange"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Кружок перевода». Один термин переводили по-разному в соседних главах. В графе «Было» значится «личные заметки», а в графе «Стало» — «общий словарь группы». Команда вела учёт по показателю «расхождения в терминах». Число случаев за первую неделю — 18, за вторую — 3. На полях есть ещё одна пометка. Новые главы редактировал один человек вместо трёх.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. Здесь предложили сразу два решения. Первое — наклейки на полках. Второе — корзины с образцами книг. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 4. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Аударма үйірмесі». Көршілес тарауларда бір термин әртүрлі аударылатын. «Бұрын» деген бағанда «жеке жазбалар», ал «Қазір» деген бағанда «топтың ортақ сөздігі» деп жазылған. Топ «терминдердегі алшақтық» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Мұнда бірден екі шешім ұсынылған. Біріншісі — сөрелердегі жапсырмалар. Екіншісі — кітап үлгілері бар себеттер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 4 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Translation club”. The same term was translated differently in adjacent chapters. The original approach was “personal notes”. Its replacement was “a shared glossary”. The team tracked the indicator “terminology inconsistencies”. They counted 18 cases in the first week and 3 in the next. One further note appears in the margin. One person edited the new chapters instead of three.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. Two solutions were proposed. The first was shelf labels. The second was baskets with sample books. Both are still under discussion. The file contains 4 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-6-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода / Обмен книгами». Сколько случаев зарегистрировали сначала?",
+      "kk": "«Аударма үйірмесі / Кітап алмасу». Алғашқы аптада қанша жағдай тіркелді?",
+      "en": "«Translation club / Book exchange». How many cases were recorded initially?"
+    },
+    "options": [
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 18 / 3 / 4",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 18 / 3 / 4",
+      "en": "First week / second week / comments — 18 / 3 / 4"
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода / Обмен книгами",
+        "kk": "Аударма үйірмесі / Кітап алмасу",
+        "en": "Translation club / Book exchange"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Кружок перевода». Один термин переводили по-разному в соседних главах. В графе «Было» значится «личные заметки», а в графе «Стало» — «общий словарь группы». Команда вела учёт по показателю «расхождения в терминах». Число случаев за первую неделю — 18, за вторую — 3. На полях есть ещё одна пометка. Новые главы редактировал один человек вместо трёх.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. Здесь предложили сразу два решения. Первое — наклейки на полках. Второе — корзины с образцами книг. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 4. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Аударма үйірмесі». Көршілес тарауларда бір термин әртүрлі аударылатын. «Бұрын» деген бағанда «жеке жазбалар», ал «Қазір» деген бағанда «топтың ортақ сөздігі» деп жазылған. Топ «терминдердегі алшақтық» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Мұнда бірден екі шешім ұсынылған. Біріншісі — сөрелердегі жапсырмалар. Екіншісі — кітап үлгілері бар себеттер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 4 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Translation club”. The same term was translated differently in adjacent chapters. The original approach was “personal notes”. Its replacement was “a shared glossary”. The team tracked the indicator “terminology inconsistencies”. They counted 18 cases in the first week and 3 in the next. One further note appears in the margin. One person edited the new chapters instead of three.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. Two solutions were proposed. The first was shelf labels. The second was baskets with sample books. Both are still under discussion. The file contains 4 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-6-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода / Обмен книгами». Что ещё могло повлиять на результат первой команды?",
+      "kk": "«Аударма үйірмесі / Кітап алмасу». Бірінші топтың нәтижесіне тағы не әсер етуі мүмкін?",
+      "en": "«Translation club / Book exchange». What else might have affected the first result?"
+    },
+    "options": [
+      {
+        "ru": "число смен",
+        "kk": "ауысым саны",
+        "en": "number of shifts"
+      },
+      {
+        "ru": "число редакторов",
+        "kk": "редакторлар саны",
+        "en": "number of editors"
+      },
+      {
+        "ru": "загруженность зала",
+        "kk": "залдың толуы",
+        "en": "room occupancy"
+      },
+      {
+        "ru": "предварительная сортировка",
+        "kk": "алдын ала сұрыптау",
+        "en": "advance sorting"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Пометка на полях даёт подсказку. Новые главы редактировал один человек вместо трёх.",
+      "kk": "Бет шетіндегі ескертпеге назар аударыңыз. Жаңа тарауларды үш адамның орнына бір адам өңдеді.",
+      "en": "Consider the marginal note. One person edited the new chapters instead of three."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода / Обмен книгами",
+        "kk": "Аударма үйірмесі / Кітап алмасу",
+        "en": "Translation club / Book exchange"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Кружок перевода». Один термин переводили по-разному в соседних главах. В графе «Было» значится «личные заметки», а в графе «Стало» — «общий словарь группы». Команда вела учёт по показателю «расхождения в терминах». Число случаев за первую неделю — 18, за вторую — 3. На полях есть ещё одна пометка. Новые главы редактировал один человек вместо трёх.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. Здесь предложили сразу два решения. Первое — наклейки на полках. Второе — корзины с образцами книг. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 4. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Аударма үйірмесі». Көршілес тарауларда бір термин әртүрлі аударылатын. «Бұрын» деген бағанда «жеке жазбалар», ал «Қазір» деген бағанда «топтың ортақ сөздігі» деп жазылған. Топ «терминдердегі алшақтық» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Мұнда бірден екі шешім ұсынылған. Біріншісі — сөрелердегі жапсырмалар. Екіншісі — кітап үлгілері бар себеттер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 4 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Translation club”. The same term was translated differently in adjacent chapters. The original approach was “personal notes”. Its replacement was “a shared glossary”. The team tracked the indicator “terminology inconsistencies”. They counted 18 cases in the first week and 3 in the next. One further note appears in the margin. One person edited the new chapters instead of three.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. Two solutions were proposed. The first was shelf labels. The second was baskets with sample books. Both are still under discussion. The file contains 4 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-6-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода / Обмен книгами». Почему нельзя сравнить отзывы о двух предложениях?",
+      "kk": "«Аударма үйірмесі / Кітап алмасу». Екі ұсыныс туралы пікірлерді неге салыстыруға болмайды?",
+      "en": "«Translation club / Book exchange». Why cannot the feedback on both proposals be compared?"
+    },
+    "options": [
+      {
+        "ru": "Опрос был анонимным",
+        "kk": "Сауалнама жасырын өтті",
+        "en": "It was anonymous"
+      },
+      {
+        "ru": "Вторую идею не показывали опрошенным",
+        "kk": "Екінші ойды қатысушыларға көрсетпеген",
+        "en": "Respondents never saw the second idea"
+      },
+      {
+        "ru": "Оба решения уже внедрили",
+        "kk": "Екі шешім де енгізілген",
+        "en": "Both were implemented"
+      },
+      {
+        "ru": "Часть ответов утеряна",
+        "kk": "Жауаптардың бір бөлігі жоғалған",
+        "en": "Some answers were lost"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Вторая идея возникла после опроса.",
+      "kk": "Екінші ұсыныс сауалнамадан кейін түскен.",
+      "en": "The second proposal came after the survey."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода / Обмен книгами",
+        "kk": "Аударма үйірмесі / Кітап алмасу",
+        "en": "Translation club / Book exchange"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Кружок перевода». Один термин переводили по-разному в соседних главах. В графе «Было» значится «личные заметки», а в графе «Стало» — «общий словарь группы». Команда вела учёт по показателю «расхождения в терминах». Число случаев за первую неделю — 18, за вторую — 3. На полях есть ещё одна пометка. Новые главы редактировал один человек вместо трёх.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. Здесь предложили сразу два решения. Первое — наклейки на полках. Второе — корзины с образцами книг. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 4. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Аударма үйірмесі». Көршілес тарауларда бір термин әртүрлі аударылатын. «Бұрын» деген бағанда «жеке жазбалар», ал «Қазір» деген бағанда «топтың ортақ сөздігі» деп жазылған. Топ «терминдердегі алшақтық» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Мұнда бірден екі шешім ұсынылған. Біріншісі — сөрелердегі жапсырмалар. Екіншісі — кітап үлгілері бар себеттер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 4 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Translation club”. The same term was translated differently in adjacent chapters. The original approach was “personal notes”. Its replacement was “a shared glossary”. The team tracked the indicator “terminology inconsistencies”. They counted 18 cases in the first week and 3 in the next. One further note appears in the margin. One person edited the new chapters instead of three.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. Two solutions were proposed. The first was shelf labels. The second was baskets with sample books. Both are still under discussion. The file contains 4 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-6-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода / Обмен книгами». Что побудило вернуться к записям?",
+      "kk": "«Аударма үйірмесі / Кітап алмасу». Жазбаларды қайта қарауға не түрткі болды?",
+      "en": "«Translation club / Book exchange». What prompted a review of the notes?"
+    },
+    "options": [
+      {
+        "ru": "Перенос срока печати",
+        "kk": "Басу мерзімінің өзгеруі",
+        "en": "A change of printing date"
+      },
+      {
+        "ru": "Сомнение собеседника",
+        "kk": "Қоңырау шалған адамның күмәні",
+        "en": "A caller’s doubt"
+      },
+      {
+        "ru": "Ошибка в имени",
+        "kk": "Есімдегі қате",
+        "en": "A misspelled name"
+      },
+      {
+        "ru": "Потеря фотографий",
+        "kk": "Суреттердің жоғалуы",
+        "en": "Missing photographs"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Звонок заставил проверить заголовок.",
+      "kk": "Қоңырау тақырыпты тексеруге түрткі болды.",
+      "en": "The call prompted a check of the headline."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода / Обмен книгами",
+        "kk": "Аударма үйірмесі / Кітап алмасу",
+        "en": "Translation club / Book exchange"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Кружок перевода». Один термин переводили по-разному в соседних главах. В графе «Было» значится «личные заметки», а в графе «Стало» — «общий словарь группы». Команда вела учёт по показателю «расхождения в терминах». Число случаев за первую неделю — 18, за вторую — 3. На полях есть ещё одна пометка. Новые главы редактировал один человек вместо трёх.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. Здесь предложили сразу два решения. Первое — наклейки на полках. Второе — корзины с образцами книг. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 4. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Аударма үйірмесі». Көршілес тарауларда бір термин әртүрлі аударылатын. «Бұрын» деген бағанда «жеке жазбалар», ал «Қазір» деген бағанда «топтың ортақ сөздігі» деп жазылған. Топ «терминдердегі алшақтық» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. Мұнда бірден екі шешім ұсынылған. Біріншісі — сөрелердегі жапсырмалар. Екіншісі — кітап үлгілері бар себеттер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 4 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Translation club”. The same term was translated differently in adjacent chapters. The original approach was “personal notes”. Its replacement was “a shared glossary”. The team tracked the indicator “terminology inconsistencies”. They counted 18 cases in the first week and 3 in the next. One further note appears in the margin. One person edited the new chapters instead of three.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. Two solutions were proposed. The first was shelf labels. The second was baskets with sample books. Both are still under discussion. The file contains 4 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept2-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Археолог — место разведения огня в жилище\n2. Скребок — орудие для обработки шкур\n3. Культурный слой — толща отложений со следами жизни людей\n4. Шлак — отход плавки руды",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Археолог — баспанада от жағатын орын\n2. Қырғыш — тері өңдейтін құрал\n3. Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты\n4. Қож — кен балқытудан қалған қалдық",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Archaeologist — place for a fire inside a dwelling\n2. Scraper — tool for treating hides\n3. Cultural layer — deposit containing traces of human activity\n4. Slag — waste left by ore smelting"
+    },
+    "options": [
+      {
+        "ru": "толща отложений со следами жизни людей",
+        "kk": "адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "deposit containing traces of human activity"
+      },
+      {
+        "ru": "отход плавки руды",
+        "kk": "кен балқытудан қалған қалдық",
+        "en": "waste left by ore smelting"
+      },
+      {
+        "ru": "орудие для обработки шкур",
+        "kk": "тері өңдейтін құрал",
+        "en": "tool for treating hides"
+      },
+      {
+        "ru": "место разведения огня в жилище",
+        "kk": "баспанада от жағатын орын",
+        "en": "place for a fire inside a dwelling"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Археолог — исследователь поселений по раскопкам\nОчаг — место разведения огня в жилище",
+      "kk": "Археолог — қоныстарды қазба арқылы зерттейтін маман\nОшақ — баспанада от жағатын орын",
+      "en": "Archaeologist — researcher who excavates settlements\nHearth — place for a fire inside a dwelling"
+    }
+  },
+  {
+    "id": "practice-history-concept2-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Археолог — исследователь поселений по раскопкам\n2. Очаг — место разведения огня в жилище\n3. Культурный слой — отход плавки руды\n4. Скребок — орудие для обработки шкур",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Археолог — қоныстарды қазба арқылы зерттейтін маман\n2. Ошақ — баспанада от жағатын орын\n3. Мәдени қабат — кен балқытудан қалған қалдық\n4. Қырғыш — тері өңдейтін құрал",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Archaeologist — researcher who excavates settlements\n2. Hearth — place for a fire inside a dwelling\n3. Cultural layer — waste left by ore smelting\n4. Scraper — tool for treating hides"
+    },
+    "options": [
+      {
+        "ru": "орудие для обработки шкур",
+        "kk": "тері өңдейтін құрал",
+        "en": "tool for treating hides"
+      },
+      {
+        "ru": "исследователь поселений по раскопкам",
+        "kk": "қоныстарды қазба арқылы зерттейтін маман",
+        "en": "researcher who excavates settlements"
+      },
+      {
+        "ru": "место разведения огня в жилище",
+        "kk": "баспанада от жағатын орын",
+        "en": "place for a fire inside a dwelling"
+      },
+      {
+        "ru": "отход плавки руды",
+        "kk": "кен балқытудан қалған қалдық",
+        "en": "waste left by ore smelting"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Культурный слой — толща отложений со следами жизни людей\nШлак — отход плавки руды",
+      "kk": "Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты\nҚож — кен балқытудан қалған қалдық",
+      "en": "Cultural layer — deposit containing traces of human activity\nSlag — waste left by ore smelting"
+    }
+  },
+  {
+    "id": "practice-history-concept2-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Культурный слой — толща отложений со следами жизни людей\n2. Скребок — исследователь поселений по раскопкам\n3. Очаг — место разведения огня в жилище\n4. Шлак — отход плавки руды",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты\n2. Қырғыш — қоныстарды қазба арқылы зерттейтін маман\n3. Ошақ — баспанада от жағатын орын\n4. Қож — кен балқытудан қалған қалдық",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Cultural layer — deposit containing traces of human activity\n2. Scraper — researcher who excavates settlements\n3. Hearth — place for a fire inside a dwelling\n4. Slag — waste left by ore smelting"
+    },
+    "options": [
+      {
+        "ru": "отход плавки руды",
+        "kk": "кен балқытудан қалған қалдық",
+        "en": "waste left by ore smelting"
+      },
+      {
+        "ru": "толща отложений со следами жизни людей",
+        "kk": "адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "deposit containing traces of human activity"
+      },
+      {
+        "ru": "место разведения огня в жилище",
+        "kk": "баспанада от жағатын орын",
+        "en": "place for a fire inside a dwelling"
+      },
+      {
+        "ru": "исследователь поселений по раскопкам",
+        "kk": "қоныстарды қазба арқылы зерттейтін маман",
+        "en": "researcher who excavates settlements"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Скребок — орудие для обработки шкур\nАрхеолог — исследователь поселений по раскопкам",
+      "kk": "Қырғыш — тері өңдейтін құрал\nАрхеолог — қоныстарды қазба арқылы зерттейтін маман",
+      "en": "Scraper — tool for treating hides\nArchaeologist — researcher who excavates settlements"
+    }
+  },
+  {
+    "id": "practice-history-concept2-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Скребок — орудие для обработки шкур\n2. Шлак — отход плавки руды\n3. Археолог — исследователь поселений по раскопкам\n4. Очаг — толща отложений со следами жизни людей",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Қырғыш — тері өңдейтін құрал\n2. Қож — кен балқытудан қалған қалдық\n3. Археолог — қоныстарды қазба арқылы зерттейтін маман\n4. Ошақ — адам тіршілігінің іздері бар шөгінді қабаты",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Scraper — tool for treating hides\n2. Slag — waste left by ore smelting\n3. Archaeologist — researcher who excavates settlements\n4. Hearth — deposit containing traces of human activity"
+    },
+    "options": [
+      {
+        "ru": "орудие для обработки шкур",
+        "kk": "тері өңдейтін құрал",
+        "en": "tool for treating hides"
+      },
+      {
+        "ru": "исследователь поселений по раскопкам",
+        "kk": "қоныстарды қазба арқылы зерттейтін маман",
+        "en": "researcher who excavates settlements"
+      },
+      {
+        "ru": "отход плавки руды",
+        "kk": "кен балқытудан қалған қалдық",
+        "en": "waste left by ore smelting"
+      },
+      {
+        "ru": "толща отложений со следами жизни людей",
+        "kk": "адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "deposit containing traces of human activity"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Очаг — место разведения огня в жилище\nКультурный слой — толща отложений со следами жизни людей",
+      "kk": "Ошақ — баспанада от жағатын орын\nМәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты",
+      "en": "Hearth — place for a fire inside a dwelling\nCultural layer — deposit containing traces of human activity"
+    }
+  },
+  {
+    "id": "practice-history-concept2-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Очаг — место разведения огня в жилище\n2. Шлак — орудие для обработки шкур\n3. Культурный слой — толща отложений со следами жизни людей\n4. Археолог — исследователь поселений по раскопкам",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Ошақ — баспанада от жағатын орын\n2. Қож — тері өңдейтін құрал\n3. Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты\n4. Археолог — қоныстарды қазба арқылы зерттейтін маман",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Hearth — place for a fire inside a dwelling\n2. Slag — tool for treating hides\n3. Cultural layer — deposit containing traces of human activity\n4. Archaeologist — researcher who excavates settlements"
+    },
+    "options": [
+      {
+        "ru": "место разведения огня в жилище",
+        "kk": "баспанада от жағатын орын",
+        "en": "place for a fire inside a dwelling"
+      },
+      {
+        "ru": "толща отложений со следами жизни людей",
+        "kk": "адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "deposit containing traces of human activity"
+      },
+      {
+        "ru": "исследователь поселений по раскопкам",
+        "kk": "қоныстарды қазба арқылы зерттейтін маман",
+        "en": "researcher who excavates settlements"
+      },
+      {
+        "ru": "орудие для обработки шкур",
+        "kk": "тері өңдейтін құрал",
+        "en": "tool for treating hides"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Шлак — отход плавки руды\nСкребок — орудие для обработки шкур",
+      "kk": "Қож — кен балқытудан қалған қалдық\nҚырғыш — тері өңдейтін құрал",
+      "en": "Slag — waste left by ore smelting\nScraper — tool for treating hides"
+    }
+  }
+]

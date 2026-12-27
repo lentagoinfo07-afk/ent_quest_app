@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-9-14-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд / Шахматный турнир». Какой подход первым использовали в проекте «Карта звёзд»?",
+      "kk": "«Жұлдыз картасы / Шахмат турнирі». «Жұлдыз картасы» жобасында бастапқыда қай тәсіл қолданылды?",
+      "en": "«Star chart / Chess tournament». Which approach was originally used in “Star chart”?"
+    },
+    "options": [
+      {
+        "ru": "список в коридоре",
+        "kk": "дәліздегі тізім",
+        "en": "a list in the corridor"
+      },
+      {
+        "ru": "персональные талоны с номером",
+        "kk": "нөмірі бар жеке талондар",
+        "en": "individual numbered slips"
+      },
+      {
+        "ru": "светящаяся отметка севера",
+        "kk": "солтүстікті көрсететін жарық белгі",
+        "en": "a luminous north marker"
+      },
+      {
+        "ru": "памятка на обороте",
+        "kk": "артқы беттегі түсіндірме",
+        "en": "instructions on the back"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Раньше — памятка на обороте. Теперь — светящаяся отметка севера.",
+      "kk": "Бұрын — артқы беттегі түсіндірме. Қазір — солтүстікті көрсететін жарық белгі.",
+      "en": "Before — instructions on the back. Now — a luminous north marker."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд / Шахматный турнир",
+        "kk": "Жұлдыз картасы / Шахмат турнирі",
+        "en": "Star chart / Chess tournament"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Карта звёзд». На вечерних занятиях участники неверно ориентировали карту неба. В графе «Было» значится «памятка на обороте», а в графе «Стало» — «светящаяся отметка севера». Команда вела учёт по показателю «ошибки ориентации карты». Число случаев за первую неделю — 12, за вторую — 3. На полях есть ещё одна пометка. Вторую серию наблюдений перенесли за город, где было темнее.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. Здесь предложили сразу два решения. Первое — список в коридоре. Второе — персональные талоны с номером. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 5. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Жұлдыз картасы». Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. «Бұрын» деген бағанда «артқы беттегі түсіндірме», ал «Қазір» деген бағанда «солтүстікті көрсететін жарық белгі» деп жазылған. Топ «картаны бағыттау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәліздегі тізім. Екіншісі — нөмірі бар жеке талондар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 5 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Star chart”. Participants held their star charts the wrong way round at night. The original approach was “instructions on the back”. Its replacement was “a luminous north marker”. The team tracked the indicator “chart orientation errors”. They counted 12 cases in the first week and 3 in the next. One further note appears in the margin. The second series took place at a darker site outside town.\n\n“Chess tournament”. Players mixed up table numbers before each round. Two solutions were proposed. The first was a list in the corridor. The second was individual numbered slips. Both are still under discussion. The file contains 5 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-14-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд / Шахматный турнир». Сколько случаев зарегистрировали сначала?",
+      "kk": "«Жұлдыз картасы / Шахмат турнирі». Алғашқы аптада қанша жағдай тіркелді?",
+      "en": "«Star chart / Chess tournament». How many cases were recorded initially?"
+    },
+    "options": [
+      {
+        "ru": "5",
+        "kk": "5",
+        "en": "5"
+      },
+      {
+        "ru": "15",
+        "kk": "15",
+        "en": "15"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "12",
+        "kk": "12",
+        "en": "12"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 12 / 3 / 5",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 12 / 3 / 5",
+      "en": "First week / second week / comments — 12 / 3 / 5"
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд / Шахматный турнир",
+        "kk": "Жұлдыз картасы / Шахмат турнирі",
+        "en": "Star chart / Chess tournament"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Карта звёзд». На вечерних занятиях участники неверно ориентировали карту неба. В графе «Было» значится «памятка на обороте», а в графе «Стало» — «светящаяся отметка севера». Команда вела учёт по показателю «ошибки ориентации карты». Число случаев за первую неделю — 12, за вторую — 3. На полях есть ещё одна пометка. Вторую серию наблюдений перенесли за город, где было темнее.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. Здесь предложили сразу два решения. Первое — список в коридоре. Второе — персональные талоны с номером. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 5. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Жұлдыз картасы». Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. «Бұрын» деген бағанда «артқы беттегі түсіндірме», ал «Қазір» деген бағанда «солтүстікті көрсететін жарық белгі» деп жазылған. Топ «картаны бағыттау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәліздегі тізім. Екіншісі — нөмірі бар жеке талондар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 5 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Star chart”. Participants held their star charts the wrong way round at night. The original approach was “instructions on the back”. Its replacement was “a luminous north marker”. The team tracked the indicator “chart orientation errors”. They counted 12 cases in the first week and 3 in the next. One further note appears in the margin. The second series took place at a darker site outside town.\n\n“Chess tournament”. Players mixed up table numbers before each round. Two solutions were proposed. The first was a list in the corridor. The second was individual numbered slips. Both are still under discussion. The file contains 5 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-14-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд / Шахматный турнир». Что ещё могло повлиять на результат первой команды?",
+      "kk": "«Жұлдыз картасы / Шахмат турнирі». Бірінші топтың нәтижесіне тағы не әсер етуі мүмкін?",
+      "en": "«Star chart / Chess tournament». What else might have affected the first result?"
+    },
+    "options": [
+      {
+        "ru": "количество столов",
+        "kk": "үстел саны",
+        "en": "number of tables"
+      },
+      {
+        "ru": "наличие готовых описаний",
+        "kk": "дайын сипаттаманың болуы",
+        "en": "availability of descriptions"
+      },
+      {
+        "ru": "число сотрудников",
+        "kk": "қызметкерлер саны",
+        "en": "staff numbers"
+      },
+      {
+        "ru": "освещённость площадки",
+        "kk": "алаңның жарық деңгейі",
+        "en": "ambient light"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Пометка на полях даёт подсказку. Вторую серию наблюдений перенесли за город, где было темнее.",
+      "kk": "Бет шетіндегі ескертпеге назар аударыңыз. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.",
+      "en": "Consider the marginal note. The second series took place at a darker site outside town."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд / Шахматный турнир",
+        "kk": "Жұлдыз картасы / Шахмат турнирі",
+        "en": "Star chart / Chess tournament"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Карта звёзд». На вечерних занятиях участники неверно ориентировали карту неба. В графе «Было» значится «памятка на обороте», а в графе «Стало» — «светящаяся отметка севера». Команда вела учёт по показателю «ошибки ориентации карты». Число случаев за первую неделю — 12, за вторую — 3. На полях есть ещё одна пометка. Вторую серию наблюдений перенесли за город, где было темнее.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. Здесь предложили сразу два решения. Первое — список в коридоре. Второе — персональные талоны с номером. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 5. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Жұлдыз картасы». Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. «Бұрын» деген бағанда «артқы беттегі түсіндірме», ал «Қазір» деген бағанда «солтүстікті көрсететін жарық белгі» деп жазылған. Топ «картаны бағыттау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәліздегі тізім. Екіншісі — нөмірі бар жеке талондар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 5 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Star chart”. Participants held their star charts the wrong way round at night. The original approach was “instructions on the back”. Its replacement was “a luminous north marker”. The team tracked the indicator “chart orientation errors”. They counted 12 cases in the first week and 3 in the next. One further note appears in the margin. The second series took place at a darker site outside town.\n\n“Chess tournament”. Players mixed up table numbers before each round. Two solutions were proposed. The first was a list in the corridor. The second was individual numbered slips. Both are still under discussion. The file contains 5 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-14-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд / Шахматный турнир». Почему нельзя сравнить отзывы о двух предложениях?",
+      "kk": "«Жұлдыз картасы / Шахмат турнирі». Екі ұсыныс туралы пікірлерді неге салыстыруға болмайды?",
+      "en": "«Star chart / Chess tournament». Why cannot the feedback on both proposals be compared?"
+    },
+    "options": [
+      {
+        "ru": "Часть ответов утеряна",
+        "kk": "Жауаптардың бір бөлігі жоғалған",
+        "en": "Some answers were lost"
+      },
+      {
+        "ru": "Опрос был анонимным",
+        "kk": "Сауалнама жасырын өтті",
+        "en": "It was anonymous"
+      },
+      {
+        "ru": "Оба решения уже внедрили",
+        "kk": "Екі шешім де енгізілген",
+        "en": "Both were implemented"
+      },
+      {
+        "ru": "Вторую идею не показывали опрошенным",
+        "kk": "Екінші ойды қатысушыларға көрсетпеген",
+        "en": "Respondents never saw the second idea"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Вторая идея возникла после опроса.",
+      "kk": "Екінші ұсыныс сауалнамадан кейін түскен.",
+      "en": "The second proposal came after the survey."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд / Шахматный турнир",
+        "kk": "Жұлдыз картасы / Шахмат турнирі",
+        "en": "Star chart / Chess tournament"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Карта звёзд». На вечерних занятиях участники неверно ориентировали карту неба. В графе «Было» значится «памятка на обороте», а в графе «Стало» — «светящаяся отметка севера». Команда вела учёт по показателю «ошибки ориентации карты». Число случаев за первую неделю — 12, за вторую — 3. На полях есть ещё одна пометка. Вторую серию наблюдений перенесли за город, где было темнее.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. Здесь предложили сразу два решения. Первое — список в коридоре. Второе — персональные талоны с номером. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 5. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Жұлдыз картасы». Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. «Бұрын» деген бағанда «артқы беттегі түсіндірме», ал «Қазір» деген бағанда «солтүстікті көрсететін жарық белгі» деп жазылған. Топ «картаны бағыттау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәліздегі тізім. Екіншісі — нөмірі бар жеке талондар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 5 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Star chart”. Participants held their star charts the wrong way round at night. The original approach was “instructions on the back”. Its replacement was “a luminous north marker”. The team tracked the indicator “chart orientation errors”. They counted 12 cases in the first week and 3 in the next. One further note appears in the margin. The second series took place at a darker site outside town.\n\n“Chess tournament”. Players mixed up table numbers before each round. Two solutions were proposed. The first was a list in the corridor. The second was individual numbered slips. Both are still under discussion. The file contains 5 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-14-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд / Шахматный турнир». Что побудило вернуться к записям?",
+      "kk": "«Жұлдыз картасы / Шахмат турнирі». Жазбаларды қайта қарауға не түрткі болды?",
+      "en": "«Star chart / Chess tournament». What prompted a review of the notes?"
+    },
+    "options": [
+      {
+        "ru": "Потеря фотографий",
+        "kk": "Суреттердің жоғалуы",
+        "en": "Missing photographs"
+      },
+      {
+        "ru": "Перенос срока печати",
+        "kk": "Басу мерзімінің өзгеруі",
+        "en": "A change of printing date"
+      },
+      {
+        "ru": "Ошибка в имени",
+        "kk": "Есімдегі қате",
+        "en": "A misspelled name"
+      },
+      {
+        "ru": "Сомнение собеседника",
+        "kk": "Қоңырау шалған адамның күмәні",
+        "en": "A caller’s doubt"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Звонок заставил проверить заголовок.",
+      "kk": "Қоңырау тақырыпты тексеруге түрткі болды.",
+      "en": "The call prompted a check of the headline."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд / Шахматный турнир",
+        "kk": "Жұлдыз картасы / Шахмат турнирі",
+        "en": "Star chart / Chess tournament"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Карта звёзд». На вечерних занятиях участники неверно ориентировали карту неба. В графе «Было» значится «памятка на обороте», а в графе «Стало» — «светящаяся отметка севера». Команда вела учёт по показателю «ошибки ориентации карты». Число случаев за первую неделю — 12, за вторую — 3. На полях есть ещё одна пометка. Вторую серию наблюдений перенесли за город, где было темнее.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. Здесь предложили сразу два решения. Первое — список в коридоре. Второе — персональные талоны с номером. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 5. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Жұлдыз картасы». Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді. «Бұрын» деген бағанда «артқы беттегі түсіндірме», ал «Қазір» деген бағанда «солтүстікті көрсететін жарық белгі» деп жазылған. Топ «картаны бағыттау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәліздегі тізім. Екіншісі — нөмірі бар жеке талондар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 5 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Star chart”. Participants held their star charts the wrong way round at night. The original approach was “instructions on the back”. Its replacement was “a luminous north marker”. The team tracked the indicator “chart orientation errors”. They counted 12 cases in the first week and 3 in the next. One further note appears in the margin. The second series took place at a darker site outside town.\n\n“Chess tournament”. Players mixed up table numbers before each round. Two solutions were proposed. The first was a list in the corridor. The second was individual numbered slips. Both are still under discussion. The file contains 5 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

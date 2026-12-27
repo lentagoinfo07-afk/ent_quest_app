@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-8-2-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода / Курьерская служба». Какой подход первым использовали в проекте «Кружок перевода»?",
+      "kk": "«Аударма үйірмесі / Жеткізу қызметі». «Аударма үйірмесі» жобасында бастапқыда қай тәсіл қолданылды?",
+      "en": "«Translation club / Delivery service». Which approach was originally used in “Translation club”?"
+    },
+    "options": [
+      {
+        "ru": "фотография нужного входа",
+        "kk": "қажетті кіреберіс суреті",
+        "en": "a photo of the correct entrance"
+      },
+      {
+        "ru": "личные заметки",
+        "kk": "жеке жазбалар",
+        "en": "personal notes"
+      },
+      {
+        "ru": "общий словарь группы",
+        "kk": "топтың ортақ сөздігі",
+        "en": "a shared glossary"
+      },
+      {
+        "ru": "адрес в сообщении",
+        "kk": "хабарламадағы мекенжай",
+        "en": "an address in a message"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Раньше — личные заметки. Теперь — общий словарь группы.",
+      "kk": "Бұрын — жеке жазбалар. Қазір — топтың ортақ сөздігі.",
+      "en": "Before — personal notes. Now — a shared glossary."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода / Курьерская служба",
+        "kk": "Аударма үйірмесі / Жеткізу қызметі",
+        "en": "Translation club / Delivery service"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Кружок перевода». Один термин переводили по-разному в соседних главах. В графе «Было» значится «личные заметки», а в графе «Стало» — «общий словарь группы». Команда вела учёт по показателю «расхождения в терминах». Число случаев за первую неделю — 14, за вторую — 5. На полях есть ещё одна пометка. Новые главы редактировал один человек вместо трёх.\n\n«Курьерская служба». Курьеры ошибались при выборе подъезда. Здесь предложили сразу два решения. Первое — адрес в сообщении. Второе — фотография нужного входа. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Аударма үйірмесі». Көршілес тарауларда бір термин әртүрлі аударылатын. «Бұрын» деген бағанда «жеке жазбалар», ал «Қазір» деген бағанда «топтың ортақ сөздігі» деп жазылған. Топ «терминдердегі алшақтық» деген көрсеткішті есепке алған. Алғашқы аптада 14 жағдай, келесі аптада 5 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\n«Жеткізу қызметі». Жеткізушілер кіреберісті жиі шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — хабарламадағы мекенжай. Екіншісі — қажетті кіреберіс суреті. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Translation club”. The same term was translated differently in adjacent chapters. The original approach was “personal notes”. Its replacement was “a shared glossary”. The team tracked the indicator “terminology inconsistencies”. They counted 14 cases in the first week and 5 in the next. One further note appears in the margin. One person edited the new chapters instead of three.\n\n“Delivery service”. Couriers went to the wrong entrances. Two solutions were proposed. The first was an address in a message. The second was a photo of the correct entrance. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-2-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода / Курьерская служба». Сколько отзывов лежало в папке?",
+      "kk": "«Аударма үйірмесі / Жеткізу қызметі». Бумада қанша пікір болды?",
+      "en": "«Translation club / Delivery service». How many comments were in the file?"
+    },
+    "options": [
+      {
+        "ru": "10",
+        "kk": "10",
+        "en": "10"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "14",
+        "kk": "14",
+        "en": "14"
+      },
+      {
+        "ru": "5",
+        "kk": "5",
+        "en": "5"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 14 / 5 / 10",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 14 / 5 / 10",
+      "en": "First week / second week / comments — 14 / 5 / 10"
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода / Курьерская служба",
+        "kk": "Аударма үйірмесі / Жеткізу қызметі",
+        "en": "Translation club / Delivery service"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Кружок перевода». Один термин переводили по-разному в соседних главах. В графе «Было» значится «личные заметки», а в графе «Стало» — «общий словарь группы». Команда вела учёт по показателю «расхождения в терминах». Число случаев за первую неделю — 14, за вторую — 5. На полях есть ещё одна пометка. Новые главы редактировал один человек вместо трёх.\n\n«Курьерская служба». Курьеры ошибались при выборе подъезда. Здесь предложили сразу два решения. Первое — адрес в сообщении. Второе — фотография нужного входа. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Аударма үйірмесі». Көршілес тарауларда бір термин әртүрлі аударылатын. «Бұрын» деген бағанда «жеке жазбалар», ал «Қазір» деген бағанда «топтың ортақ сөздігі» деп жазылған. Топ «терминдердегі алшақтық» деген көрсеткішті есепке алған. Алғашқы аптада 14 жағдай, келесі аптада 5 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\n«Жеткізу қызметі». Жеткізушілер кіреберісті жиі шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — хабарламадағы мекенжай. Екіншісі — қажетті кіреберіс суреті. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Translation club”. The same term was translated differently in adjacent chapters. The original approach was “personal notes”. Its replacement was “a shared glossary”. The team tracked the indicator “terminology inconsistencies”. They counted 14 cases in the first week and 5 in the next. One further note appears in the margin. One person edited the new chapters instead of three.\n\n“Delivery service”. Couriers went to the wrong entrances. Two solutions were proposed. The first was an address in a message. The second was a photo of the correct entrance. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-2-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода / Курьерская служба». Что ещё могло повлиять на результат первой команды?",
+      "kk": "«Аударма үйірмесі / Жеткізу қызметі». Бірінші топтың нәтижесіне тағы не әсер етуі мүмкін?",
+      "en": "«Translation club / Delivery service». What else might have affected the first result?"
+    },
+    "options": [
+      {
+        "ru": "число смен",
+        "kk": "ауысым саны",
+        "en": "number of shifts"
+      },
+      {
+        "ru": "география заказов",
+        "kk": "тапсырыстар аумағы",
+        "en": "delivery area"
+      },
+      {
+        "ru": "число редакторов",
+        "kk": "редакторлар саны",
+        "en": "number of editors"
+      },
+      {
+        "ru": "загруженность зала",
+        "kk": "залдың толуы",
+        "en": "room occupancy"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Пометка на полях даёт подсказку. Новые главы редактировал один человек вместо трёх.",
+      "kk": "Бет шетіндегі ескертпеге назар аударыңыз. Жаңа тарауларды үш адамның орнына бір адам өңдеді.",
+      "en": "Consider the marginal note. One person edited the new chapters instead of three."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода / Курьерская служба",
+        "kk": "Аударма үйірмесі / Жеткізу қызметі",
+        "en": "Translation club / Delivery service"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Кружок перевода». Один термин переводили по-разному в соседних главах. В графе «Было» значится «личные заметки», а в графе «Стало» — «общий словарь группы». Команда вела учёт по показателю «расхождения в терминах». Число случаев за первую неделю — 14, за вторую — 5. На полях есть ещё одна пометка. Новые главы редактировал один человек вместо трёх.\n\n«Курьерская служба». Курьеры ошибались при выборе подъезда. Здесь предложили сразу два решения. Первое — адрес в сообщении. Второе — фотография нужного входа. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Аударма үйірмесі». Көршілес тарауларда бір термин әртүрлі аударылатын. «Бұрын» деген бағанда «жеке жазбалар», ал «Қазір» деген бағанда «топтың ортақ сөздігі» деп жазылған. Топ «терминдердегі алшақтық» деген көрсеткішті есепке алған. Алғашқы аптада 14 жағдай, келесі аптада 5 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\n«Жеткізу қызметі». Жеткізушілер кіреберісті жиі шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — хабарламадағы мекенжай. Екіншісі — қажетті кіреберіс суреті. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Translation club”. The same term was translated differently in adjacent chapters. The original approach was “personal notes”. Its replacement was “a shared glossary”. The team tracked the indicator “terminology inconsistencies”. They counted 14 cases in the first week and 5 in the next. One further note appears in the margin. One person edited the new chapters instead of three.\n\n“Delivery service”. Couriers went to the wrong entrances. Two solutions were proposed. The first was an address in a message. The second was a photo of the correct entrance. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-2-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода / Курьерская служба». Почему нельзя сравнить отзывы о двух предложениях?",
+      "kk": "«Аударма үйірмесі / Жеткізу қызметі». Екі ұсыныс туралы пікірлерді неге салыстыруға болмайды?",
+      "en": "«Translation club / Delivery service». Why cannot the feedback on both proposals be compared?"
+    },
+    "options": [
+      {
+        "ru": "Оба решения уже внедрили",
+        "kk": "Екі шешім де енгізілген",
+        "en": "Both were implemented"
+      },
+      {
+        "ru": "Часть ответов утеряна",
+        "kk": "Жауаптардың бір бөлігі жоғалған",
+        "en": "Some answers were lost"
+      },
+      {
+        "ru": "Вторую идею не показывали опрошенным",
+        "kk": "Екінші ойды қатысушыларға көрсетпеген",
+        "en": "Respondents never saw the second idea"
+      },
+      {
+        "ru": "Опрос был анонимным",
+        "kk": "Сауалнама жасырын өтті",
+        "en": "It was anonymous"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Вторая идея возникла после опроса.",
+      "kk": "Екінші ұсыныс сауалнамадан кейін түскен.",
+      "en": "The second proposal came after the survey."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода / Курьерская служба",
+        "kk": "Аударма үйірмесі / Жеткізу қызметі",
+        "en": "Translation club / Delivery service"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Кружок перевода». Один термин переводили по-разному в соседних главах. В графе «Было» значится «личные заметки», а в графе «Стало» — «общий словарь группы». Команда вела учёт по показателю «расхождения в терминах». Число случаев за первую неделю — 14, за вторую — 5. На полях есть ещё одна пометка. Новые главы редактировал один человек вместо трёх.\n\n«Курьерская служба». Курьеры ошибались при выборе подъезда. Здесь предложили сразу два решения. Первое — адрес в сообщении. Второе — фотография нужного входа. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Аударма үйірмесі». Көршілес тарауларда бір термин әртүрлі аударылатын. «Бұрын» деген бағанда «жеке жазбалар», ал «Қазір» деген бағанда «топтың ортақ сөздігі» деп жазылған. Топ «терминдердегі алшақтық» деген көрсеткішті есепке алған. Алғашқы аптада 14 жағдай, келесі аптада 5 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\n«Жеткізу қызметі». Жеткізушілер кіреберісті жиі шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — хабарламадағы мекенжай. Екіншісі — қажетті кіреберіс суреті. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Translation club”. The same term was translated differently in adjacent chapters. The original approach was “personal notes”. Its replacement was “a shared glossary”. The team tracked the indicator “terminology inconsistencies”. They counted 14 cases in the first week and 5 in the next. One further note appears in the margin. One person edited the new chapters instead of three.\n\n“Delivery service”. Couriers went to the wrong entrances. Two solutions were proposed. The first was an address in a message. The second was a photo of the correct entrance. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-2-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода / Курьерская служба». Зачем учитель предложил обменяться папками?",
+      "kk": "«Аударма үйірмесі / Жеткізу қызметі». Мұғалім бумаларды алмастыруды не үшін ұсынды?",
+      "en": "«Translation club / Delivery service». Why did the teacher suggest exchanging folders?"
+    },
+    "options": [
+      {
+        "ru": "Для подсчёта гостей",
+        "kk": "Қонақтарды санау үшін",
+        "en": "To count visitors"
+      },
+      {
+        "ru": "Для выбора победителя",
+        "kk": "Жеңімпазды таңдау үшін",
+        "en": "To select a winner"
+      },
+      {
+        "ru": "Чтобы проверить общую оценку по двум отчётам",
+        "kk": "Жалпы бағаны екі есеппен тексеру үшін",
+        "en": "To test the claim against both reports"
+      },
+      {
+        "ru": "Для исправления даты",
+        "kk": "Күнді түзету үшін",
+        "en": "To correct a date"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Нужно было оценить фразу об успехе.",
+      "kk": "Табыс туралы сөйлемді бағалау қажет болды.",
+      "en": "The class had to evaluate a claim of success."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода / Курьерская служба",
+        "kk": "Аударма үйірмесі / Жеткізу қызметі",
+        "en": "Translation club / Delivery service"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Кружок перевода». Один термин переводили по-разному в соседних главах. В графе «Было» значится «личные заметки», а в графе «Стало» — «общий словарь группы». Команда вела учёт по показателю «расхождения в терминах». Число случаев за первую неделю — 14, за вторую — 5. На полях есть ещё одна пометка. Новые главы редактировал один человек вместо трёх.\n\n«Курьерская служба». Курьеры ошибались при выборе подъезда. Здесь предложили сразу два решения. Первое — адрес в сообщении. Второе — фотография нужного входа. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Аударма үйірмесі». Көршілес тарауларда бір термин әртүрлі аударылатын. «Бұрын» деген бағанда «жеке жазбалар», ал «Қазір» деген бағанда «топтың ортақ сөздігі» деп жазылған. Топ «терминдердегі алшақтық» деген көрсеткішті есепке алған. Алғашқы аптада 14 жағдай, келесі аптада 5 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жаңа тарауларды үш адамның орнына бір адам өңдеді.\n\n«Жеткізу қызметі». Жеткізушілер кіреберісті жиі шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — хабарламадағы мекенжай. Екіншісі — қажетті кіреберіс суреті. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Translation club”. The same term was translated differently in adjacent chapters. The original approach was “personal notes”. Its replacement was “a shared glossary”. The team tracked the indicator “terminology inconsistencies”. They counted 14 cases in the first week and 5 in the next. One further note appears in the margin. One person edited the new chapters instead of three.\n\n“Delivery service”. Couriers went to the wrong entrances. Two solutions were proposed. The first was an address in a message. The second was a photo of the correct entrance. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

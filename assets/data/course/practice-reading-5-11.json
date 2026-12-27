@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-5-11-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Курьерская служба». Какой способ упомянут как прежний?",
+      "kk": "«Жеткізу қызметі». Бұрынғы тәсіл қайсы?",
+      "en": "«Delivery service». Which approach was used before?"
+    },
+    "options": [
+      {
+        "ru": "адрес в сообщении",
+        "kk": "хабарламадағы мекенжай",
+        "en": "an address in a message"
+      },
+      {
+        "ru": "карта у старта",
+        "kk": "бастапқы нүктедегі карта",
+        "en": "a map at the start"
+      },
+      {
+        "ru": "фотография нужного входа",
+        "kk": "қажетті кіреберіс суреті",
+        "en": "a photo of the correct entrance"
+      },
+      {
+        "ru": "стрелки на развилке",
+        "kk": "жол айрығындағы бағыттауыштар",
+        "en": "arrows at the fork"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Проблема описана в начале. Курьеры ошибались при выборе подъезда. Прежний способ — адрес в сообщении. На смену ему предложен новый — фотография нужного входа.",
+      "kk": "Мәселе басында айтылған. Жеткізушілер кіреберісті жиі шатастыратын. Бұрынғы амал — хабарламадағы мекенжай. Жаңа ұсыныс — қажетті кіреберіс суреті.",
+      "en": "The notice starts with the issue. Couriers went to the wrong entrances. The previous approach was an address in a message. Its proposed replacement is a photo of the correct entrance."
+    },
+    "context": {
+      "title": {
+        "ru": "Курьерская служба · Объявление",
+        "kk": "Жеткізу қызметі · Хабарландыру",
+        "en": "Delivery service · Notice"
+      },
+      "body": {
+        "ru": "Курьеры ошибались при выборе подъезда. Поэтому команда «Курьерская служба» приглашает помощников. В субботу в 10:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (адрес в сообщении). Теперь проверяется новая идея — фотография нужного входа. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Жеткізушілер кіреберісті жиі шатастыратын. Сол себепті «Жеткізу қызметі» тобы көмекшілерді шақырады. Сенбі күні сағат 10:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (хабарламадағы мекенжай). Енді жаңа ұсыныс сыналады. Ол — қажетті кіреберіс суреті. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Couriers went to the wrong entrances. That is why the team behind “Delivery service” is inviting volunteers. On Saturday at 10:00 the coordinator will demonstrate the new approach. Last season the team used an address in a message. The new proposal is a photo of the correct entrance. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-11-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Курьерская служба». Что можно сделать без регистрации?",
+      "kk": "«Жеткізу қызметі». Тіркелмей не істеуге болады?",
+      "en": "«Delivery service». What can you do without registering?"
+    },
+    "options": [
+      {
+        "ru": "Заполнить лист без инструктажа",
+        "kk": "Кіріспе сабақсыз парақ толтыру",
+        "en": "Record data without a briefing"
+      },
+      {
+        "ru": "Прийти на встречу",
+        "kk": "Кездесуге келу",
+        "en": "Attend the meeting"
+      },
+      {
+        "ru": "Снять лица крупным планом",
+        "kk": "Адамның жүзін жақыннан түсіру",
+        "en": "Photograph faces"
+      },
+      {
+        "ru": "Получить удостоверение",
+        "kk": "Куәлік алу",
+        "en": "Receive a certificate"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Курьерская служба · Объявление",
+        "kk": "Жеткізу қызметі · Хабарландыру",
+        "en": "Delivery service · Notice"
+      },
+      "body": {
+        "ru": "Курьеры ошибались при выборе подъезда. Поэтому команда «Курьерская служба» приглашает помощников. В субботу в 10:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (адрес в сообщении). Теперь проверяется новая идея — фотография нужного входа. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Жеткізушілер кіреберісті жиі шатастыратын. Сол себепті «Жеткізу қызметі» тобы көмекшілерді шақырады. Сенбі күні сағат 10:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (хабарламадағы мекенжай). Енді жаңа ұсыныс сыналады. Ол — қажетті кіреберіс суреті. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Couriers went to the wrong entrances. That is why the team behind “Delivery service” is inviting volunteers. On Saturday at 10:00 the coordinator will demonstrate the new approach. Last season the team used an address in a message. The new proposal is a photo of the correct entrance. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-11-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Курьерская служба». Что именно отмечали в журнале?",
+      "kk": "«Жеткізу қызметі». Журналда нақты нені белгіледі?",
+      "en": "«Delivery service». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "ошибки сортировки",
+        "kk": "сұрыптау қателері",
+        "en": "sorting mistakes"
+      },
+      {
+        "ru": "ошибки выбора подъезда",
+        "kk": "кіреберісті таңдау қателері",
+        "en": "entrance errors"
+      },
+      {
+        "ru": "поиски дольше пяти минут",
+        "kk": "бес минуттан ұзақ іздеу",
+        "en": "searches lasting over five minutes"
+      },
+      {
+        "ru": "запоздалые выходы",
+        "kk": "кеш шыққан көріністер",
+        "en": "late entrances"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Для этого выделили строку «ошибки выбора подъезда».",
+      "kk": "Оған «кіреберісті таңдау қателері» деген жол бөлінді.",
+      "en": "The dedicated line was for “entrance errors”."
+    },
+    "context": {
+      "title": {
+        "ru": "Курьерская служба · Записи группы",
+        "kk": "Жеткізу қызметі · Топ жазбалары",
+        "en": "Delivery service · Team log"
+      },
+      "body": {
+        "ru": "Группа «Курьерская служба» решила проверить впечатления с помощью журнала. Курьеры ошибались при выборе подъезда. В журнале была отдельная строка «ошибки выбора подъезда». Сначала действовал прежний способ (адрес в сообщении). В ста наблюдениях отметку в этой строке поставили 43 раз. Затем появился новый вариант (фотография нужного входа). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. В этот период заказы принимали только из одного микрорайона. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Жеткізу қызметі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жеткізушілер кіреберісті жиі шатастыратын. Журналда «кіреберісті таңдау қателері» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (хабарламадағы мекенжай). Алғашқы жүз бақылаудың ішінде осы жолға 43 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (қажетті кіреберіс суреті). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Осы кезеңде тапсырыстар тек бір шағын ауданнан қабылданды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Delivery service” team checked its impressions against a log. Couriers went to the wrong entrances. The log had a separate line for “entrance errors”. The first method was an address in a message. In a hundred observations that line was marked 43 times. The team then introduced a photo of the correct entrance. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Orders during this period came from just one neighbourhood. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-11-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Курьерская служба». Сколько отметок было после изменения?",
+      "kk": "«Жеткізу қызметі». Өзгерістен кейін неше белгі болды?",
+      "en": "«Delivery service». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "43",
+        "kk": "43",
+        "en": "43"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "50",
+        "kk": "50",
+        "en": "50"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Вторая сотня дала 7 отметок, первая — 43.",
+      "kk": "Екінші жүздікте 7, алғашқы жүздікте 43 белгі болды.",
+      "en": "The second hundred yielded 7 marks compared with 43 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Курьерская служба · Записи группы",
+        "kk": "Жеткізу қызметі · Топ жазбалары",
+        "en": "Delivery service · Team log"
+      },
+      "body": {
+        "ru": "Группа «Курьерская служба» решила проверить впечатления с помощью журнала. Курьеры ошибались при выборе подъезда. В журнале была отдельная строка «ошибки выбора подъезда». Сначала действовал прежний способ (адрес в сообщении). В ста наблюдениях отметку в этой строке поставили 43 раз. Затем появился новый вариант (фотография нужного входа). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. В этот период заказы принимали только из одного микрорайона. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Жеткізу қызметі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жеткізушілер кіреберісті жиі шатастыратын. Журналда «кіреберісті таңдау қателері» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (хабарламадағы мекенжай). Алғашқы жүз бақылаудың ішінде осы жолға 43 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (қажетті кіреберіс суреті). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Осы кезеңде тапсырыстар тек бір шағын ауданнан қабылданды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Delivery service” team checked its impressions against a log. Couriers went to the wrong entrances. The log had a separate line for “entrance errors”. The first method was an address in a message. In a hundred observations that line was marked 43 times. The team then introduced a photo of the correct entrance. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Orders during this period came from just one neighbourhood. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-11-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Курьерская служба». Что помешало доказать причину изменения?",
+      "kk": "«Жеткізу қызметі». Өзгерістің себебін дәлелдеуге не кедергі болды?",
+      "en": "«Delivery service». What prevented a causal conclusion?"
+    },
+    "options": [
+      {
+        "ru": "загруженность зала",
+        "kk": "залдың толуы",
+        "en": "room occupancy"
+      },
+      {
+        "ru": "предварительная сортировка",
+        "kk": "алдын ала сұрыптау",
+        "en": "advance sorting"
+      },
+      {
+        "ru": "география заказов",
+        "kk": "тапсырыстар аумағы",
+        "en": "delivery area"
+      },
+      {
+        "ru": "число репетиций",
+        "kk": "дайындық саны",
+        "en": "number of rehearsals"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В этот период заказы принимали только из одного микрорайона.",
+      "kk": "Осы кезеңде тапсырыстар тек бір шағын ауданнан қабылданды.",
+      "en": "Orders during this period came from just one neighbourhood."
+    },
+    "context": {
+      "title": {
+        "ru": "Курьерская служба · Записи группы",
+        "kk": "Жеткізу қызметі · Топ жазбалары",
+        "en": "Delivery service · Team log"
+      },
+      "body": {
+        "ru": "Группа «Курьерская служба» решила проверить впечатления с помощью журнала. Курьеры ошибались при выборе подъезда. В журнале была отдельная строка «ошибки выбора подъезда». Сначала действовал прежний способ (адрес в сообщении). В ста наблюдениях отметку в этой строке поставили 43 раз. Затем появился новый вариант (фотография нужного входа). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. В этот период заказы принимали только из одного микрорайона. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Жеткізу қызметі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жеткізушілер кіреберісті жиі шатастыратын. Журналда «кіреберісті таңдау қателері» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (хабарламадағы мекенжай). Алғашқы жүз бақылаудың ішінде осы жолға 43 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (қажетті кіреберіс суреті). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Осы кезеңде тапсырыстар тек бір шағын ауданнан қабылданды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Delivery service” team checked its impressions against a log. Couriers went to the wrong entrances. The log had a separate line for “entrance errors”. The first method was an address in a message. In a hundred observations that line was marked 43 times. The team then introduced a photo of the correct entrance. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Orders during this period came from just one neighbourhood. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

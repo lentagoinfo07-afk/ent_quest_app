@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source12-11-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Оценка погребений\nК какой позиции относится описание?\nДиаметр одной насыпи вдвое больше остальных.",
+      "kk": "Жерлеу ескерткіштерін бағалау\nСипаттама қай атауға сәйкес келеді?\nБір үйіндінің диаметрі өзгелерден екі есе үлкен.",
+      "en": "Interpreting graves\nWhich entry fits the description?\nOne mound has twice the diameter."
+    },
+    "options": [
+      {
+        "ru": "Сохранность",
+        "kk": "Сақталу",
+        "en": "Preservation"
+      },
+      {
+        "ru": "Размер",
+        "kk": "Көлем",
+        "en": "Size"
+      },
+      {
+        "ru": "Инвентарь",
+        "kk": "Бұйым",
+        "en": "Goods"
+      },
+      {
+        "ru": "Датировка",
+        "kk": "Мерзім",
+        "en": "Dating"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Размер — Диаметр одной насыпи вдвое больше остальных.",
+      "kk": "Көлем — Бір үйіндінің диаметрі өзгелерден екі есе үлкен.",
+      "en": "Size — One mound has twice the diameter."
+    }
+  },
+  {
+    "id": "practice-history-source12-11-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Оценка погребений\nК какой позиции относится описание?\nВ могиле бронзовое зеркало и ожерелье.",
+      "kk": "Жерлеу ескерткіштерін бағалау\nСипаттама қай атауға сәйкес келеді?\nҚабірде қола айна мен алқа жатыр.",
+      "en": "Interpreting graves\nWhich entry fits the description?\nA bronze mirror and necklace were found."
+    },
+    "options": [
+      {
+        "ru": "Сохранность",
+        "kk": "Сақталу",
+        "en": "Preservation"
+      },
+      {
+        "ru": "Датировка",
+        "kk": "Мерзім",
+        "en": "Dating"
+      },
+      {
+        "ru": "Инвентарь",
+        "kk": "Бұйым",
+        "en": "Goods"
+      },
+      {
+        "ru": "Размер",
+        "kk": "Көлем",
+        "en": "Size"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Инвентарь — В могиле бронзовое зеркало и ожерелье.",
+      "kk": "Бұйым — Қабірде қола айна мен алқа жатыр.",
+      "en": "Goods — A bronze mirror and necklace were found."
+    }
+  },
+  {
+    "id": "practice-history-source12-11-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Оценка погребений\nК какой позиции относится описание?\nДругое погребение носит следы ограбления.",
+      "kk": "Жерлеу ескерткіштерін бағалау\nСипаттама қай атауға сәйкес келеді?\nБасқа қабірдің ертеректе тоналған ізі бар.",
+      "en": "Interpreting graves\nWhich entry fits the description?\nAnother grave shows looting."
+    },
+    "options": [
+      {
+        "ru": "Датировка",
+        "kk": "Мерзім",
+        "en": "Dating"
+      },
+      {
+        "ru": "Размер",
+        "kk": "Көлем",
+        "en": "Size"
+      },
+      {
+        "ru": "Сохранность",
+        "kk": "Сақталу",
+        "en": "Preservation"
+      },
+      {
+        "ru": "Инвентарь",
+        "kk": "Бұйым",
+        "en": "Goods"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Сохранность — Другое погребение носит следы ограбления.",
+      "kk": "Сақталу — Басқа қабірдің ертеректе тоналған ізі бар.",
+      "en": "Preservation — Another grave shows looting."
+    }
+  },
+  {
+    "id": "practice-history-source12-11-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Оценка погребений\nК какой позиции относится описание?\nЧасть могил относится к разным векам.",
+      "kk": "Жерлеу ескерткіштерін бағалау\nСипаттама қай атауға сәйкес келеді?\nКейбір қабірлер әр ғасырда салынған.",
+      "en": "Interpreting graves\nWhich entry fits the description?\nSome graves date to different centuries."
+    },
+    "options": [
+      {
+        "ru": "Размер",
+        "kk": "Көлем",
+        "en": "Size"
+      },
+      {
+        "ru": "Инвентарь",
+        "kk": "Бұйым",
+        "en": "Goods"
+      },
+      {
+        "ru": "Датировка",
+        "kk": "Мерзім",
+        "en": "Dating"
+      },
+      {
+        "ru": "Сохранность",
+        "kk": "Сақталу",
+        "en": "Preservation"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Датировка — Часть могил относится к разным векам.",
+      "kk": "Мерзім — Кейбір қабірлер әр ғасырда салынған.",
+      "en": "Dating — Some graves date to different centuries."
+    }
+  },
+  {
+    "id": "practice-history-source12-11-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Оценка погребений\nУстановите соответствие.\n1. Размер\n2. Сохранность\n3. Инвентарь\nA. Другое погребение носит следы ограбления.\nB. В могиле бронзовое зеркало и ожерелье.\nC. Диаметр одной насыпи вдвое больше остальных.",
+      "kk": "Жерлеу ескерткіштерін бағалау\nСәйкестікті анықтаңыз.\n1. Көлем\n2. Сақталу\n3. Бұйым\nA. Басқа қабірдің ертеректе тоналған ізі бар.\nB. Қабірде қола айна мен алқа жатыр.\nC. Бір үйіндінің диаметрі өзгелерден екі есе үлкен.",
+      "en": "Interpreting graves\nMatch the two lists.\n1. Size\n2. Preservation\n3. Goods\nA. Another grave shows looting.\nB. A bronze mirror and necklace were found.\nC. One mound has twice the diameter."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Размер — Диаметр одной насыпи вдвое больше остальных.\nИнвентарь — В могиле бронзовое зеркало и ожерелье.\nСохранность — Другое погребение носит следы ограбления.",
+      "kk": "Көлем — Бір үйіндінің диаметрі өзгелерден екі есе үлкен.\nБұйым — Қабірде қола айна мен алқа жатыр.\nСақталу — Басқа қабірдің ертеректе тоналған ізі бар.",
+      "en": "Size — One mound has twice the diameter.\nGoods — A bronze mirror and necklace were found.\nPreservation — Another grave shows looting."
+    }
+  },
+  {
+    "id": "practice-history-source12-11-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Оценка погребений\nУстановите соответствие.\n1. Инвентарь\n2. Датировка\n3. Сохранность\nA. В могиле бронзовое зеркало и ожерелье.\nB. Другое погребение носит следы ограбления.\nC. Часть могил относится к разным векам.",
+      "kk": "Жерлеу ескерткіштерін бағалау\nСәйкестікті анықтаңыз.\n1. Бұйым\n2. Мерзім\n3. Сақталу\nA. Қабірде қола айна мен алқа жатыр.\nB. Басқа қабірдің ертеректе тоналған ізі бар.\nC. Кейбір қабірлер әр ғасырда салынған.",
+      "en": "Interpreting graves\nMatch the two lists.\n1. Goods\n2. Dating\n3. Preservation\nA. A bronze mirror and necklace were found.\nB. Another grave shows looting.\nC. Some graves date to different centuries."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Инвентарь — В могиле бронзовое зеркало и ожерелье.\nСохранность — Другое погребение носит следы ограбления.\nДатировка — Часть могил относится к разным векам.",
+      "kk": "Бұйым — Қабірде қола айна мен алқа жатыр.\nСақталу — Басқа қабірдің ертеректе тоналған ізі бар.\nМерзім — Кейбір қабірлер әр ғасырда салынған.",
+      "en": "Goods — A bronze mirror and necklace were found.\nPreservation — Another grave shows looting.\nDating — Some graves date to different centuries."
+    }
+  },
+  {
+    "id": "practice-history-source12-11-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Оценка погребений\nУстановите соответствие.\n1. Сохранность\n2. Размер\n3. Датировка\nA. Диаметр одной насыпи вдвое больше остальных.\nB. Часть могил относится к разным векам.\nC. Другое погребение носит следы ограбления.",
+      "kk": "Жерлеу ескерткіштерін бағалау\nСәйкестікті анықтаңыз.\n1. Сақталу\n2. Көлем\n3. Мерзім\nA. Бір үйіндінің диаметрі өзгелерден екі есе үлкен.\nB. Кейбір қабірлер әр ғасырда салынған.\nC. Басқа қабірдің ертеректе тоналған ізі бар.",
+      "en": "Interpreting graves\nMatch the two lists.\n1. Preservation\n2. Size\n3. Dating\nA. One mound has twice the diameter.\nB. Some graves date to different centuries.\nC. Another grave shows looting."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Сохранность — Другое погребение носит следы ограбления.\nДатировка — Часть могил относится к разным векам.\nРазмер — Диаметр одной насыпи вдвое больше остальных.",
+      "kk": "Сақталу — Басқа қабірдің ертеректе тоналған ізі бар.\nМерзім — Кейбір қабірлер әр ғасырда салынған.\nКөлем — Бір үйіндінің диаметрі өзгелерден екі есе үлкен.",
+      "en": "Preservation — Another grave shows looting.\nDating — Some graves date to different centuries.\nSize — One mound has twice the diameter."
+    }
+  },
+  {
+    "id": "practice-history-source12-11-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Оценка погребений\nУстановите соответствие.\n1. Датировка\n2. Инвентарь\n3. Размер\nA. Часть могил относится к разным векам.\nB. В могиле бронзовое зеркало и ожерелье.\nC. Диаметр одной насыпи вдвое больше остальных.",
+      "kk": "Жерлеу ескерткіштерін бағалау\nСәйкестікті анықтаңыз.\n1. Мерзім\n2. Бұйым\n3. Көлем\nA. Кейбір қабірлер әр ғасырда салынған.\nB. Қабірде қола айна мен алқа жатыр.\nC. Бір үйіндінің диаметрі өзгелерден екі есе үлкен.",
+      "en": "Interpreting graves\nMatch the two lists.\n1. Dating\n2. Goods\n3. Size\nA. Some graves date to different centuries.\nB. A bronze mirror and necklace were found.\nC. One mound has twice the diameter."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Датировка — Часть могил относится к разным векам.\nРазмер — Диаметр одной насыпи вдвое больше остальных.\nИнвентарь — В могиле бронзовое зеркало и ожерелье.",
+      "kk": "Мерзім — Кейбір қабірлер әр ғасырда салынған.\nКөлем — Бір үйіндінің диаметрі өзгелерден екі есе үлкен.\nБұйым — Қабірде қола айна мен алқа жатыр.",
+      "en": "Dating — Some graves date to different centuries.\nSize — One mound has twice the diameter.\nGoods — A bronze mirror and necklace were found."
+    }
+  },
+  {
+    "id": "practice-history-source12-11-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Оценка погребений\nВ какой строке нарушено соответствие?\n1. Инвентарь — В могиле бронзовое зеркало и ожерелье.\n2. Датировка — Часть могил относится к разным векам.\n3. Размер — Другое погребение носит следы ограбления.\n4. Сохранность — Другое погребение носит следы ограбления.",
+      "kk": "Жерлеу ескерткіштерін бағалау\nҚай жолдағы сәйкестік қате?\n1. Бұйым — Қабірде қола айна мен алқа жатыр.\n2. Мерзім — Кейбір қабірлер әр ғасырда салынған.\n3. Көлем — Басқа қабірдің ертеректе тоналған ізі бар.\n4. Сақталу — Басқа қабірдің ертеректе тоналған ізі бар.",
+      "en": "Interpreting graves\nWhich entry is mismatched?\n1. Goods — A bronze mirror and necklace were found.\n2. Dating — Some graves date to different centuries.\n3. Size — Another grave shows looting.\n4. Preservation — Another grave shows looting."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Размер — Диаметр одной насыпи вдвое больше остальных.\nСохранность — Другое погребение носит следы ограбления.",
+      "kk": "Көлем — Бір үйіндінің диаметрі өзгелерден екі есе үлкен.\nСақталу — Басқа қабірдің ертеректе тоналған ізі бар.",
+      "en": "Size — One mound has twice the diameter.\nPreservation — Another grave shows looting."
+    }
+  },
+  {
+    "id": "practice-history-source12-11-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Оценка погребений\nВ какой строке нарушено соответствие?\n1. Датировка — Часть могил относится к разным векам.\n2. Инвентарь — Часть могил относится к разным векам.\n3. Размер — Диаметр одной насыпи вдвое больше остальных.\n4. Сохранность — Другое погребение носит следы ограбления.",
+      "kk": "Жерлеу ескерткіштерін бағалау\nҚай жолдағы сәйкестік қате?\n1. Мерзім — Кейбір қабірлер әр ғасырда салынған.\n2. Бұйым — Кейбір қабірлер әр ғасырда салынған.\n3. Көлем — Бір үйіндінің диаметрі өзгелерден екі есе үлкен.\n4. Сақталу — Басқа қабірдің ертеректе тоналған ізі бар.",
+      "en": "Interpreting graves\nWhich entry is mismatched?\n1. Dating — Some graves date to different centuries.\n2. Goods — Some graves date to different centuries.\n3. Size — One mound has twice the diameter.\n4. Preservation — Another grave shows looting."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Инвентарь — В могиле бронзовое зеркало и ожерелье.\nДатировка — Часть могил относится к разным векам.",
+      "kk": "Бұйым — Қабірде қола айна мен алқа жатыр.\nМерзім — Кейбір қабірлер әр ғасырда салынған.",
+      "en": "Goods — A bronze mirror and necklace were found.\nDating — Some graves date to different centuries."
+    }
+  },
+  {
+    "id": "practice-history-source12-11-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Оценка погребений\nВ какой строке нарушено соответствие?\n1. Инвентарь — В могиле бронзовое зеркало и ожерелье.\n2. Датировка — Часть могил относится к разным векам.\n3. Сохранность — Диаметр одной насыпи вдвое больше остальных.\n4. Размер — Диаметр одной насыпи вдвое больше остальных.",
+      "kk": "Жерлеу ескерткіштерін бағалау\nҚай жолдағы сәйкестік қате?\n1. Бұйым — Қабірде қола айна мен алқа жатыр.\n2. Мерзім — Кейбір қабірлер әр ғасырда салынған.\n3. Сақталу — Бір үйіндінің диаметрі өзгелерден екі есе үлкен.\n4. Көлем — Бір үйіндінің диаметрі өзгелерден екі есе үлкен.",
+      "en": "Interpreting graves\nWhich entry is mismatched?\n1. Goods — A bronze mirror and necklace were found.\n2. Dating — Some graves date to different centuries.\n3. Preservation — One mound has twice the diameter.\n4. Size — One mound has twice the diameter."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Сохранность — Другое погребение носит следы ограбления.\nРазмер — Диаметр одной насыпи вдвое больше остальных.",
+      "kk": "Сақталу — Басқа қабірдің ертеректе тоналған ізі бар.\nКөлем — Бір үйіндінің диаметрі өзгелерден екі есе үлкен.",
+      "en": "Preservation — Another grave shows looting.\nSize — One mound has twice the diameter."
+    }
+  },
+  {
+    "id": "practice-history-source12-11-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Оценка погребений\nВ какой строке нарушено соответствие?\n1. Сохранность — Другое погребение носит следы ограбления.\n2. Датировка — В могиле бронзовое зеркало и ожерелье.\n3. Инвентарь — В могиле бронзовое зеркало и ожерелье.\n4. Размер — Диаметр одной насыпи вдвое больше остальных.",
+      "kk": "Жерлеу ескерткіштерін бағалау\nҚай жолдағы сәйкестік қате?\n1. Сақталу — Басқа қабірдің ертеректе тоналған ізі бар.\n2. Мерзім — Қабірде қола айна мен алқа жатыр.\n3. Бұйым — Қабірде қола айна мен алқа жатыр.\n4. Көлем — Бір үйіндінің диаметрі өзгелерден екі есе үлкен.",
+      "en": "Interpreting graves\nWhich entry is mismatched?\n1. Preservation — Another grave shows looting.\n2. Dating — A bronze mirror and necklace were found.\n3. Goods — A bronze mirror and necklace were found.\n4. Size — One mound has twice the diameter."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Датировка — Часть могил относится к разным векам.\nИнвентарь — В могиле бронзовое зеркало и ожерелье.",
+      "kk": "Мерзім — Кейбір қабірлер әр ғасырда салынған.\nБұйым — Қабірде қола айна мен алқа жатыр.",
+      "en": "Dating — Some graves date to different centuries.\nGoods — A bronze mirror and necklace were found."
+    }
+  }
+]

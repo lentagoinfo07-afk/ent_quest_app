@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-10-4-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир / Маршрут у реки». Что пришло на смену прежнему способу в первой группе?",
+      "kk": "«Шахмат турнирі / Өзен бойындағы бағыт». Бірінші топта бұрынғы тәсілді не алмастырды?",
+      "en": "«Chess tournament / Riverside trail». What replaced the original method in the first group?"
+    },
+    "options": [
+      {
+        "ru": "стрелки на развилке",
+        "kk": "жол айрығындағы бағыттауыштар",
+        "en": "arrows at the fork"
+      },
+      {
+        "ru": "список в коридоре",
+        "kk": "дәліздегі тізім",
+        "en": "a list in the corridor"
+      },
+      {
+        "ru": "карта у старта",
+        "kk": "бастапқы нүктедегі карта",
+        "en": "a map at the start"
+      },
+      {
+        "ru": "персональные талоны с номером",
+        "kk": "нөмірі бар жеке талондар",
+        "en": "individual numbered slips"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Раньше — список в коридоре. Теперь — персональные талоны с номером.",
+      "kk": "Бұрын — дәліздегі тізім. Қазір — нөмірі бар жеке талондар.",
+      "en": "Before — a list in the corridor. Now — individual numbered slips."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир / Маршрут у реки",
+        "kk": "Шахмат турнирі / Өзен бойындағы бағыт",
+        "en": "Chess tournament / Riverside trail"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. В графе «Было» значится «список в коридоре», а в графе «Стало» — «персональные талоны с номером». Команда вела учёт по показателю «ошибки рассадки». Число случаев за первую неделю — 17, за вторую — 8. На полях есть ещё одна пометка. В полуфинале в зале осталось вдвое меньше столов.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Здесь предложили сразу два решения. Первое — карта у старта. Второе — стрелки на развилке. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. «Бұрын» деген бағанда «дәліздегі тізім», ал «Қазір» деген бағанда «нөмірі бар жеке талондар» деп жазылған. Топ «орынға қате отыру» деген көрсеткішті есепке алған. Алғашқы аптада 17 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жартылай финалда залдағы үстел саны екі есе азайды.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы нүктедегі карта. Екіншісі — жол айрығындағы бағыттауыштар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Chess tournament”. Players mixed up table numbers before each round. The original approach was “a list in the corridor”. Its replacement was “individual numbered slips”. The team tracked the indicator “seating errors”. They counted 17 cases in the first week and 8 in the next. One further note appears in the margin. The number of tables halved in the semi-final.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. Two solutions were proposed. The first was a map at the start. The second was arrows at the fork. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-4-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир / Маршрут у реки». Сколько отзывов лежало в папке?",
+      "kk": "«Шахмат турнирі / Өзен бойындағы бағыт». Бумада қанша пікір болды?",
+      "en": "«Chess tournament / Riverside trail». How many comments were in the file?"
+    },
+    "options": [
+      {
+        "ru": "25",
+        "kk": "25",
+        "en": "25"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "10",
+        "kk": "10",
+        "en": "10"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 17 / 8 / 10",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 17 / 8 / 10",
+      "en": "First week / second week / comments — 17 / 8 / 10"
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир / Маршрут у реки",
+        "kk": "Шахмат турнирі / Өзен бойындағы бағыт",
+        "en": "Chess tournament / Riverside trail"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. В графе «Было» значится «список в коридоре», а в графе «Стало» — «персональные талоны с номером». Команда вела учёт по показателю «ошибки рассадки». Число случаев за первую неделю — 17, за вторую — 8. На полях есть ещё одна пометка. В полуфинале в зале осталось вдвое меньше столов.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Здесь предложили сразу два решения. Первое — карта у старта. Второе — стрелки на развилке. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. «Бұрын» деген бағанда «дәліздегі тізім», ал «Қазір» деген бағанда «нөмірі бар жеке талондар» деп жазылған. Топ «орынға қате отыру» деген көрсеткішті есепке алған. Алғашқы аптада 17 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жартылай финалда залдағы үстел саны екі есе азайды.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы нүктедегі карта. Екіншісі — жол айрығындағы бағыттауыштар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Chess tournament”. Players mixed up table numbers before each round. The original approach was “a list in the corridor”. Its replacement was “individual numbered slips”. The team tracked the indicator “seating errors”. They counted 17 cases in the first week and 8 in the next. One further note appears in the margin. The number of tables halved in the semi-final.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. Two solutions were proposed. The first was a map at the start. The second was arrows at the fork. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-4-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир / Маршрут у реки». Что считали каждую неделю?",
+      "kk": "«Шахмат турнирі / Өзен бойындағы бағыт». Апта сайын нені есептеген?",
+      "en": "«Chess tournament / Riverside trail». What did the team count each week?"
+    },
+    "options": [
+      {
+        "ru": "поиски дольше пяти минут",
+        "kk": "бес минуттан ұзақ іздеу",
+        "en": "searches lasting over five minutes"
+      },
+      {
+        "ru": "ошибки выбора подъезда",
+        "kk": "кіреберісті таңдау қателері",
+        "en": "entrance errors"
+      },
+      {
+        "ru": "неверные повороты",
+        "kk": "қате бұрылыстар",
+        "en": "wrong turns"
+      },
+      {
+        "ru": "ошибки рассадки",
+        "kk": "орынға қате отыру",
+        "en": "seating errors"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "В первом отчёте указан показатель «ошибки рассадки».",
+      "kk": "Алғашқы есепте «орынға қате отыру» көрсеткіші берілген.",
+      "en": "The first report specifies “seating errors”."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир / Маршрут у реки",
+        "kk": "Шахмат турнирі / Өзен бойындағы бағыт",
+        "en": "Chess tournament / Riverside trail"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. В графе «Было» значится «список в коридоре», а в графе «Стало» — «персональные талоны с номером». Команда вела учёт по показателю «ошибки рассадки». Число случаев за первую неделю — 17, за вторую — 8. На полях есть ещё одна пометка. В полуфинале в зале осталось вдвое меньше столов.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Здесь предложили сразу два решения. Первое — карта у старта. Второе — стрелки на развилке. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. «Бұрын» деген бағанда «дәліздегі тізім», ал «Қазір» деген бағанда «нөмірі бар жеке талондар» деп жазылған. Топ «орынға қате отыру» деген көрсеткішті есепке алған. Алғашқы аптада 17 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жартылай финалда залдағы үстел саны екі есе азайды.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы нүктедегі карта. Екіншісі — жол айрығындағы бағыттауыштар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Chess tournament”. Players mixed up table numbers before each round. The original approach was “a list in the corridor”. Its replacement was “individual numbered slips”. The team tracked the indicator “seating errors”. They counted 17 cases in the first week and 8 in the next. One further note appears in the margin. The number of tables halved in the semi-final.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. Two solutions were proposed. The first was a map at the start. The second was arrows at the fork. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-4-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир / Маршрут у реки». Зачем автор оставляет место рядом с итогами?",
+      "kk": "«Шахмат турнирі / Өзен бойындағы бағыт». Автор қорытындының қасына неге бос орын қалдырады?",
+      "en": "«Chess tournament / Riverside trail». Why leave space beside the results?"
+    },
+    "options": [
+      {
+        "ru": "Для списка участников",
+        "kk": "Қатысушылар тізімі үшін",
+        "en": "To list participants"
+      },
+      {
+        "ru": "Для рейтинга команд",
+        "kk": "Топтар рейтингі үшін",
+        "en": "To rank the teams"
+      },
+      {
+        "ru": "Для подписи фотографа",
+        "kk": "Фотографтың қолы үшін",
+        "en": "For a photographer’s signature"
+      },
+      {
+        "ru": "Для продолжения проверки",
+        "kk": "Тексеруді жалғастыру үшін",
+        "en": "To continue the investigation"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Обе строки содержат предложения по проверке.",
+      "kk": "Екі жолда да тексеру ұсыныстары бар.",
+      "en": "Both lines suggest further tests."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир / Маршрут у реки",
+        "kk": "Шахмат турнирі / Өзен бойындағы бағыт",
+        "en": "Chess tournament / Riverside trail"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. В графе «Было» значится «список в коридоре», а в графе «Стало» — «персональные талоны с номером». Команда вела учёт по показателю «ошибки рассадки». Число случаев за первую неделю — 17, за вторую — 8. На полях есть ещё одна пометка. В полуфинале в зале осталось вдвое меньше столов.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Здесь предложили сразу два решения. Первое — карта у старта. Второе — стрелки на развилке. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. «Бұрын» деген бағанда «дәліздегі тізім», ал «Қазір» деген бағанда «нөмірі бар жеке талондар» деп жазылған. Топ «орынға қате отыру» деген көрсеткішті есепке алған. Алғашқы аптада 17 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жартылай финалда залдағы үстел саны екі есе азайды.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы нүктедегі карта. Екіншісі — жол айрығындағы бағыттауыштар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Chess tournament”. Players mixed up table numbers before each round. The original approach was “a list in the corridor”. Its replacement was “individual numbered slips”. The team tracked the indicator “seating errors”. They counted 17 cases in the first week and 8 in the next. One further note appears in the margin. The number of tables halved in the semi-final.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. Two solutions were proposed. The first was a map at the start. The second was arrows at the fork. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-4-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир / Маршрут у реки». Зачем учитель предложил обменяться папками?",
+      "kk": "«Шахмат турнирі / Өзен бойындағы бағыт». Мұғалім бумаларды алмастыруды не үшін ұсынды?",
+      "en": "«Chess tournament / Riverside trail». Why did the teacher suggest exchanging folders?"
+    },
+    "options": [
+      {
+        "ru": "Для подсчёта гостей",
+        "kk": "Қонақтарды санау үшін",
+        "en": "To count visitors"
+      },
+      {
+        "ru": "Для исправления даты",
+        "kk": "Күнді түзету үшін",
+        "en": "To correct a date"
+      },
+      {
+        "ru": "Для выбора победителя",
+        "kk": "Жеңімпазды таңдау үшін",
+        "en": "To select a winner"
+      },
+      {
+        "ru": "Чтобы проверить общую оценку по двум отчётам",
+        "kk": "Жалпы бағаны екі есеппен тексеру үшін",
+        "en": "To test the claim against both reports"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Нужно было оценить фразу об успехе.",
+      "kk": "Табыс туралы сөйлемді бағалау қажет болды.",
+      "en": "The class had to evaluate a claim of success."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир / Маршрут у реки",
+        "kk": "Шахмат турнирі / Өзен бойындағы бағыт",
+        "en": "Chess tournament / Riverside trail"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. В графе «Было» значится «список в коридоре», а в графе «Стало» — «персональные талоны с номером». Команда вела учёт по показателю «ошибки рассадки». Число случаев за первую неделю — 17, за вторую — 8. На полях есть ещё одна пометка. В полуфинале в зале осталось вдвое меньше столов.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Здесь предложили сразу два решения. Первое — карта у старта. Второе — стрелки на развилке. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. «Бұрын» деген бағанда «дәліздегі тізім», ал «Қазір» деген бағанда «нөмірі бар жеке талондар» деп жазылған. Топ «орынға қате отыру» деген көрсеткішті есепке алған. Алғашқы аптада 17 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жартылай финалда залдағы үстел саны екі есе азайды.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы нүктедегі карта. Екіншісі — жол айрығындағы бағыттауыштар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Chess tournament”. Players mixed up table numbers before each round. The original approach was “a list in the corridor”. Its replacement was “individual numbered slips”. The team tracked the indicator “seating errors”. They counted 17 cases in the first week and 8 in the next. One further note appears in the margin. The number of tables halved in the semi-final.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. Two solutions were proposed. The first was a map at the start. The second was arrows at the fork. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

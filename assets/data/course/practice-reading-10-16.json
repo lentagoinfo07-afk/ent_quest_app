@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-10-16-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами / Архив воспоминаний». О чём участники опроса ещё не знали?",
+      "kk": "«Кітап алмасу / Естеліктер мұрағаты». Сауалнамаға қатысқандар нені әлі білмеді?",
+      "en": "«Book exchange / Memory archive». Which proposal was unknown to respondents?"
+    },
+    "options": [
+      {
+        "ru": "корзины с образцами книг",
+        "kk": "кітап үлгілері бар себеттер",
+        "en": "baskets with sample books"
+      },
+      {
+        "ru": "памятка в блокноте",
+        "kk": "дәптердегі еске салу",
+        "en": "a notebook reminder"
+      },
+      {
+        "ru": "обязательное поле в форме",
+        "kk": "нысандағы міндетті жол",
+        "en": "a mandatory form field"
+      },
+      {
+        "ru": "наклейки на полках",
+        "kk": "сөрелердегі жапсырмалар",
+        "en": "shelf labels"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Отзывы касались первого предложения «памятка в блокноте». Позднее добавили «обязательное поле в форме».",
+      "kk": "Пікірлер алғашқы «дәптердегі еске салу» ұсынысына қатысты. Кейін «нысандағы міндетті жол» қосылды.",
+      "en": "Comments concerned “a notebook reminder”. Later the team added “a mandatory form field”."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами / Архив воспоминаний",
+        "kk": "Кітап алмасу / Естеліктер мұрағаты",
+        "en": "Book exchange / Memory archive"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. В графе «Было» значится «наклейки на полках», а в графе «Стало» — «корзины с образцами книг». Команда вела учёт по показателю «ошибки сортировки». Число случаев за первую неделю — 14, за вторую — 8. На полях есть ещё одна пометка. На этот раз почти все книги принесли уже разобранными по жанрам.\n\n«Архив воспоминаний». В аудиозаписях интервью часто отсутствовало название села. Здесь предложили сразу два решения. Первое — памятка в блокноте. Второе — обязательное поле в форме. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. «Бұрын» деген бағанда «сөрелердегі жапсырмалар», ал «Қазір» деген бағанда «кітап үлгілері бар себеттер» деп жазылған. Топ «сұрыптау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 14 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\n«Естеліктер мұрағаты». Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәптердегі еске салу. Екіншісі — нысандағы міндетті жол. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. The original approach was “shelf labels”. Its replacement was “baskets with sample books”. The team tracked the indicator “sorting mistakes”. They counted 14 cases in the first week and 8 in the next. One further note appears in the margin. This time most donations arrived sorted by genre.\n\n“Memory archive”. Interviews often lacked the village name. Two solutions were proposed. The first was a notebook reminder. The second was a mandatory form field. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-16-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами / Архив воспоминаний». Сколько отзывов лежало в папке?",
+      "kk": "«Кітап алмасу / Естеліктер мұрағаты». Бумада қанша пікір болды?",
+      "en": "«Book exchange / Memory archive». How many comments were in the file?"
+    },
+    "options": [
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "22",
+        "kk": "22",
+        "en": "22"
+      },
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      },
+      {
+        "ru": "14",
+        "kk": "14",
+        "en": "14"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 14 / 8 / 9",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 14 / 8 / 9",
+      "en": "First week / second week / comments — 14 / 8 / 9"
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами / Архив воспоминаний",
+        "kk": "Кітап алмасу / Естеліктер мұрағаты",
+        "en": "Book exchange / Memory archive"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. В графе «Было» значится «наклейки на полках», а в графе «Стало» — «корзины с образцами книг». Команда вела учёт по показателю «ошибки сортировки». Число случаев за первую неделю — 14, за вторую — 8. На полях есть ещё одна пометка. На этот раз почти все книги принесли уже разобранными по жанрам.\n\n«Архив воспоминаний». В аудиозаписях интервью часто отсутствовало название села. Здесь предложили сразу два решения. Первое — памятка в блокноте. Второе — обязательное поле в форме. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. «Бұрын» деген бағанда «сөрелердегі жапсырмалар», ал «Қазір» деген бағанда «кітап үлгілері бар себеттер» деп жазылған. Топ «сұрыптау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 14 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\n«Естеліктер мұрағаты». Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәптердегі еске салу. Екіншісі — нысандағы міндетті жол. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. The original approach was “shelf labels”. Its replacement was “baskets with sample books”. The team tracked the indicator “sorting mistakes”. They counted 14 cases in the first week and 8 in the next. One further note appears in the margin. This time most donations arrived sorted by genre.\n\n“Memory archive”. Interviews often lacked the village name. Two solutions were proposed. The first was a notebook reminder. The second was a mandatory form field. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-16-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами / Архив воспоминаний». Что считали каждую неделю?",
+      "kk": "«Кітап алмасу / Естеліктер мұрағаты». Апта сайын нені есептеген?",
+      "en": "«Book exchange / Memory archive». What did the team count each week?"
+    },
+    "options": [
+      {
+        "ru": "наложения голосов",
+        "kk": "дауыстардың қабаттасуы",
+        "en": "overlapping voices"
+      },
+      {
+        "ru": "ошибки возврата инструмента",
+        "kk": "құралды қайтару қателері",
+        "en": "misplaced tools"
+      },
+      {
+        "ru": "ошибки сортировки",
+        "kk": "сұрыптау қателері",
+        "en": "sorting mistakes"
+      },
+      {
+        "ru": "пропуски названия села",
+        "kk": "ауыл атауының болмауы",
+        "en": "missing village names"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В первом отчёте указан показатель «ошибки сортировки».",
+      "kk": "Алғашқы есепте «сұрыптау қателері» көрсеткіші берілген.",
+      "en": "The first report specifies “sorting mistakes”."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами / Архив воспоминаний",
+        "kk": "Кітап алмасу / Естеліктер мұрағаты",
+        "en": "Book exchange / Memory archive"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. В графе «Было» значится «наклейки на полках», а в графе «Стало» — «корзины с образцами книг». Команда вела учёт по показателю «ошибки сортировки». Число случаев за первую неделю — 14, за вторую — 8. На полях есть ещё одна пометка. На этот раз почти все книги принесли уже разобранными по жанрам.\n\n«Архив воспоминаний». В аудиозаписях интервью часто отсутствовало название села. Здесь предложили сразу два решения. Первое — памятка в блокноте. Второе — обязательное поле в форме. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. «Бұрын» деген бағанда «сөрелердегі жапсырмалар», ал «Қазір» деген бағанда «кітап үлгілері бар себеттер» деп жазылған. Топ «сұрыптау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 14 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\n«Естеліктер мұрағаты». Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәптердегі еске салу. Екіншісі — нысандағы міндетті жол. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. The original approach was “shelf labels”. Its replacement was “baskets with sample books”. The team tracked the indicator “sorting mistakes”. They counted 14 cases in the first week and 8 in the next. One further note appears in the margin. This time most donations arrived sorted by genre.\n\n“Memory archive”. Interviews often lacked the village name. Two solutions were proposed. The first was a notebook reminder. The second was a mandatory form field. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-16-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами / Архив воспоминаний». Зачем автор оставляет место рядом с итогами?",
+      "kk": "«Кітап алмасу / Естеліктер мұрағаты». Автор қорытындының қасына неге бос орын қалдырады?",
+      "en": "«Book exchange / Memory archive». Why leave space beside the results?"
+    },
+    "options": [
+      {
+        "ru": "Для продолжения проверки",
+        "kk": "Тексеруді жалғастыру үшін",
+        "en": "To continue the investigation"
+      },
+      {
+        "ru": "Для списка участников",
+        "kk": "Қатысушылар тізімі үшін",
+        "en": "To list participants"
+      },
+      {
+        "ru": "Для рейтинга команд",
+        "kk": "Топтар рейтингі үшін",
+        "en": "To rank the teams"
+      },
+      {
+        "ru": "Для подписи фотографа",
+        "kk": "Фотографтың қолы үшін",
+        "en": "For a photographer’s signature"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Обе строки содержат предложения по проверке.",
+      "kk": "Екі жолда да тексеру ұсыныстары бар.",
+      "en": "Both lines suggest further tests."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами / Архив воспоминаний",
+        "kk": "Кітап алмасу / Естеліктер мұрағаты",
+        "en": "Book exchange / Memory archive"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. В графе «Было» значится «наклейки на полках», а в графе «Стало» — «корзины с образцами книг». Команда вела учёт по показателю «ошибки сортировки». Число случаев за первую неделю — 14, за вторую — 8. На полях есть ещё одна пометка. На этот раз почти все книги принесли уже разобранными по жанрам.\n\n«Архив воспоминаний». В аудиозаписях интервью часто отсутствовало название села. Здесь предложили сразу два решения. Первое — памятка в блокноте. Второе — обязательное поле в форме. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. «Бұрын» деген бағанда «сөрелердегі жапсырмалар», ал «Қазір» деген бағанда «кітап үлгілері бар себеттер» деп жазылған. Топ «сұрыптау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 14 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\n«Естеліктер мұрағаты». Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәптердегі еске салу. Екіншісі — нысандағы міндетті жол. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. The original approach was “shelf labels”. Its replacement was “baskets with sample books”. The team tracked the indicator “sorting mistakes”. They counted 14 cases in the first week and 8 in the next. One further note appears in the margin. This time most donations arrived sorted by genre.\n\n“Memory archive”. Interviews often lacked the village name. Two solutions were proposed. The first was a notebook reminder. The second was a mandatory form field. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-16-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами / Архив воспоминаний». Зачем учитель предложил обменяться папками?",
+      "kk": "«Кітап алмасу / Естеліктер мұрағаты». Мұғалім бумаларды алмастыруды не үшін ұсынды?",
+      "en": "«Book exchange / Memory archive». Why did the teacher suggest exchanging folders?"
+    },
+    "options": [
+      {
+        "ru": "Чтобы проверить общую оценку по двум отчётам",
+        "kk": "Жалпы бағаны екі есеппен тексеру үшін",
+        "en": "To test the claim against both reports"
+      },
+      {
+        "ru": "Для выбора победителя",
+        "kk": "Жеңімпазды таңдау үшін",
+        "en": "To select a winner"
+      },
+      {
+        "ru": "Для подсчёта гостей",
+        "kk": "Қонақтарды санау үшін",
+        "en": "To count visitors"
+      },
+      {
+        "ru": "Для исправления даты",
+        "kk": "Күнді түзету үшін",
+        "en": "To correct a date"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Нужно было оценить фразу об успехе.",
+      "kk": "Табыс туралы сөйлемді бағалау қажет болды.",
+      "en": "The class had to evaluate a claim of success."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами / Архив воспоминаний",
+        "kk": "Кітап алмасу / Естеліктер мұрағаты",
+        "en": "Book exchange / Memory archive"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. В графе «Было» значится «наклейки на полках», а в графе «Стало» — «корзины с образцами книг». Команда вела учёт по показателю «ошибки сортировки». Число случаев за первую неделю — 14, за вторую — 8. На полях есть ещё одна пометка. На этот раз почти все книги принесли уже разобранными по жанрам.\n\n«Архив воспоминаний». В аудиозаписях интервью часто отсутствовало название села. Здесь предложили сразу два решения. Первое — памятка в блокноте. Второе — обязательное поле в форме. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. «Бұрын» деген бағанда «сөрелердегі жапсырмалар», ал «Қазір» деген бағанда «кітап үлгілері бар себеттер» деп жазылған. Топ «сұрыптау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 14 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\n«Естеліктер мұрағаты». Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәптердегі еске салу. Екіншісі — нысандағы міндетті жол. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. The original approach was “shelf labels”. Its replacement was “baskets with sample books”. The team tracked the indicator “sorting mistakes”. They counted 14 cases in the first week and 8 in the next. One further note appears in the margin. This time most donations arrived sorted by genre.\n\n“Memory archive”. Interviews often lacked the village name. Two solutions were proposed. The first was a notebook reminder. The second was a mandatory form field. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

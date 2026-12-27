@@ -1,4 +1,7 @@
 import 'package:ent_quest_app/admin/catalog.dart';
+import 'package:ent_quest_app/admin/students.dart';
+import 'package:ent_quest_app/admin/charts.dart';
+import 'package:ent_quest_app/admin/landscape.dart';
 import 'package:ent_quest_app/admin/history_editor.dart';
 import 'package:ent_quest_app/admin/lesson_editor.dart';
 import 'package:ent_quest_app/data/history_topics.dart';
@@ -51,7 +54,7 @@ void main() {
         final r = ru.firstWhere((t) => t['number'] == n);
         final k = kk.firstWhere((t) => t['number'] == n);
         final patch = historyDraft(r, k, null, ref.ids.toSet());
-        expect(patch['questions'].length + 5, r['quiz'].length);
+        expect(patch['questions'].length + 7, r['quiz'].length);
         changes[historyMediaId(n)] = patch;
       }
       final ref = course.historyCases.first;
@@ -87,6 +90,68 @@ void main() {
     },
   );
 
+  for (final subject in ['history', 'math', 'reading']) {
+    testWidgets('Edit $subject video, add a question and select the answer', (
+      tester,
+    ) async {
+      tester.view.devicePixelRatio = 1;
+      tester.view.physicalSize = const Size(360, 800);
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+      final Json draft = {
+        'title': <String, dynamic>{},
+        'media': <String, dynamic>{},
+        'questions': [],
+      };
+      await tester.pumpWidget(
+        MaterialApp(
+          home: LessonEditor(id: 'course-new', subject: subject, draft: draft),
+        ),
+      );
+      await tester.enterText(
+        find.byType(TextFormField).at(1),
+        'https://example.org/video.mp4',
+      );
+      await tester.tap(find.byTooltip('Добавить вопрос'));
+      await tester.pumpAndSettle();
+      expect(draft['media']['ru']['video'], 'https://example.org/video.mp4');
+      final answer = find.byTooltip('Правильный ответ · 2');
+      await tester.ensureVisible(answer);
+      await tester.pumpAndSettle();
+      await tester.tap(answer);
+      await tester.pumpAndSettle();
+      expect(draft['questions'].single['correctIndex'], 1);
+      await tester.tap(find.text('Материал'));
+      await tester.pumpAndSettle();
+      expect(find.text('Материалы урока').hitTestable(), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+  }
+  for (final width in [360.0, 1280.0]) {
+    testWidgets('Profile lookup by name and phone at $width', (tester) async {
+      tester.view.devicePixelRatio = 1;
+      tester.view.physicalSize = Size(width, 860);
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: Scaffold(body: Students(students: demoStudents, demo: true)),
+        ),
+      );
+      await tester.enterText(find.byType(TextField), 'Омарова айдана');
+      await tester.pumpAndSettle();
+      expect(find.text('Найдено · 1'), findsOneWidget);
+      await tester.enterText(find.byType(TextField), '8 (000) 000-00-02');
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('+7 (000) 000-00-02'));
+      await tester.pumpAndSettle();
+      expect(find.text('Демо-профиль'), findsOneWidget);
+      expect(find.text('Данияр Нурланов'), findsWidgets);
+      expect(find.text('Астана'), findsWidgets);
+      expect(find.text('10'), findsWidgets);
+      expect(tester.takeException(), isNull);
+    });
+  }
   testWidgets('Save unfinished lesson as a draft without publishing', (
     tester,
   ) async {
@@ -122,6 +187,84 @@ void main() {
     await tester.pumpAndSettle();
     expect(saved?['_draft'], true);
   });
+
+  testWidgets(
+    'Dashboard counts cases, switches metrics, filters sections and publishes a notice',
+    (tester) async {
+      tester.view.devicePixelRatio = 1;
+      tester.view.physicalSize = const Size(1320, 960);
+      addTearDown(tester.view.reset);
+      final message = TextEditingController();
+      addTearDown(message.dispose);
+      String? sent;
+      var visited = false;
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Scaffold(
+            body: Overview(
+              catalog: course,
+              students: const [
+                {'completed': 3},
+                {'completed': 0},
+              ],
+              message: message,
+              open: (_) {},
+              viewStudents: () => visited = true,
+              announce: (text) => sent = text,
+            ),
+          ),
+        ),
+      );
+      final ring = find.byType(Distribution);
+      expect(
+        find.descendant(
+          of: ring,
+          matching: find.text(number(course.byQuestion.length)),
+        ),
+        findsOneWidget,
+      );
+      expect(
+        find.descendant(of: ring, matching: find.text(number(2000))),
+        findsOneWidget,
+      );
+      await tester.tap(find.descendant(of: ring, matching: find.text('Уроки')));
+      await tester.pumpAndSettle();
+      expect(
+        find.descendant(
+          of: ring,
+          matching: find.text(number(course.lessons.length)),
+        ),
+        findsOneWidget,
+      );
+      await tester.tap(find.byTooltip('Выбрать предмет'));
+      await tester.pumpAndSettle();
+      await tester.tap(
+        find
+            .text(course.subjects.firstWhere((s) => s.id == 'math').title.ru)
+            .last,
+      );
+      await tester.pumpAndSettle();
+      expect(find.text('В уроках · ${number(1000)}'), findsOneWidget);
+      expect(find.byType(LinearProgressIndicator), findsOneWidget);
+      expect(
+        tester
+            .widget<LinearProgressIndicator>(
+              find.byType(LinearProgressIndicator),
+            )
+            .value,
+        .5,
+      );
+      await tester.tap(find.text('К списку'));
+      expect(visited, isTrue);
+      await tester.tap(find.text('Объявление'));
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byType(TextField), '  Новый урок  ');
+      await tester.pump();
+      await tester.tap(find.text('Опубликовать'));
+      await tester.pumpAndSettle();
+      expect(sent, 'Новый урок');
+    },
+  );
 
   for (final width in [360.0, 1280.0]) {
     testWidgets('Studio opens math from overview at $width', (tester) async {

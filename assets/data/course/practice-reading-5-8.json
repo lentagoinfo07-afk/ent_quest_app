@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-5-8-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Шахмат турнирі». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Chess tournament». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "список в коридоре",
+        "kk": "дәліздегі тізім",
+        "en": "a list in the corridor"
+      },
+      {
+        "ru": "персональные талоны с номером",
+        "kk": "нөмірі бар жеке талондар",
+        "en": "individual numbered slips"
+      },
+      {
+        "ru": "план зала у входа",
+        "kk": "кіреберістегі зал сызбасы",
+        "en": "a floor plan at the entrance"
+      },
+      {
+        "ru": "цветные метки на столах",
+        "kk": "үстелдегі түрлі түсті белгілер",
+        "en": "colour markers on tables"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — персональные талоны с номером. В полуфинале в зале осталось вдвое меньше столов.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (нөмірі бар жеке талондар). Жартылай финалда залдағы үстел саны екі есе азайды.",
+      "en": "The writers wanted everyone to adopt individual numbered slips. The number of tables halved in the semi-final."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир · Письма в редакцию",
+        "kk": "Шахмат турнирі · Редакцияға хаттар",
+        "en": "Chess tournament · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Шахматный турнир», описана такая ситуация. Игроки путали номера столов перед началом тура. Прежнее решение (список в коридоре) заменили новым (персональные талоны с номером). В отчёте показатель «ошибки рассадки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В полуфинале в зале осталось вдвое меньше столов.\n\nВторое письмо пришло из проекта «Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (план зала у входа), во второй опробовали новый (цветные метки на столах). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «поиски дольше пяти минут» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Шахмат турнирі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Бұрынғы шешімнің (дәліздегі тізім) орнына жаңа тәсіл енгізілді (нөмірі бар жеке талондар). Есепте «орынға қате отыру» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жартылай финалда залдағы үстел саны екі есе азайды.\n\nЕкінші хат «Тыныш кітапхана» жобасынан келді. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (кіреберістегі зал сызбасы), ал екінші топ жаңа нұсқаны сынады (үстелдегі түрлі түсті белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бес минуттан ұзақ іздеу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Chess tournament”, described a problem. Players mixed up table numbers before each round. The club replaced a list in the corridor with individual numbered slips. The reported figure for “seating errors” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The number of tables halved in the semi-final.\n\nThe second letter came from “Quiet library”. Readers spent a long time looking for quiet seats before exams. This team tested things differently. For one week they compared two approaches side by side. One group used a floor plan at the entrance while the other tried colour markers on tables. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “searches lasting over five minutes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-8-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». О какой проблеме написали во втором письме?",
+      "kk": "«Шахмат турнирі». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Chess tournament». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Игроки путали номера столов перед началом тура.",
+        "kk": "Ойыншылар тур басталарда үстел нөмірлерін шатастыратын.",
+        "en": "Players mixed up table numbers before each round."
+      },
+      {
+        "ru": "Читатели долго искали тихие места перед экзаменом.",
+        "kk": "Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.",
+        "en": "Readers spent a long time looking for quiet seats before exams."
+      },
+      {
+        "ru": "Взрослые романы попадали на полку детских сказок.",
+        "kk": "Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді.",
+        "en": "Novels for adults ended up on the shelf for children's stories."
+      },
+      {
+        "ru": "Один термин переводили по-разному в соседних главах.",
+        "kk": "Көршілес тарауларда бір термин әртүрлі аударылатын.",
+        "en": "The same term was translated differently in adjacent chapters."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Читатели долго искали тихие места перед экзаменом.",
+      "kk": "Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.",
+      "en": "Readers spent a long time looking for quiet seats before exams."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир · Письма в редакцию",
+        "kk": "Шахмат турнирі · Редакцияға хаттар",
+        "en": "Chess tournament · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Шахматный турнир», описана такая ситуация. Игроки путали номера столов перед началом тура. Прежнее решение (список в коридоре) заменили новым (персональные талоны с номером). В отчёте показатель «ошибки рассадки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В полуфинале в зале осталось вдвое меньше столов.\n\nВторое письмо пришло из проекта «Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (план зала у входа), во второй опробовали новый (цветные метки на столах). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «поиски дольше пяти минут» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Шахмат турнирі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Бұрынғы шешімнің (дәліздегі тізім) орнына жаңа тәсіл енгізілді (нөмірі бар жеке талондар). Есепте «орынға қате отыру» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жартылай финалда залдағы үстел саны екі есе азайды.\n\nЕкінші хат «Тыныш кітапхана» жобасынан келді. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (кіреберістегі зал сызбасы), ал екінші топ жаңа нұсқаны сынады (үстелдегі түрлі түсті белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бес минуттан ұзақ іздеу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Chess tournament”, described a problem. Players mixed up table numbers before each round. The club replaced a list in the corridor with individual numbered slips. The reported figure for “seating errors” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The number of tables halved in the semi-final.\n\nThe second letter came from “Quiet library”. Readers spent a long time looking for quiet seats before exams. This team tested things differently. For one week they compared two approaches side by side. One group used a floor plan at the entrance while the other tried colour markers on tables. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “searches lasting over five minutes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-8-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Шахмат турнирі». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Chess tournament». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "план зала у входа",
+        "kk": "кіреберістегі зал сызбасы",
+        "en": "a floor plan at the entrance"
+      },
+      {
+        "ru": "цветные метки на столах",
+        "kk": "үстелдегі түрлі түсті белгілер",
+        "en": "colour markers on tables"
+      },
+      {
+        "ru": "список в коридоре",
+        "kk": "дәліздегі тізім",
+        "en": "a list in the corridor"
+      },
+      {
+        "ru": "персональные талоны с номером",
+        "kk": "нөмірі бар жеке талондар",
+        "en": "individual numbered slips"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — цветные метки на столах.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (үстелдегі түрлі түсті белгілер).",
+      "en": "After the exchange group one used colour markers on tables."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир · Письма в редакцию",
+        "kk": "Шахмат турнирі · Редакцияға хаттар",
+        "en": "Chess tournament · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Шахматный турнир», описана такая ситуация. Игроки путали номера столов перед началом тура. Прежнее решение (список в коридоре) заменили новым (персональные талоны с номером). В отчёте показатель «ошибки рассадки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В полуфинале в зале осталось вдвое меньше столов.\n\nВторое письмо пришло из проекта «Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (план зала у входа), во второй опробовали новый (цветные метки на столах). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «поиски дольше пяти минут» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Шахмат турнирі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Бұрынғы шешімнің (дәліздегі тізім) орнына жаңа тәсіл енгізілді (нөмірі бар жеке талондар). Есепте «орынға қате отыру» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жартылай финалда залдағы үстел саны екі есе азайды.\n\nЕкінші хат «Тыныш кітапхана» жобасынан келді. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (кіреберістегі зал сызбасы), ал екінші топ жаңа нұсқаны сынады (үстелдегі түрлі түсті белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бес минуттан ұзақ іздеу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Chess tournament”, described a problem. Players mixed up table numbers before each round. The club replaced a list in the corridor with individual numbered slips. The reported figure for “seating errors” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The number of tables halved in the semi-final.\n\nThe second letter came from “Quiet library”. Readers spent a long time looking for quiet seats before exams. This team tested things differently. For one week they compared two approaches side by side. One group used a floor plan at the entrance while the other tried colour markers on tables. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “searches lasting over five minutes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-8-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». Какой признак отличает вторую проверку от первой?",
+      "kk": "«Шахмат турнирі». Екінші тексерудің біріншіден айырмасы неде?",
+      "en": "«Chess tournament». What distinguishes the second trial?"
+    },
+    "options": [
+      {
+        "ru": "Письмо в журнал",
+        "kk": "Журналға хат",
+        "en": "A magazine letter"
+      },
+      {
+        "ru": "Обмен методами между группами",
+        "kk": "Топтардың әдіс алмасуы",
+        "en": "Groups exchanged methods"
+      },
+      {
+        "ru": "Обещание продолжения",
+        "kk": "Жалғасын уәде ету",
+        "en": "A promised follow-up"
+      },
+      {
+        "ru": "Улучшение показателя",
+        "kk": "Көрсеткіштің жақсаруы",
+        "en": "An improved figure"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Только второе письмо описывает смену методов между группами.",
+      "kk": "Тек екінші хатта топтардың әдіс алмасуы сипатталған.",
+      "en": "Only the second letter describes groups exchanging methods."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир · Письма в редакцию",
+        "kk": "Шахмат турнирі · Редакцияға хаттар",
+        "en": "Chess tournament · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Шахматный турнир», описана такая ситуация. Игроки путали номера столов перед началом тура. Прежнее решение (список в коридоре) заменили новым (персональные талоны с номером). В отчёте показатель «ошибки рассадки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В полуфинале в зале осталось вдвое меньше столов.\n\nВторое письмо пришло из проекта «Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (план зала у входа), во второй опробовали новый (цветные метки на столах). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «поиски дольше пяти минут» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Шахмат турнирі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Бұрынғы шешімнің (дәліздегі тізім) орнына жаңа тәсіл енгізілді (нөмірі бар жеке талондар). Есепте «орынға қате отыру» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жартылай финалда залдағы үстел саны екі есе азайды.\n\nЕкінші хат «Тыныш кітапхана» жобасынан келді. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (кіреберістегі зал сызбасы), ал екінші топ жаңа нұсқаны сынады (үстелдегі түрлі түсті белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бес минуттан ұзақ іздеу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Chess tournament”, described a problem. Players mixed up table numbers before each round. The club replaced a list in the corridor with individual numbered slips. The reported figure for “seating errors” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The number of tables halved in the semi-final.\n\nThe second letter came from “Quiet library”. Readers spent a long time looking for quiet seats before exams. This team tested things differently. For one week they compared two approaches side by side. One group used a floor plan at the entrance while the other tried colour markers on tables. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “searches lasting over five minutes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-8-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Шахмат турнирі». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Chess tournament». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "контроль преподавателя",
+        "kk": "мұғалім бақылауы",
+        "en": "teacher supervision"
+      },
+      {
+        "ru": "количество столов",
+        "kk": "үстел саны",
+        "en": "number of tables"
+      },
+      {
+        "ru": "число редакторов",
+        "kk": "редакторлар саны",
+        "en": "number of editors"
+      },
+      {
+        "ru": "число смен",
+        "kk": "ауысым саны",
+        "en": "number of shifts"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В полуфинале в зале осталось вдвое меньше столов.",
+      "kk": "Жартылай финалда залдағы үстел саны екі есе азайды.",
+      "en": "The number of tables halved in the semi-final."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир · Письма в редакцию",
+        "kk": "Шахмат турнирі · Редакцияға хаттар",
+        "en": "Chess tournament · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Шахматный турнир», описана такая ситуация. Игроки путали номера столов перед началом тура. Прежнее решение (список в коридоре) заменили новым (персональные талоны с номером). В отчёте показатель «ошибки рассадки» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. В полуфинале в зале осталось вдвое меньше столов.\n\nВторое письмо пришло из проекта «Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (план зала у входа), во второй опробовали новый (цветные метки на столах). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «поиски дольше пяти минут» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Шахмат турнирі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Бұрынғы шешімнің (дәліздегі тізім) орнына жаңа тәсіл енгізілді (нөмірі бар жеке талондар). Есепте «орынға қате отыру» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жартылай финалда залдағы үстел саны екі есе азайды.\n\nЕкінші хат «Тыныш кітапхана» жобасынан келді. Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (кіреберістегі зал сызбасы), ал екінші топ жаңа нұсқаны сынады (үстелдегі түрлі түсті белгілер). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «бес минуттан ұзақ іздеу» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Chess tournament”, described a problem. Players mixed up table numbers before each round. The club replaced a list in the corridor with individual numbered slips. The reported figure for “seating errors” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. The number of tables halved in the semi-final.\n\nThe second letter came from “Quiet library”. Readers spent a long time looking for quiet seats before exams. This team tested things differently. For one week they compared two approaches side by side. One group used a floor plan at the entrance while the other tried colour markers on tables. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “searches lasting over five minutes” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

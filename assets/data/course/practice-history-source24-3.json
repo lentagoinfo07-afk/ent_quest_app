@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source24-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исследование сарматов Западного Казахстана\nК какой позиции относится описание?\nАнтичный автор описал степные народы.",
+      "kk": "Батыс Қазақстандағы сарматтарды зерттеу\nСипаттама қай атауға сәйкес келеді?\nАнтикалық автор дала халықтарын сипаттады.",
+      "en": "Sarmatians in western Kazakhstan\nWhich entry fits the description?\nA classical writer described steppe peoples."
+    },
+    "options": [
+      {
+        "ru": "Раскопки",
+        "kk": "Қазба",
+        "en": "Excavation"
+      },
+      {
+        "ru": "Письменный источник",
+        "kk": "Жазба",
+        "en": "Written record"
+      },
+      {
+        "ru": "Карта",
+        "kk": "Карта",
+        "en": "Map"
+      },
+      {
+        "ru": "Анализ",
+        "kk": "Сараптама",
+        "en": "Analysis"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Письменный источник — Античный автор описал степные народы.",
+      "kk": "Жазба — Антикалық автор дала халықтарын сипаттады.",
+      "en": "Written record — A classical writer described steppe peoples."
+    }
+  },
+  {
+    "id": "practice-history-source24-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исследование сарматов Западного Казахстана\nК какой позиции относится описание?\nВ кургане обнаружили наконечники стрел.",
+      "kk": "Батыс Қазақстандағы сарматтарды зерттеу\nСипаттама қай атауға сәйкес келеді?\nҚорғаннан жебе ұштары табылды.",
+      "en": "Sarmatians in western Kazakhstan\nWhich entry fits the description?\nArrowheads came from a mound."
+    },
+    "options": [
+      {
+        "ru": "Карта",
+        "kk": "Карта",
+        "en": "Map"
+      },
+      {
+        "ru": "Раскопки",
+        "kk": "Қазба",
+        "en": "Excavation"
+      },
+      {
+        "ru": "Анализ",
+        "kk": "Сараптама",
+        "en": "Analysis"
+      },
+      {
+        "ru": "Письменный источник",
+        "kk": "Жазба",
+        "en": "Written record"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Раскопки — В кургане обнаружили наконечники стрел.",
+      "kk": "Қазба — Қорғаннан жебе ұштары табылды.",
+      "en": "Excavation — Arrowheads came from a mound."
+    }
+  },
+  {
+    "id": "practice-history-source24-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исследование сарматов Западного Казахстана\nК какой позиции относится описание?\nОтмечена близость курганов к рекам.",
+      "kk": "Батыс Қазақстандағы сарматтарды зерттеу\nСипаттама қай атауға сәйкес келеді?\nҚорғандардың өзендерге жақындығы белгіленді.",
+      "en": "Sarmatians in western Kazakhstan\nWhich entry fits the description?\nMounds were plotted near rivers."
+    },
+    "options": [
+      {
+        "ru": "Анализ",
+        "kk": "Сараптама",
+        "en": "Analysis"
+      },
+      {
+        "ru": "Карта",
+        "kk": "Карта",
+        "en": "Map"
+      },
+      {
+        "ru": "Письменный источник",
+        "kk": "Жазба",
+        "en": "Written record"
+      },
+      {
+        "ru": "Раскопки",
+        "kk": "Қазба",
+        "en": "Excavation"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Карта — Отмечена близость курганов к рекам.",
+      "kk": "Карта — Қорғандардың өзендерге жақындығы белгіленді.",
+      "en": "Map — Mounds were plotted near rivers."
+    }
+  },
+  {
+    "id": "practice-history-source24-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исследование сарматов Западного Казахстана\nК какой позиции относится описание?\nЛаборатория установила состав металла.",
+      "kk": "Батыс Қазақстандағы сарматтарды зерттеу\nСипаттама қай атауға сәйкес келеді?\nЗертханада ұштықтың металл құрамы анықталды.",
+      "en": "Sarmatians in western Kazakhstan\nWhich entry fits the description?\nA lab identified the metal composition."
+    },
+    "options": [
+      {
+        "ru": "Раскопки",
+        "kk": "Қазба",
+        "en": "Excavation"
+      },
+      {
+        "ru": "Анализ",
+        "kk": "Сараптама",
+        "en": "Analysis"
+      },
+      {
+        "ru": "Письменный источник",
+        "kk": "Жазба",
+        "en": "Written record"
+      },
+      {
+        "ru": "Карта",
+        "kk": "Карта",
+        "en": "Map"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Анализ — Лаборатория установила состав металла.",
+      "kk": "Сараптама — Зертханада ұштықтың металл құрамы анықталды.",
+      "en": "Analysis — A lab identified the metal composition."
+    }
+  },
+  {
+    "id": "practice-history-source24-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исследование сарматов Западного Казахстана\nУстановите соответствие.\n1. Письменный источник\n2. Карта\n3. Раскопки\nA. Античный автор описал степные народы.\nB. В кургане обнаружили наконечники стрел.\nC. Отмечена близость курганов к рекам.",
+      "kk": "Батыс Қазақстандағы сарматтарды зерттеу\nСәйкестікті анықтаңыз.\n1. Жазба\n2. Карта\n3. Қазба\nA. Антикалық автор дала халықтарын сипаттады.\nB. Қорғаннан жебе ұштары табылды.\nC. Қорғандардың өзендерге жақындығы белгіленді.",
+      "en": "Sarmatians in western Kazakhstan\nMatch the two lists.\n1. Written record\n2. Map\n3. Excavation\nA. A classical writer described steppe peoples.\nB. Arrowheads came from a mound.\nC. Mounds were plotted near rivers."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Письменный источник — Античный автор описал степные народы.\nРаскопки — В кургане обнаружили наконечники стрел.\nКарта — Отмечена близость курганов к рекам.",
+      "kk": "Жазба — Антикалық автор дала халықтарын сипаттады.\nҚазба — Қорғаннан жебе ұштары табылды.\nКарта — Қорғандардың өзендерге жақындығы белгіленді.",
+      "en": "Written record — A classical writer described steppe peoples.\nExcavation — Arrowheads came from a mound.\nMap — Mounds were plotted near rivers."
+    }
+  },
+  {
+    "id": "practice-history-source24-3-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исследование сарматов Западного Казахстана\nУстановите соответствие.\n1. Раскопки\n2. Анализ\n3. Карта\nA. В кургане обнаружили наконечники стрел.\nB. Лаборатория установила состав металла.\nC. Отмечена близость курганов к рекам.",
+      "kk": "Батыс Қазақстандағы сарматтарды зерттеу\nСәйкестікті анықтаңыз.\n1. Қазба\n2. Сараптама\n3. Карта\nA. Қорғаннан жебе ұштары табылды.\nB. Зертханада ұштықтың металл құрамы анықталды.\nC. Қорғандардың өзендерге жақындығы белгіленді.",
+      "en": "Sarmatians in western Kazakhstan\nMatch the two lists.\n1. Excavation\n2. Analysis\n3. Map\nA. Arrowheads came from a mound.\nB. A lab identified the metal composition.\nC. Mounds were plotted near rivers."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Раскопки — В кургане обнаружили наконечники стрел.\nКарта — Отмечена близость курганов к рекам.\nАнализ — Лаборатория установила состав металла.",
+      "kk": "Қазба — Қорғаннан жебе ұштары табылды.\nКарта — Қорғандардың өзендерге жақындығы белгіленді.\nСараптама — Зертханада ұштықтың металл құрамы анықталды.",
+      "en": "Excavation — Arrowheads came from a mound.\nMap — Mounds were plotted near rivers.\nAnalysis — A lab identified the metal composition."
+    }
+  },
+  {
+    "id": "practice-history-source24-3-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исследование сарматов Западного Казахстана\nУстановите соответствие.\n1. Карта\n2. Письменный источник\n3. Анализ\nA. Лаборатория установила состав металла.\nB. Отмечена близость курганов к рекам.\nC. Античный автор описал степные народы.",
+      "kk": "Батыс Қазақстандағы сарматтарды зерттеу\nСәйкестікті анықтаңыз.\n1. Карта\n2. Жазба\n3. Сараптама\nA. Зертханада ұштықтың металл құрамы анықталды.\nB. Қорғандардың өзендерге жақындығы белгіленді.\nC. Антикалық автор дала халықтарын сипаттады.",
+      "en": "Sarmatians in western Kazakhstan\nMatch the two lists.\n1. Map\n2. Written record\n3. Analysis\nA. A lab identified the metal composition.\nB. Mounds were plotted near rivers.\nC. A classical writer described steppe peoples."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Карта — Отмечена близость курганов к рекам.\nАнализ — Лаборатория установила состав металла.\nПисьменный источник — Античный автор описал степные народы.",
+      "kk": "Карта — Қорғандардың өзендерге жақындығы белгіленді.\nСараптама — Зертханада ұштықтың металл құрамы анықталды.\nЖазба — Антикалық автор дала халықтарын сипаттады.",
+      "en": "Map — Mounds were plotted near rivers.\nAnalysis — A lab identified the metal composition.\nWritten record — A classical writer described steppe peoples."
+    }
+  },
+  {
+    "id": "practice-history-source24-3-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исследование сарматов Западного Казахстана\nУстановите соответствие.\n1. Анализ\n2. Раскопки\n3. Письменный источник\nA. Античный автор описал степные народы.\nB. В кургане обнаружили наконечники стрел.\nC. Лаборатория установила состав металла.",
+      "kk": "Батыс Қазақстандағы сарматтарды зерттеу\nСәйкестікті анықтаңыз.\n1. Сараптама\n2. Қазба\n3. Жазба\nA. Антикалық автор дала халықтарын сипаттады.\nB. Қорғаннан жебе ұштары табылды.\nC. Зертханада ұштықтың металл құрамы анықталды.",
+      "en": "Sarmatians in western Kazakhstan\nMatch the two lists.\n1. Analysis\n2. Excavation\n3. Written record\nA. A classical writer described steppe peoples.\nB. Arrowheads came from a mound.\nC. A lab identified the metal composition."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Анализ — Лаборатория установила состав металла.\nПисьменный источник — Античный автор описал степные народы.\nРаскопки — В кургане обнаружили наконечники стрел.",
+      "kk": "Сараптама — Зертханада ұштықтың металл құрамы анықталды.\nЖазба — Антикалық автор дала халықтарын сипаттады.\nҚазба — Қорғаннан жебе ұштары табылды.",
+      "en": "Analysis — A lab identified the metal composition.\nWritten record — A classical writer described steppe peoples.\nExcavation — Arrowheads came from a mound."
+    }
+  },
+  {
+    "id": "practice-history-source24-3-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исследование сарматов Западного Казахстана\nВ какой строке нарушено соответствие?\n1. Карта — Отмечена близость курганов к рекам.\n2. Раскопки — В кургане обнаружили наконечники стрел.\n3. Анализ — Лаборатория установила состав металла.\n4. Письменный источник — Отмечена близость курганов к рекам.",
+      "kk": "Батыс Қазақстандағы сарматтарды зерттеу\nҚай жолдағы сәйкестік қате?\n1. Карта — Қорғандардың өзендерге жақындығы белгіленді.\n2. Қазба — Қорғаннан жебе ұштары табылды.\n3. Сараптама — Зертханада ұштықтың металл құрамы анықталды.\n4. Жазба — Қорғандардың өзендерге жақындығы белгіленді.",
+      "en": "Sarmatians in western Kazakhstan\nWhich entry is mismatched?\n1. Map — Mounds were plotted near rivers.\n2. Excavation — Arrowheads came from a mound.\n3. Analysis — A lab identified the metal composition.\n4. Written record — Mounds were plotted near rivers."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Письменный источник — Античный автор описал степные народы.\nКарта — Отмечена близость курганов к рекам.",
+      "kk": "Жазба — Антикалық автор дала халықтарын сипаттады.\nКарта — Қорғандардың өзендерге жақындығы белгіленді.",
+      "en": "Written record — A classical writer described steppe peoples.\nMap — Mounds were plotted near rivers."
+    }
+  },
+  {
+    "id": "practice-history-source24-3-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исследование сарматов Западного Казахстана\nВ какой строке нарушено соответствие?\n1. Анализ — Лаборатория установила состав металла.\n2. Раскопки — Лаборатория установила состав металла.\n3. Карта — Отмечена близость курганов к рекам.\n4. Письменный источник — Античный автор описал степные народы.",
+      "kk": "Батыс Қазақстандағы сарматтарды зерттеу\nҚай жолдағы сәйкестік қате?\n1. Сараптама — Зертханада ұштықтың металл құрамы анықталды.\n2. Қазба — Зертханада ұштықтың металл құрамы анықталды.\n3. Карта — Қорғандардың өзендерге жақындығы белгіленді.\n4. Жазба — Антикалық автор дала халықтарын сипаттады.",
+      "en": "Sarmatians in western Kazakhstan\nWhich entry is mismatched?\n1. Analysis — A lab identified the metal composition.\n2. Excavation — A lab identified the metal composition.\n3. Map — Mounds were plotted near rivers.\n4. Written record — A classical writer described steppe peoples."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Раскопки — В кургане обнаружили наконечники стрел.\nАнализ — Лаборатория установила состав металла.",
+      "kk": "Қазба — Қорғаннан жебе ұштары табылды.\nСараптама — Зертханада ұштықтың металл құрамы анықталды.",
+      "en": "Excavation — Arrowheads came from a mound.\nAnalysis — A lab identified the metal composition."
+    }
+  },
+  {
+    "id": "practice-history-source24-3-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исследование сарматов Западного Казахстана\nВ какой строке нарушено соответствие?\n1. Анализ — Лаборатория установила состав металла.\n2. Карта — Античный автор описал степные народы.\n3. Раскопки — В кургане обнаружили наконечники стрел.\n4. Письменный источник — Античный автор описал степные народы.",
+      "kk": "Батыс Қазақстандағы сарматтарды зерттеу\nҚай жолдағы сәйкестік қате?\n1. Сараптама — Зертханада ұштықтың металл құрамы анықталды.\n2. Карта — Антикалық автор дала халықтарын сипаттады.\n3. Қазба — Қорғаннан жебе ұштары табылды.\n4. Жазба — Антикалық автор дала халықтарын сипаттады.",
+      "en": "Sarmatians in western Kazakhstan\nWhich entry is mismatched?\n1. Analysis — A lab identified the metal composition.\n2. Map — A classical writer described steppe peoples.\n3. Excavation — Arrowheads came from a mound.\n4. Written record — A classical writer described steppe peoples."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Карта — Отмечена близость курганов к рекам.\nПисьменный источник — Античный автор описал степные народы.",
+      "kk": "Карта — Қорғандардың өзендерге жақындығы белгіленді.\nЖазба — Антикалық автор дала халықтарын сипаттады.",
+      "en": "Map — Mounds were plotted near rivers.\nWritten record — A classical writer described steppe peoples."
+    }
+  },
+  {
+    "id": "practice-history-source24-3-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исследование сарматов Западного Казахстана\nВ какой строке нарушено соответствие?\n1. Карта — Отмечена близость курганов к рекам.\n2. Раскопки — В кургане обнаружили наконечники стрел.\n3. Анализ — В кургане обнаружили наконечники стрел.\n4. Письменный источник — Античный автор описал степные народы.",
+      "kk": "Батыс Қазақстандағы сарматтарды зерттеу\nҚай жолдағы сәйкестік қате?\n1. Карта — Қорғандардың өзендерге жақындығы белгіленді.\n2. Қазба — Қорғаннан жебе ұштары табылды.\n3. Сараптама — Қорғаннан жебе ұштары табылды.\n4. Жазба — Антикалық автор дала халықтарын сипаттады.",
+      "en": "Sarmatians in western Kazakhstan\nWhich entry is mismatched?\n1. Map — Mounds were plotted near rivers.\n2. Excavation — Arrowheads came from a mound.\n3. Analysis — Arrowheads came from a mound.\n4. Written record — A classical writer described steppe peoples."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Анализ — Лаборатория установила состав металла.\nРаскопки — В кургане обнаружили наконечники стрел.",
+      "kk": "Сараптама — Зертханада ұштықтың металл құрамы анықталды.\nҚазба — Қорғаннан жебе ұштары табылды.",
+      "en": "Analysis — A lab identified the metal composition.\nExcavation — Arrowheads came from a mound."
+    }
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-9-8-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики / Школьный музей». Что пришло на смену прежнему способу в первой группе?",
+      "kk": "«Керамика үйірмесі / Мектеп музейі». Бірінші топта бұрынғы тәсілді не алмастырды?",
+      "en": "«Pottery club / School museum». What replaced the original method in the first group?"
+    },
+    "options": [
+      {
+        "ru": "бумажная анкета",
+        "kk": "қағаз сауалнама",
+        "en": "a paper questionnaire"
+      },
+      {
+        "ru": "карточка с примером заполнения",
+        "kk": "толтыру үлгісі бар карточка",
+        "en": "a sample record card"
+      },
+      {
+        "ru": "защитный экран от солнца",
+        "kk": "күннен қорғайтын қалқан",
+        "en": "a sun shield"
+      },
+      {
+        "ru": "открытый стеллаж",
+        "kk": "ашық сөре",
+        "en": "an open rack"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Раньше — открытый стеллаж. Теперь — защитный экран от солнца.",
+      "kk": "Бұрын — ашық сөре. Қазір — күннен қорғайтын қалқан.",
+      "en": "Before — an open rack. Now — a sun shield."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики / Школьный музей",
+        "kk": "Керамика үйірмесі / Мектеп музейі",
+        "en": "Pottery club / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Кружок керамики». Изделия трескались при сушке у окна. В графе «Было» значится «открытый стеллаж», а в графе «Стало» — «защитный экран от солнца». Команда вела учёт по показателю «трещины при сушке». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. Во второй период почти каждый день шёл дождь.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Керамика үйірмесі». Терезе алдында кепкен бұйымдар жарылып кететін. «Бұрын» деген бағанда «ашық сөре», ал «Қазір» деген бағанда «күннен қорғайтын қалқан» деп жазылған. Топ «кептіру кезіндегі жарықтар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші кезеңде күн сайын дерлік жаңбыр жауды.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Pottery club”. Pieces cracked while drying by the window. The original approach was “an open rack”. Its replacement was “a sun shield”. The team tracked the indicator “drying cracks”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. It rained almost every day during the second period.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-8-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики / Школьный музей». Сколько случаев зарегистрировали сначала?",
+      "kk": "«Керамика үйірмесі / Мектеп музейі». Алғашқы аптада қанша жағдай тіркелді?",
+      "en": "«Pottery club / School museum». How many cases were recorded initially?"
+    },
+    "options": [
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      },
+      {
+        "ru": "24",
+        "kk": "24",
+        "en": "24"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 18 / 6 / 9",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 18 / 6 / 9",
+      "en": "First week / second week / comments — 18 / 6 / 9"
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики / Школьный музей",
+        "kk": "Керамика үйірмесі / Мектеп музейі",
+        "en": "Pottery club / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Кружок керамики». Изделия трескались при сушке у окна. В графе «Было» значится «открытый стеллаж», а в графе «Стало» — «защитный экран от солнца». Команда вела учёт по показателю «трещины при сушке». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. Во второй период почти каждый день шёл дождь.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Керамика үйірмесі». Терезе алдында кепкен бұйымдар жарылып кететін. «Бұрын» деген бағанда «ашық сөре», ал «Қазір» деген бағанда «күннен қорғайтын қалқан» деп жазылған. Топ «кептіру кезіндегі жарықтар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші кезеңде күн сайын дерлік жаңбыр жауды.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Pottery club”. Pieces cracked while drying by the window. The original approach was “an open rack”. Its replacement was “a sun shield”. The team tracked the indicator “drying cracks”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. It rained almost every day during the second period.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-8-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики / Школьный музей». Что считали каждую неделю?",
+      "kk": "«Керамика үйірмесі / Мектеп музейі». Апта сайын нені есептеген?",
+      "en": "«Pottery club / School museum». What did the team count each week?"
+    },
+    "options": [
+      {
+        "ru": "нарушения границ стоянки",
+        "kk": "тұрақ шегінен шығу",
+        "en": "parking boundary violations"
+      },
+      {
+        "ru": "ошибки ориентации карты",
+        "kk": "картаны бағыттау қателері",
+        "en": "chart orientation errors"
+      },
+      {
+        "ru": "трещины при сушке",
+        "kk": "кептіру кезіндегі жарықтар",
+        "en": "drying cracks"
+      },
+      {
+        "ru": "записи без имени дарителя",
+        "kk": "сыйлаушының аты жоқ жазбалар",
+        "en": "records without donor names"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В первом отчёте указан показатель «трещины при сушке».",
+      "kk": "Алғашқы есепте «кептіру кезіндегі жарықтар» көрсеткіші берілген.",
+      "en": "The first report specifies “drying cracks”."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики / Школьный музей",
+        "kk": "Керамика үйірмесі / Мектеп музейі",
+        "en": "Pottery club / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Кружок керамики». Изделия трескались при сушке у окна. В графе «Было» значится «открытый стеллаж», а в графе «Стало» — «защитный экран от солнца». Команда вела учёт по показателю «трещины при сушке». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. Во второй период почти каждый день шёл дождь.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Керамика үйірмесі». Терезе алдында кепкен бұйымдар жарылып кететін. «Бұрын» деген бағанда «ашық сөре», ал «Қазір» деген бағанда «күннен қорғайтын қалқан» деп жазылған. Топ «кептіру кезіндегі жарықтар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші кезеңде күн сайын дерлік жаңбыр жауды.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Pottery club”. Pieces cracked while drying by the window. The original approach was “an open rack”. Its replacement was “a sun shield”. The team tracked the indicator “drying cracks”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. It rained almost every day during the second period.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-8-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики / Школьный музей». Зачем автор оставляет место рядом с итогами?",
+      "kk": "«Керамика үйірмесі / Мектеп музейі». Автор қорытындының қасына неге бос орын қалдырады?",
+      "en": "«Pottery club / School museum». Why leave space beside the results?"
+    },
+    "options": [
+      {
+        "ru": "Для рейтинга команд",
+        "kk": "Топтар рейтингі үшін",
+        "en": "To rank the teams"
+      },
+      {
+        "ru": "Для списка участников",
+        "kk": "Қатысушылар тізімі үшін",
+        "en": "To list participants"
+      },
+      {
+        "ru": "Для продолжения проверки",
+        "kk": "Тексеруді жалғастыру үшін",
+        "en": "To continue the investigation"
+      },
+      {
+        "ru": "Для подписи фотографа",
+        "kk": "Фотографтың қолы үшін",
+        "en": "For a photographer’s signature"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Обе строки содержат предложения по проверке.",
+      "kk": "Екі жолда да тексеру ұсыныстары бар.",
+      "en": "Both lines suggest further tests."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики / Школьный музей",
+        "kk": "Керамика үйірмесі / Мектеп музейі",
+        "en": "Pottery club / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Кружок керамики». Изделия трескались при сушке у окна. В графе «Было» значится «открытый стеллаж», а в графе «Стало» — «защитный экран от солнца». Команда вела учёт по показателю «трещины при сушке». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. Во второй период почти каждый день шёл дождь.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Керамика үйірмесі». Терезе алдында кепкен бұйымдар жарылып кететін. «Бұрын» деген бағанда «ашық сөре», ал «Қазір» деген бағанда «күннен қорғайтын қалқан» деп жазылған. Топ «кептіру кезіндегі жарықтар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші кезеңде күн сайын дерлік жаңбыр жауды.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Pottery club”. Pieces cracked while drying by the window. The original approach was “an open rack”. Its replacement was “a sun shield”. The team tracked the indicator “drying cracks”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. It rained almost every day during the second period.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-8-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок керамики / Школьный музей». Что побудило вернуться к записям?",
+      "kk": "«Керамика үйірмесі / Мектеп музейі». Жазбаларды қайта қарауға не түрткі болды?",
+      "en": "«Pottery club / School museum». What prompted a review of the notes?"
+    },
+    "options": [
+      {
+        "ru": "Сомнение собеседника",
+        "kk": "Қоңырау шалған адамның күмәні",
+        "en": "A caller’s doubt"
+      },
+      {
+        "ru": "Ошибка в имени",
+        "kk": "Есімдегі қате",
+        "en": "A misspelled name"
+      },
+      {
+        "ru": "Перенос срока печати",
+        "kk": "Басу мерзімінің өзгеруі",
+        "en": "A change of printing date"
+      },
+      {
+        "ru": "Потеря фотографий",
+        "kk": "Суреттердің жоғалуы",
+        "en": "Missing photographs"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Звонок заставил проверить заголовок.",
+      "kk": "Қоңырау тақырыпты тексеруге түрткі болды.",
+      "en": "The call prompted a check of the headline."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок керамики / Школьный музей",
+        "kk": "Керамика үйірмесі / Мектеп музейі",
+        "en": "Pottery club / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Кружок керамики». Изделия трескались при сушке у окна. В графе «Было» значится «открытый стеллаж», а в графе «Стало» — «защитный экран от солнца». Команда вела учёт по показателю «трещины при сушке». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. Во второй период почти каждый день шёл дождь.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Керамика үйірмесі». Терезе алдында кепкен бұйымдар жарылып кететін. «Бұрын» деген бағанда «ашық сөре», ал «Қазір» деген бағанда «күннен қорғайтын қалқан» деп жазылған. Топ «кептіру кезіндегі жарықтар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші кезеңде күн сайын дерлік жаңбыр жауды.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Pottery club”. Pieces cracked while drying by the window. The original approach was “an open rack”. Its replacement was “a sun shield”. The team tracked the indicator “drying cracks”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. It rained almost every day during the second period.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

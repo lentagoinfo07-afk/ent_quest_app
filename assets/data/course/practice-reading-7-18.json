@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-7-18-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут / Шахматный турнир». Какое предложение уже получило отзывы?",
+      "kk": "«Экобағыт / Шахмат турнирі». Қай ұсынысқа пікір берілді?",
+      "en": "«Nature walk / Chess tournament». Which proposal has received feedback?"
+    },
+    "options": [
+      {
+        "ru": "выдача многоразовых мешков",
+        "kk": "көп рет қолданылатын қаптарды тарату",
+        "en": "distribution of reusable bags"
+      },
+      {
+        "ru": "персональные талоны с номером",
+        "kk": "нөмірі бар жеке талондар",
+        "en": "individual numbered slips"
+      },
+      {
+        "ru": "плакат на старте",
+        "kk": "бастапқы жердегі плакат",
+        "en": "a poster at the start"
+      },
+      {
+        "ru": "список в коридоре",
+        "kk": "дәліздегі тізім",
+        "en": "a list in the corridor"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Отзывы касались первого предложения «список в коридоре». Позднее добавили «персональные талоны с номером».",
+      "kk": "Пікірлер алғашқы «дәліздегі тізім» ұсынысына қатысты. Кейін «нөмірі бар жеке талондар» қосылды.",
+      "en": "Comments concerned “a list in the corridor”. Later the team added “individual numbered slips”."
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут / Шахматный турнир",
+        "kk": "Экобағыт / Шахмат турнирі",
+        "en": "Nature walk / Chess tournament"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. В графе «Было» значится «плакат на старте», а в графе «Стало» — «выдача многоразовых мешков». Команда вела учёт по показателю «находки мусора у воды». Число случаев за первую неделю — 12, за вторую — 3. На полях есть ещё одна пометка. На маршруте стала работать уборочная бригада.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. Здесь предложили сразу два решения. Первое — список в коридоре. Второе — персональные талоны с номером. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. «Бұрын» деген бағанда «бастапқы жердегі плакат», ал «Қазір» деген бағанда «көп рет қолданылатын қаптарды тарату» деп жазылған. Топ «су маңынан табылған қоқыс» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бағытта тазалық тобы жұмыс істей бастады.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәліздегі тізім. Екіншісі — нөмірі бар жеке талондар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Nature walk”. Walkers left litter near the spring. The original approach was “a poster at the start”. Its replacement was “distribution of reusable bags”. The team tracked the indicator “pieces of litter near water”. They counted 12 cases in the first week and 3 in the next. One further note appears in the margin. A cleaning crew began working along the route.\n\n“Chess tournament”. Players mixed up table numbers before each round. Two solutions were proposed. The first was a list in the corridor. The second was individual numbered slips. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-18-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут / Шахматный турнир». Сколько случаев зарегистрировали сначала?",
+      "kk": "«Экобағыт / Шахмат турнирі». Алғашқы аптада қанша жағдай тіркелді?",
+      "en": "«Nature walk / Chess tournament». How many cases were recorded initially?"
+    },
+    "options": [
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "15",
+        "kk": "15",
+        "en": "15"
+      },
+      {
+        "ru": "12",
+        "kk": "12",
+        "en": "12"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 12 / 3 / 8",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 12 / 3 / 8",
+      "en": "First week / second week / comments — 12 / 3 / 8"
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут / Шахматный турнир",
+        "kk": "Экобағыт / Шахмат турнирі",
+        "en": "Nature walk / Chess tournament"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. В графе «Было» значится «плакат на старте», а в графе «Стало» — «выдача многоразовых мешков». Команда вела учёт по показателю «находки мусора у воды». Число случаев за первую неделю — 12, за вторую — 3. На полях есть ещё одна пометка. На маршруте стала работать уборочная бригада.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. Здесь предложили сразу два решения. Первое — список в коридоре. Второе — персональные талоны с номером. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. «Бұрын» деген бағанда «бастапқы жердегі плакат», ал «Қазір» деген бағанда «көп рет қолданылатын қаптарды тарату» деп жазылған. Топ «су маңынан табылған қоқыс» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бағытта тазалық тобы жұмыс істей бастады.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәліздегі тізім. Екіншісі — нөмірі бар жеке талондар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Nature walk”. Walkers left litter near the spring. The original approach was “a poster at the start”. Its replacement was “distribution of reusable bags”. The team tracked the indicator “pieces of litter near water”. They counted 12 cases in the first week and 3 in the next. One further note appears in the margin. A cleaning crew began working along the route.\n\n“Chess tournament”. Players mixed up table numbers before each round. Two solutions were proposed. The first was a list in the corridor. The second was individual numbered slips. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-18-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут / Шахматный турнир». Что ещё могло повлиять на результат первой команды?",
+      "kk": "«Экобағыт / Шахмат турнирі». Бірінші топтың нәтижесіне тағы не әсер етуі мүмкін?",
+      "en": "«Nature walk / Chess tournament». What else might have affected the first result?"
+    },
+    "options": [
+      {
+        "ru": "число редакторов",
+        "kk": "редакторлар саны",
+        "en": "number of editors"
+      },
+      {
+        "ru": "количество столов",
+        "kk": "үстел саны",
+        "en": "number of tables"
+      },
+      {
+        "ru": "география заказов",
+        "kk": "тапсырыстар аумағы",
+        "en": "delivery area"
+      },
+      {
+        "ru": "график уборки",
+        "kk": "тазалау кестесі",
+        "en": "cleaning schedule"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Пометка на полях даёт подсказку. На маршруте стала работать уборочная бригада.",
+      "kk": "Бет шетіндегі ескертпеге назар аударыңыз. Бағытта тазалық тобы жұмыс істей бастады.",
+      "en": "Consider the marginal note. A cleaning crew began working along the route."
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут / Шахматный турнир",
+        "kk": "Экобағыт / Шахмат турнирі",
+        "en": "Nature walk / Chess tournament"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. В графе «Было» значится «плакат на старте», а в графе «Стало» — «выдача многоразовых мешков». Команда вела учёт по показателю «находки мусора у воды». Число случаев за первую неделю — 12, за вторую — 3. На полях есть ещё одна пометка. На маршруте стала работать уборочная бригада.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. Здесь предложили сразу два решения. Первое — список в коридоре. Второе — персональные талоны с номером. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. «Бұрын» деген бағанда «бастапқы жердегі плакат», ал «Қазір» деген бағанда «көп рет қолданылатын қаптарды тарату» деп жазылған. Топ «су маңынан табылған қоқыс» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бағытта тазалық тобы жұмыс істей бастады.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәліздегі тізім. Екіншісі — нөмірі бар жеке талондар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Nature walk”. Walkers left litter near the spring. The original approach was “a poster at the start”. Its replacement was “distribution of reusable bags”. The team tracked the indicator “pieces of litter near water”. They counted 12 cases in the first week and 3 in the next. One further note appears in the margin. A cleaning crew began working along the route.\n\n“Chess tournament”. Players mixed up table numbers before each round. Two solutions were proposed. The first was a list in the corridor. The second was individual numbered slips. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-18-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут / Шахматный турнир». Почему нельзя сравнить отзывы о двух предложениях?",
+      "kk": "«Экобағыт / Шахмат турнирі». Екі ұсыныс туралы пікірлерді неге салыстыруға болмайды?",
+      "en": "«Nature walk / Chess tournament». Why cannot the feedback on both proposals be compared?"
+    },
+    "options": [
+      {
+        "ru": "Опрос был анонимным",
+        "kk": "Сауалнама жасырын өтті",
+        "en": "It was anonymous"
+      },
+      {
+        "ru": "Часть ответов утеряна",
+        "kk": "Жауаптардың бір бөлігі жоғалған",
+        "en": "Some answers were lost"
+      },
+      {
+        "ru": "Оба решения уже внедрили",
+        "kk": "Екі шешім де енгізілген",
+        "en": "Both were implemented"
+      },
+      {
+        "ru": "Вторую идею не показывали опрошенным",
+        "kk": "Екінші ойды қатысушыларға көрсетпеген",
+        "en": "Respondents never saw the second idea"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Вторая идея возникла после опроса.",
+      "kk": "Екінші ұсыныс сауалнамадан кейін түскен.",
+      "en": "The second proposal came after the survey."
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут / Шахматный турнир",
+        "kk": "Экобағыт / Шахмат турнирі",
+        "en": "Nature walk / Chess tournament"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. В графе «Было» значится «плакат на старте», а в графе «Стало» — «выдача многоразовых мешков». Команда вела учёт по показателю «находки мусора у воды». Число случаев за первую неделю — 12, за вторую — 3. На полях есть ещё одна пометка. На маршруте стала работать уборочная бригада.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. Здесь предложили сразу два решения. Первое — список в коридоре. Второе — персональные талоны с номером. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. «Бұрын» деген бағанда «бастапқы жердегі плакат», ал «Қазір» деген бағанда «көп рет қолданылатын қаптарды тарату» деп жазылған. Топ «су маңынан табылған қоқыс» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бағытта тазалық тобы жұмыс істей бастады.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәліздегі тізім. Екіншісі — нөмірі бар жеке талондар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Nature walk”. Walkers left litter near the spring. The original approach was “a poster at the start”. Its replacement was “distribution of reusable bags”. The team tracked the indicator “pieces of litter near water”. They counted 12 cases in the first week and 3 in the next. One further note appears in the margin. A cleaning crew began working along the route.\n\n“Chess tournament”. Players mixed up table numbers before each round. Two solutions were proposed. The first was a list in the corridor. The second was individual numbered slips. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-18-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут / Шахматный турнир». Что побудило вернуться к записям?",
+      "kk": "«Экобағыт / Шахмат турнирі». Жазбаларды қайта қарауға не түрткі болды?",
+      "en": "«Nature walk / Chess tournament». What prompted a review of the notes?"
+    },
+    "options": [
+      {
+        "ru": "Ошибка в имени",
+        "kk": "Есімдегі қате",
+        "en": "A misspelled name"
+      },
+      {
+        "ru": "Потеря фотографий",
+        "kk": "Суреттердің жоғалуы",
+        "en": "Missing photographs"
+      },
+      {
+        "ru": "Перенос срока печати",
+        "kk": "Басу мерзімінің өзгеруі",
+        "en": "A change of printing date"
+      },
+      {
+        "ru": "Сомнение собеседника",
+        "kk": "Қоңырау шалған адамның күмәні",
+        "en": "A caller’s doubt"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Звонок заставил проверить заголовок.",
+      "kk": "Қоңырау тақырыпты тексеруге түрткі болды.",
+      "en": "The call prompted a check of the headline."
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут / Шахматный турнир",
+        "kk": "Экобағыт / Шахмат турнирі",
+        "en": "Nature walk / Chess tournament"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. В графе «Было» значится «плакат на старте», а в графе «Стало» — «выдача многоразовых мешков». Команда вела учёт по показателю «находки мусора у воды». Число случаев за первую неделю — 12, за вторую — 3. На полях есть ещё одна пометка. На маршруте стала работать уборочная бригада.\n\n«Шахматный турнир». Игроки путали номера столов перед началом тура. Здесь предложили сразу два решения. Первое — список в коридоре. Второе — персональные талоны с номером. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. «Бұрын» деген бағанда «бастапқы жердегі плакат», ал «Қазір» деген бағанда «көп рет қолданылатын қаптарды тарату» деп жазылған. Топ «су маңынан табылған қоқыс» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бағытта тазалық тобы жұмыс істей бастады.\n\n«Шахмат турнирі». Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — дәліздегі тізім. Екіншісі — нөмірі бар жеке талондар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Nature walk”. Walkers left litter near the spring. The original approach was “a poster at the start”. Its replacement was “distribution of reusable bags”. The team tracked the indicator “pieces of litter near water”. They counted 12 cases in the first week and 3 in the next. One further note appears in the margin. A cleaning crew began working along the route.\n\n“Chess tournament”. Players mixed up table numbers before each round. Two solutions were proposed. The first was a list in the corridor. The second was individual numbered slips. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

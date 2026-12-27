@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-10-17-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Городской каток · фойе». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Қалалық мұз айдыны · кіреберіс зал». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Town ice rink · lobby». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Олжас",
+        "kk": "Олжас",
+        "en": "Olzhas"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В письме назван гость — Айша.",
+      "kk": "Хатта қонақтың есімі аталған — Айша.",
+      "en": "The letter credits guest Aisha."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Городской каток · фойе",
+        "kk": "Хат · Қалалық мұз айдыны · кіреберіс зал",
+        "en": "Letter · Town ice rink · lobby"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Городской каток». В подписи к снимку перепутаны роли. Автор фотографии — Мира. На переднем плане стоит Дамир, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Айша. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Қалалық мұз айдыны» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Мира. Алдыңғы қатарда Дамир тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Айша есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Town ice rink”. The caption mixes up several roles. The photographer is Mira. The person in the foreground is Damir, with a timetable on the board behind them. The words below the photograph are those of our guest Aisha. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-17-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Городской каток · фойе». Кого указать как фотографа?",
+      "kk": "«Хат · Қалалық мұз айдыны · кіреберіс зал». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Town ice rink · lobby». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Олжас",
+        "kk": "Олжас",
+        "en": "Olzhas"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Автор кадра — Мира.",
+      "kk": "Сурет авторы — Мира.",
+      "en": "The picture was taken by Mira."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Городской каток · фойе",
+        "kk": "Хат · Қалалық мұз айдыны · кіреберіс зал",
+        "en": "Letter · Town ice rink · lobby"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Городской каток». В подписи к снимку перепутаны роли. Автор фотографии — Мира. На переднем плане стоит Дамир, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Айша. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Қалалық мұз айдыны» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Мира. Алдыңғы қатарда Дамир тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Айша есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Town ice rink”. The caption mixes up several roles. The photographer is Mira. The person in the foreground is Damir, with a timetable on the board behind them. The words below the photograph are those of our guest Aisha. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-17-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». Что теперь вынесено на обложку?",
+      "kk": "«Қалалық мұз айдыны». Мұқабада қазір қай жазба бар?",
+      "en": "«Town ice rink». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первоначальный выбор «Проблема» заменили на «Изменение условий».",
+      "kk": "Алғашқы «Мәселе» жазбасын «Жағдайдың өзгеруі» алмастырды.",
+      "en": "The initial choice “Problem” was replaced by “Change in conditions”."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток",
+        "kk": "Қалалық мұз айдыны",
+        "en": "Town ice rink"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Проблема» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Изменение условий».\nПроблема — Новички возвращали коньки на стойку выдачи и задерживали очередь.\nПервое решение — объявление по громкой связи\nВторое решение — отдельная дорожка для возврата\nИзменение условий — Вторая группа состояла в основном из постоянных посетителей.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Мәселе» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Жағдайдың өзгеруі» деп жазылған.\nМәселе — Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді.\nАлғашқы шешім — дауыс зорайтқыштағы хабарландыру\nЕкінші шешім — қайтаруға арналған бөлек жол\nЖағдайдың өзгеруі — Екінші топта тұрақты келушілер басым болды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Problem”, but after discussion it moved inside. The cover now reads “Change in conditions”.\nProblem — Beginners returned skates to the collection desk and held up the queue.\nFirst solution — a loudspeaker announcement\nSecond solution — a separate return lane\nChange in conditions — Most members of the second group were regular visitors.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-17-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». Какой фрагмент относится к записи «Первое решение»?",
+      "kk": "«Қалалық мұз айдыны». «Алғашқы шешім» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Town ice rink». Which detail belongs to “First solution”?"
+    },
+    "options": [
+      {
+        "ru": "отдельная дорожка для возврата",
+        "kk": "қайтаруға арналған бөлек жол",
+        "en": "a separate return lane"
+      },
+      {
+        "ru": "объявление по громкой связи",
+        "kk": "дауыс зорайтқыштағы хабарландыру",
+        "en": "a loudspeaker announcement"
+      },
+      {
+        "ru": "Новички возвращали коньки на стойку выдачи и задерживали очередь.",
+        "kk": "Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді.",
+        "en": "Beginners returned skates to the collection desk and held up the queue."
+      },
+      {
+        "ru": "Вторая группа состояла в основном из постоянных посетителей.",
+        "kk": "Екінші топта тұрақты келушілер басым болды.",
+        "en": "Most members of the second group were regular visitors."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первое решение — объявление по громкой связи",
+      "kk": "Алғашқы шешім — дауыс зорайтқыштағы хабарландыру",
+      "en": "First solution — a loudspeaker announcement"
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток",
+        "kk": "Қалалық мұз айдыны",
+        "en": "Town ice rink"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Проблема» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Изменение условий».\nПроблема — Новички возвращали коньки на стойку выдачи и задерживали очередь.\nПервое решение — объявление по громкой связи\nВторое решение — отдельная дорожка для возврата\nИзменение условий — Вторая группа состояла в основном из постоянных посетителей.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Мәселе» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Жағдайдың өзгеруі» деп жазылған.\nМәселе — Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді.\nАлғашқы шешім — дауыс зорайтқыштағы хабарландыру\nЕкінші шешім — қайтаруға арналған бөлек жол\nЖағдайдың өзгеруі — Екінші топта тұрақты келушілер басым болды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Problem”, but after discussion it moved inside. The cover now reads “Change in conditions”.\nProblem — Beginners returned skates to the collection desk and held up the queue.\nFirst solution — a loudspeaker announcement\nSecond solution — a separate return lane\nChange in conditions — Most members of the second group were regular visitors.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-17-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток». Для чего в тексте использован цвет?",
+      "kk": "«Қалалық мұз айдыны». Мәтінде түс не үшін қолданылған?",
+      "en": "«Town ice rink». What does colour indicate in this edition?"
+    },
+    "options": [
+      {
+        "ru": "Сомнение в точности",
+        "kk": "Дәлдігіне күмәнді",
+        "en": "Doubt about accuracy"
+      },
+      {
+        "ru": "Читатели попросили разъяснить слова",
+        "kk": "Оқырмандар сөздерді түсіндіруді сұрады",
+        "en": "Readers asked for clarification"
+      },
+      {
+        "ru": "Хронологию событий",
+        "kk": "Оқиғалар ретін",
+        "en": "Chronology"
+      },
+      {
+        "ru": "Важность записи",
+        "kk": "Жазба маңызын",
+        "en": "Importance"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Редактор выделил слова по просьбе аудитории.",
+      "kk": "Редактор оқырман өтініші бойынша сөздерді белгіледі.",
+      "en": "Readers wanted the marked words explained."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток",
+        "kk": "Қалалық мұз айдыны",
+        "en": "Town ice rink"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Проблема» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Изменение условий».\nПроблема — Новички возвращали коньки на стойку выдачи и задерживали очередь.\nПервое решение — объявление по громкой связи\nВторое решение — отдельная дорожка для возврата\nИзменение условий — Вторая группа состояла в основном из постоянных посетителей.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Мәселе» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Жағдайдың өзгеруі» деп жазылған.\nМәселе — Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді.\nАлғашқы шешім — дауыс зорайтқыштағы хабарландыру\nЕкінші шешім — қайтаруға арналған бөлек жол\nЖағдайдың өзгеруі — Екінші топта тұрақты келушілер басым болды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Problem”, but after discussion it moved inside. The cover now reads “Change in conditions”.\nProblem — Beginners returned skates to the collection desk and held up the queue.\nFirst solution — a loudspeaker announcement\nSecond solution — a separate return lane\nChange in conditions — Most members of the second group were regular visitors.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

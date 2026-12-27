@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-8-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель исследования Ботая. Выберите две позиции в порядке описаний.\n1. Показывает форму постройки.\n2. Один из первых металлов, давший имя эпохе.",
+      "kk": "Ботай қонысын зерттеу үлгісі. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. Баспана пішінін көрсетеді.\n2. Дәуірге атау берген алғашқы металдардың бірі.",
+      "en": "Botai study. Select the two labels in the order described.\n1. Shows building shape.\n2. An early metal that names the period."
+    },
+    "options": [
+      {
+        "ru": "След жилища / Каменный наконечник",
+        "kk": "Үй орны / Тас ұштық",
+        "en": "Dwelling footprint / Stone point"
+      },
+      {
+        "ru": "Медь / След жилища",
+        "kk": "Мыс / Үй орны",
+        "en": "Copper / Dwelling footprint"
+      },
+      {
+        "ru": "Кости лошадей / Медь",
+        "kk": "Жылқы сүйектері / Мыс",
+        "en": "Horse bones / Copper"
+      },
+      {
+        "ru": "След жилища / Медь",
+        "kk": "Үй орны / Мыс",
+        "en": "Dwelling footprint / Copper"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "След жилища — Показывает форму постройки.\nМедь — Один из первых металлов, давший имя эпохе.",
+      "kk": "Үй орны — Баспана пішінін көрсетеді.\nМыс — Дәуірге атау берген алғашқы металдардың бірі.",
+      "en": "Dwelling footprint — Shows building shape.\nCopper — An early metal that names the period."
+    },
+    "context": {
+      "title": {
+        "kk": "Ботай қонысын зерттеу үлгісі",
+        "ru": "Модель исследования Ботая",
+        "en": "Botai study"
+      },
+      "body": {
+        "kk": "Жылқы сүйектері — Жылқыға қатысты дерек көп.\nҮй орны — Баспана пішінін көрсетеді.\nТас ұштық — Тас өңдеу дәстүрі сақталған.\nМыс — Дәуірге атау берген алғашқы металдардың бірі.",
+        "ru": "Кости лошадей — Много свидетельств о лошадях.\nСлед жилища — Показывает форму постройки.\nКаменный наконечник — Сохранялась обработка камня.\nМедь — Один из первых металлов, давший имя эпохе.",
+        "en": "Horse bones — Horses are well represented.\nDwelling footprint — Shows building shape.\nStone point — Stoneworking persisted.\nCopper — An early metal that names the period."
+      }
+    }
+  },
+  {
+    "id": "practice-history-8-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель исследования Ботая. Выберите описания в порядке указанных позиций.\n1. Каменный наконечник\n2. Кости лошадей",
+      "kk": "Ботай қонысын зерттеу үлгісі. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. Тас ұштық\n2. Жылқы сүйектері",
+      "en": "Botai study. Match the descriptions in the given order.\n1. Stone point\n2. Horse bones"
+    },
+    "options": [
+      {
+        "ru": "Один из первых металлов, давший имя эпохе. / Много свидетельств о лошадях.",
+        "kk": "Дәуірге атау берген алғашқы металдардың бірі. / Жылқыға қатысты дерек көп.",
+        "en": "An early metal that names the period. / Horses are well represented."
+      },
+      {
+        "ru": "Много свидетельств о лошадях. / Сохранялась обработка камня.",
+        "kk": "Жылқыға қатысты дерек көп. / Тас өңдеу дәстүрі сақталған.",
+        "en": "Horses are well represented. / Stoneworking persisted."
+      },
+      {
+        "ru": "Сохранялась обработка камня. / Показывает форму постройки.",
+        "kk": "Тас өңдеу дәстүрі сақталған. / Баспана пішінін көрсетеді.",
+        "en": "Stoneworking persisted. / Shows building shape."
+      },
+      {
+        "ru": "Сохранялась обработка камня. / Много свидетельств о лошадях.",
+        "kk": "Тас өңдеу дәстүрі сақталған. / Жылқыға қатысты дерек көп.",
+        "en": "Stoneworking persisted. / Horses are well represented."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Каменный наконечник — Сохранялась обработка камня.\nКости лошадей — Много свидетельств о лошадях.",
+      "kk": "Тас ұштық — Тас өңдеу дәстүрі сақталған.\nЖылқы сүйектері — Жылқыға қатысты дерек көп.",
+      "en": "Stone point — Stoneworking persisted.\nHorse bones — Horses are well represented."
+    },
+    "context": {
+      "title": {
+        "kk": "Ботай қонысын зерттеу үлгісі",
+        "ru": "Модель исследования Ботая",
+        "en": "Botai study"
+      },
+      "body": {
+        "kk": "Жылқы сүйектері — Жылқыға қатысты дерек көп.\nҮй орны — Баспана пішінін көрсетеді.\nТас ұштық — Тас өңдеу дәстүрі сақталған.\nМыс — Дәуірге атау берген алғашқы металдардың бірі.",
+        "ru": "Кости лошадей — Много свидетельств о лошадях.\nСлед жилища — Показывает форму постройки.\nКаменный наконечник — Сохранялась обработка камня.\nМедь — Один из первых металлов, давший имя эпохе.",
+        "en": "Horse bones — Horses are well represented.\nDwelling footprint — Shows building shape.\nStone point — Stoneworking persisted.\nCopper — An early metal that names the period."
+      }
+    }
+  }
+]

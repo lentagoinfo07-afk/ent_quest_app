@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept2-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Микролит — приспособление для придания расплаву очертаний предмета\n2. Керамика — изделия из обожжённой глины\n3. Бронза — сплав меди с оловом\n4. Сверление — получение отверстия вращением инструмента",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Микролит — балқымаға бұйымның пішінін беретін жабдық\n2. Керамика — күйдірілген саздан жасалған бұйымдар\n3. Қола — мыс пен қалайы қорытпасы\n4. Бұрғылау — құралды айналдырып тесік жасау",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Microlith — device that shapes molten metal\n2. Ceramics — objects made of fired clay\n3. Bronze — alloy of copper and tin\n4. Drilling — making a hole by rotating a tool"
+    },
+    "options": [
+      {
+        "ru": "получение отверстия вращением инструмента",
+        "kk": "құралды айналдырып тесік жасау",
+        "en": "making a hole by rotating a tool"
+      },
+      {
+        "ru": "сплав меди с оловом",
+        "kk": "мыс пен қалайы қорытпасы",
+        "en": "alloy of copper and tin"
+      },
+      {
+        "ru": "изделия из обожжённой глины",
+        "kk": "күйдірілген саздан жасалған бұйымдар",
+        "en": "objects made of fired clay"
+      },
+      {
+        "ru": "приспособление для придания расплаву очертаний предмета",
+        "kk": "балқымаға бұйымның пішінін беретін жабдық",
+        "en": "device that shapes molten metal"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Микролит — миниатюрная каменная вставка в составное орудие\nЛитейная форма — приспособление для придания расплаву очертаний предмета",
+      "kk": "Микролит — құрама құралға салынатын ұсақ тас\nҚұю қалыбы — балқымаға бұйымның пішінін беретін жабдық",
+      "en": "Microlith — small stone insert in a composite tool\nCasting mould — device that shapes molten metal"
+    }
+  },
+  {
+    "id": "practice-history-concept2-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Микролит — миниатюрная каменная вставка в составное орудие\n2. Бронза — сплав меди с оловом\n3. Литейная форма — приспособление для придания расплаву очертаний предмета\n4. Керамика — получение отверстия вращением инструмента",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Микролит — құрама құралға салынатын ұсақ тас\n2. Қола — мыс пен қалайы қорытпасы\n3. Құю қалыбы — балқымаға бұйымның пішінін беретін жабдық\n4. Керамика — құралды айналдырып тесік жасау",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Microlith — small stone insert in a composite tool\n2. Bronze — alloy of copper and tin\n3. Casting mould — device that shapes molten metal\n4. Ceramics — making a hole by rotating a tool"
+    },
+    "options": [
+      {
+        "ru": "приспособление для придания расплаву очертаний предмета",
+        "kk": "балқымаға бұйымның пішінін беретін жабдық",
+        "en": "device that shapes molten metal"
+      },
+      {
+        "ru": "миниатюрная каменная вставка в составное орудие",
+        "kk": "құрама құралға салынатын ұсақ тас",
+        "en": "small stone insert in a composite tool"
+      },
+      {
+        "ru": "получение отверстия вращением инструмента",
+        "kk": "құралды айналдырып тесік жасау",
+        "en": "making a hole by rotating a tool"
+      },
+      {
+        "ru": "сплав меди с оловом",
+        "kk": "мыс пен қалайы қорытпасы",
+        "en": "alloy of copper and tin"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Керамика — изделия из обожжённой глины\nСверление — получение отверстия вращением инструмента",
+      "kk": "Керамика — күйдірілген саздан жасалған бұйымдар\nБұрғылау — құралды айналдырып тесік жасау",
+      "en": "Ceramics — objects made of fired clay\nDrilling — making a hole by rotating a tool"
+    }
+  },
+  {
+    "id": "practice-history-concept2-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Керамика — изделия из обожжённой глины\n2. Литейная форма — приспособление для придания расплаву очертаний предмета\n3. Бронза — миниатюрная каменная вставка в составное орудие\n4. Сверление — получение отверстия вращением инструмента",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Керамика — күйдірілген саздан жасалған бұйымдар\n2. Құю қалыбы — балқымаға бұйымның пішінін беретін жабдық\n3. Қола — құрама құралға салынатын ұсақ тас\n4. Бұрғылау — құралды айналдырып тесік жасау",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Ceramics — objects made of fired clay\n2. Casting mould — device that shapes molten metal\n3. Bronze — small stone insert in a composite tool\n4. Drilling — making a hole by rotating a tool"
+    },
+    "options": [
+      {
+        "ru": "получение отверстия вращением инструмента",
+        "kk": "құралды айналдырып тесік жасау",
+        "en": "making a hole by rotating a tool"
+      },
+      {
+        "ru": "изделия из обожжённой глины",
+        "kk": "күйдірілген саздан жасалған бұйымдар",
+        "en": "objects made of fired clay"
+      },
+      {
+        "ru": "миниатюрная каменная вставка в составное орудие",
+        "kk": "құрама құралға салынатын ұсақ тас",
+        "en": "small stone insert in a composite tool"
+      },
+      {
+        "ru": "приспособление для придания расплаву очертаний предмета",
+        "kk": "балқымаға бұйымның пішінін беретін жабдық",
+        "en": "device that shapes molten metal"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Бронза — сплав меди с оловом\nМикролит — миниатюрная каменная вставка в составное орудие",
+      "kk": "Қола — мыс пен қалайы қорытпасы\nМикролит — құрама құралға салынатын ұсақ тас",
+      "en": "Bronze — alloy of copper and tin\nMicrolith — small stone insert in a composite tool"
+    }
+  },
+  {
+    "id": "practice-history-concept2-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Литейная форма — изделия из обожжённой глины\n2. Сверление — получение отверстия вращением инструмента\n3. Микролит — миниатюрная каменная вставка в составное орудие\n4. Бронза — сплав меди с оловом",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Құю қалыбы — күйдірілген саздан жасалған бұйымдар\n2. Бұрғылау — құралды айналдырып тесік жасау\n3. Микролит — құрама құралға салынатын ұсақ тас\n4. Қола — мыс пен қалайы қорытпасы",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Casting mould — objects made of fired clay\n2. Drilling — making a hole by rotating a tool\n3. Microlith — small stone insert in a composite tool\n4. Bronze — alloy of copper and tin"
+    },
+    "options": [
+      {
+        "ru": "миниатюрная каменная вставка в составное орудие",
+        "kk": "құрама құралға салынатын ұсақ тас",
+        "en": "small stone insert in a composite tool"
+      },
+      {
+        "ru": "сплав меди с оловом",
+        "kk": "мыс пен қалайы қорытпасы",
+        "en": "alloy of copper and tin"
+      },
+      {
+        "ru": "изделия из обожжённой глины",
+        "kk": "күйдірілген саздан жасалған бұйымдар",
+        "en": "objects made of fired clay"
+      },
+      {
+        "ru": "получение отверстия вращением инструмента",
+        "kk": "құралды айналдырып тесік жасау",
+        "en": "making a hole by rotating a tool"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Литейная форма — приспособление для придания расплаву очертаний предмета\nКерамика — изделия из обожжённой глины",
+      "kk": "Құю қалыбы — балқымаға бұйымның пішінін беретін жабдық\nКерамика — күйдірілген саздан жасалған бұйымдар",
+      "en": "Casting mould — device that shapes molten metal\nCeramics — objects made of fired clay"
+    }
+  },
+  {
+    "id": "practice-history-concept2-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Литейная форма — приспособление для придания расплаву очертаний предмета\n2. Сверление — сплав меди с оловом\n3. Керамика — изделия из обожжённой глины\n4. Микролит — миниатюрная каменная вставка в составное орудие",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Құю қалыбы — балқымаға бұйымның пішінін беретін жабдық\n2. Бұрғылау — мыс пен қалайы қорытпасы\n3. Керамика — күйдірілген саздан жасалған бұйымдар\n4. Микролит — құрама құралға салынатын ұсақ тас",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Casting mould — device that shapes molten metal\n2. Drilling — alloy of copper and tin\n3. Ceramics — objects made of fired clay\n4. Microlith — small stone insert in a composite tool"
+    },
+    "options": [
+      {
+        "ru": "сплав меди с оловом",
+        "kk": "мыс пен қалайы қорытпасы",
+        "en": "alloy of copper and tin"
+      },
+      {
+        "ru": "приспособление для придания расплаву очертаний предмета",
+        "kk": "балқымаға бұйымның пішінін беретін жабдық",
+        "en": "device that shapes molten metal"
+      },
+      {
+        "ru": "изделия из обожжённой глины",
+        "kk": "күйдірілген саздан жасалған бұйымдар",
+        "en": "objects made of fired clay"
+      },
+      {
+        "ru": "миниатюрная каменная вставка в составное орудие",
+        "kk": "құрама құралға салынатын ұсақ тас",
+        "en": "small stone insert in a composite tool"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сверление — получение отверстия вращением инструмента\nБронза — сплав меди с оловом",
+      "kk": "Бұрғылау — құралды айналдырып тесік жасау\nҚола — мыс пен қалайы қорытпасы",
+      "en": "Drilling — making a hole by rotating a tool\nBronze — alloy of copper and tin"
+    }
+  }
+]

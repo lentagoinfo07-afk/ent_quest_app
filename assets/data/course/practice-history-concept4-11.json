@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept4-11-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. 04.10.1957\n2. 28.02.1989",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. 04.10.1957\n2. 28.02.1989",
+      "en": "Which descriptions match these entries in order?\n1. 04.10.1957\n2. 28.02.1989"
+    },
+    "options": [
+      {
+        "ru": "запуск первого искусственного спутника Земли / создание движения «Невада–Семей»",
+        "kk": "Жердің алғашқы жасанды серігінің ұшырылуы / «Невада–Семей» қозғалысының құрылуы",
+        "en": "launch of the first artificial Earth satellite / creation of the Nevada–Semey movement"
+      },
+      {
+        "ru": "первый полёт человека в космос / создание движения «Невада–Семей»",
+        "kk": "адамның ғарышқа алғаш ұшуы / «Невада–Семей» қозғалысының құрылуы",
+        "en": "first human spaceflight / creation of the Nevada–Semey movement"
+      },
+      {
+        "ru": "создание движения «Невада–Семей» / запуск первого искусственного спутника Земли",
+        "kk": "«Невада–Семей» қозғалысының құрылуы / Жердің алғашқы жасанды серігінің ұшырылуы",
+        "en": "creation of the Nevada–Semey movement / launch of the first artificial Earth satellite"
+      },
+      {
+        "ru": "запуск первого искусственного спутника Земли / закрытие Семипалатинского полигона",
+        "kk": "Жердің алғашқы жасанды серігінің ұшырылуы / Семей полигонының жабылуы",
+        "en": "launch of the first artificial Earth satellite / closure of the Semipalatinsk test site"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "04.10.1957 — запуск первого искусственного спутника Земли\n28.02.1989 — создание движения «Невада–Семей»",
+      "kk": "04.10.1957 — Жердің алғашқы жасанды серігінің ұшырылуы\n28.02.1989 — «Невада–Семей» қозғалысының құрылуы",
+      "en": "04.10.1957 — launch of the first artificial Earth satellite\n28.02.1989 — creation of the Nevada–Semey movement"
+    }
+  },
+  {
+    "id": "practice-history-concept4-11-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. 12.04.1961\n2. 25.10.1990",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. 12.04.1961\n2. 25.10.1990",
+      "en": "Which descriptions match these entries in order?\n1. 12.04.1961\n2. 25.10.1990"
+    },
+    "options": [
+      {
+        "ru": "первый полёт человека в космос / принятие Декларации о государственном суверенитете",
+        "kk": "адамның ғарышқа алғаш ұшуы / Мемлекеттік егемендік туралы декларацияның қабылдануы",
+        "en": "first human spaceflight / adoption of the Declaration of State Sovereignty"
+      },
+      {
+        "ru": "создание движения «Невада–Семей» / принятие Декларации о государственном суверенитете",
+        "kk": "«Невада–Семей» қозғалысының құрылуы / Мемлекеттік егемендік туралы декларацияның қабылдануы",
+        "en": "creation of the Nevada–Semey movement / adoption of the Declaration of State Sovereignty"
+      },
+      {
+        "ru": "принятие Декларации о государственном суверенитете / первый полёт человека в космос",
+        "kk": "Мемлекеттік егемендік туралы декларацияның қабылдануы / адамның ғарышқа алғаш ұшуы",
+        "en": "adoption of the Declaration of State Sovereignty / first human spaceflight"
+      },
+      {
+        "ru": "первый полёт человека в космос / запуск первого искусственного спутника Земли",
+        "kk": "адамның ғарышқа алғаш ұшуы / Жердің алғашқы жасанды серігінің ұшырылуы",
+        "en": "first human spaceflight / launch of the first artificial Earth satellite"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "12.04.1961 — первый полёт человека в космос\n25.10.1990 — принятие Декларации о государственном суверенитете",
+      "kk": "12.04.1961 — адамның ғарышқа алғаш ұшуы\n25.10.1990 — Мемлекеттік егемендік туралы декларацияның қабылдануы",
+      "en": "12.04.1961 — first human spaceflight\n25.10.1990 — adoption of the Declaration of State Sovereignty"
+    }
+  },
+  {
+    "id": "practice-history-concept4-11-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. 28.02.1989\n2. 29.08.1991",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. 28.02.1989\n2. 29.08.1991",
+      "en": "Which descriptions match these entries in order?\n1. 28.02.1989\n2. 29.08.1991"
+    },
+    "options": [
+      {
+        "ru": "создание движения «Невада–Семей» / закрытие Семипалатинского полигона",
+        "kk": "«Невада–Семей» қозғалысының құрылуы / Семей полигонының жабылуы",
+        "en": "creation of the Nevada–Semey movement / closure of the Semipalatinsk test site"
+      },
+      {
+        "ru": "принятие Декларации о государственном суверенитете / закрытие Семипалатинского полигона",
+        "kk": "Мемлекеттік егемендік туралы декларацияның қабылдануы / Семей полигонының жабылуы",
+        "en": "adoption of the Declaration of State Sovereignty / closure of the Semipalatinsk test site"
+      },
+      {
+        "ru": "закрытие Семипалатинского полигона / создание движения «Невада–Семей»",
+        "kk": "Семей полигонының жабылуы / «Невада–Семей» қозғалысының құрылуы",
+        "en": "closure of the Semipalatinsk test site / creation of the Nevada–Semey movement"
+      },
+      {
+        "ru": "создание движения «Невада–Семей» / первый полёт человека в космос",
+        "kk": "«Невада–Семей» қозғалысының құрылуы / адамның ғарышқа алғаш ұшуы",
+        "en": "creation of the Nevada–Semey movement / first human spaceflight"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "28.02.1989 — создание движения «Невада–Семей»\n29.08.1991 — закрытие Семипалатинского полигона",
+      "kk": "28.02.1989 — «Невада–Семей» қозғалысының құрылуы\n29.08.1991 — Семей полигонының жабылуы",
+      "en": "28.02.1989 — creation of the Nevada–Semey movement\n29.08.1991 — closure of the Semipalatinsk test site"
+    }
+  },
+  {
+    "id": "practice-history-concept4-11-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. 25.10.1990\n2. 04.10.1957",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. 25.10.1990\n2. 04.10.1957",
+      "en": "Which descriptions match these entries in order?\n1. 25.10.1990\n2. 04.10.1957"
+    },
+    "options": [
+      {
+        "ru": "принятие Декларации о государственном суверенитете / запуск первого искусственного спутника Земли",
+        "kk": "Мемлекеттік егемендік туралы декларацияның қабылдануы / Жердің алғашқы жасанды серігінің ұшырылуы",
+        "en": "adoption of the Declaration of State Sovereignty / launch of the first artificial Earth satellite"
+      },
+      {
+        "ru": "закрытие Семипалатинского полигона / запуск первого искусственного спутника Земли",
+        "kk": "Семей полигонының жабылуы / Жердің алғашқы жасанды серігінің ұшырылуы",
+        "en": "closure of the Semipalatinsk test site / launch of the first artificial Earth satellite"
+      },
+      {
+        "ru": "запуск первого искусственного спутника Земли / принятие Декларации о государственном суверенитете",
+        "kk": "Жердің алғашқы жасанды серігінің ұшырылуы / Мемлекеттік егемендік туралы декларацияның қабылдануы",
+        "en": "launch of the first artificial Earth satellite / adoption of the Declaration of State Sovereignty"
+      },
+      {
+        "ru": "принятие Декларации о государственном суверенитете / создание движения «Невада–Семей»",
+        "kk": "Мемлекеттік егемендік туралы декларацияның қабылдануы / «Невада–Семей» қозғалысының құрылуы",
+        "en": "adoption of the Declaration of State Sovereignty / creation of the Nevada–Semey movement"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "25.10.1990 — принятие Декларации о государственном суверенитете\n04.10.1957 — запуск первого искусственного спутника Земли",
+      "kk": "25.10.1990 — Мемлекеттік егемендік туралы декларацияның қабылдануы\n04.10.1957 — Жердің алғашқы жасанды серігінің ұшырылуы",
+      "en": "25.10.1990 — adoption of the Declaration of State Sovereignty\n04.10.1957 — launch of the first artificial Earth satellite"
+    }
+  },
+  {
+    "id": "practice-history-concept4-11-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. 29.08.1991\n2. 12.04.1961",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. 29.08.1991\n2. 12.04.1961",
+      "en": "Which descriptions match these entries in order?\n1. 29.08.1991\n2. 12.04.1961"
+    },
+    "options": [
+      {
+        "ru": "закрытие Семипалатинского полигона / первый полёт человека в космос",
+        "kk": "Семей полигонының жабылуы / адамның ғарышқа алғаш ұшуы",
+        "en": "closure of the Semipalatinsk test site / first human spaceflight"
+      },
+      {
+        "ru": "первый полёт человека в космос / закрытие Семипалатинского полигона",
+        "kk": "адамның ғарышқа алғаш ұшуы / Семей полигонының жабылуы",
+        "en": "first human spaceflight / closure of the Semipalatinsk test site"
+      },
+      {
+        "ru": "запуск первого искусственного спутника Земли / первый полёт человека в космос",
+        "kk": "Жердің алғашқы жасанды серігінің ұшырылуы / адамның ғарышқа алғаш ұшуы",
+        "en": "launch of the first artificial Earth satellite / first human spaceflight"
+      },
+      {
+        "ru": "закрытие Семипалатинского полигона / принятие Декларации о государственном суверенитете",
+        "kk": "Семей полигонының жабылуы / Мемлекеттік егемендік туралы декларацияның қабылдануы",
+        "en": "closure of the Semipalatinsk test site / adoption of the Declaration of State Sovereignty"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "29.08.1991 — закрытие Семипалатинского полигона\n12.04.1961 — первый полёт человека в космос",
+      "kk": "29.08.1991 — Семей полигонының жабылуы\n12.04.1961 — адамның ғарышқа алғаш ұшуы",
+      "en": "29.08.1991 — closure of the Semipalatinsk test site\n12.04.1961 — first human spaceflight"
+    }
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-11-20-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян / Маршрут у реки». О чём участники опроса ещё не знали?",
+      "kk": "«Тұқым жәрмеңкесі / Өзен бойындағы бағыт». Сауалнамаға қатысқандар нені әлі білмеді?",
+      "en": "«Seed fair / Riverside trail». Which proposal was unknown to respondents?"
+    },
+    "options": [
+      {
+        "ru": "общая тетрадь",
+        "kk": "ортақ дәптер",
+        "en": "a shared notebook"
+      },
+      {
+        "ru": "штамп на каждом конверте",
+        "kk": "әр қалтадағы мөр",
+        "en": "a stamp on each envelope"
+      },
+      {
+        "ru": "карта у старта",
+        "kk": "бастапқы нүктедегі карта",
+        "en": "a map at the start"
+      },
+      {
+        "ru": "стрелки на развилке",
+        "kk": "жол айрығындағы бағыттауыштар",
+        "en": "arrows at the fork"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Отзывы касались первого предложения «карта у старта». Позднее добавили «стрелки на развилке».",
+      "kk": "Пікірлер алғашқы «бастапқы нүктедегі карта» ұсынысына қатысты. Кейін «жол айрығындағы бағыттауыштар» қосылды.",
+      "en": "Comments concerned “a map at the start”. Later the team added “arrows at the fork”."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян / Маршрут у реки",
+        "kk": "Тұқым жәрмеңкесі / Өзен бойындағы бағыт",
+        "en": "Seed fair / Riverside trail"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Ярмарка семян». При обмене семенами терялись сведения о годе сбора. В графе «Было» значится «общая тетрадь», а в графе «Стало» — «штамп на каждом конверте». Команда вела учёт по показателю «конверты без года сбора». Число случаев за первую неделю — 17, за вторую — 8. На полях есть ещё одна пометка. На ярмарку пришло меньше новых участников.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Здесь предложили сразу два решения. Первое — карта у старта. Второе — стрелки на развилке. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Тұқым жәрмеңкесі». Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. «Бұрын» деген бағанда «ортақ дәптер», ал «Қазір» деген бағанда «әр қалтадағы мөр» деп жазылған. Топ «жылы жазылмаған қалталар» деген көрсеткішті есепке алған. Алғашқы аптада 17 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жәрмеңкеге жаңадан келгендер азайды.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы нүктедегі карта. Екіншісі — жол айрығындағы бағыттауыштар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Seed fair”. During seed swaps the harvest year was often lost. The original approach was “a shared notebook”. Its replacement was “a stamp on each envelope”. The team tracked the indicator “envelopes without harvest years”. They counted 17 cases in the first week and 8 in the next. One further note appears in the margin. Fewer first-time participants attended the fair.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. Two solutions were proposed. The first was a map at the start. The second was arrows at the fork. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-20-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян / Маршрут у реки». Сколько отзывов лежало в папке?",
+      "kk": "«Тұқым жәрмеңкесі / Өзен бойындағы бағыт». Бумада қанша пікір болды?",
+      "en": "«Seed fair / Riverside trail». How many comments were in the file?"
+    },
+    "options": [
+      {
+        "ru": "25",
+        "kk": "25",
+        "en": "25"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 17 / 8 / 7",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 17 / 8 / 7",
+      "en": "First week / second week / comments — 17 / 8 / 7"
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян / Маршрут у реки",
+        "kk": "Тұқым жәрмеңкесі / Өзен бойындағы бағыт",
+        "en": "Seed fair / Riverside trail"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Ярмарка семян». При обмене семенами терялись сведения о годе сбора. В графе «Было» значится «общая тетрадь», а в графе «Стало» — «штамп на каждом конверте». Команда вела учёт по показателю «конверты без года сбора». Число случаев за первую неделю — 17, за вторую — 8. На полях есть ещё одна пометка. На ярмарку пришло меньше новых участников.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Здесь предложили сразу два решения. Первое — карта у старта. Второе — стрелки на развилке. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Тұқым жәрмеңкесі». Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. «Бұрын» деген бағанда «ортақ дәптер», ал «Қазір» деген бағанда «әр қалтадағы мөр» деп жазылған. Топ «жылы жазылмаған қалталар» деген көрсеткішті есепке алған. Алғашқы аптада 17 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жәрмеңкеге жаңадан келгендер азайды.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы нүктедегі карта. Екіншісі — жол айрығындағы бағыттауыштар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Seed fair”. During seed swaps the harvest year was often lost. The original approach was “a shared notebook”. Its replacement was “a stamp on each envelope”. The team tracked the indicator “envelopes without harvest years”. They counted 17 cases in the first week and 8 in the next. One further note appears in the margin. Fewer first-time participants attended the fair.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. Two solutions were proposed. The first was a map at the start. The second was arrows at the fork. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-20-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян / Маршрут у реки». Что считали каждую неделю?",
+      "kk": "«Тұқым жәрмеңкесі / Өзен бойындағы бағыт». Апта сайын нені есептеген?",
+      "en": "«Seed fair / Riverside trail». What did the team count each week?"
+    },
+    "options": [
+      {
+        "ru": "находки мусора у воды",
+        "kk": "су маңынан табылған қоқыс",
+        "en": "pieces of litter near water"
+      },
+      {
+        "ru": "неверные повороты",
+        "kk": "қате бұрылыстар",
+        "en": "wrong turns"
+      },
+      {
+        "ru": "поиски дольше десяти минут",
+        "kk": "он минуттан асқан іздеу",
+        "en": "searches over ten minutes"
+      },
+      {
+        "ru": "конверты без года сбора",
+        "kk": "жылы жазылмаған қалталар",
+        "en": "envelopes without harvest years"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "В первом отчёте указан показатель «конверты без года сбора».",
+      "kk": "Алғашқы есепте «жылы жазылмаған қалталар» көрсеткіші берілген.",
+      "en": "The first report specifies “envelopes without harvest years”."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян / Маршрут у реки",
+        "kk": "Тұқым жәрмеңкесі / Өзен бойындағы бағыт",
+        "en": "Seed fair / Riverside trail"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Ярмарка семян». При обмене семенами терялись сведения о годе сбора. В графе «Было» значится «общая тетрадь», а в графе «Стало» — «штамп на каждом конверте». Команда вела учёт по показателю «конверты без года сбора». Число случаев за первую неделю — 17, за вторую — 8. На полях есть ещё одна пометка. На ярмарку пришло меньше новых участников.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Здесь предложили сразу два решения. Первое — карта у старта. Второе — стрелки на развилке. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Тұқым жәрмеңкесі». Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. «Бұрын» деген бағанда «ортақ дәптер», ал «Қазір» деген бағанда «әр қалтадағы мөр» деп жазылған. Топ «жылы жазылмаған қалталар» деген көрсеткішті есепке алған. Алғашқы аптада 17 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жәрмеңкеге жаңадан келгендер азайды.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы нүктедегі карта. Екіншісі — жол айрығындағы бағыттауыштар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Seed fair”. During seed swaps the harvest year was often lost. The original approach was “a shared notebook”. Its replacement was “a stamp on each envelope”. The team tracked the indicator “envelopes without harvest years”. They counted 17 cases in the first week and 8 in the next. One further note appears in the margin. Fewer first-time participants attended the fair.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. Two solutions were proposed. The first was a map at the start. The second was arrows at the fork. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-20-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян / Маршрут у реки». Зачем автор оставляет место рядом с итогами?",
+      "kk": "«Тұқым жәрмеңкесі / Өзен бойындағы бағыт». Автор қорытындының қасына неге бос орын қалдырады?",
+      "en": "«Seed fair / Riverside trail». Why leave space beside the results?"
+    },
+    "options": [
+      {
+        "ru": "Для списка участников",
+        "kk": "Қатысушылар тізімі үшін",
+        "en": "To list participants"
+      },
+      {
+        "ru": "Для подписи фотографа",
+        "kk": "Фотографтың қолы үшін",
+        "en": "For a photographer’s signature"
+      },
+      {
+        "ru": "Для рейтинга команд",
+        "kk": "Топтар рейтингі үшін",
+        "en": "To rank the teams"
+      },
+      {
+        "ru": "Для продолжения проверки",
+        "kk": "Тексеруді жалғастыру үшін",
+        "en": "To continue the investigation"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Обе строки содержат предложения по проверке.",
+      "kk": "Екі жолда да тексеру ұсыныстары бар.",
+      "en": "Both lines suggest further tests."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян / Маршрут у реки",
+        "kk": "Тұқым жәрмеңкесі / Өзен бойындағы бағыт",
+        "en": "Seed fair / Riverside trail"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Ярмарка семян». При обмене семенами терялись сведения о годе сбора. В графе «Было» значится «общая тетрадь», а в графе «Стало» — «штамп на каждом конверте». Команда вела учёт по показателю «конверты без года сбора». Число случаев за первую неделю — 17, за вторую — 8. На полях есть ещё одна пометка. На ярмарку пришло меньше новых участников.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Здесь предложили сразу два решения. Первое — карта у старта. Второе — стрелки на развилке. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Тұқым жәрмеңкесі». Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. «Бұрын» деген бағанда «ортақ дәптер», ал «Қазір» деген бағанда «әр қалтадағы мөр» деп жазылған. Топ «жылы жазылмаған қалталар» деген көрсеткішті есепке алған. Алғашқы аптада 17 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жәрмеңкеге жаңадан келгендер азайды.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы нүктедегі карта. Екіншісі — жол айрығындағы бағыттауыштар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Seed fair”. During seed swaps the harvest year was often lost. The original approach was “a shared notebook”. Its replacement was “a stamp on each envelope”. The team tracked the indicator “envelopes without harvest years”. They counted 17 cases in the first week and 8 in the next. One further note appears in the margin. Fewer first-time participants attended the fair.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. Two solutions were proposed. The first was a map at the start. The second was arrows at the fork. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-20-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян / Маршрут у реки». Зачем учитель предложил обменяться папками?",
+      "kk": "«Тұқым жәрмеңкесі / Өзен бойындағы бағыт». Мұғалім бумаларды алмастыруды не үшін ұсынды?",
+      "en": "«Seed fair / Riverside trail». Why did the teacher suggest exchanging folders?"
+    },
+    "options": [
+      {
+        "ru": "Для подсчёта гостей",
+        "kk": "Қонақтарды санау үшін",
+        "en": "To count visitors"
+      },
+      {
+        "ru": "Для исправления даты",
+        "kk": "Күнді түзету үшін",
+        "en": "To correct a date"
+      },
+      {
+        "ru": "Для выбора победителя",
+        "kk": "Жеңімпазды таңдау үшін",
+        "en": "To select a winner"
+      },
+      {
+        "ru": "Чтобы проверить общую оценку по двум отчётам",
+        "kk": "Жалпы бағаны екі есеппен тексеру үшін",
+        "en": "To test the claim against both reports"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Нужно было оценить фразу об успехе.",
+      "kk": "Табыс туралы сөйлемді бағалау қажет болды.",
+      "en": "The class had to evaluate a claim of success."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян / Маршрут у реки",
+        "kk": "Тұқым жәрмеңкесі / Өзен бойындағы бағыт",
+        "en": "Seed fair / Riverside trail"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Ярмарка семян». При обмене семенами терялись сведения о годе сбора. В графе «Было» значится «общая тетрадь», а в графе «Стало» — «штамп на каждом конверте». Команда вела учёт по показателю «конверты без года сбора». Число случаев за первую неделю — 17, за вторую — 8. На полях есть ещё одна пометка. На ярмарку пришло меньше новых участников.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. Здесь предложили сразу два решения. Первое — карта у старта. Второе — стрелки на развилке. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Тұқым жәрмеңкесі». Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. «Бұрын» деген бағанда «ортақ дәптер», ал «Қазір» деген бағанда «әр қалтадағы мөр» деп жазылған. Топ «жылы жазылмаған қалталар» деген көрсеткішті есепке алған. Алғашқы аптада 17 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жәрмеңкеге жаңадан келгендер азайды.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы нүктедегі карта. Екіншісі — жол айрығындағы бағыттауыштар. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Seed fair”. During seed swaps the harvest year was often lost. The original approach was “a shared notebook”. Its replacement was “a stamp on each envelope”. The team tracked the indicator “envelopes without harvest years”. They counted 17 cases in the first week and 8 in the next. One further note appears in the margin. Fewer first-time participants attended the fair.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. Two solutions were proposed. The first was a map at the start. The second was arrows at the fork. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

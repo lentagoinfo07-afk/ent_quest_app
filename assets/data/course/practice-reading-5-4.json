@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-5-4-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Табылған заттар бөлімі». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«Lost property desk». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "хранение по дате",
+        "kk": "күн бойынша сақтау",
+        "en": "storage by date"
+      },
+      {
+        "ru": "личные заметки",
+        "kk": "жеке жазбалар",
+        "en": "personal notes"
+      },
+      {
+        "ru": "общий словарь группы",
+        "kk": "топтың ортақ сөздігі",
+        "en": "a shared glossary"
+      },
+      {
+        "ru": "распределение по типу вещи",
+        "kk": "зат түріне қарай бөлу",
+        "en": "grouping by item type"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — распределение по типу вещи. Второй сотрудник стал помогать в часы пик.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (зат түріне қарай бөлу). Қарбалас уақытта екінші қызметкер көмектесе бастады.",
+      "en": "The writers wanted everyone to adopt grouping by item type. Another employee began helping at peak times."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок · Письма в редакцию",
+        "kk": "Табылған заттар бөлімі · Редакцияға хаттар",
+        "en": "Lost property desk · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Бюро находок», описана такая ситуация. Посетители долго ждали, пока отыщется их вещь. Прежнее решение (хранение по дате) заменили новым (распределение по типу вещи). В отчёте показатель «поиски дольше десяти минут» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Второй сотрудник стал помогать в часы пик.\n\nВторое письмо пришло из проекта «Кружок перевода». Один термин переводили по-разному в соседних главах. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (личные заметки), во второй опробовали новый (общий словарь группы). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «расхождения в терминах» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Табылған заттар бөлімі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Адамдар өз заты табылғанша ұзақ күтетін. Бұрынғы шешімнің (күн бойынша сақтау) орнына жаңа тәсіл енгізілді (зат түріне қарай бөлу). Есепте «он минуттан асқан іздеу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Қарбалас уақытта екінші қызметкер көмектесе бастады.\n\nЕкінші хат «Аударма үйірмесі» жобасынан келді. Көршілес тарауларда бір термин әртүрлі аударылатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (жеке жазбалар), ал екінші топ жаңа нұсқаны сынады (топтың ортақ сөздігі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «терминдердегі алшақтық» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Lost property desk”, described a problem. Visitors waited a long time for staff to locate their belongings. The club replaced storage by date with grouping by item type. The reported figure for “searches over ten minutes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Another employee began helping at peak times.\n\nThe second letter came from “Translation club”. The same term was translated differently in adjacent chapters. This team tested things differently. For one week they compared two approaches side by side. One group used personal notes while the other tried a shared glossary. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “terminology inconsistencies” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-4-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». О какой проблеме написали во втором письме?",
+      "kk": "«Табылған заттар бөлімі». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«Lost property desk». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Посетители долго ждали, пока отыщется их вещь.",
+        "kk": "Адамдар өз заты табылғанша ұзақ күтетін.",
+        "en": "Visitors waited a long time for staff to locate their belongings."
+      },
+      {
+        "ru": "Дежурные иногда поливали одни и те же грядки дважды.",
+        "kk": "Кезекшілер кейде бір жүйекті екі рет суаратын.",
+        "en": "Monitors sometimes watered the same beds twice."
+      },
+      {
+        "ru": "Участники прогулок оставляли мусор у родника.",
+        "kk": "Серуенге шыққандар бұлақ маңында қоқыс қалдыратын.",
+        "en": "Walkers left litter near the spring."
+      },
+      {
+        "ru": "Один термин переводили по-разному в соседних главах.",
+        "kk": "Көршілес тарауларда бір термин әртүрлі аударылатын.",
+        "en": "The same term was translated differently in adjacent chapters."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Один термин переводили по-разному в соседних главах.",
+      "kk": "Көршілес тарауларда бір термин әртүрлі аударылатын.",
+      "en": "The same term was translated differently in adjacent chapters."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок · Письма в редакцию",
+        "kk": "Табылған заттар бөлімі · Редакцияға хаттар",
+        "en": "Lost property desk · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Бюро находок», описана такая ситуация. Посетители долго ждали, пока отыщется их вещь. Прежнее решение (хранение по дате) заменили новым (распределение по типу вещи). В отчёте показатель «поиски дольше десяти минут» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Второй сотрудник стал помогать в часы пик.\n\nВторое письмо пришло из проекта «Кружок перевода». Один термин переводили по-разному в соседних главах. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (личные заметки), во второй опробовали новый (общий словарь группы). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «расхождения в терминах» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Табылған заттар бөлімі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Адамдар өз заты табылғанша ұзақ күтетін. Бұрынғы шешімнің (күн бойынша сақтау) орнына жаңа тәсіл енгізілді (зат түріне қарай бөлу). Есепте «он минуттан асқан іздеу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Қарбалас уақытта екінші қызметкер көмектесе бастады.\n\nЕкінші хат «Аударма үйірмесі» жобасынан келді. Көршілес тарауларда бір термин әртүрлі аударылатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (жеке жазбалар), ал екінші топ жаңа нұсқаны сынады (топтың ортақ сөздігі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «терминдердегі алшақтық» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Lost property desk”, described a problem. Visitors waited a long time for staff to locate their belongings. The club replaced storage by date with grouping by item type. The reported figure for “searches over ten minutes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Another employee began helping at peak times.\n\nThe second letter came from “Translation club”. The same term was translated differently in adjacent chapters. This team tested things differently. For one week they compared two approaches side by side. One group used personal notes while the other tried a shared glossary. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “terminology inconsistencies” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-4-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Табылған заттар бөлімі». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«Lost property desk». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "распределение по типу вещи",
+        "kk": "зат түріне қарай бөлу",
+        "en": "grouping by item type"
+      },
+      {
+        "ru": "хранение по дате",
+        "kk": "күн бойынша сақтау",
+        "en": "storage by date"
+      },
+      {
+        "ru": "личные заметки",
+        "kk": "жеке жазбалар",
+        "en": "personal notes"
+      },
+      {
+        "ru": "общий словарь группы",
+        "kk": "топтың ортақ сөздігі",
+        "en": "a shared glossary"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — общий словарь группы.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (топтың ортақ сөздігі).",
+      "en": "After the exchange group one used a shared glossary."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок · Письма в редакцию",
+        "kk": "Табылған заттар бөлімі · Редакцияға хаттар",
+        "en": "Lost property desk · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Бюро находок», описана такая ситуация. Посетители долго ждали, пока отыщется их вещь. Прежнее решение (хранение по дате) заменили новым (распределение по типу вещи). В отчёте показатель «поиски дольше десяти минут» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Второй сотрудник стал помогать в часы пик.\n\nВторое письмо пришло из проекта «Кружок перевода». Один термин переводили по-разному в соседних главах. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (личные заметки), во второй опробовали новый (общий словарь группы). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «расхождения в терминах» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Табылған заттар бөлімі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Адамдар өз заты табылғанша ұзақ күтетін. Бұрынғы шешімнің (күн бойынша сақтау) орнына жаңа тәсіл енгізілді (зат түріне қарай бөлу). Есепте «он минуттан асқан іздеу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Қарбалас уақытта екінші қызметкер көмектесе бастады.\n\nЕкінші хат «Аударма үйірмесі» жобасынан келді. Көршілес тарауларда бір термин әртүрлі аударылатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (жеке жазбалар), ал екінші топ жаңа нұсқаны сынады (топтың ортақ сөздігі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «терминдердегі алшақтық» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Lost property desk”, described a problem. Visitors waited a long time for staff to locate their belongings. The club replaced storage by date with grouping by item type. The reported figure for “searches over ten minutes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Another employee began helping at peak times.\n\nThe second letter came from “Translation club”. The same term was translated differently in adjacent chapters. This team tested things differently. For one week they compared two approaches side by side. One group used personal notes while the other tried a shared glossary. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “terminology inconsistencies” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-4-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». Что ограничивает вывод из второго письма?",
+      "kk": "«Табылған заттар бөлімі». Екінші хаттың қорытындысын не шектейді?",
+      "en": "«Lost property desk». What limits the conclusion of the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Пропажа данных",
+        "kk": "Деректер жоғалды",
+        "en": "Missing records"
+      },
+      {
+        "ru": "Отказ публиковать",
+        "kk": "Жариялаудан бас тарту",
+        "en": "Refusal to publish"
+      },
+      {
+        "ru": "Отсутствие сравнения",
+        "kk": "Салыстыру жоқ",
+        "en": "No comparison"
+      },
+      {
+        "ru": "Короткий период проверки",
+        "kk": "Сынақтың қысқа мерзімі",
+        "en": "Short observation period"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Две недели не показывают, сохранится ли результат через месяц.",
+      "kk": "Екі аптадан бір айдан кейінгі нәтиже анықталмайды.",
+      "en": "Two weeks do not establish whether the effect will last a month."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок · Письма в редакцию",
+        "kk": "Табылған заттар бөлімі · Редакцияға хаттар",
+        "en": "Lost property desk · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Бюро находок», описана такая ситуация. Посетители долго ждали, пока отыщется их вещь. Прежнее решение (хранение по дате) заменили новым (распределение по типу вещи). В отчёте показатель «поиски дольше десяти минут» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Второй сотрудник стал помогать в часы пик.\n\nВторое письмо пришло из проекта «Кружок перевода». Один термин переводили по-разному в соседних главах. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (личные заметки), во второй опробовали новый (общий словарь группы). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «расхождения в терминах» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Табылған заттар бөлімі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Адамдар өз заты табылғанша ұзақ күтетін. Бұрынғы шешімнің (күн бойынша сақтау) орнына жаңа тәсіл енгізілді (зат түріне қарай бөлу). Есепте «он минуттан асқан іздеу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Қарбалас уақытта екінші қызметкер көмектесе бастады.\n\nЕкінші хат «Аударма үйірмесі» жобасынан келді. Көршілес тарауларда бір термин әртүрлі аударылатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (жеке жазбалар), ал екінші топ жаңа нұсқаны сынады (топтың ортақ сөздігі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «терминдердегі алшақтық» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Lost property desk”, described a problem. Visitors waited a long time for staff to locate their belongings. The club replaced storage by date with grouping by item type. The reported figure for “searches over ten minutes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Another employee began helping at peak times.\n\nThe second letter came from “Translation club”. The same term was translated differently in adjacent chapters. This team tested things differently. For one week they compared two approaches side by side. One group used personal notes while the other tried a shared glossary. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “terminology inconsistencies” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-4-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Табылған заттар бөлімі». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«Lost property desk». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "география заказов",
+        "kk": "тапсырыстар аумағы",
+        "en": "delivery area"
+      },
+      {
+        "ru": "опыт посетителей",
+        "kk": "келушілер тәжірибесі",
+        "en": "visitor experience"
+      },
+      {
+        "ru": "график уборки",
+        "kk": "тазалау кестесі",
+        "en": "cleaning schedule"
+      },
+      {
+        "ru": "число сотрудников",
+        "kk": "қызметкерлер саны",
+        "en": "staff numbers"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Второй сотрудник стал помогать в часы пик.",
+      "kk": "Қарбалас уақытта екінші қызметкер көмектесе бастады.",
+      "en": "Another employee began helping at peak times."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок · Письма в редакцию",
+        "kk": "Табылған заттар бөлімі · Редакцияға хаттар",
+        "en": "Lost property desk · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Бюро находок», описана такая ситуация. Посетители долго ждали, пока отыщется их вещь. Прежнее решение (хранение по дате) заменили новым (распределение по типу вещи). В отчёте показатель «поиски дольше десяти минут» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Второй сотрудник стал помогать в часы пик.\n\nВторое письмо пришло из проекта «Кружок перевода». Один термин переводили по-разному в соседних главах. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (личные заметки), во второй опробовали новый (общий словарь группы). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «расхождения в терминах» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Табылған заттар бөлімі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Адамдар өз заты табылғанша ұзақ күтетін. Бұрынғы шешімнің (күн бойынша сақтау) орнына жаңа тәсіл енгізілді (зат түріне қарай бөлу). Есепте «он минуттан асқан іздеу» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Қарбалас уақытта екінші қызметкер көмектесе бастады.\n\nЕкінші хат «Аударма үйірмесі» жобасынан келді. Көршілес тарауларда бір термин әртүрлі аударылатын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (жеке жазбалар), ал екінші топ жаңа нұсқаны сынады (топтың ортақ сөздігі). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «терминдердегі алшақтық» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “Lost property desk”, described a problem. Visitors waited a long time for staff to locate their belongings. The club replaced storage by date with grouping by item type. The reported figure for “searches over ten minutes” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Another employee began helping at peak times.\n\nThe second letter came from “Translation club”. The same term was translated differently in adjacent chapters. This team tested things differently. For one week they compared two approaches side by side. One group used personal notes while the other tried a shared glossary. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “terminology inconsistencies” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

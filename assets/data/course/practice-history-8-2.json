@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-8-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке. Выберите две позиции в порядке описаний.\n1. Группа обследовала местность и нанесла памятник на карту.\n2. Слои раскрыли, находки сняли на месте.",
+      "kk": "Сарыарқа экспедициясы. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. Топ жер бетін қарап, ескерткішті картаға түсірді.\n2. Қабаттарды ашып, заттарды орнында суретке түсірді.",
+      "en": "Saryarka expedition. Select the two labels in the order described.\n1. The team mapped the site.\n2. Layers were exposed and photographed."
+    },
+    "options": [
+      {
+        "ru": "Разведка / Раскопки",
+        "kk": "Барлау / Қазба",
+        "en": "Survey / Excavation"
+      },
+      {
+        "ru": "Разведка / Сопоставление",
+        "kk": "Барлау / Салыстыру",
+        "en": "Survey / Comparison"
+      },
+      {
+        "ru": "Раскопки / Разведка",
+        "kk": "Қазба / Барлау",
+        "en": "Excavation / Survey"
+      },
+      {
+        "ru": "Публикация / Раскопки",
+        "kk": "Жариялау / Қазба",
+        "en": "Publication / Excavation"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Разведка — Группа обследовала местность и нанесла памятник на карту.\nРаскопки — Слои раскрыли, находки сняли на месте.",
+      "kk": "Барлау — Топ жер бетін қарап, ескерткішті картаға түсірді.\nҚазба — Қабаттарды ашып, заттарды орнында суретке түсірді.",
+      "en": "Survey — The team mapped the site.\nExcavation — Layers were exposed and photographed."
+    },
+    "context": {
+      "title": {
+        "kk": "Сарыарқа экспедициясы",
+        "ru": "Экспедиция в Сарыарке",
+        "en": "Saryarka expedition"
+      },
+      "body": {
+        "kk": "Сарыарқадағы экспедиция жұмысын төрт кезеңге бөліп қарастыр.\nБарлау — Топ жер бетін қарап, ескерткішті картаға түсірді.\nҚазба — Қабаттарды ашып, заттарды орнында суретке түсірді.\nСалыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\nЖариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.",
+        "ru": "Рассмотри четыре этапа экспедиции в Сарыарке.\nРазведка — Группа обследовала местность и нанесла памятник на карту.\nРаскопки — Слои раскрыли, находки сняли на месте.\nСопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\nПубликация — Выводы и чертежи вошли в статью.",
+        "en": "Consider four stages of a Saryarka expedition.\nSurvey — The team mapped the site.\nExcavation — Layers were exposed and photographed.\nComparison — Patterns were compared with Begazy-Dandybai examples.\nPublication — Findings and drawings appeared in a paper."
+      }
+    }
+  },
+  {
+    "id": "practice-history-8-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке. Выберите описания в порядке указанных позиций.\n1. Сопоставление\n2. Публикация",
+      "kk": "Сарыарқа экспедициясы. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. Салыстыру\n2. Жариялау",
+      "en": "Saryarka expedition. Match the descriptions in the given order.\n1. Comparison\n2. Publication"
+    },
+    "options": [
+      {
+        "ru": "Узор сосуда сопоставили с бегазы-дандыбаевскими образцами. / Выводы и чертежи вошли в статью.",
+        "kk": "Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды. / Зерттеу нәтижесі мен сызбалар мақалада берілді.",
+        "en": "Patterns were compared with Begazy-Dandybai examples. / Findings and drawings appeared in a paper."
+      },
+      {
+        "ru": "Узор сосуда сопоставили с бегазы-дандыбаевскими образцами. / Группа обследовала местность и нанесла памятник на карту.",
+        "kk": "Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды. / Топ жер бетін қарап, ескерткішті картаға түсірді.",
+        "en": "Patterns were compared with Begazy-Dandybai examples. / The team mapped the site."
+      },
+      {
+        "ru": "Выводы и чертежи вошли в статью. / Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.",
+        "kk": "Зерттеу нәтижесі мен сызбалар мақалада берілді. / Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.",
+        "en": "Findings and drawings appeared in a paper. / Patterns were compared with Begazy-Dandybai examples."
+      },
+      {
+        "ru": "Слои раскрыли, находки сняли на месте. / Выводы и чертежи вошли в статью.",
+        "kk": "Қабаттарды ашып, заттарды орнында суретке түсірді. / Зерттеу нәтижесі мен сызбалар мақалада берілді.",
+        "en": "Layers were exposed and photographed. / Findings and drawings appeared in a paper."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\nПубликация — Выводы и чертежи вошли в статью.",
+      "kk": "Салыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\nЖариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.",
+      "en": "Comparison — Patterns were compared with Begazy-Dandybai examples.\nPublication — Findings and drawings appeared in a paper."
+    },
+    "context": {
+      "title": {
+        "kk": "Сарыарқа экспедициясы",
+        "ru": "Экспедиция в Сарыарке",
+        "en": "Saryarka expedition"
+      },
+      "body": {
+        "kk": "Сарыарқадағы экспедиция жұмысын төрт кезеңге бөліп қарастыр.\nБарлау — Топ жер бетін қарап, ескерткішті картаға түсірді.\nҚазба — Қабаттарды ашып, заттарды орнында суретке түсірді.\nСалыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\nЖариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.",
+        "ru": "Рассмотри четыре этапа экспедиции в Сарыарке.\nРазведка — Группа обследовала местность и нанесла памятник на карту.\nРаскопки — Слои раскрыли, находки сняли на месте.\nСопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\nПубликация — Выводы и чертежи вошли в статью.",
+        "en": "Consider four stages of a Saryarka expedition.\nSurvey — The team mapped the site.\nExcavation — Layers were exposed and photographed.\nComparison — Patterns were compared with Begazy-Dandybai examples.\nPublication — Findings and drawings appeared in a paper."
+      }
+    }
+  }
+]

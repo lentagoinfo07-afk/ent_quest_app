@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-8-9-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда. Выберите две позиции в порядке описаний.\n1. Формируют дно и стенки.\n2. До нагрева уменьшается влажность.",
+      "kk": "Құмыра жасау тәжірибесі. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. Түбі мен қабырғасы жасалады.\n2. Отқа салмай тұрып ылғал азаяды.",
+      "en": "Making a pot. Select the two labels in the order described.\n1. The base and walls take shape.\n2. Moisture decreases before heating."
+    },
+    "options": [
+      {
+        "ru": "Лепка / Замешивание",
+        "kk": "Мүсіндеу / Илеу",
+        "en": "Shaping / Kneading"
+      },
+      {
+        "ru": "Сушка / Лепка",
+        "kk": "Кептіру / Мүсіндеу",
+        "en": "Drying / Shaping"
+      },
+      {
+        "ru": "Обжиг / Сушка",
+        "kk": "Күйдіру / Кептіру",
+        "en": "Firing / Drying"
+      },
+      {
+        "ru": "Лепка / Сушка",
+        "kk": "Мүсіндеу / Кептіру",
+        "en": "Shaping / Drying"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Лепка — Формируют дно и стенки.\nСушка — До нагрева уменьшается влажность.",
+      "kk": "Мүсіндеу — Түбі мен қабырғасы жасалады.\nКептіру — Отқа салмай тұрып ылғал азаяды.",
+      "en": "Shaping — The base and walls take shape.\nDrying — Moisture decreases before heating."
+    },
+    "context": {
+      "title": {
+        "kk": "Құмыра жасау тәжірибесі",
+        "ru": "Опыт изготовления сосуда",
+        "en": "Making a pot"
+      },
+      "body": {
+        "kk": "Илеу — Сазға су қосылады.\nМүсіндеу — Түбі мен қабырғасы жасалады.\nКептіру — Отқа салмай тұрып ылғал азаяды.\nКүйдіру — Қызудан ыдыс қатаяды.",
+        "ru": "Замешивание — В глину добавляют воду.\nЛепка — Формируют дно и стенки.\nСушка — До нагрева уменьшается влажность.\nОбжиг — От жара сосуд твердеет.",
+        "en": "Kneading — Water is added to clay.\nShaping — The base and walls take shape.\nDrying — Moisture decreases before heating.\nFiring — Heat hardens the vessel."
+      }
+    }
+  },
+  {
+    "id": "practice-history-8-9-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда. Выберите описания в порядке указанных позиций.\n1. Замешивание\n2. Обжиг",
+      "kk": "Құмыра жасау тәжірибесі. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. Илеу\n2. Күйдіру",
+      "en": "Making a pot. Match the descriptions in the given order.\n1. Kneading\n2. Firing"
+    },
+    "options": [
+      {
+        "ru": "В глину добавляют воду. / Формируют дно и стенки.",
+        "kk": "Сазға су қосылады. / Түбі мен қабырғасы жасалады.",
+        "en": "Water is added to clay. / The base and walls take shape."
+      },
+      {
+        "ru": "От жара сосуд твердеет. / В глину добавляют воду.",
+        "kk": "Қызудан ыдыс қатаяды. / Сазға су қосылады.",
+        "en": "Heat hardens the vessel. / Water is added to clay."
+      },
+      {
+        "ru": "До нагрева уменьшается влажность. / От жара сосуд твердеет.",
+        "kk": "Отқа салмай тұрып ылғал азаяды. / Қызудан ыдыс қатаяды.",
+        "en": "Moisture decreases before heating. / Heat hardens the vessel."
+      },
+      {
+        "ru": "В глину добавляют воду. / От жара сосуд твердеет.",
+        "kk": "Сазға су қосылады. / Қызудан ыдыс қатаяды.",
+        "en": "Water is added to clay. / Heat hardens the vessel."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Замешивание — В глину добавляют воду.\nОбжиг — От жара сосуд твердеет.",
+      "kk": "Илеу — Сазға су қосылады.\nКүйдіру — Қызудан ыдыс қатаяды.",
+      "en": "Kneading — Water is added to clay.\nFiring — Heat hardens the vessel."
+    },
+    "context": {
+      "title": {
+        "kk": "Құмыра жасау тәжірибесі",
+        "ru": "Опыт изготовления сосуда",
+        "en": "Making a pot"
+      },
+      "body": {
+        "kk": "Илеу — Сазға су қосылады.\nМүсіндеу — Түбі мен қабырғасы жасалады.\nКептіру — Отқа салмай тұрып ылғал азаяды.\nКүйдіру — Қызудан ыдыс қатаяды.",
+        "ru": "Замешивание — В глину добавляют воду.\nЛепка — Формируют дно и стенки.\nСушка — До нагрева уменьшается влажность.\nОбжиг — От жара сосуд твердеет.",
+        "en": "Kneading — Water is added to clay.\nShaping — The base and walls take shape.\nDrying — Moisture decreases before heating.\nFiring — Heat hardens the vessel."
+      }
+    }
+  }
+]

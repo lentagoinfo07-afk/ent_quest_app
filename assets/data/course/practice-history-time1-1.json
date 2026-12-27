@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time1-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nВозникновение Тюркского каганата\nНачало ханствования Хакназара",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nТүрік қағанатының құрылуы\nХақназар хан билігінің басталуы",
+      "en": "Find the difference between the calendar years.\nFormation of the Turkic Khaganate\nBeginning of Haqnazar Khan’s rule"
+    },
+    "options": [
+      {
+        "ru": "985",
+        "kk": "985",
+        "en": "985"
+      },
+      {
+        "ru": "987",
+        "kk": "987",
+        "en": "987"
+      },
+      {
+        "ru": "986",
+        "kk": "986",
+        "en": "986"
+      },
+      {
+        "ru": "996",
+        "kk": "996",
+        "en": "996"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "552 — Возникновение Тюркского каганата\n1538 — Начало ханствования Хакназара\n1538 − 552 = 986",
+      "kk": "552 — Түрік қағанатының құрылуы\n1538 — Хақназар хан билігінің басталуы\n1538 − 552 = 986",
+      "en": "552 — Formation of the Turkic Khaganate\n1538 — Beginning of Haqnazar Khan’s rule\n1538 − 552 = 986"
+    }
+  },
+  {
+    "id": "practice-history-time1-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nРазделение Тюркского каганата на западную и восточную части\nСражение Жангира с джунгарами у Орбулака",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nТүрік қағанатының батыс және шығыс бөліктерге бөлінуі\nЖәңгірдің Орбұлақта жоңғарлармен шайқасы",
+      "en": "Find the difference between the calendar years.\nDivision into the Western and Eastern Turkic khaganates\nZhangir’s battle against the Dzungars at Orbulak"
+    },
+    "options": [
+      {
+        "ru": "1040",
+        "kk": "1040",
+        "en": "1040"
+      },
+      {
+        "ru": "1041",
+        "kk": "1041",
+        "en": "1041"
+      },
+      {
+        "ru": "1039",
+        "kk": "1039",
+        "en": "1039"
+      },
+      {
+        "ru": "1050",
+        "kk": "1050",
+        "en": "1050"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "603 — Разделение Тюркского каганата на западную и восточную части\n1643 — Сражение Жангира с джунгарами у Орбулака\n1643 − 603 = 1040",
+      "kk": "603 — Түрік қағанатының батыс және шығыс бөліктерге бөлінуі\n1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n1643 − 603 = 1040",
+      "en": "603 — Division into the Western and Eastern Turkic khaganates\n1643 — Zhangir’s battle against the Dzungars at Orbulak\n1643 − 603 = 1040"
+    }
+  },
+  {
+    "id": "practice-history-time1-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nНачало Тюргешского каганата\nВступление Тауке на ханский престол",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nТүргеш қағанатының құрылуы\nТәукенің хан тағына отыруы",
+      "en": "Find the difference between the calendar years.\nRise of the Turgesh Khaganate\nAccession of Tauke Khan"
+    },
+    "options": [
+      {
+        "ru": "986",
+        "kk": "986",
+        "en": "986"
+      },
+      {
+        "ru": "977",
+        "kk": "977",
+        "en": "977"
+      },
+      {
+        "ru": "975",
+        "kk": "975",
+        "en": "975"
+      },
+      {
+        "ru": "976",
+        "kk": "976",
+        "en": "976"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "704 — Начало Тюргешского каганата\n1680 — Вступление Тауке на ханский престол\n1680 − 704 = 976",
+      "kk": "704 — Түргеш қағанатының құрылуы\n1680 — Тәукенің хан тағына отыруы\n1680 − 704 = 976",
+      "en": "704 — Rise of the Turgesh Khaganate\n1680 — Accession of Tauke Khan\n1680 − 704 = 976"
+    }
+  },
+  {
+    "id": "practice-history-time1-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nБитва у Атлаха на Таласе\nНачало бедствия «Ақтабан шұбырынды»",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nТалас бойындағы Атлах шайқасы\n«Ақтабан шұбырынды» апатының басталуы",
+      "en": "Find the difference between the calendar years.\nBattle of Atlakh on the Talas\nOnset of the Great Disaster"
+    },
+    "options": [
+      {
+        "ru": "973",
+        "kk": "973",
+        "en": "973"
+      },
+      {
+        "ru": "982",
+        "kk": "982",
+        "en": "982"
+      },
+      {
+        "ru": "971",
+        "kk": "971",
+        "en": "971"
+      },
+      {
+        "ru": "972",
+        "kk": "972",
+        "en": "972"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "751 — Битва у Атлаха на Таласе\n1723 — Начало бедствия «Ақтабан шұбырынды»\n1723 − 751 = 972",
+      "kk": "751 — Талас бойындағы Атлах шайқасы\n1723 — «Ақтабан шұбырынды» апатының басталуы\n1723 − 751 = 972",
+      "en": "751 — Battle of Atlakh on the Talas\n1723 — Onset of the Great Disaster\n1723 − 751 = 972"
+    }
+  },
+  {
+    "id": "practice-history-time1-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nНачало власти карлуков в Жетысу\nСобрание представителей жузов в Ордабасы",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nЖетісуда қарлұқтар билігінің басталуы\nОрдабасыда жүз өкілдерінің бас қосуы",
+      "en": "Find the difference between the calendar years.\nBeginning of Karluk rule in Zhetysu\nAssembly of representatives of the zhuzes at Ordabasy"
+    },
+    "options": [
+      {
+        "ru": "971",
+        "kk": "971",
+        "en": "971"
+      },
+      {
+        "ru": "980",
+        "kk": "980",
+        "en": "980"
+      },
+      {
+        "ru": "969",
+        "kk": "969",
+        "en": "969"
+      },
+      {
+        "ru": "970",
+        "kk": "970",
+        "en": "970"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "756 — Начало власти карлуков в Жетысу\n1726 — Собрание представителей жузов в Ордабасы\n1726 − 756 = 970",
+      "kk": "756 — Жетісуда қарлұқтар билігінің басталуы\n1726 — Ордабасыда жүз өкілдерінің бас қосуы\n1726 − 756 = 970",
+      "en": "756 — Beginning of Karluk rule in Zhetysu\n1726 — Assembly of representatives of the zhuzes at Ordabasy\n1726 − 756 = 970"
+    }
+  }
+]

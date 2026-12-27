@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-10-12-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица / Автобусный узел». Что пришло на смену прежнему способу в первой группе?",
+      "kk": "«Мектеп жылыжайы / Автобус торабы». Бірінші топта бұрынғы тәсілді не алмастырды?",
+      "en": "«School greenhouse / Bus interchange». What replaced the original method in the first group?"
+    },
+    "options": [
+      {
+        "ru": "расписание на стене",
+        "kk": "қабырғадағы кесте",
+        "en": "a wall timetable"
+      },
+      {
+        "ru": "журнал у двери",
+        "kk": "есік жанындағы журнал",
+        "en": "a log by the door"
+      },
+      {
+        "ru": "поворотные таблички у грядок",
+        "kk": "жүйек жанындағы бұрылмалы тақтайшалар",
+        "en": "rotating signs beside the beds"
+      },
+      {
+        "ru": "указатели времени в пути",
+        "kk": "жол уақытын көрсететін белгілер",
+        "en": "walking time signs"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Раньше — журнал у двери. Теперь — поворотные таблички у грядок.",
+      "kk": "Бұрын — есік жанындағы журнал. Қазір — жүйек жанындағы бұрылмалы тақтайшалар.",
+      "en": "Before — a log by the door. Now — rotating signs beside the beds."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица / Автобусный узел",
+        "kk": "Мектеп жылыжайы / Автобус торабы",
+        "en": "School greenhouse / Bus interchange"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. В графе «Было» значится «журнал у двери», а в графе «Стало» — «поворотные таблички у грядок». Команда вела учёт по показателю «повторные поливы». Число случаев за первую неделю — 12, за вторую — 6. На полях есть ещё одна пометка. Два класса уехали на практику, смен стало меньше.\n\n«Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. Здесь предложили сразу два решения. Первое — расписание на стене. Второе — указатели времени в пути. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Мектеп жылыжайы». Кезекшілер кейде бір жүйекті екі рет суаратын. «Бұрын» деген бағанда «есік жанындағы журнал», ал «Қазір» деген бағанда «жүйек жанындағы бұрылмалы тақтайшалар» деп жазылған. Топ «қайта суару» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екі сынып тәжірибеге кетіп, ауысым азайды.\n\n«Автобус торабы». Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қабырғадағы кесте. Екіншісі — жол уақытын көрсететін белгілер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“School greenhouse”. Monitors sometimes watered the same beds twice. The original approach was “a log by the door”. Its replacement was “rotating signs beside the beds”. The team tracked the indicator “duplicate watering rounds”. They counted 12 cases in the first week and 6 in the next. One further note appears in the margin. Two classes left for fieldwork, reducing the number of shifts.\n\n“Bus interchange”. Passengers missed connections between two platforms. Two solutions were proposed. The first was a wall timetable. The second was walking time signs. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-12-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица / Автобусный узел». Сколько случаев зарегистрировали сначала?",
+      "kk": "«Мектеп жылыжайы / Автобус торабы». Алғашқы аптада қанша жағдай тіркелді?",
+      "en": "«School greenhouse / Bus interchange». How many cases were recorded initially?"
+    },
+    "options": [
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "12",
+        "kk": "12",
+        "en": "12"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 12 / 6 / 7",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 12 / 6 / 7",
+      "en": "First week / second week / comments — 12 / 6 / 7"
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица / Автобусный узел",
+        "kk": "Мектеп жылыжайы / Автобус торабы",
+        "en": "School greenhouse / Bus interchange"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. В графе «Было» значится «журнал у двери», а в графе «Стало» — «поворотные таблички у грядок». Команда вела учёт по показателю «повторные поливы». Число случаев за первую неделю — 12, за вторую — 6. На полях есть ещё одна пометка. Два класса уехали на практику, смен стало меньше.\n\n«Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. Здесь предложили сразу два решения. Первое — расписание на стене. Второе — указатели времени в пути. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Мектеп жылыжайы». Кезекшілер кейде бір жүйекті екі рет суаратын. «Бұрын» деген бағанда «есік жанындағы журнал», ал «Қазір» деген бағанда «жүйек жанындағы бұрылмалы тақтайшалар» деп жазылған. Топ «қайта суару» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екі сынып тәжірибеге кетіп, ауысым азайды.\n\n«Автобус торабы». Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қабырғадағы кесте. Екіншісі — жол уақытын көрсететін белгілер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“School greenhouse”. Monitors sometimes watered the same beds twice. The original approach was “a log by the door”. Its replacement was “rotating signs beside the beds”. The team tracked the indicator “duplicate watering rounds”. They counted 12 cases in the first week and 6 in the next. One further note appears in the margin. Two classes left for fieldwork, reducing the number of shifts.\n\n“Bus interchange”. Passengers missed connections between two platforms. Two solutions were proposed. The first was a wall timetable. The second was walking time signs. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-12-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица / Автобусный узел». Что считали каждую неделю?",
+      "kk": "«Мектеп жылыжайы / Автобус торабы». Апта сайын нені есептеген?",
+      "en": "«School greenhouse / Bus interchange». What did the team count each week?"
+    },
+    "options": [
+      {
+        "ru": "возвраты не на ту стойку",
+        "kk": "қате орынға қайтару",
+        "en": "returns to the wrong desk"
+      },
+      {
+        "ru": "пропущенные пересадки",
+        "kk": "үлгермеген ауысулар",
+        "en": "missed connections"
+      },
+      {
+        "ru": "ошибки сортировки",
+        "kk": "сұрыптау қателері",
+        "en": "sorting mistakes"
+      },
+      {
+        "ru": "повторные поливы",
+        "kk": "қайта суару",
+        "en": "duplicate watering rounds"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "В первом отчёте указан показатель «повторные поливы».",
+      "kk": "Алғашқы есепте «қайта суару» көрсеткіші берілген.",
+      "en": "The first report specifies “duplicate watering rounds”."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица / Автобусный узел",
+        "kk": "Мектеп жылыжайы / Автобус торабы",
+        "en": "School greenhouse / Bus interchange"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. В графе «Было» значится «журнал у двери», а в графе «Стало» — «поворотные таблички у грядок». Команда вела учёт по показателю «повторные поливы». Число случаев за первую неделю — 12, за вторую — 6. На полях есть ещё одна пометка. Два класса уехали на практику, смен стало меньше.\n\n«Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. Здесь предложили сразу два решения. Первое — расписание на стене. Второе — указатели времени в пути. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Мектеп жылыжайы». Кезекшілер кейде бір жүйекті екі рет суаратын. «Бұрын» деген бағанда «есік жанындағы журнал», ал «Қазір» деген бағанда «жүйек жанындағы бұрылмалы тақтайшалар» деп жазылған. Топ «қайта суару» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екі сынып тәжірибеге кетіп, ауысым азайды.\n\n«Автобус торабы». Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қабырғадағы кесте. Екіншісі — жол уақытын көрсететін белгілер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“School greenhouse”. Monitors sometimes watered the same beds twice. The original approach was “a log by the door”. Its replacement was “rotating signs beside the beds”. The team tracked the indicator “duplicate watering rounds”. They counted 12 cases in the first week and 6 in the next. One further note appears in the margin. Two classes left for fieldwork, reducing the number of shifts.\n\n“Bus interchange”. Passengers missed connections between two platforms. Two solutions were proposed. The first was a wall timetable. The second was walking time signs. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-12-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица / Автобусный узел». Зачем автор оставляет место рядом с итогами?",
+      "kk": "«Мектеп жылыжайы / Автобус торабы». Автор қорытындының қасына неге бос орын қалдырады?",
+      "en": "«School greenhouse / Bus interchange». Why leave space beside the results?"
+    },
+    "options": [
+      {
+        "ru": "Для списка участников",
+        "kk": "Қатысушылар тізімі үшін",
+        "en": "To list participants"
+      },
+      {
+        "ru": "Для подписи фотографа",
+        "kk": "Фотографтың қолы үшін",
+        "en": "For a photographer’s signature"
+      },
+      {
+        "ru": "Для рейтинга команд",
+        "kk": "Топтар рейтингі үшін",
+        "en": "To rank the teams"
+      },
+      {
+        "ru": "Для продолжения проверки",
+        "kk": "Тексеруді жалғастыру үшін",
+        "en": "To continue the investigation"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Обе строки содержат предложения по проверке.",
+      "kk": "Екі жолда да тексеру ұсыныстары бар.",
+      "en": "Both lines suggest further tests."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица / Автобусный узел",
+        "kk": "Мектеп жылыжайы / Автобус торабы",
+        "en": "School greenhouse / Bus interchange"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. В графе «Было» значится «журнал у двери», а в графе «Стало» — «поворотные таблички у грядок». Команда вела учёт по показателю «повторные поливы». Число случаев за первую неделю — 12, за вторую — 6. На полях есть ещё одна пометка. Два класса уехали на практику, смен стало меньше.\n\n«Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. Здесь предложили сразу два решения. Первое — расписание на стене. Второе — указатели времени в пути. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Мектеп жылыжайы». Кезекшілер кейде бір жүйекті екі рет суаратын. «Бұрын» деген бағанда «есік жанындағы журнал», ал «Қазір» деген бағанда «жүйек жанындағы бұрылмалы тақтайшалар» деп жазылған. Топ «қайта суару» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екі сынып тәжірибеге кетіп, ауысым азайды.\n\n«Автобус торабы». Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қабырғадағы кесте. Екіншісі — жол уақытын көрсететін белгілер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“School greenhouse”. Monitors sometimes watered the same beds twice. The original approach was “a log by the door”. Its replacement was “rotating signs beside the beds”. The team tracked the indicator “duplicate watering rounds”. They counted 12 cases in the first week and 6 in the next. One further note appears in the margin. Two classes left for fieldwork, reducing the number of shifts.\n\n“Bus interchange”. Passengers missed connections between two platforms. Two solutions were proposed. The first was a wall timetable. The second was walking time signs. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-12-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица / Автобусный узел». Что побудило вернуться к записям?",
+      "kk": "«Мектеп жылыжайы / Автобус торабы». Жазбаларды қайта қарауға не түрткі болды?",
+      "en": "«School greenhouse / Bus interchange». What prompted a review of the notes?"
+    },
+    "options": [
+      {
+        "ru": "Ошибка в имени",
+        "kk": "Есімдегі қате",
+        "en": "A misspelled name"
+      },
+      {
+        "ru": "Потеря фотографий",
+        "kk": "Суреттердің жоғалуы",
+        "en": "Missing photographs"
+      },
+      {
+        "ru": "Перенос срока печати",
+        "kk": "Басу мерзімінің өзгеруі",
+        "en": "A change of printing date"
+      },
+      {
+        "ru": "Сомнение собеседника",
+        "kk": "Қоңырау шалған адамның күмәні",
+        "en": "A caller’s doubt"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Звонок заставил проверить заголовок.",
+      "kk": "Қоңырау тақырыпты тексеруге түрткі болды.",
+      "en": "The call prompted a check of the headline."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица / Автобусный узел",
+        "kk": "Мектеп жылыжайы / Автобус торабы",
+        "en": "School greenhouse / Bus interchange"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Школьная теплица». Дежурные иногда поливали одни и те же грядки дважды. В графе «Было» значится «журнал у двери», а в графе «Стало» — «поворотные таблички у грядок». Команда вела учёт по показателю «повторные поливы». Число случаев за первую неделю — 12, за вторую — 6. На полях есть ещё одна пометка. Два класса уехали на практику, смен стало меньше.\n\n«Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. Здесь предложили сразу два решения. Первое — расписание на стене. Второе — указатели времени в пути. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Мектеп жылыжайы». Кезекшілер кейде бір жүйекті екі рет суаратын. «Бұрын» деген бағанда «есік жанындағы журнал», ал «Қазір» деген бағанда «жүйек жанындағы бұрылмалы тақтайшалар» деп жазылған. Топ «қайта суару» деген көрсеткішті есепке алған. Алғашқы аптада 12 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екі сынып тәжірибеге кетіп, ауысым азайды.\n\n«Автобус торабы». Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қабырғадағы кесте. Екіншісі — жол уақытын көрсететін белгілер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“School greenhouse”. Monitors sometimes watered the same beds twice. The original approach was “a log by the door”. Its replacement was “rotating signs beside the beds”. The team tracked the indicator “duplicate watering rounds”. They counted 12 cases in the first week and 6 in the next. One further note appears in the margin. Two classes left for fieldwork, reducing the number of shifts.\n\n“Bus interchange”. Passengers missed connections between two platforms. Two solutions were proposed. The first was a wall timetable. The second was walking time signs. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

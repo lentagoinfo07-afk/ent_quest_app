@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-11-19-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Ярмарка семян · малый зал». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Тұқым жәрмеңкесі · кіші зал». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Seed fair · small hall». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Олжас",
+        "kk": "Олжас",
+        "en": "Olzhas"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В письме назван гость — Айша.",
+      "kk": "Хатта қонақтың есімі аталған — Айша.",
+      "en": "The letter credits guest Aisha."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Ярмарка семян · малый зал",
+        "kk": "Хат · Тұқым жәрмеңкесі · кіші зал",
+        "en": "Letter · Seed fair · small hall"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Ярмарка семян». В подписи к снимку перепутаны роли. Автор фотографии — Мира. На переднем плане стоит Олжас, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Айша. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Тұқым жәрмеңкесі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Мира. Алдыңғы қатарда Олжас тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Айша есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Seed fair”. The caption mixes up several roles. The photographer is Mira. The person in the foreground is Olzhas, with a timetable on the board behind them. The words below the photograph are those of our guest Aisha. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-19-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Ярмарка семян · малый зал». Кого указать как фотографа?",
+      "kk": "«Хат · Тұқым жәрмеңкесі · кіші зал». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Seed fair · small hall». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Олжас",
+        "kk": "Олжас",
+        "en": "Olzhas"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Автор кадра — Мира.",
+      "kk": "Сурет авторы — Мира.",
+      "en": "The picture was taken by Mira."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Ярмарка семян · малый зал",
+        "kk": "Хат · Тұқым жәрмеңкесі · кіші зал",
+        "en": "Letter · Seed fair · small hall"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Ярмарка семян». В подписи к снимку перепутаны роли. Автор фотографии — Мира. На переднем плане стоит Олжас, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Айша. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Тұқым жәрмеңкесі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Мира. Алдыңғы қатарда Олжас тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Айша есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Seed fair”. The caption mixes up several roles. The photographer is Mira. The person in the foreground is Olzhas, with a timetable on the board behind them. The words below the photograph are those of our guest Aisha. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-19-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». Какой фрагмент теперь звучит первым?",
+      "kk": "«Тұқым жәрмеңкесі». Енді қай үзінді бірінші естіледі?",
+      "en": "«Seed fair». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Первоначальный выбор «Первое решение» заменили на «Изменение условий».",
+      "kk": "Алғашқы «Алғашқы шешім» жазбасын «Жағдайдың өзгеруі» алмастырды.",
+      "en": "The initial choice “First solution” was replaced by “Change in conditions”."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян",
+        "kk": "Тұқым жәрмеңкесі",
+        "en": "Seed fair"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Изменение условий». Раньше первой шла запись «Первое решение».\nПроблема — При обмене семенами терялись сведения о годе сбора.\nПервое решение — общая тетрадь\nВторое решение — штамп на каждом конверте\nИзменение условий — На ярмарку пришло меньше новых участников.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Жағдайдың өзгеруі» жазбасы ашады. Бұрын алдымен «Алғашқы шешім» берілетін.\nМәселе — Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын.\nАлғашқы шешім — ортақ дәптер\nЕкінші шешім — әр қалтадағы мөр\nЖағдайдың өзгеруі — Жәрмеңкеге жаңадан келгендер азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді. Редактор келесі шығарылымда белгіленген сөздердің мағынасын түсіндіріп, әрқайсысына жеке мысал келтіруге уәде берді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Change in conditions” will open the programme. Originally “First solution” came first.\nProblem — During seed swaps the harvest year was often lost.\nFirst solution — a shared notebook\nSecond solution — a stamp on each envelope\nChange in conditions — Fewer first-time participants attended the fair.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-19-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». Какой фрагмент относится к записи «Проблема»?",
+      "kk": "«Тұқым жәрмеңкесі». «Мәселе» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Seed fair». Which detail belongs to “Problem”?"
+    },
+    "options": [
+      {
+        "ru": "общая тетрадь",
+        "kk": "ортақ дәптер",
+        "en": "a shared notebook"
+      },
+      {
+        "ru": "На ярмарку пришло меньше новых участников.",
+        "kk": "Жәрмеңкеге жаңадан келгендер азайды.",
+        "en": "Fewer first-time participants attended the fair."
+      },
+      {
+        "ru": "штамп на каждом конверте",
+        "kk": "әр қалтадағы мөр",
+        "en": "a stamp on each envelope"
+      },
+      {
+        "ru": "При обмене семенами терялись сведения о годе сбора.",
+        "kk": "Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын.",
+        "en": "During seed swaps the harvest year was often lost."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Проблема — При обмене семенами терялись сведения о годе сбора.",
+      "kk": "Мәселе — Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын.",
+      "en": "Problem — During seed swaps the harvest year was often lost."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян",
+        "kk": "Тұқым жәрмеңкесі",
+        "en": "Seed fair"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Изменение условий». Раньше первой шла запись «Первое решение».\nПроблема — При обмене семенами терялись сведения о годе сбора.\nПервое решение — общая тетрадь\nВторое решение — штамп на каждом конверте\nИзменение условий — На ярмарку пришло меньше новых участников.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Жағдайдың өзгеруі» жазбасы ашады. Бұрын алдымен «Алғашқы шешім» берілетін.\nМәселе — Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын.\nАлғашқы шешім — ортақ дәптер\nЕкінші шешім — әр қалтадағы мөр\nЖағдайдың өзгеруі — Жәрмеңкеге жаңадан келгендер азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді. Редактор келесі шығарылымда белгіленген сөздердің мағынасын түсіндіріп, әрқайсысына жеке мысал келтіруге уәде берді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Change in conditions” will open the programme. Originally “First solution” came first.\nProblem — During seed swaps the harvest year was often lost.\nFirst solution — a shared notebook\nSecond solution — a stamp on each envelope\nChange in conditions — Fewer first-time participants attended the fair.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-19-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян». Как обозначена запись со словами «штамп на каждом конверте»?",
+      "kk": "«Тұқым жәрмеңкесі». «әр қалтадағы мөр» деген сөздер қай жазбада берілген?",
+      "en": "«Seed fair». Which label accompanies “a stamp on each envelope”?"
+    },
+    "options": [
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Второе решение — штамп на каждом конверте",
+      "kk": "Екінші шешім — әр қалтадағы мөр",
+      "en": "Second solution — a stamp on each envelope"
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян",
+        "kk": "Тұқым жәрмеңкесі",
+        "en": "Seed fair"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Изменение условий». Раньше первой шла запись «Первое решение».\nПроблема — При обмене семенами терялись сведения о годе сбора.\nПервое решение — общая тетрадь\nВторое решение — штамп на каждом конверте\nИзменение условий — На ярмарку пришло меньше новых участников.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Жағдайдың өзгеруі» жазбасы ашады. Бұрын алдымен «Алғашқы шешім» берілетін.\nМәселе — Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын.\nАлғашқы шешім — ортақ дәптер\nЕкінші шешім — әр қалтадағы мөр\nЖағдайдың өзгеруі — Жәрмеңкеге жаңадан келгендер азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді. Редактор келесі шығарылымда белгіленген сөздердің мағынасын түсіндіріп, әрқайсысына жеке мысал келтіруге уәде берді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Change in conditions” will open the programme. Originally “First solution” came first.\nProblem — During seed swaps the harvest year was often lost.\nFirst solution — a shared notebook\nSecond solution — a stamp on each envelope\nChange in conditions — Fewer first-time participants attended the fair.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

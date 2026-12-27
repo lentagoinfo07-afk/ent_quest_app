@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source0-11-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель литья бронзы\nК какой позиции относится описание?\nОсновная часть сплава.",
+      "kk": "Қола құю үлгісі\nСипаттама қай атауға сәйкес келеді?\nҚорытпаның негізгі бөлігі.",
+      "en": "Bronze casting\nWhich entry fits the description?\nMain constituent."
+    },
+    "options": [
+      {
+        "ru": "Медь",
+        "kk": "Мыс",
+        "en": "Copper"
+      },
+      {
+        "ru": "Олово",
+        "kk": "Қалайы",
+        "en": "Tin"
+      },
+      {
+        "ru": "Форма",
+        "kk": "Қалып",
+        "en": "Mould"
+      },
+      {
+        "ru": "Бронза",
+        "kk": "Қола",
+        "en": "Bronze"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Медь — Основная часть сплава.",
+      "kk": "Мыс — Қорытпаның негізгі бөлігі.",
+      "en": "Copper — Main constituent."
+    }
+  },
+  {
+    "id": "practice-history-source0-11-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель литья бронзы\nК какой позиции относится описание?\nДобавляется к основному металлу.",
+      "kk": "Қола құю үлгісі\nСипаттама қай атауға сәйкес келеді?\nНегізгі металға қосылады.",
+      "en": "Bronze casting\nWhich entry fits the description?\nAdded to the base."
+    },
+    "options": [
+      {
+        "ru": "Бронза",
+        "kk": "Қола",
+        "en": "Bronze"
+      },
+      {
+        "ru": "Олово",
+        "kk": "Қалайы",
+        "en": "Tin"
+      },
+      {
+        "ru": "Медь",
+        "kk": "Мыс",
+        "en": "Copper"
+      },
+      {
+        "ru": "Форма",
+        "kk": "Қалып",
+        "en": "Mould"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Олово — Добавляется к основному металлу.",
+      "kk": "Қалайы — Негізгі металға қосылады.",
+      "en": "Tin — Added to the base."
+    }
+  },
+  {
+    "id": "practice-history-source0-11-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель литья бронзы\nК какой позиции относится описание?\nСплав твёрже чистой меди.",
+      "kk": "Қола құю үлгісі\nСипаттама қай атауға сәйкес келеді?\nТаза мыстан қатты қорытпа.",
+      "en": "Bronze casting\nWhich entry fits the description?\nHarder than pure copper."
+    },
+    "options": [
+      {
+        "ru": "Олово",
+        "kk": "Қалайы",
+        "en": "Tin"
+      },
+      {
+        "ru": "Бронза",
+        "kk": "Қола",
+        "en": "Bronze"
+      },
+      {
+        "ru": "Форма",
+        "kk": "Қалып",
+        "en": "Mould"
+      },
+      {
+        "ru": "Медь",
+        "kk": "Мыс",
+        "en": "Copper"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Бронза — Сплав твёрже чистой меди.",
+      "kk": "Қола — Таза мыстан қатты қорытпа.",
+      "en": "Bronze — Harder than pure copper."
+    }
+  },
+  {
+    "id": "practice-history-source0-11-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель литья бронзы\nК какой позиции относится описание?\nПолость повторяет очертания топора.",
+      "kk": "Қола құю үлгісі\nСипаттама қай атауға сәйкес келеді?\nҚуысы балтаның пішінін қайталайды.",
+      "en": "Bronze casting\nWhich entry fits the description?\nCavity matches the axe."
+    },
+    "options": [
+      {
+        "ru": "Бронза",
+        "kk": "Қола",
+        "en": "Bronze"
+      },
+      {
+        "ru": "Форма",
+        "kk": "Қалып",
+        "en": "Mould"
+      },
+      {
+        "ru": "Медь",
+        "kk": "Мыс",
+        "en": "Copper"
+      },
+      {
+        "ru": "Олово",
+        "kk": "Қалайы",
+        "en": "Tin"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Форма — Полость повторяет очертания топора.",
+      "kk": "Қалып — Қуысы балтаның пішінін қайталайды.",
+      "en": "Mould — Cavity matches the axe."
+    }
+  },
+  {
+    "id": "practice-history-source0-11-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель литья бронзы\nУстановите соответствие.\n1. Медь\n2. Бронза\n3. Олово\nA. Добавляется к основному металлу.\nB. Сплав твёрже чистой меди.\nC. Основная часть сплава.",
+      "kk": "Қола құю үлгісі\nСәйкестікті анықтаңыз.\n1. Мыс\n2. Қола\n3. Қалайы\nA. Негізгі металға қосылады.\nB. Таза мыстан қатты қорытпа.\nC. Қорытпаның негізгі бөлігі.",
+      "en": "Bronze casting\nMatch the two lists.\n1. Copper\n2. Bronze\n3. Tin\nA. Added to the base.\nB. Harder than pure copper.\nC. Main constituent."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Медь — Основная часть сплава.\nОлово — Добавляется к основному металлу.\nБронза — Сплав твёрже чистой меди.",
+      "kk": "Мыс — Қорытпаның негізгі бөлігі.\nҚалайы — Негізгі металға қосылады.\nҚола — Таза мыстан қатты қорытпа.",
+      "en": "Copper — Main constituent.\nTin — Added to the base.\nBronze — Harder than pure copper."
+    }
+  },
+  {
+    "id": "practice-history-source0-11-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель литья бронзы\nУстановите соответствие.\n1. Олово\n2. Форма\n3. Бронза\nA. Полость повторяет очертания топора.\nB. Добавляется к основному металлу.\nC. Сплав твёрже чистой меди.",
+      "kk": "Қола құю үлгісі\nСәйкестікті анықтаңыз.\n1. Қалайы\n2. Қалып\n3. Қола\nA. Қуысы балтаның пішінін қайталайды.\nB. Негізгі металға қосылады.\nC. Таза мыстан қатты қорытпа.",
+      "en": "Bronze casting\nMatch the two lists.\n1. Tin\n2. Mould\n3. Bronze\nA. Cavity matches the axe.\nB. Added to the base.\nC. Harder than pure copper."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Олово — Добавляется к основному металлу.\nБронза — Сплав твёрже чистой меди.\nФорма — Полость повторяет очертания топора.",
+      "kk": "Қалайы — Негізгі металға қосылады.\nҚола — Таза мыстан қатты қорытпа.\nҚалып — Қуысы балтаның пішінін қайталайды.",
+      "en": "Tin — Added to the base.\nBronze — Harder than pure copper.\nMould — Cavity matches the axe."
+    }
+  },
+  {
+    "id": "practice-history-source0-11-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель литья бронзы\nУстановите соответствие.\n1. Бронза\n2. Медь\n3. Форма\nA. Полость повторяет очертания топора.\nB. Основная часть сплава.\nC. Сплав твёрже чистой меди.",
+      "kk": "Қола құю үлгісі\nСәйкестікті анықтаңыз.\n1. Қола\n2. Мыс\n3. Қалып\nA. Қуысы балтаның пішінін қайталайды.\nB. Қорытпаның негізгі бөлігі.\nC. Таза мыстан қатты қорытпа.",
+      "en": "Bronze casting\nMatch the two lists.\n1. Bronze\n2. Copper\n3. Mould\nA. Cavity matches the axe.\nB. Main constituent.\nC. Harder than pure copper."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Бронза — Сплав твёрже чистой меди.\nФорма — Полость повторяет очертания топора.\nМедь — Основная часть сплава.",
+      "kk": "Қола — Таза мыстан қатты қорытпа.\nҚалып — Қуысы балтаның пішінін қайталайды.\nМыс — Қорытпаның негізгі бөлігі.",
+      "en": "Bronze — Harder than pure copper.\nMould — Cavity matches the axe.\nCopper — Main constituent."
+    }
+  },
+  {
+    "id": "practice-history-source0-11-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель литья бронзы\nУстановите соответствие.\n1. Форма\n2. Олово\n3. Медь\nA. Добавляется к основному металлу.\nB. Полость повторяет очертания топора.\nC. Основная часть сплава.",
+      "kk": "Қола құю үлгісі\nСәйкестікті анықтаңыз.\n1. Қалып\n2. Қалайы\n3. Мыс\nA. Негізгі металға қосылады.\nB. Қуысы балтаның пішінін қайталайды.\nC. Қорытпаның негізгі бөлігі.",
+      "en": "Bronze casting\nMatch the two lists.\n1. Mould\n2. Tin\n3. Copper\nA. Added to the base.\nB. Cavity matches the axe.\nC. Main constituent."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Форма — Полость повторяет очертания топора.\nМедь — Основная часть сплава.\nОлово — Добавляется к основному металлу.",
+      "kk": "Қалып — Қуысы балтаның пішінін қайталайды.\nМыс — Қорытпаның негізгі бөлігі.\nҚалайы — Негізгі металға қосылады.",
+      "en": "Mould — Cavity matches the axe.\nCopper — Main constituent.\nTin — Added to the base."
+    }
+  },
+  {
+    "id": "practice-history-source0-11-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель литья бронзы\nВ какой строке нарушено соответствие?\n1. Олово — Добавляется к основному металлу.\n2. Бронза — Сплав твёрже чистой меди.\n3. Медь — Сплав твёрже чистой меди.\n4. Форма — Полость повторяет очертания топора.",
+      "kk": "Қола құю үлгісі\nҚай жолдағы сәйкестік қате?\n1. Қалайы — Негізгі металға қосылады.\n2. Қола — Таза мыстан қатты қорытпа.\n3. Мыс — Таза мыстан қатты қорытпа.\n4. Қалып — Қуысы балтаның пішінін қайталайды.",
+      "en": "Bronze casting\nWhich entry is mismatched?\n1. Tin — Added to the base.\n2. Bronze — Harder than pure copper.\n3. Copper — Harder than pure copper.\n4. Mould — Cavity matches the axe."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Медь — Основная часть сплава.\nБронза — Сплав твёрже чистой меди.",
+      "kk": "Мыс — Қорытпаның негізгі бөлігі.\nҚола — Таза мыстан қатты қорытпа.",
+      "en": "Copper — Main constituent.\nBronze — Harder than pure copper."
+    }
+  },
+  {
+    "id": "practice-history-source0-11-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель литья бронзы\nВ какой строке нарушено соответствие?\n1. Олово — Полость повторяет очертания топора.\n2. Бронза — Сплав твёрже чистой меди.\n3. Медь — Основная часть сплава.\n4. Форма — Полость повторяет очертания топора.",
+      "kk": "Қола құю үлгісі\nҚай жолдағы сәйкестік қате?\n1. Қалайы — Қуысы балтаның пішінін қайталайды.\n2. Қола — Таза мыстан қатты қорытпа.\n3. Мыс — Қорытпаның негізгі бөлігі.\n4. Қалып — Қуысы балтаның пішінін қайталайды.",
+      "en": "Bronze casting\nWhich entry is mismatched?\n1. Tin — Cavity matches the axe.\n2. Bronze — Harder than pure copper.\n3. Copper — Main constituent.\n4. Mould — Cavity matches the axe."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Олово — Добавляется к основному металлу.\nФорма — Полость повторяет очертания топора.",
+      "kk": "Қалайы — Негізгі металға қосылады.\nҚалып — Қуысы балтаның пішінін қайталайды.",
+      "en": "Tin — Added to the base.\nMould — Cavity matches the axe."
+    }
+  },
+  {
+    "id": "practice-history-source0-11-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель литья бронзы\nВ какой строке нарушено соответствие?\n1. Олово — Добавляется к основному металлу.\n2. Медь — Основная часть сплава.\n3. Бронза — Основная часть сплава.\n4. Форма — Полость повторяет очертания топора.",
+      "kk": "Қола құю үлгісі\nҚай жолдағы сәйкестік қате?\n1. Қалайы — Негізгі металға қосылады.\n2. Мыс — Қорытпаның негізгі бөлігі.\n3. Қола — Қорытпаның негізгі бөлігі.\n4. Қалып — Қуысы балтаның пішінін қайталайды.",
+      "en": "Bronze casting\nWhich entry is mismatched?\n1. Tin — Added to the base.\n2. Copper — Main constituent.\n3. Bronze — Main constituent.\n4. Mould — Cavity matches the axe."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Бронза — Сплав твёрже чистой меди.\nМедь — Основная часть сплава.",
+      "kk": "Қола — Таза мыстан қатты қорытпа.\nМыс — Қорытпаның негізгі бөлігі.",
+      "en": "Bronze — Harder than pure copper.\nCopper — Main constituent."
+    }
+  },
+  {
+    "id": "practice-history-source0-11-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель литья бронзы\nВ какой строке нарушено соответствие?\n1. Бронза — Сплав твёрже чистой меди.\n2. Форма — Добавляется к основному металлу.\n3. Медь — Основная часть сплава.\n4. Олово — Добавляется к основному металлу.",
+      "kk": "Қола құю үлгісі\nҚай жолдағы сәйкестік қате?\n1. Қола — Таза мыстан қатты қорытпа.\n2. Қалып — Негізгі металға қосылады.\n3. Мыс — Қорытпаның негізгі бөлігі.\n4. Қалайы — Негізгі металға қосылады.",
+      "en": "Bronze casting\nWhich entry is mismatched?\n1. Bronze — Harder than pure copper.\n2. Mould — Added to the base.\n3. Copper — Main constituent.\n4. Tin — Added to the base."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Форма — Полость повторяет очертания топора.\nОлово — Добавляется к основному металлу.",
+      "kk": "Қалып — Қуысы балтаның пішінін қайталайды.\nҚалайы — Негізгі металға қосылады.",
+      "en": "Mould — Cavity matches the axe.\nTin — Added to the base."
+    }
+  }
+]

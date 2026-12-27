@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-10-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе. Выберите две позиции в порядке описаний.\n1. В женском погребении найдено оружие.\n2. Все женщины обязательно были воинами.",
+      "kk": "Сармат қоғамы туралы төрт пайым. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. Әйел қабірінен қару табылды.\n2. Барлық әйел міндетті түрде жауынгер болған.",
+      "en": "Four claims about Sarmatians. Select the two labels in the order described.\n1. A weapon was found in a woman’s grave.\n2. All women must have been warriors."
+    },
+    "options": [
+      {
+        "ru": "IV / I",
+        "kk": "IV / I",
+        "en": "IV / I"
+      },
+      {
+        "ru": "I / IV",
+        "kk": "I / IV",
+        "en": "I / IV"
+      },
+      {
+        "ru": "I / III",
+        "kk": "I / III",
+        "en": "I / III"
+      },
+      {
+        "ru": "II / IV",
+        "kk": "II / IV",
+        "en": "II / IV"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "I — В женском погребении найдено оружие.\nIV — Все женщины обязательно были воинами.",
+      "kk": "I — Әйел қабірінен қару табылды.\nIV — Барлық әйел міндетті түрде жауынгер болған.",
+      "en": "I — A weapon was found in a woman’s grave.\nIV — All women must have been warriors."
+    },
+    "context": {
+      "title": {
+        "kk": "Сармат қоғамы туралы төрт пайым",
+        "ru": "Четыре суждения о сарматском обществе",
+        "en": "Four claims about Sarmatians"
+      },
+      "body": {
+        "kk": "I — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.",
+        "ru": "I — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.",
+        "en": "I — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors."
+      }
+    }
+  },
+  {
+    "id": "practice-history-10-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе. Выберите описания в порядке указанных позиций.\n1. III\n2. II",
+      "kk": "Сармат қоғамы туралы төрт пайым. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. III\n2. II",
+      "en": "Four claims about Sarmatians. Match the descriptions in the given order.\n1. III\n2. II"
+    },
+    "options": [
+      {
+        "ru": "Некоторые женщины могли участвовать в военном деле. / В женском погребении найдено оружие.",
+        "kk": "Кей әйелдер әскери іске қатысқан болуы мүмкін. / Әйел қабірінен қару табылды.",
+        "en": "Some women may have taken military roles. / A weapon was found in a woman’s grave."
+      },
+      {
+        "ru": "Некоторые женщины могли участвовать в военном деле. / На кости виден след зажившей травмы.",
+        "kk": "Кей әйелдер әскери іске қатысқан болуы мүмкін. / Сүйекте жазылған жарақат ізі байқалды.",
+        "en": "Some women may have taken military roles. / A bone shows a healed injury."
+      },
+      {
+        "ru": "На кости виден след зажившей травмы. / Некоторые женщины могли участвовать в военном деле.",
+        "kk": "Сүйекте жазылған жарақат ізі байқалды. / Кей әйелдер әскери іске қатысқан болуы мүмкін.",
+        "en": "A bone shows a healed injury. / Some women may have taken military roles."
+      },
+      {
+        "ru": "Все женщины обязательно были воинами. / На кости виден след зажившей травмы.",
+        "kk": "Барлық әйел міндетті түрде жауынгер болған. / Сүйекте жазылған жарақат ізі байқалды.",
+        "en": "All women must have been warriors. / A bone shows a healed injury."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "III — Некоторые женщины могли участвовать в военном деле.\nII — На кости виден след зажившей травмы.",
+      "kk": "III — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nII — Сүйекте жазылған жарақат ізі байқалды.",
+      "en": "III — Some women may have taken military roles.\nII — A bone shows a healed injury."
+    },
+    "context": {
+      "title": {
+        "kk": "Сармат қоғамы туралы төрт пайым",
+        "ru": "Четыре суждения о сарматском обществе",
+        "en": "Four claims about Sarmatians"
+      },
+      "body": {
+        "kk": "I — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.",
+        "ru": "I — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.",
+        "en": "I — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors."
+      }
+    }
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept3-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. толща отложений со следами жизни людей\n2. орудие для обработки шкур\n3. отход плавки руды",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. адам тіршілігінің іздері бар шөгінді қабаты\n2. тері өңдейтін құрал\n3. кен балқытудан қалған қалдық",
+      "en": "Which entry has no definition in this list?\n1. deposit containing traces of human activity\n2. tool for treating hides\n3. waste left by ore smelting"
+    },
+    "options": [
+      {
+        "ru": "Шлак",
+        "kk": "Қож",
+        "en": "Slag"
+      },
+      {
+        "ru": "Скребок",
+        "kk": "Қырғыш",
+        "en": "Scraper"
+      },
+      {
+        "ru": "Археолог",
+        "kk": "Археолог",
+        "en": "Archaeologist"
+      },
+      {
+        "ru": "Культурный слой",
+        "kk": "Мәдени қабат",
+        "en": "Cultural layer"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Археолог — исследователь поселений по раскопкам\nКультурный слой — толща отложений со следами жизни людей\nСкребок — орудие для обработки шкур\nШлак — отход плавки руды",
+      "kk": "Археолог — қоныстарды қазба арқылы зерттейтін маман\nМәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты\nҚырғыш — тері өңдейтін құрал\nҚож — кен балқытудан қалған қалдық",
+      "en": "Archaeologist — researcher who excavates settlements\nCultural layer — deposit containing traces of human activity\nScraper — tool for treating hides\nSlag — waste left by ore smelting"
+    }
+  },
+  {
+    "id": "practice-history-concept3-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. орудие для обработки шкур\n2. место разведения огня в жилище\n3. исследователь поселений по раскопкам",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. тері өңдейтін құрал\n2. баспанада от жағатын орын\n3. қоныстарды қазба арқылы зерттейтін маман",
+      "en": "Which entry has no definition in this list?\n1. tool for treating hides\n2. place for a fire inside a dwelling\n3. researcher who excavates settlements"
+    },
+    "options": [
+      {
+        "ru": "Археолог",
+        "kk": "Археолог",
+        "en": "Archaeologist"
+      },
+      {
+        "ru": "Очаг",
+        "kk": "Ошақ",
+        "en": "Hearth"
+      },
+      {
+        "ru": "Культурный слой",
+        "kk": "Мәдени қабат",
+        "en": "Cultural layer"
+      },
+      {
+        "ru": "Скребок",
+        "kk": "Қырғыш",
+        "en": "Scraper"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Культурный слой — толща отложений со следами жизни людей\nСкребок — орудие для обработки шкур\nОчаг — место разведения огня в жилище\nАрхеолог — исследователь поселений по раскопкам",
+      "kk": "Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты\nҚырғыш — тері өңдейтін құрал\nОшақ — баспанада от жағатын орын\nАрхеолог — қоныстарды қазба арқылы зерттейтін маман",
+      "en": "Cultural layer — deposit containing traces of human activity\nScraper — tool for treating hides\nHearth — place for a fire inside a dwelling\nArchaeologist — researcher who excavates settlements"
+    }
+  },
+  {
+    "id": "practice-history-concept3-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. место разведения огня в жилище\n2. отход плавки руды\n3. толща отложений со следами жизни людей",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. баспанада от жағатын орын\n2. кен балқытудан қалған қалдық\n3. адам тіршілігінің іздері бар шөгінді қабаты",
+      "en": "Which entry has no definition in this list?\n1. place for a fire inside a dwelling\n2. waste left by ore smelting\n3. deposit containing traces of human activity"
+    },
+    "options": [
+      {
+        "ru": "Культурный слой",
+        "kk": "Мәдени қабат",
+        "en": "Cultural layer"
+      },
+      {
+        "ru": "Шлак",
+        "kk": "Қож",
+        "en": "Slag"
+      },
+      {
+        "ru": "Скребок",
+        "kk": "Қырғыш",
+        "en": "Scraper"
+      },
+      {
+        "ru": "Очаг",
+        "kk": "Ошақ",
+        "en": "Hearth"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Скребок — орудие для обработки шкур\nОчаг — место разведения огня в жилище\nШлак — отход плавки руды\nКультурный слой — толща отложений со следами жизни людей",
+      "kk": "Қырғыш — тері өңдейтін құрал\nОшақ — баспанада от жағатын орын\nҚож — кен балқытудан қалған қалдық\nМәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты",
+      "en": "Scraper — tool for treating hides\nHearth — place for a fire inside a dwelling\nSlag — waste left by ore smelting\nCultural layer — deposit containing traces of human activity"
+    }
+  },
+  {
+    "id": "practice-history-concept3-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. отход плавки руды\n2. исследователь поселений по раскопкам\n3. орудие для обработки шкур",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. кен балқытудан қалған қалдық\n2. қоныстарды қазба арқылы зерттейтін маман\n3. тері өңдейтін құрал",
+      "en": "Which entry has no definition in this list?\n1. waste left by ore smelting\n2. researcher who excavates settlements\n3. tool for treating hides"
+    },
+    "options": [
+      {
+        "ru": "Шлак",
+        "kk": "Қож",
+        "en": "Slag"
+      },
+      {
+        "ru": "Очаг",
+        "kk": "Ошақ",
+        "en": "Hearth"
+      },
+      {
+        "ru": "Скребок",
+        "kk": "Қырғыш",
+        "en": "Scraper"
+      },
+      {
+        "ru": "Археолог",
+        "kk": "Археолог",
+        "en": "Archaeologist"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Очаг — место разведения огня в жилище\nШлак — отход плавки руды\nАрхеолог — исследователь поселений по раскопкам\nСкребок — орудие для обработки шкур",
+      "kk": "Ошақ — баспанада от жағатын орын\nҚож — кен балқытудан қалған қалдық\nАрхеолог — қоныстарды қазба арқылы зерттейтін маман\nҚырғыш — тері өңдейтін құрал",
+      "en": "Hearth — place for a fire inside a dwelling\nSlag — waste left by ore smelting\nArchaeologist — researcher who excavates settlements\nScraper — tool for treating hides"
+    }
+  },
+  {
+    "id": "practice-history-concept3-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. исследователь поселений по раскопкам\n2. толща отложений со следами жизни людей\n3. место разведения огня в жилище",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. қоныстарды қазба арқылы зерттейтін маман\n2. адам тіршілігінің іздері бар шөгінді қабаты\n3. баспанада от жағатын орын",
+      "en": "Which entry has no definition in this list?\n1. researcher who excavates settlements\n2. deposit containing traces of human activity\n3. place for a fire inside a dwelling"
+    },
+    "options": [
+      {
+        "ru": "Археолог",
+        "kk": "Археолог",
+        "en": "Archaeologist"
+      },
+      {
+        "ru": "Шлак",
+        "kk": "Қож",
+        "en": "Slag"
+      },
+      {
+        "ru": "Очаг",
+        "kk": "Ошақ",
+        "en": "Hearth"
+      },
+      {
+        "ru": "Культурный слой",
+        "kk": "Мәдени қабат",
+        "en": "Cultural layer"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Шлак — отход плавки руды\nАрхеолог — исследователь поселений по раскопкам\nКультурный слой — толща отложений со следами жизни людей\nОчаг — место разведения огня в жилище",
+      "kk": "Қож — кен балқытудан қалған қалдық\nАрхеолог — қоныстарды қазба арқылы зерттейтін маман\nМәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты\nОшақ — баспанада от жағатын орын",
+      "en": "Slag — waste left by ore smelting\nArchaeologist — researcher who excavates settlements\nCultural layer — deposit containing traces of human activity\nHearth — place for a fire inside a dwelling"
+    }
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-11-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Причины и последствия вынужденного переселения. Выберите две позиции в порядке описаний.\n1. В 1723 году усилилось джунгарское вторжение.\n2. В народной памяти 1723–1727 годы получили имя «Ақтабан шұбырынды».",
+      "kk": "Босқыншылықтың себеп-салдарын ажырату. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. 1723 жылы жоңғар шапқыншылығы күшейді.\n2. 1723–1727 жылдар халық жадында «Ақтабан шұбырынды» аталды.",
+      "en": "Displacement and its causes. Select the two labels in the order described.\n1. The Dzungar invasion intensified in 1723.\n2. The period is remembered as Aktaban Shubyryndy."
+    },
+    "options": [
+      {
+        "ru": "I / II",
+        "kk": "I / II",
+        "en": "I / II"
+      },
+      {
+        "ru": "I / IV",
+        "kk": "I / IV",
+        "en": "I / IV"
+      },
+      {
+        "ru": "III / IV",
+        "kk": "III / IV",
+        "en": "III / IV"
+      },
+      {
+        "ru": "IV / I",
+        "kk": "IV / I",
+        "en": "IV / I"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "I — В 1723 году усилилось джунгарское вторжение.\nIV — В народной памяти 1723–1727 годы получили имя «Ақтабан шұбырынды».",
+      "kk": "I — 1723 жылы жоңғар шапқыншылығы күшейді.\nIV — 1723–1727 жылдар халық жадында «Ақтабан шұбырынды» аталды.",
+      "en": "I — The Dzungar invasion intensified in 1723.\nIV — The period is remembered as Aktaban Shubyryndy."
+    },
+    "context": {
+      "title": {
+        "kk": "Босқыншылықтың себеп-салдарын ажырату",
+        "ru": "Причины и последствия вынужденного переселения",
+        "en": "Displacement and its causes"
+      },
+      "body": {
+        "kk": "I — 1723 жылы жоңғар шапқыншылығы күшейді.\nII — Қауіп төнген ел мекенін тастауға мәжбүр болды.\nIII — Қоныс пен малдан айырылу күнкөрісті қиындатты.\nIV — 1723–1727 жылдар халық жадында «Ақтабан шұбырынды» аталды.",
+        "ru": "I — В 1723 году усилилось джунгарское вторжение.\nII — Под угрозой люди вынужденно покидали дома.\nIII — Потеря жилья и скота затрудняла выживание.\nIV — В народной памяти 1723–1727 годы получили имя «Ақтабан шұбырынды».",
+        "en": "I — The Dzungar invasion intensified in 1723.\nII — People were forced from their homes.\nIII — Loss of shelter and livestock threatened livelihoods.\nIV — The period is remembered as Aktaban Shubyryndy."
+      }
+    }
+  },
+  {
+    "id": "practice-history-11-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Причины и последствия вынужденного переселения. Выберите описания в порядке указанных позиций.\n1. II\n2. III",
+      "kk": "Босқыншылықтың себеп-салдарын ажырату. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. II\n2. III",
+      "en": "Displacement and its causes. Match the descriptions in the given order.\n1. II\n2. III"
+    },
+    "options": [
+      {
+        "ru": "Под угрозой люди вынужденно покидали дома. / Потеря жилья и скота затрудняла выживание.",
+        "kk": "Қауіп төнген ел мекенін тастауға мәжбүр болды. / Қоныс пен малдан айырылу күнкөрісті қиындатты.",
+        "en": "People were forced from their homes. / Loss of shelter and livestock threatened livelihoods."
+      },
+      {
+        "ru": "Под угрозой люди вынужденно покидали дома. / В 1723 году усилилось джунгарское вторжение.",
+        "kk": "Қауіп төнген ел мекенін тастауға мәжбүр болды. / 1723 жылы жоңғар шапқыншылығы күшейді.",
+        "en": "People were forced from their homes. / The Dzungar invasion intensified in 1723."
+      },
+      {
+        "ru": "В народной памяти 1723–1727 годы получили имя «Ақтабан шұбырынды». / Потеря жилья и скота затрудняла выживание.",
+        "kk": "1723–1727 жылдар халық жадында «Ақтабан шұбырынды» аталды. / Қоныс пен малдан айырылу күнкөрісті қиындатты.",
+        "en": "The period is remembered as Aktaban Shubyryndy. / Loss of shelter and livestock threatened livelihoods."
+      },
+      {
+        "ru": "Потеря жилья и скота затрудняла выживание. / Под угрозой люди вынужденно покидали дома.",
+        "kk": "Қоныс пен малдан айырылу күнкөрісті қиындатты. / Қауіп төнген ел мекенін тастауға мәжбүр болды.",
+        "en": "Loss of shelter and livestock threatened livelihoods. / People were forced from their homes."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "II — Под угрозой люди вынужденно покидали дома.\nIII — Потеря жилья и скота затрудняла выживание.",
+      "kk": "II — Қауіп төнген ел мекенін тастауға мәжбүр болды.\nIII — Қоныс пен малдан айырылу күнкөрісті қиындатты.",
+      "en": "II — People were forced from their homes.\nIII — Loss of shelter and livestock threatened livelihoods."
+    },
+    "context": {
+      "title": {
+        "kk": "Босқыншылықтың себеп-салдарын ажырату",
+        "ru": "Причины и последствия вынужденного переселения",
+        "en": "Displacement and its causes"
+      },
+      "body": {
+        "kk": "I — 1723 жылы жоңғар шапқыншылығы күшейді.\nII — Қауіп төнген ел мекенін тастауға мәжбүр болды.\nIII — Қоныс пен малдан айырылу күнкөрісті қиындатты.\nIV — 1723–1727 жылдар халық жадында «Ақтабан шұбырынды» аталды.",
+        "ru": "I — В 1723 году усилилось джунгарское вторжение.\nII — Под угрозой люди вынужденно покидали дома.\nIII — Потеря жилья и скота затрудняла выживание.\nIV — В народной памяти 1723–1727 годы получили имя «Ақтабан шұбырынды».",
+        "en": "I — The Dzungar invasion intensified in 1723.\nII — People were forced from their homes.\nIII — Loss of shelter and livestock threatened livelihoods.\nIV — The period is remembered as Aktaban Shubyryndy."
+      }
+    }
+  }
+]

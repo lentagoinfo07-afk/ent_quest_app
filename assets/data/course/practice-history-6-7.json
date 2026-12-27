@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-6-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Расположите от позднего события к раннему.\n1. Декрет об образовании автономии со столицей в Оренбурге\n2. Перенос республиканской столицы из Оренбурга в Кызылорду\n3. Открытие первого высшего учебного заведения в Алма-Ате",
+      "kk": "Кейінгі оқиғадан ертерегіне қарай реттеңіз.\n1. Астанасы Орынбор болған автономияны құру туралы декрет\n2. Республика астанасының Орынбордан Қызылордаға көшуі\n3. Алматыда алғашқы жоғары оқу орнының ашылуы",
+      "en": "Order the events from latest to earliest.\n1. Decree establishing the autonomous republic centred in Orenburg\n2. Transfer of the capital from Orenburg to Kyzylorda\n3. Opening of the first higher education institution in Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "1 → 2 → 3",
+        "kk": "1 → 2 → 3",
+        "en": "1 → 2 → 3"
+      },
+      {
+        "ru": "2 → 3 → 1",
+        "kk": "2 → 3 → 1",
+        "en": "2 → 3 → 1"
+      },
+      {
+        "ru": "3 → 1 → 2",
+        "kk": "3 → 1 → 2",
+        "en": "3 → 1 → 2"
+      },
+      {
+        "ru": "3 → 2 → 1",
+        "kk": "3 → 2 → 1",
+        "en": "3 → 2 → 1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1920 — Декрет об образовании автономии со столицей в Оренбурге. 1925 — Перенос республиканской столицы из Оренбурга в Кызылорду. 1928 — Открытие первого высшего учебного заведения в Алма-Ате.",
+      "kk": "1920 — Астанасы Орынбор болған автономияны құру туралы декрет. 1925 — Республика астанасының Орынбордан Қызылордаға көшуі. 1928 — Алматыда алғашқы жоғары оқу орнының ашылуы.",
+      "en": "1920 — Decree establishing the autonomous republic centred in Orenburg. 1925 — Transfer of the capital from Orenburg to Kyzylorda. 1928 — Opening of the first higher education institution in Alma-Ata."
+    }
+  },
+  {
+    "id": "practice-history-6-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Восстановите порядок от раннего события к позднему.\n1. Открытие казахского национального театра в Кызылорде\n2. Перенос столицы из Кызылорды в Алма-Ату\n3. Перенос республиканской столицы из Оренбурга в Кызылорду",
+      "kk": "Ең ерте оқиғадан бастап реттеңіз.\n1. Қызылордада қазақ ұлттық театрының ашылуы\n2. Астананың Қызылордадан Алматыға көшуі\n3. Республика астанасының Орынбордан Қызылордаға көшуі",
+      "en": "Order the events from earliest to latest.\n1. Opening of the Kazakh national theatre in Kyzylorda\n2. Transfer of the capital from Kyzylorda to Alma-Ata\n3. Transfer of the capital from Orenburg to Kyzylorda"
+    },
+    "options": [
+      {
+        "ru": "3 → 2 → 1",
+        "kk": "3 → 2 → 1",
+        "en": "3 → 2 → 1"
+      },
+      {
+        "ru": "1 → 3 → 2",
+        "kk": "1 → 3 → 2",
+        "en": "1 → 3 → 2"
+      },
+      {
+        "ru": "3 → 1 → 2",
+        "kk": "3 → 1 → 2",
+        "en": "3 → 1 → 2"
+      },
+      {
+        "ru": "2 → 1 → 3",
+        "kk": "2 → 1 → 3",
+        "en": "2 → 1 → 3"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1925 — Перенос республиканской столицы из Оренбурга в Кызылорду. 1926 — Открытие казахского национального театра в Кызылорде. 1929 — Перенос столицы из Кызылорды в Алма-Ату.",
+      "kk": "1925 — Республика астанасының Орынбордан Қызылордаға көшуі. 1926 — Қызылордада қазақ ұлттық театрының ашылуы. 1929 — Астананың Қызылордадан Алматыға көшуі.",
+      "en": "1925 — Transfer of the capital from Orenburg to Kyzylorda. 1926 — Opening of the Kazakh national theatre in Kyzylorda. 1929 — Transfer of the capital from Kyzylorda to Alma-Ata."
+    }
+  },
+  {
+    "id": "practice-history-6-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Расположите от позднего события к раннему.\n1. Открытие первого высшего учебного заведения в Алма-Ате\n2. Декрет об образовании автономии со столицей в Оренбурге\n3. Открытие казахского национального театра в Кызылорде",
+      "kk": "Кейінгі оқиғадан ертерегіне қарай реттеңіз.\n1. Алматыда алғашқы жоғары оқу орнының ашылуы\n2. Астанасы Орынбор болған автономияны құру туралы декрет\n3. Қызылордада қазақ ұлттық театрының ашылуы",
+      "en": "Order the events from latest to earliest.\n1. Opening of the first higher education institution in Alma-Ata\n2. Decree establishing the autonomous republic centred in Orenburg\n3. Opening of the Kazakh national theatre in Kyzylorda"
+    },
+    "options": [
+      {
+        "ru": "1 → 2 → 3",
+        "kk": "1 → 2 → 3",
+        "en": "1 → 2 → 3"
+      },
+      {
+        "ru": "3 → 1 → 2",
+        "kk": "3 → 1 → 2",
+        "en": "3 → 1 → 2"
+      },
+      {
+        "ru": "1 → 3 → 2",
+        "kk": "1 → 3 → 2",
+        "en": "1 → 3 → 2"
+      },
+      {
+        "ru": "2 → 3 → 1",
+        "kk": "2 → 3 → 1",
+        "en": "2 → 3 → 1"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1920 — Декрет об образовании автономии со столицей в Оренбурге. 1926 — Открытие казахского национального театра в Кызылорде. 1928 — Открытие первого высшего учебного заведения в Алма-Ате.",
+      "kk": "1920 — Астанасы Орынбор болған автономияны құру туралы декрет. 1926 — Қызылордада қазақ ұлттық театрының ашылуы. 1928 — Алматыда алғашқы жоғары оқу орнының ашылуы.",
+      "en": "1920 — Decree establishing the autonomous republic centred in Orenburg. 1926 — Opening of the Kazakh national theatre in Kyzylorda. 1928 — Opening of the first higher education institution in Alma-Ata."
+    }
+  },
+  {
+    "id": "practice-history-6-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Восстановите порядок от раннего события к позднему.\n1. Перенос республиканской столицы из Оренбурга в Кызылорду\n2. Открытие первого высшего учебного заведения в Алма-Ате\n3. Перенос столицы из Кызылорды в Алма-Ату",
+      "kk": "Ең ерте оқиғадан бастап реттеңіз.\n1. Республика астанасының Орынбордан Қызылордаға көшуі\n2. Алматыда алғашқы жоғары оқу орнының ашылуы\n3. Астананың Қызылордадан Алматыға көшуі",
+      "en": "Order the events from earliest to latest.\n1. Transfer of the capital from Orenburg to Kyzylorda\n2. Opening of the first higher education institution in Alma-Ata\n3. Transfer of the capital from Kyzylorda to Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "1 → 3 → 2",
+        "kk": "1 → 3 → 2",
+        "en": "1 → 3 → 2"
+      },
+      {
+        "ru": "1 → 2 → 3",
+        "kk": "1 → 2 → 3",
+        "en": "1 → 2 → 3"
+      },
+      {
+        "ru": "2 → 1 → 3",
+        "kk": "2 → 1 → 3",
+        "en": "2 → 1 → 3"
+      },
+      {
+        "ru": "3 → 2 → 1",
+        "kk": "3 → 2 → 1",
+        "en": "3 → 2 → 1"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1925 — Перенос республиканской столицы из Оренбурга в Кызылорду. 1928 — Открытие первого высшего учебного заведения в Алма-Ате. 1929 — Перенос столицы из Кызылорды в Алма-Ату.",
+      "kk": "1925 — Республика астанасының Орынбордан Қызылордаға көшуі. 1928 — Алматыда алғашқы жоғары оқу орнының ашылуы. 1929 — Астананың Қызылордадан Алматыға көшуі.",
+      "en": "1925 — Transfer of the capital from Orenburg to Kyzylorda. 1928 — Opening of the first higher education institution in Alma-Ata. 1929 — Transfer of the capital from Kyzylorda to Alma-Ata."
+    }
+  },
+  {
+    "id": "practice-history-6-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Расположите от позднего события к раннему.\n1. Открытие казахского национального театра в Кызылорде\n2. Перенос столицы из Кызылорды в Алма-Ату\n3. Декрет об образовании автономии со столицей в Оренбурге",
+      "kk": "Кейінгі оқиғадан ертерегіне қарай реттеңіз.\n1. Қызылордада қазақ ұлттық театрының ашылуы\n2. Астананың Қызылордадан Алматыға көшуі\n3. Астанасы Орынбор болған автономияны құру туралы декрет",
+      "en": "Order the events from latest to earliest.\n1. Opening of the Kazakh national theatre in Kyzylorda\n2. Transfer of the capital from Kyzylorda to Alma-Ata\n3. Decree establishing the autonomous republic centred in Orenburg"
+    },
+    "options": [
+      {
+        "ru": "2 → 1 → 3",
+        "kk": "2 → 1 → 3",
+        "en": "2 → 1 → 3"
+      },
+      {
+        "ru": "2 → 3 → 1",
+        "kk": "2 → 3 → 1",
+        "en": "2 → 3 → 1"
+      },
+      {
+        "ru": "1 → 2 → 3",
+        "kk": "1 → 2 → 3",
+        "en": "1 → 2 → 3"
+      },
+      {
+        "ru": "3 → 1 → 2",
+        "kk": "3 → 1 → 2",
+        "en": "3 → 1 → 2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1920 — Декрет об образовании автономии со столицей в Оренбурге. 1926 — Открытие казахского национального театра в Кызылорде. 1929 — Перенос столицы из Кызылорды в Алма-Ату.",
+      "kk": "1920 — Астанасы Орынбор болған автономияны құру туралы декрет. 1926 — Қызылордада қазақ ұлттық театрының ашылуы. 1929 — Астананың Қызылордадан Алматыға көшуі.",
+      "en": "1920 — Decree establishing the autonomous republic centred in Orenburg. 1926 — Opening of the Kazakh national theatre in Kyzylorda. 1929 — Transfer of the capital from Kyzylorda to Alma-Ata."
+    }
+  }
+]

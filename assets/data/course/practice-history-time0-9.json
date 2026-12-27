@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time0-9-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "603 — Разделение Тюркского каганата на западную и восточную части\nЛет после события: 1356. Какое событие пропущено?",
+      "kk": "603 — Түрік қағанатының батыс және шығыс бөліктерге бөлінуі\nОқиғадан кейінгі жыл саны: 1356. Қай оқиға түсіп қалған?",
+      "en": "603 — Division into the Western and Eastern Turkic khaganates\nYears after the event: 1356. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Принятие последней Конституции Казахской ССР",
+        "kk": "Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+        "en": "Adoption of the final constitution of the Kazakh SSR"
+      },
+      {
+        "ru": "Декабрьские выступления молодёжи в Алма-Ате",
+        "kk": "Алматыдағы жастардың Желтоқсан көтерілісі",
+        "en": "December youth protests in Alma-Ata"
+      },
+      {
+        "ru": "Выступления рабочих в Темиртау",
+        "kk": "Теміртаудағы жұмысшылар толқуы",
+        "en": "Workers’ unrest in Temirtau"
+      },
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "603 — Разделение Тюркского каганата на западную и восточную части\n1959 — Выступления рабочих в Темиртау",
+      "kk": "603 — Түрік қағанатының батыс және шығыс бөліктерге бөлінуі\n1959 — Теміртаудағы жұмысшылар толқуы",
+      "en": "603 — Division into the Western and Eastern Turkic khaganates\n1959 — Workers’ unrest in Temirtau"
+    }
+  },
+  {
+    "id": "practice-history-time0-9-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "704 — Начало Тюргешского каганата\nЛет после события: 1274. Какое событие пропущено?",
+      "kk": "704 — Түргеш қағанатының құрылуы\nОқиғадан кейінгі жыл саны: 1274. Қай оқиға түсіп қалған?",
+      "en": "704 — Rise of the Turgesh Khaganate\nYears after the event: 1274. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      },
+      {
+        "ru": "Принятие последней Конституции Казахской ССР",
+        "kk": "Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+        "en": "Adoption of the final constitution of the Kazakh SSR"
+      },
+      {
+        "ru": "Декабрьские выступления молодёжи в Алма-Ате",
+        "kk": "Алматыдағы жастардың Желтоқсан көтерілісі",
+        "en": "December youth protests in Alma-Ata"
+      },
+      {
+        "ru": "Признание казахского языка государственным по закону о языках Казахской ССР",
+        "kk": "Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+        "en": "Recognition of Kazakh as the state language under the Kazakh SSR language law"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "704 — Начало Тюргешского каганата\n1978 — Принятие последней Конституции Казахской ССР",
+      "kk": "704 — Түргеш қағанатының құрылуы\n1978 — Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+      "en": "704 — Rise of the Turgesh Khaganate\n1978 — Adoption of the final constitution of the Kazakh SSR"
+    }
+  },
+  {
+    "id": "practice-history-time0-9-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "751 — Битва у Атлаха на Таласе\nЛет после события: 1228. Какое событие пропущено?",
+      "kk": "751 — Талас бойындағы Атлах шайқасы\nОқиғадан кейінгі жыл саны: 1228. Қай оқиға түсіп қалған?",
+      "en": "751 — Battle of Atlakh on the Talas\nYears after the event: 1228. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Декабрьские выступления молодёжи в Алма-Ате",
+        "kk": "Алматыдағы жастардың Желтоқсан көтерілісі",
+        "en": "December youth protests in Alma-Ata"
+      },
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      },
+      {
+        "ru": "Признание казахского языка государственным по закону о языках Казахской ССР",
+        "kk": "Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+        "en": "Recognition of Kazakh as the state language under the Kazakh SSR language law"
+      },
+      {
+        "ru": "Выступления рабочих в Темиртау",
+        "kk": "Теміртаудағы жұмысшылар толқуы",
+        "en": "Workers’ unrest in Temirtau"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "751 — Битва у Атлаха на Таласе\n1979 — Выступления в Целинограде против проекта немецкой автономии",
+      "kk": "751 — Талас бойындағы Атлах шайқасы\n1979 — Целиноградтағы неміс автономиясы жобасына қарсылық",
+      "en": "751 — Battle of Atlakh on the Talas\n1979 — Protests in Tselinograd against proposed German autonomy"
+    }
+  },
+  {
+    "id": "practice-history-time0-9-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "756 — Начало власти карлуков в Жетысу\nЛет после события: 1230. Какое событие пропущено?",
+      "kk": "756 — Жетісуда қарлұқтар билігінің басталуы\nОқиғадан кейінгі жыл саны: 1230. Қай оқиға түсіп қалған?",
+      "en": "756 — Beginning of Karluk rule in Zhetysu\nYears after the event: 1230. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Декабрьские выступления молодёжи в Алма-Ате",
+        "kk": "Алматыдағы жастардың Желтоқсан көтерілісі",
+        "en": "December youth protests in Alma-Ata"
+      },
+      {
+        "ru": "Признание казахского языка государственным по закону о языках Казахской ССР",
+        "kk": "Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+        "en": "Recognition of Kazakh as the state language under the Kazakh SSR language law"
+      },
+      {
+        "ru": "Выступления рабочих в Темиртау",
+        "kk": "Теміртаудағы жұмысшылар толқуы",
+        "en": "Workers’ unrest in Temirtau"
+      },
+      {
+        "ru": "Принятие последней Конституции Казахской ССР",
+        "kk": "Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+        "en": "Adoption of the final constitution of the Kazakh SSR"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "756 — Начало власти карлуков в Жетысу\n1986 — Декабрьские выступления молодёжи в Алма-Ате",
+      "kk": "756 — Жетісуда қарлұқтар билігінің басталуы\n1986 — Алматыдағы жастардың Желтоқсан көтерілісі",
+      "en": "756 — Beginning of Karluk rule in Zhetysu\n1986 — December youth protests in Alma-Ata"
+    }
+  },
+  {
+    "id": "practice-history-time0-9-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби\nЛет после события: 1119. Какое событие пропущено?",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы\nОқиғадан кейінгі жыл саны: 1119. Қай оқиға түсіп қалған?",
+      "en": "870 — Traditional birth date of al-Farabi\nYears after the event: 1119. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Признание казахского языка государственным по закону о языках Казахской ССР",
+        "kk": "Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+        "en": "Recognition of Kazakh as the state language under the Kazakh SSR language law"
+      },
+      {
+        "ru": "Принятие последней Конституции Казахской ССР",
+        "kk": "Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+        "en": "Adoption of the final constitution of the Kazakh SSR"
+      },
+      {
+        "ru": "Выступления рабочих в Темиртау",
+        "kk": "Теміртаудағы жұмысшылар толқуы",
+        "en": "Workers’ unrest in Temirtau"
+      },
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби\n1989 — Признание казахского языка государственным по закону о языках Казахской ССР",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы\n1989 — Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+      "en": "870 — Traditional birth date of al-Farabi\n1989 — Recognition of Kazakh as the state language under the Kazakh SSR language law"
+    }
+  }
+]

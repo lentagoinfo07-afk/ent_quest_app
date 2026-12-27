@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time0-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "1771 — Избрание Абылая ханом в Туркестане\nЛет до события: 901. Какое событие пропущено?",
+      "kk": "1771 — Түркістанда Абылайдың хан сайлануы\nОқиғаға дейінгі жыл саны: 901. Қай оқиға түсіп қалған?",
+      "en": "1771 — Election of Abylai as khan in Turkestan\nYears before the event: 901. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Принятие ислама как государственной религии Караханидами",
+        "kk": "Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+        "en": "Adoption of Islam as the Karakhanid state religion"
+      },
+      {
+        "ru": "Начало государства Караханидов по школьной периодизации",
+        "kk": "Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы",
+        "en": "Start of the Karakhanid state in the school timeline"
+      },
+      {
+        "ru": "Традиционная дата рождения аль-Фараби",
+        "kk": "Әл-Фарабидің дәстүрлі туған жылы",
+        "en": "Traditional birth date of al-Farabi"
+      },
+      {
+        "ru": "Начало правления Узбек-хана в Золотой Орде",
+        "kk": "Алтын Ордада Өзбек хан билігінің басталуы",
+        "en": "Start of Uzbek Khan’s reign in the Golden Horde"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби\n1771 — Избрание Абылая ханом в Туркестане",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы\n1771 — Түркістанда Абылайдың хан сайлануы",
+      "en": "870 — Traditional birth date of al-Farabi\n1771 — Election of Abylai as khan in Turkestan"
+    }
+  },
+  {
+    "id": "practice-history-time0-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "1783 — Начало движения Сырыма Датулы\nЛет до события: 841. Какое событие пропущено?",
+      "kk": "1783 — Сырым Датұлы қозғалысының басталуы\nОқиғаға дейінгі жыл саны: 841. Қай оқиға түсіп қалған?",
+      "en": "1783 — Outbreak of Syrym Datuly’s uprising\nYears before the event: 841. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало правления Узбек-хана в Золотой Орде",
+        "kk": "Алтын Ордада Өзбек хан билігінің басталуы",
+        "en": "Start of Uzbek Khan’s reign in the Golden Horde"
+      },
+      {
+        "ru": "Принятие ислама как государственной религии Караханидами",
+        "kk": "Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+        "en": "Adoption of Islam as the Karakhanid state religion"
+      },
+      {
+        "ru": "Начало государства Караханидов по школьной периодизации",
+        "kk": "Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы",
+        "en": "Start of the Karakhanid state in the school timeline"
+      },
+      {
+        "ru": "Поход Тохтамыша с захватом Москвы",
+        "kk": "Тоқтамыстың Мәскеуді басып алған жорығы",
+        "en": "Tokhtamysh’s capture of Moscow"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "942 — Начало государства Караханидов по школьной периодизации\n1783 — Начало движения Сырыма Датулы",
+      "kk": "942 — Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n1783 — Сырым Датұлы қозғалысының басталуы",
+      "en": "942 — Start of the Karakhanid state in the school timeline\n1783 — Outbreak of Syrym Datuly’s uprising"
+    }
+  },
+  {
+    "id": "practice-history-time0-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "1822 — Устав о сибирских киргизах и реформа в Среднем жузе\nЛет до события: 862. Какое событие пропущено?",
+      "kk": "1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа\nОқиғаға дейінгі жыл саны: 862. Қай оқиға түсіп қалған?",
+      "en": "1822 — Siberian Kirghiz charter and reform in the Middle Zhuz\nYears before the event: 862. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Поход Тохтамыша с захватом Москвы",
+        "kk": "Тоқтамыстың Мәскеуді басып алған жорығы",
+        "en": "Tokhtamysh’s capture of Moscow"
+      },
+      {
+        "ru": "Начало правления Узбек-хана в Золотой Орде",
+        "kk": "Алтын Ордада Өзбек хан билігінің басталуы",
+        "en": "Start of Uzbek Khan’s reign in the Golden Horde"
+      },
+      {
+        "ru": "Традиционная дата рождения аль-Фараби",
+        "kk": "Әл-Фарабидің дәстүрлі туған жылы",
+        "en": "Traditional birth date of al-Farabi"
+      },
+      {
+        "ru": "Принятие ислама как государственной религии Караханидами",
+        "kk": "Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+        "en": "Adoption of Islam as the Karakhanid state religion"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "960 — Принятие ислама как государственной религии Караханидами\n1822 — Устав о сибирских киргизах и реформа в Среднем жузе",
+      "kk": "960 — Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа",
+      "en": "960 — Adoption of Islam as the Karakhanid state religion\n1822 — Siberian Kirghiz charter and reform in the Middle Zhuz"
+    }
+  },
+  {
+    "id": "practice-history-time0-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "1824 — Оренбургский устав и реформа в Младшем жузе\nЛет до события: 512. Какое событие пропущено?",
+      "kk": "1824 — Орынбор жарғысы және Кіші жүздегі реформа\nОқиғаға дейінгі жыл саны: 512. Қай оқиға түсіп қалған?",
+      "en": "1824 — Orenburg charter and reform in the Junior Zhuz\nYears before the event: 512. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Традиционная дата рождения аль-Фараби",
+        "kk": "Әл-Фарабидің дәстүрлі туған жылы",
+        "en": "Traditional birth date of al-Farabi"
+      },
+      {
+        "ru": "Поход Тохтамыша с захватом Москвы",
+        "kk": "Тоқтамыстың Мәскеуді басып алған жорығы",
+        "en": "Tokhtamysh’s capture of Moscow"
+      },
+      {
+        "ru": "Начало государства Караханидов по школьной периодизации",
+        "kk": "Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы",
+        "en": "Start of the Karakhanid state in the school timeline"
+      },
+      {
+        "ru": "Начало правления Узбек-хана в Золотой Орде",
+        "kk": "Алтын Ордада Өзбек хан билігінің басталуы",
+        "en": "Start of Uzbek Khan’s reign in the Golden Horde"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1312 — Начало правления Узбек-хана в Золотой Орде\n1824 — Оренбургский устав и реформа в Младшем жузе",
+      "kk": "1312 — Алтын Ордада Өзбек хан билігінің басталуы\n1824 — Орынбор жарғысы және Кіші жүздегі реформа",
+      "en": "1312 — Start of Uzbek Khan’s reign in the Golden Horde\n1824 — Orenburg charter and reform in the Junior Zhuz"
+    }
+  },
+  {
+    "id": "practice-history-time0-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "1835 — Рождение исследователя Шокана Уалиханова\nЛет до события: 453. Какое событие пропущено?",
+      "kk": "1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі\nОқиғаға дейінгі жыл саны: 453. Қай оқиға түсіп қалған?",
+      "en": "1835 — Birth of the scholar Shokan Ualikhanov\nYears before the event: 453. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Принятие ислама как государственной религии Караханидами",
+        "kk": "Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+        "en": "Adoption of Islam as the Karakhanid state religion"
+      },
+      {
+        "ru": "Традиционная дата рождения аль-Фараби",
+        "kk": "Әл-Фарабидің дәстүрлі туған жылы",
+        "en": "Traditional birth date of al-Farabi"
+      },
+      {
+        "ru": "Начало государства Караханидов по школьной периодизации",
+        "kk": "Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы",
+        "en": "Start of the Karakhanid state in the school timeline"
+      },
+      {
+        "ru": "Поход Тохтамыша с захватом Москвы",
+        "kk": "Тоқтамыстың Мәскеуді басып алған жорығы",
+        "en": "Tokhtamysh’s capture of Moscow"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1382 — Поход Тохтамыша с захватом Москвы\n1835 — Рождение исследователя Шокана Уалиханова",
+      "kk": "1382 — Тоқтамыстың Мәскеуді басып алған жорығы\n1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі",
+      "en": "1382 — Tokhtamysh’s capture of Moscow\n1835 — Birth of the scholar Shokan Ualikhanov"
+    }
+  }
+]

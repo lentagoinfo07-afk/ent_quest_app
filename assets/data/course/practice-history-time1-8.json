@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time1-8-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nПолучение Казахстаном статуса союзной республики\nАкмола становится столицей вместо Алматы",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nҚазақстанның одақтас республика мәртебесін алуы\nАлматының орнына Ақмоланың астана болуы",
+      "en": "Find the difference between the calendar years.\nKazakhstan gaining Union republic status\nAkmola replacing Almaty as capital"
+    },
+    "options": [
+      {
+        "ru": "61",
+        "kk": "61",
+        "en": "61"
+      },
+      {
+        "ru": "62",
+        "kk": "62",
+        "en": "62"
+      },
+      {
+        "ru": "71",
+        "kk": "71",
+        "en": "71"
+      },
+      {
+        "ru": "60",
+        "kk": "60",
+        "en": "60"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1936 — Получение Казахстаном статуса союзной республики\n1997 — Акмола становится столицей вместо Алматы\n1997 − 1936 = 61",
+      "kk": "1936 — Қазақстанның одақтас республика мәртебесін алуы\n1997 — Алматының орнына Ақмоланың астана болуы\n1997 − 1936 = 61",
+      "en": "1936 — Kazakhstan gaining Union republic status\n1997 — Akmola replacing Almaty as capital\n1997 − 1936 = 61"
+    }
+  },
+  {
+    "id": "practice-history-time1-8-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nПервая Конституция Казахстана в статусе союзной республики\nПредседательство Казахстана в ОБСЕ",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nҚазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\nҚазақстанның ЕҚЫҰ-ға төрағалығы",
+      "en": "Find the difference between the calendar years.\nFirst constitution of Kazakhstan as a Union republic\nKazakhstan chairing the OSCE"
+    },
+    "options": [
+      {
+        "ru": "73",
+        "kk": "73",
+        "en": "73"
+      },
+      {
+        "ru": "74",
+        "kk": "74",
+        "en": "74"
+      },
+      {
+        "ru": "83",
+        "kk": "83",
+        "en": "83"
+      },
+      {
+        "ru": "72",
+        "kk": "72",
+        "en": "72"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1937 — Первая Конституция Казахстана в статусе союзной республики\n2010 — Председательство Казахстана в ОБСЕ\n2010 − 1937 = 73",
+      "kk": "1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n2010 — Қазақстанның ЕҚЫҰ-ға төрағалығы\n2010 − 1937 = 73",
+      "en": "1937 — First constitution of Kazakhstan as a Union republic\n2010 — Kazakhstan chairing the OSCE\n2010 − 1937 = 73"
+    }
+  },
+  {
+    "id": "practice-history-time1-8-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nСоздание республиканской Академии наук\nПроведение седьмых зимних Азиатских игр",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nРеспубликалық Ғылым академиясының құрылуы\nЖетінші қысқы Азия ойындарының өтуі",
+      "en": "Find the difference between the calendar years.\nFounding of the republic’s Academy of Sciences\nHosting the seventh Asian Winter Games"
+    },
+    "options": [
+      {
+        "ru": "65",
+        "kk": "65",
+        "en": "65"
+      },
+      {
+        "ru": "64",
+        "kk": "64",
+        "en": "64"
+      },
+      {
+        "ru": "66",
+        "kk": "66",
+        "en": "66"
+      },
+      {
+        "ru": "75",
+        "kk": "75",
+        "en": "75"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1946 — Создание республиканской Академии наук\n2011 — Проведение седьмых зимних Азиатских игр\n2011 − 1946 = 65",
+      "kk": "1946 — Республикалық Ғылым академиясының құрылуы\n2011 — Жетінші қысқы Азия ойындарының өтуі\n2011 − 1946 = 65",
+      "en": "1946 — Founding of the republic’s Academy of Sciences\n2011 — Hosting the seventh Asian Winter Games\n2011 − 1946 = 65"
+    }
+  },
+  {
+    "id": "practice-history-time1-8-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nПервое испытание атомной бомбы на Семипалатинском полигоне\nМеждународная выставка ЭКСПО в Астане",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nСемей полигонындағы алғашқы атом бомбасының сынағы\nАстанадағы халықаралық ЭКСПО көрмесі",
+      "en": "Find the difference between the calendar years.\nFirst atomic bomb test at Semipalatinsk\nInternational EXPO in Astana"
+    },
+    "options": [
+      {
+        "ru": "68",
+        "kk": "68",
+        "en": "68"
+      },
+      {
+        "ru": "67",
+        "kk": "67",
+        "en": "67"
+      },
+      {
+        "ru": "69",
+        "kk": "69",
+        "en": "69"
+      },
+      {
+        "ru": "78",
+        "kk": "78",
+        "en": "78"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1949 — Первое испытание атомной бомбы на Семипалатинском полигоне\n2017 — Международная выставка ЭКСПО в Астане\n2017 − 1949 = 68",
+      "kk": "1949 — Семей полигонындағы алғашқы атом бомбасының сынағы\n2017 — Астанадағы халықаралық ЭКСПО көрмесі\n2017 − 1949 = 68",
+      "en": "1949 — First atomic bomb test at Semipalatinsk\n2017 — International EXPO in Astana\n2017 − 1949 = 68"
+    }
+  },
+  {
+    "id": "practice-history-time1-8-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nНачало массового освоения целины\nВозникновение Тюркского каганата",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nТың игерудің жаппай басталуы\nТүрік қағанатының құрылуы",
+      "en": "Find the difference between the calendar years.\nStart of the mass Virgin Lands campaign\nFormation of the Turkic Khaganate"
+    },
+    "options": [
+      {
+        "ru": "1402",
+        "kk": "1402",
+        "en": "1402"
+      },
+      {
+        "ru": "1401",
+        "kk": "1401",
+        "en": "1401"
+      },
+      {
+        "ru": "1403",
+        "kk": "1403",
+        "en": "1403"
+      },
+      {
+        "ru": "1412",
+        "kk": "1412",
+        "en": "1412"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "552 — Возникновение Тюркского каганата\n1954 — Начало массового освоения целины\n1954 − 552 = 1402",
+      "kk": "552 — Түрік қағанатының құрылуы\n1954 — Тың игерудің жаппай басталуы\n1954 − 552 = 1402",
+      "en": "552 — Formation of the Turkic Khaganate\n1954 — Start of the mass Virgin Lands campaign\n1954 − 552 = 1402"
+    }
+  }
+]

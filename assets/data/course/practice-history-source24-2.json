@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source24-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи\nК какой позиции относится описание?\nОтсюда берут воду для полей.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі\nСипаттама қай атауға сәйкес келеді?\nЕгістікке су осы жерден алынады.",
+      "en": "Syr Darya irrigation model\nWhich entry fits the description?\nProvides water."
+    },
+    "options": [
+      {
+        "ru": "Река",
+        "kk": "Өзен",
+        "en": "River"
+      },
+      {
+        "ru": "Магистральный канал",
+        "kk": "Бас канал",
+        "en": "Main canal"
+      },
+      {
+        "ru": "Пастбище",
+        "kk": "Жайылым",
+        "en": "Pasture"
+      },
+      {
+        "ru": "Арык",
+        "kk": "Арық",
+        "en": "Ditch"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Река — Отсюда берут воду для полей.",
+      "kk": "Өзен — Егістікке су осы жерден алынады.",
+      "en": "River — Provides water."
+    }
+  },
+  {
+    "id": "practice-history-source24-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи\nК какой позиции относится описание?\nИдёт от источника к нескольким полям.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі\nСипаттама қай атауға сәйкес келеді?\nСу көзінен бірнеше танапқа қарай созылады.",
+      "en": "Syr Darya irrigation model\nWhich entry fits the description?\nCarries water towards several fields."
+    },
+    "options": [
+      {
+        "ru": "Магистральный канал",
+        "kk": "Бас канал",
+        "en": "Main canal"
+      },
+      {
+        "ru": "Арык",
+        "kk": "Арық",
+        "en": "Ditch"
+      },
+      {
+        "ru": "Река",
+        "kk": "Өзен",
+        "en": "River"
+      },
+      {
+        "ru": "Пастбище",
+        "kk": "Жайылым",
+        "en": "Pasture"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Магистральный канал — Идёт от источника к нескольким полям.",
+      "kk": "Бас канал — Су көзінен бірнеше танапқа қарай созылады.",
+      "en": "Main canal — Carries water towards several fields."
+    }
+  },
+  {
+    "id": "practice-history-source24-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи\nК какой позиции относится описание?\nРаспределяет воду на одном поле.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі\nСипаттама қай атауға сәйкес келеді?\nБір танапқа су таратады.",
+      "en": "Syr Darya irrigation model\nWhich entry fits the description?\nDistributes water within one field."
+    },
+    "options": [
+      {
+        "ru": "Арык",
+        "kk": "Арық",
+        "en": "Ditch"
+      },
+      {
+        "ru": "Пастбище",
+        "kk": "Жайылым",
+        "en": "Pasture"
+      },
+      {
+        "ru": "Магистральный канал",
+        "kk": "Бас канал",
+        "en": "Main canal"
+      },
+      {
+        "ru": "Река",
+        "kk": "Өзен",
+        "en": "River"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Арык — Распределяет воду на одном поле.",
+      "kk": "Арық — Бір танапқа су таратады.",
+      "en": "Ditch — Distributes water within one field."
+    }
+  },
+  {
+    "id": "practice-history-source24-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи\nК какой позиции относится описание?\nВ степи за пределами каналов пасут стада.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі\nСипаттама қай атауға сәйкес келеді?\nАрналардан тыс далада мал жайылады.",
+      "en": "Syr Darya irrigation model\nWhich entry fits the description?\nLivestock graze beyond the canals."
+    },
+    "options": [
+      {
+        "ru": "Пастбище",
+        "kk": "Жайылым",
+        "en": "Pasture"
+      },
+      {
+        "ru": "Река",
+        "kk": "Өзен",
+        "en": "River"
+      },
+      {
+        "ru": "Арык",
+        "kk": "Арық",
+        "en": "Ditch"
+      },
+      {
+        "ru": "Магистральный канал",
+        "kk": "Бас канал",
+        "en": "Main canal"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Пастбище — В степи за пределами каналов пасут стада.",
+      "kk": "Жайылым — Арналардан тыс далада мал жайылады.",
+      "en": "Pasture — Livestock graze beyond the canals."
+    }
+  },
+  {
+    "id": "practice-history-source24-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи\nУстановите соответствие.\n1. Река\n2. Арык\n3. Магистральный канал\nA. Распределяет воду на одном поле.\nB. Идёт от источника к нескольким полям.\nC. Отсюда берут воду для полей.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі\nСәйкестікті анықтаңыз.\n1. Өзен\n2. Арық\n3. Бас канал\nA. Бір танапқа су таратады.\nB. Су көзінен бірнеше танапқа қарай созылады.\nC. Егістікке су осы жерден алынады.",
+      "en": "Syr Darya irrigation model\nMatch the two lists.\n1. River\n2. Ditch\n3. Main canal\nA. Distributes water within one field.\nB. Carries water towards several fields.\nC. Provides water."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Река — Отсюда берут воду для полей.\nМагистральный канал — Идёт от источника к нескольким полям.\nАрык — Распределяет воду на одном поле.",
+      "kk": "Өзен — Егістікке су осы жерден алынады.\nБас канал — Су көзінен бірнеше танапқа қарай созылады.\nАрық — Бір танапқа су таратады.",
+      "en": "River — Provides water.\nMain canal — Carries water towards several fields.\nDitch — Distributes water within one field."
+    }
+  },
+  {
+    "id": "practice-history-source24-2-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи\nУстановите соответствие.\n1. Магистральный канал\n2. Пастбище\n3. Арык\nA. Распределяет воду на одном поле.\nB. Идёт от источника к нескольким полям.\nC. В степи за пределами каналов пасут стада.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі\nСәйкестікті анықтаңыз.\n1. Бас канал\n2. Жайылым\n3. Арық\nA. Бір танапқа су таратады.\nB. Су көзінен бірнеше танапқа қарай созылады.\nC. Арналардан тыс далада мал жайылады.",
+      "en": "Syr Darya irrigation model\nMatch the two lists.\n1. Main canal\n2. Pasture\n3. Ditch\nA. Distributes water within one field.\nB. Carries water towards several fields.\nC. Livestock graze beyond the canals."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Магистральный канал — Идёт от источника к нескольким полям.\nАрык — Распределяет воду на одном поле.\nПастбище — В степи за пределами каналов пасут стада.",
+      "kk": "Бас канал — Су көзінен бірнеше танапқа қарай созылады.\nАрық — Бір танапқа су таратады.\nЖайылым — Арналардан тыс далада мал жайылады.",
+      "en": "Main canal — Carries water towards several fields.\nDitch — Distributes water within one field.\nPasture — Livestock graze beyond the canals."
+    }
+  },
+  {
+    "id": "practice-history-source24-2-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи\nУстановите соответствие.\n1. Арык\n2. Река\n3. Пастбище\nA. В степи за пределами каналов пасут стада.\nB. Отсюда берут воду для полей.\nC. Распределяет воду на одном поле.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі\nСәйкестікті анықтаңыз.\n1. Арық\n2. Өзен\n3. Жайылым\nA. Арналардан тыс далада мал жайылады.\nB. Егістікке су осы жерден алынады.\nC. Бір танапқа су таратады.",
+      "en": "Syr Darya irrigation model\nMatch the two lists.\n1. Ditch\n2. River\n3. Pasture\nA. Livestock graze beyond the canals.\nB. Provides water.\nC. Distributes water within one field."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Арык — Распределяет воду на одном поле.\nПастбище — В степи за пределами каналов пасут стада.\nРека — Отсюда берут воду для полей.",
+      "kk": "Арық — Бір танапқа су таратады.\nЖайылым — Арналардан тыс далада мал жайылады.\nӨзен — Егістікке су осы жерден алынады.",
+      "en": "Ditch — Distributes water within one field.\nPasture — Livestock graze beyond the canals.\nRiver — Provides water."
+    }
+  },
+  {
+    "id": "practice-history-source24-2-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи\nУстановите соответствие.\n1. Пастбище\n2. Магистральный канал\n3. Река\nA. Идёт от источника к нескольким полям.\nB. В степи за пределами каналов пасут стада.\nC. Отсюда берут воду для полей.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі\nСәйкестікті анықтаңыз.\n1. Жайылым\n2. Бас канал\n3. Өзен\nA. Су көзінен бірнеше танапқа қарай созылады.\nB. Арналардан тыс далада мал жайылады.\nC. Егістікке су осы жерден алынады.",
+      "en": "Syr Darya irrigation model\nMatch the two lists.\n1. Pasture\n2. Main canal\n3. River\nA. Carries water towards several fields.\nB. Livestock graze beyond the canals.\nC. Provides water."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Пастбище — В степи за пределами каналов пасут стада.\nРека — Отсюда берут воду для полей.\nМагистральный канал — Идёт от источника к нескольким полям.",
+      "kk": "Жайылым — Арналардан тыс далада мал жайылады.\nӨзен — Егістікке су осы жерден алынады.\nБас канал — Су көзінен бірнеше танапқа қарай созылады.",
+      "en": "Pasture — Livestock graze beyond the canals.\nRiver — Provides water.\nMain canal — Carries water towards several fields."
+    }
+  },
+  {
+    "id": "practice-history-source24-2-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи\nВ какой строке нарушено соответствие?\n1. Арык — Распределяет воду на одном поле.\n2. Пастбище — В степи за пределами каналов пасут стада.\n3. Река — Распределяет воду на одном поле.\n4. Магистральный канал — Идёт от источника к нескольким полям.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі\nҚай жолдағы сәйкестік қате?\n1. Арық — Бір танапқа су таратады.\n2. Жайылым — Арналардан тыс далада мал жайылады.\n3. Өзен — Бір танапқа су таратады.\n4. Бас канал — Су көзінен бірнеше танапқа қарай созылады.",
+      "en": "Syr Darya irrigation model\nWhich entry is mismatched?\n1. Ditch — Distributes water within one field.\n2. Pasture — Livestock graze beyond the canals.\n3. River — Distributes water within one field.\n4. Main canal — Carries water towards several fields."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Река — Отсюда берут воду для полей.\nАрык — Распределяет воду на одном поле.",
+      "kk": "Өзен — Егістікке су осы жерден алынады.\nАрық — Бір танапқа су таратады.",
+      "en": "River — Provides water.\nDitch — Distributes water within one field."
+    }
+  },
+  {
+    "id": "practice-history-source24-2-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи\nВ какой строке нарушено соответствие?\n1. Магистральный канал — В степи за пределами каналов пасут стада.\n2. Арык — Распределяет воду на одном поле.\n3. Пастбище — В степи за пределами каналов пасут стада.\n4. Река — Отсюда берут воду для полей.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі\nҚай жолдағы сәйкестік қате?\n1. Бас канал — Арналардан тыс далада мал жайылады.\n2. Арық — Бір танапқа су таратады.\n3. Жайылым — Арналардан тыс далада мал жайылады.\n4. Өзен — Егістікке су осы жерден алынады.",
+      "en": "Syr Darya irrigation model\nWhich entry is mismatched?\n1. Main canal — Livestock graze beyond the canals.\n2. Ditch — Distributes water within one field.\n3. Pasture — Livestock graze beyond the canals.\n4. River — Provides water."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Магистральный канал — Идёт от источника к нескольким полям.\nПастбище — В степи за пределами каналов пасут стада.",
+      "kk": "Бас канал — Су көзінен бірнеше танапқа қарай созылады.\nЖайылым — Арналардан тыс далада мал жайылады.",
+      "en": "Main canal — Carries water towards several fields.\nPasture — Livestock graze beyond the canals."
+    }
+  },
+  {
+    "id": "practice-history-source24-2-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи\nВ какой строке нарушено соответствие?\n1. Пастбище — В степи за пределами каналов пасут стада.\n2. Магистральный канал — Идёт от источника к нескольким полям.\n3. Река — Отсюда берут воду для полей.\n4. Арык — Отсюда берут воду для полей.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі\nҚай жолдағы сәйкестік қате?\n1. Жайылым — Арналардан тыс далада мал жайылады.\n2. Бас канал — Су көзінен бірнеше танапқа қарай созылады.\n3. Өзен — Егістікке су осы жерден алынады.\n4. Арық — Егістікке су осы жерден алынады.",
+      "en": "Syr Darya irrigation model\nWhich entry is mismatched?\n1. Pasture — Livestock graze beyond the canals.\n2. Main canal — Carries water towards several fields.\n3. River — Provides water.\n4. Ditch — Provides water."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Арык — Распределяет воду на одном поле.\nРека — Отсюда берут воду для полей.",
+      "kk": "Арық — Бір танапқа су таратады.\nӨзен — Егістікке су осы жерден алынады.",
+      "en": "Ditch — Distributes water within one field.\nRiver — Provides water."
+    }
+  },
+  {
+    "id": "practice-history-source24-2-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи\nВ какой строке нарушено соответствие?\n1. Магистральный канал — Идёт от источника к нескольким полям.\n2. Пастбище — Идёт от источника к нескольким полям.\n3. Река — Отсюда берут воду для полей.\n4. Арык — Распределяет воду на одном поле.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі\nҚай жолдағы сәйкестік қате?\n1. Бас канал — Су көзінен бірнеше танапқа қарай созылады.\n2. Жайылым — Су көзінен бірнеше танапқа қарай созылады.\n3. Өзен — Егістікке су осы жерден алынады.\n4. Арық — Бір танапқа су таратады.",
+      "en": "Syr Darya irrigation model\nWhich entry is mismatched?\n1. Main canal — Carries water towards several fields.\n2. Pasture — Carries water towards several fields.\n3. River — Provides water.\n4. Ditch — Distributes water within one field."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Пастбище — В степи за пределами каналов пасут стада.\nМагистральный канал — Идёт от источника к нескольким полям.",
+      "kk": "Жайылым — Арналардан тыс далада мал жайылады.\nБас канал — Су көзінен бірнеше танапқа қарай созылады.",
+      "en": "Pasture — Livestock graze beyond the canals.\nMain canal — Carries water towards several fields."
+    }
+  }
+]

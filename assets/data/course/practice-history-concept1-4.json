@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept1-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nКыстау — летнее пастбище скотоводов",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nҚыстау — малшылардың жазғы жайылымы",
+      "en": "Which replacement heading corrects this entry?\nQystau — summer pasture"
+    },
+    "options": [
+      {
+        "ru": "Собирательство",
+        "kk": "Терімшілік",
+        "en": "Gathering"
+      },
+      {
+        "ru": "Орошение",
+        "kk": "Суару",
+        "en": "Irrigation"
+      },
+      {
+        "ru": "Караван",
+        "kk": "Керуен",
+        "en": "Caravan"
+      },
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Jailau"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Жайлау — летнее пастбище скотоводов\nКыстау — защищённое место зимовки",
+      "kk": "Жайлау — малшылардың жазғы жайылымы\nҚыстау — қыста паналайтын ықтасын мекен",
+      "en": "Jailau — summer pasture\nQystau — sheltered winter quarters"
+    }
+  },
+  {
+    "id": "practice-history-concept1-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nСобирательство — защищённое место зимовки",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nТерімшілік — қыста паналайтын ықтасын мекен",
+      "en": "Which replacement heading corrects this entry?\nGathering — sheltered winter quarters"
+    },
+    "options": [
+      {
+        "ru": "Орошение",
+        "kk": "Суару",
+        "en": "Irrigation"
+      },
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Jailau"
+      },
+      {
+        "ru": "Караван",
+        "kk": "Керуен",
+        "en": "Caravan"
+      },
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Qystau"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Кыстау — защищённое место зимовки\nСобирательство — сбор дикорастущих плодов",
+      "kk": "Қыстау — қыста паналайтын ықтасын мекен\nТерімшілік — жабайы жемістерді жинау",
+      "en": "Qystau — sheltered winter quarters\nGathering — collecting wild fruit"
+    }
+  },
+  {
+    "id": "practice-history-concept1-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nОрошение — сбор дикорастущих плодов",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nСуару — жабайы жемістерді жинау",
+      "en": "Which replacement heading corrects this entry?\nIrrigation — collecting wild fruit"
+    },
+    "options": [
+      {
+        "ru": "Караван",
+        "kk": "Керуен",
+        "en": "Caravan"
+      },
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Qystau"
+      },
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Jailau"
+      },
+      {
+        "ru": "Собирательство",
+        "kk": "Терімшілік",
+        "en": "Gathering"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Собирательство — сбор дикорастущих плодов\nОрошение — подведение воды к полям по каналам",
+      "kk": "Терімшілік — жабайы жемістерді жинау\nСуару — егістікке арнамен су жеткізу",
+      "en": "Gathering — collecting wild fruit\nIrrigation — supplying fields with water through channels"
+    }
+  },
+  {
+    "id": "practice-history-concept1-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nКараван — подведение воды к полям по каналам",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nКеруен — егістікке арнамен су жеткізу",
+      "en": "Which replacement heading corrects this entry?\nCaravan — supplying fields with water through channels"
+    },
+    "options": [
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Jailau"
+      },
+      {
+        "ru": "Собирательство",
+        "kk": "Терімшілік",
+        "en": "Gathering"
+      },
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Qystau"
+      },
+      {
+        "ru": "Орошение",
+        "kk": "Суару",
+        "en": "Irrigation"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Орошение — подведение воды к полям по каналам\nКараван — группа путников с вьючными животными",
+      "kk": "Суару — егістікке арнамен су жеткізу\nКеруен — жүк артқан көліктері бар жолаушылар тобы",
+      "en": "Irrigation — supplying fields with water through channels\nCaravan — group of travellers with pack animals"
+    }
+  },
+  {
+    "id": "practice-history-concept1-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nЖайлау — группа путников с вьючными животными",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nЖайлау — жүк артқан көліктері бар жолаушылар тобы",
+      "en": "Which replacement heading corrects this entry?\nJailau — group of travellers with pack animals"
+    },
+    "options": [
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Qystau"
+      },
+      {
+        "ru": "Орошение",
+        "kk": "Суару",
+        "en": "Irrigation"
+      },
+      {
+        "ru": "Собирательство",
+        "kk": "Терімшілік",
+        "en": "Gathering"
+      },
+      {
+        "ru": "Караван",
+        "kk": "Керуен",
+        "en": "Caravan"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Караван — группа путников с вьючными животными\nЖайлау — летнее пастбище скотоводов",
+      "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы\nЖайлау — малшылардың жазғы жайылымы",
+      "en": "Caravan — group of travellers with pack animals\nJailau — summer pasture"
+    }
+  }
+]

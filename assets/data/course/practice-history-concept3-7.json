@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept3-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. китайский историк, писавший о хунну\n2. царица массагетов в античном рассказе\n3. казахстанский исследователь бронзового века Сарыарки",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. ғұндар туралы жазған қытай тарихшысы\n2. антикалық әңгімедегі массагет патшайымы\n3. Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым",
+      "en": "Which entry has no definition in this list?\n1. Chinese historian who wrote about the Xiongnu\n2. queen of the Massagetae in the classical account\n3. Kazakh scholar of Bronze Age Saryarka"
+    },
+    "options": [
+      {
+        "ru": "Алькей Маргулан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      },
+      {
+        "ru": "Томирис",
+        "kk": "Тұмар",
+        "en": "Tomyris"
+      },
+      {
+        "ru": "Сыма Цянь",
+        "kk": "Сыма Цянь",
+        "en": "Sima Qian"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Геродот — греческий автор рассказа о походе Кира против массагетов\nСыма Цянь — китайский историк, писавший о хунну\nТомирис — царица массагетов в античном рассказе\nАлькей Маргулан — казахстанский исследователь бронзового века Сарыарки",
+      "kk": "Геродот — Кирдің массагеттерге жорығын жазған грек авторы\nСыма Цянь — ғұндар туралы жазған қытай тарихшысы\nТұмар — антикалық әңгімедегі массагет патшайымы\nӘлкей Марғұлан — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым",
+      "en": "Herodotus — Greek author who recounted the campaign against the Massagetae\nSima Qian — Chinese historian who wrote about the Xiongnu\nTomyris — queen of the Massagetae in the classical account\nAlkey Margulan — Kazakh scholar of Bronze Age Saryarka"
+    }
+  },
+  {
+    "id": "practice-history-concept3-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. царица массагетов в античном рассказе\n2. персидский царь, выступивший против массагетов\n3. греческий автор рассказа о походе Кира против массагетов",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. антикалық әңгімедегі массагет патшайымы\n2. массагеттерге қарсы жорық жасаған парсы патшасы\n3. Кирдің массагеттерге жорығын жазған грек авторы",
+      "en": "Which entry has no definition in this list?\n1. queen of the Massagetae in the classical account\n2. Persian king who marched against the Massagetae\n3. Greek author who recounted the campaign against the Massagetae"
+    },
+    "options": [
+      {
+        "ru": "Кир II",
+        "kk": "II Кир",
+        "en": "Cyrus II"
+      },
+      {
+        "ru": "Томирис",
+        "kk": "Тұмар",
+        "en": "Tomyris"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      },
+      {
+        "ru": "Сыма Цянь",
+        "kk": "Сыма Цянь",
+        "en": "Sima Qian"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Сыма Цянь — китайский историк, писавший о хунну\nТомирис — царица массагетов в античном рассказе\nКир II — персидский царь, выступивший против массагетов\nГеродот — греческий автор рассказа о походе Кира против массагетов",
+      "kk": "Сыма Цянь — ғұндар туралы жазған қытай тарихшысы\nТұмар — антикалық әңгімедегі массагет патшайымы\nII Кир — массагеттерге қарсы жорық жасаған парсы патшасы\nГеродот — Кирдің массагеттерге жорығын жазған грек авторы",
+      "en": "Sima Qian — Chinese historian who wrote about the Xiongnu\nTomyris — queen of the Massagetae in the classical account\nCyrus II — Persian king who marched against the Massagetae\nHerodotus — Greek author who recounted the campaign against the Massagetae"
+    }
+  },
+  {
+    "id": "practice-history-concept3-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. персидский царь, выступивший против массагетов\n2. казахстанский исследователь бронзового века Сарыарки\n3. китайский историк, писавший о хунну",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. массагеттерге қарсы жорық жасаған парсы патшасы\n2. Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым\n3. ғұндар туралы жазған қытай тарихшысы",
+      "en": "Which entry has no definition in this list?\n1. Persian king who marched against the Massagetae\n2. Kazakh scholar of Bronze Age Saryarka\n3. Chinese historian who wrote about the Xiongnu"
+    },
+    "options": [
+      {
+        "ru": "Алькей Маргулан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      },
+      {
+        "ru": "Кир II",
+        "kk": "II Кир",
+        "en": "Cyrus II"
+      },
+      {
+        "ru": "Сыма Цянь",
+        "kk": "Сыма Цянь",
+        "en": "Sima Qian"
+      },
+      {
+        "ru": "Томирис",
+        "kk": "Тұмар",
+        "en": "Tomyris"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Томирис — царица массагетов в античном рассказе\nКир II — персидский царь, выступивший против массагетов\nАлькей Маргулан — казахстанский исследователь бронзового века Сарыарки\nСыма Цянь — китайский историк, писавший о хунну",
+      "kk": "Тұмар — антикалық әңгімедегі массагет патшайымы\nII Кир — массагеттерге қарсы жорық жасаған парсы патшасы\nӘлкей Марғұлан — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым\nСыма Цянь — ғұндар туралы жазған қытай тарихшысы",
+      "en": "Tomyris — queen of the Massagetae in the classical account\nCyrus II — Persian king who marched against the Massagetae\nAlkey Margulan — Kazakh scholar of Bronze Age Saryarka\nSima Qian — Chinese historian who wrote about the Xiongnu"
+    }
+  },
+  {
+    "id": "practice-history-concept3-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. казахстанский исследователь бронзового века Сарыарки\n2. греческий автор рассказа о походе Кира против массагетов\n3. царица массагетов в античном рассказе",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым\n2. Кирдің массагеттерге жорығын жазған грек авторы\n3. антикалық әңгімедегі массагет патшайымы",
+      "en": "Which entry has no definition in this list?\n1. Kazakh scholar of Bronze Age Saryarka\n2. Greek author who recounted the campaign against the Massagetae\n3. queen of the Massagetae in the classical account"
+    },
+    "options": [
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      },
+      {
+        "ru": "Алькей Маргулан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      },
+      {
+        "ru": "Томирис",
+        "kk": "Тұмар",
+        "en": "Tomyris"
+      },
+      {
+        "ru": "Кир II",
+        "kk": "II Кир",
+        "en": "Cyrus II"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Кир II — персидский царь, выступивший против массагетов\nАлькей Маргулан — казахстанский исследователь бронзового века Сарыарки\nГеродот — греческий автор рассказа о походе Кира против массагетов\nТомирис — царица массагетов в античном рассказе",
+      "kk": "II Кир — массагеттерге қарсы жорық жасаған парсы патшасы\nӘлкей Марғұлан — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым\nГеродот — Кирдің массагеттерге жорығын жазған грек авторы\nТұмар — антикалық әңгімедегі массагет патшайымы",
+      "en": "Cyrus II — Persian king who marched against the Massagetae\nAlkey Margulan — Kazakh scholar of Bronze Age Saryarka\nHerodotus — Greek author who recounted the campaign against the Massagetae\nTomyris — queen of the Massagetae in the classical account"
+    }
+  },
+  {
+    "id": "practice-history-concept3-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. греческий автор рассказа о походе Кира против массагетов\n2. китайский историк, писавший о хунну\n3. персидский царь, выступивший против массагетов",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. Кирдің массагеттерге жорығын жазған грек авторы\n2. ғұндар туралы жазған қытай тарихшысы\n3. массагеттерге қарсы жорық жасаған парсы патшасы",
+      "en": "Which entry has no definition in this list?\n1. Greek author who recounted the campaign against the Massagetae\n2. Chinese historian who wrote about the Xiongnu\n3. Persian king who marched against the Massagetae"
+    },
+    "options": [
+      {
+        "ru": "Сыма Цянь",
+        "kk": "Сыма Цянь",
+        "en": "Sima Qian"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      },
+      {
+        "ru": "Кир II",
+        "kk": "II Кир",
+        "en": "Cyrus II"
+      },
+      {
+        "ru": "Алькей Маргулан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Алькей Маргулан — казахстанский исследователь бронзового века Сарыарки\nГеродот — греческий автор рассказа о походе Кира против массагетов\nСыма Цянь — китайский историк, писавший о хунну\nКир II — персидский царь, выступивший против массагетов",
+      "kk": "Әлкей Марғұлан — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым\nГеродот — Кирдің массагеттерге жорығын жазған грек авторы\nСыма Цянь — ғұндар туралы жазған қытай тарихшысы\nII Кир — массагеттерге қарсы жорық жасаған парсы патшасы",
+      "en": "Alkey Margulan — Kazakh scholar of Bronze Age Saryarka\nHerodotus — Greek author who recounted the campaign against the Massagetae\nSima Qian — Chinese historian who wrote about the Xiongnu\nCyrus II — Persian king who marched against the Massagetae"
+    }
+  }
+]

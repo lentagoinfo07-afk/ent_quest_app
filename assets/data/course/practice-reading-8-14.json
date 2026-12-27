@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-8-14-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток / Пункт переработки». Какое предложение уже получило отзывы?",
+      "kk": "«Қалалық мұз айдыны / Қайта өңдеу орны». Қай ұсынысқа пікір берілді?",
+      "en": "«Town ice rink / Recycling station». Which proposal has received feedback?"
+    },
+    "options": [
+      {
+        "ru": "объявление по громкой связи",
+        "kk": "дауыс зорайтқыштағы хабарландыру",
+        "en": "a loudspeaker announcement"
+      },
+      {
+        "ru": "перечень материалов",
+        "kk": "материалдар тізімі",
+        "en": "a list of materials"
+      },
+      {
+        "ru": "отдельная дорожка для возврата",
+        "kk": "қайтаруға арналған бөлек жол",
+        "en": "a separate return lane"
+      },
+      {
+        "ru": "фотографии подходящих отходов",
+        "kk": "жарамды қалдық суреттері",
+        "en": "pictures of accepted items"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Отзывы касались первого предложения «перечень материалов». Позднее добавили «фотографии подходящих отходов».",
+      "kk": "Пікірлер алғашқы «материалдар тізімі» ұсынысына қатысты. Кейін «жарамды қалдық суреттері» қосылды.",
+      "en": "Comments concerned “a list of materials”. Later the team added “pictures of accepted items”."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток / Пункт переработки",
+        "kk": "Қалалық мұз айдыны / Қайта өңдеу орны",
+        "en": "Town ice rink / Recycling station"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Городской каток». Новички возвращали коньки на стойку выдачи и задерживали очередь. В графе «Было» значится «объявление по громкой связи», а в графе «Стало» — «отдельная дорожка для возврата». Команда вела учёт по показателю «возвраты не на ту стойку». Число случаев за первую неделю — 20, за вторую — 5. На полях есть ещё одна пометка. Вторая группа состояла в основном из постоянных посетителей.\n\n«Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. Здесь предложили сразу два решения. Первое — перечень материалов. Второе — фотографии подходящих отходов. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Қалалық мұз айдыны». Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. «Бұрын» деген бағанда «дауыс зорайтқыштағы хабарландыру», ал «Қазір» деген бағанда «қайтаруға арналған бөлек жол» деп жазылған. Топ «қате орынға қайтару» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 5 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші топта тұрақты келушілер басым болды.\n\n«Қайта өңдеу орны». Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Мұнда бірден екі шешім ұсынылған. Біріншісі — материалдар тізімі. Екіншісі — жарамды қалдық суреттері. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Town ice rink”. Beginners returned skates to the collection desk and held up the queue. The original approach was “a loudspeaker announcement”. Its replacement was “a separate return lane”. The team tracked the indicator “returns to the wrong desk”. They counted 20 cases in the first week and 5 in the next. One further note appears in the margin. Most members of the second group were regular visitors.\n\n“Recycling station”. People put plastic-lined packaging in the paper bin. Two solutions were proposed. The first was a list of materials. The second was pictures of accepted items. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-14-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток / Пункт переработки». Сколько отзывов лежало в папке?",
+      "kk": "«Қалалық мұз айдыны / Қайта өңдеу орны». Бумада қанша пікір болды?",
+      "en": "«Town ice rink / Recycling station». How many comments were in the file?"
+    },
+    "options": [
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      },
+      {
+        "ru": "5",
+        "kk": "5",
+        "en": "5"
+      },
+      {
+        "ru": "25",
+        "kk": "25",
+        "en": "25"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 20 / 5 / 9",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 20 / 5 / 9",
+      "en": "First week / second week / comments — 20 / 5 / 9"
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток / Пункт переработки",
+        "kk": "Қалалық мұз айдыны / Қайта өңдеу орны",
+        "en": "Town ice rink / Recycling station"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Городской каток». Новички возвращали коньки на стойку выдачи и задерживали очередь. В графе «Было» значится «объявление по громкой связи», а в графе «Стало» — «отдельная дорожка для возврата». Команда вела учёт по показателю «возвраты не на ту стойку». Число случаев за первую неделю — 20, за вторую — 5. На полях есть ещё одна пометка. Вторая группа состояла в основном из постоянных посетителей.\n\n«Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. Здесь предложили сразу два решения. Первое — перечень материалов. Второе — фотографии подходящих отходов. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Қалалық мұз айдыны». Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. «Бұрын» деген бағанда «дауыс зорайтқыштағы хабарландыру», ал «Қазір» деген бағанда «қайтаруға арналған бөлек жол» деп жазылған. Топ «қате орынға қайтару» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 5 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші топта тұрақты келушілер басым болды.\n\n«Қайта өңдеу орны». Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Мұнда бірден екі шешім ұсынылған. Біріншісі — материалдар тізімі. Екіншісі — жарамды қалдық суреттері. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Town ice rink”. Beginners returned skates to the collection desk and held up the queue. The original approach was “a loudspeaker announcement”. Its replacement was “a separate return lane”. The team tracked the indicator “returns to the wrong desk”. They counted 20 cases in the first week and 5 in the next. One further note appears in the margin. Most members of the second group were regular visitors.\n\n“Recycling station”. People put plastic-lined packaging in the paper bin. Two solutions were proposed. The first was a list of materials. The second was pictures of accepted items. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-14-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток / Пункт переработки». Что ещё могло повлиять на результат первой команды?",
+      "kk": "«Қалалық мұз айдыны / Қайта өңдеу орны». Бірінші топтың нәтижесіне тағы не әсер етуі мүмкін?",
+      "en": "«Town ice rink / Recycling station». What else might have affected the first result?"
+    },
+    "options": [
+      {
+        "ru": "материал упаковки",
+        "kk": "қаптама материалы",
+        "en": "packaging material"
+      },
+      {
+        "ru": "опыт посетителей",
+        "kk": "келушілер тәжірибесі",
+        "en": "visitor experience"
+      },
+      {
+        "ru": "контроль преподавателя",
+        "kk": "мұғалім бақылауы",
+        "en": "teacher supervision"
+      },
+      {
+        "ru": "число снимков",
+        "kk": "суреттер саны",
+        "en": "number of photographs"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Пометка на полях даёт подсказку. Вторая группа состояла в основном из постоянных посетителей.",
+      "kk": "Бет шетіндегі ескертпеге назар аударыңыз. Екінші топта тұрақты келушілер басым болды.",
+      "en": "Consider the marginal note. Most members of the second group were regular visitors."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток / Пункт переработки",
+        "kk": "Қалалық мұз айдыны / Қайта өңдеу орны",
+        "en": "Town ice rink / Recycling station"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Городской каток». Новички возвращали коньки на стойку выдачи и задерживали очередь. В графе «Было» значится «объявление по громкой связи», а в графе «Стало» — «отдельная дорожка для возврата». Команда вела учёт по показателю «возвраты не на ту стойку». Число случаев за первую неделю — 20, за вторую — 5. На полях есть ещё одна пометка. Вторая группа состояла в основном из постоянных посетителей.\n\n«Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. Здесь предложили сразу два решения. Первое — перечень материалов. Второе — фотографии подходящих отходов. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Қалалық мұз айдыны». Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. «Бұрын» деген бағанда «дауыс зорайтқыштағы хабарландыру», ал «Қазір» деген бағанда «қайтаруға арналған бөлек жол» деп жазылған. Топ «қате орынға қайтару» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 5 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші топта тұрақты келушілер басым болды.\n\n«Қайта өңдеу орны». Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Мұнда бірден екі шешім ұсынылған. Біріншісі — материалдар тізімі. Екіншісі — жарамды қалдық суреттері. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Town ice rink”. Beginners returned skates to the collection desk and held up the queue. The original approach was “a loudspeaker announcement”. Its replacement was “a separate return lane”. The team tracked the indicator “returns to the wrong desk”. They counted 20 cases in the first week and 5 in the next. One further note appears in the margin. Most members of the second group were regular visitors.\n\n“Recycling station”. People put plastic-lined packaging in the paper bin. Two solutions were proposed. The first was a list of materials. The second was pictures of accepted items. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-14-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток / Пункт переработки». Почему нельзя сравнить отзывы о двух предложениях?",
+      "kk": "«Қалалық мұз айдыны / Қайта өңдеу орны». Екі ұсыныс туралы пікірлерді неге салыстыруға болмайды?",
+      "en": "«Town ice rink / Recycling station». Why cannot the feedback on both proposals be compared?"
+    },
+    "options": [
+      {
+        "ru": "Вторую идею не показывали опрошенным",
+        "kk": "Екінші ойды қатысушыларға көрсетпеген",
+        "en": "Respondents never saw the second idea"
+      },
+      {
+        "ru": "Опрос был анонимным",
+        "kk": "Сауалнама жасырын өтті",
+        "en": "It was anonymous"
+      },
+      {
+        "ru": "Часть ответов утеряна",
+        "kk": "Жауаптардың бір бөлігі жоғалған",
+        "en": "Some answers were lost"
+      },
+      {
+        "ru": "Оба решения уже внедрили",
+        "kk": "Екі шешім де енгізілген",
+        "en": "Both were implemented"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Вторая идея возникла после опроса.",
+      "kk": "Екінші ұсыныс сауалнамадан кейін түскен.",
+      "en": "The second proposal came after the survey."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток / Пункт переработки",
+        "kk": "Қалалық мұз айдыны / Қайта өңдеу орны",
+        "en": "Town ice rink / Recycling station"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Городской каток». Новички возвращали коньки на стойку выдачи и задерживали очередь. В графе «Было» значится «объявление по громкой связи», а в графе «Стало» — «отдельная дорожка для возврата». Команда вела учёт по показателю «возвраты не на ту стойку». Число случаев за первую неделю — 20, за вторую — 5. На полях есть ещё одна пометка. Вторая группа состояла в основном из постоянных посетителей.\n\n«Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. Здесь предложили сразу два решения. Первое — перечень материалов. Второе — фотографии подходящих отходов. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Қалалық мұз айдыны». Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. «Бұрын» деген бағанда «дауыс зорайтқыштағы хабарландыру», ал «Қазір» деген бағанда «қайтаруға арналған бөлек жол» деп жазылған. Топ «қате орынға қайтару» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 5 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші топта тұрақты келушілер басым болды.\n\n«Қайта өңдеу орны». Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Мұнда бірден екі шешім ұсынылған. Біріншісі — материалдар тізімі. Екіншісі — жарамды қалдық суреттері. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Town ice rink”. Beginners returned skates to the collection desk and held up the queue. The original approach was “a loudspeaker announcement”. Its replacement was “a separate return lane”. The team tracked the indicator “returns to the wrong desk”. They counted 20 cases in the first week and 5 in the next. One further note appears in the margin. Most members of the second group were regular visitors.\n\n“Recycling station”. People put plastic-lined packaging in the paper bin. Two solutions were proposed. The first was a list of materials. The second was pictures of accepted items. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-14-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток / Пункт переработки». Зачем учитель предложил обменяться папками?",
+      "kk": "«Қалалық мұз айдыны / Қайта өңдеу орны». Мұғалім бумаларды алмастыруды не үшін ұсынды?",
+      "en": "«Town ice rink / Recycling station». Why did the teacher suggest exchanging folders?"
+    },
+    "options": [
+      {
+        "ru": "Чтобы проверить общую оценку по двум отчётам",
+        "kk": "Жалпы бағаны екі есеппен тексеру үшін",
+        "en": "To test the claim against both reports"
+      },
+      {
+        "ru": "Для исправления даты",
+        "kk": "Күнді түзету үшін",
+        "en": "To correct a date"
+      },
+      {
+        "ru": "Для выбора победителя",
+        "kk": "Жеңімпазды таңдау үшін",
+        "en": "To select a winner"
+      },
+      {
+        "ru": "Для подсчёта гостей",
+        "kk": "Қонақтарды санау үшін",
+        "en": "To count visitors"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Нужно было оценить фразу об успехе.",
+      "kk": "Табыс туралы сөйлемді бағалау қажет болды.",
+      "en": "The class had to evaluate a claim of success."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток / Пункт переработки",
+        "kk": "Қалалық мұз айдыны / Қайта өңдеу орны",
+        "en": "Town ice rink / Recycling station"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Городской каток». Новички возвращали коньки на стойку выдачи и задерживали очередь. В графе «Было» значится «объявление по громкой связи», а в графе «Стало» — «отдельная дорожка для возврата». Команда вела учёт по показателю «возвраты не на ту стойку». Число случаев за первую неделю — 20, за вторую — 5. На полях есть ещё одна пометка. Вторая группа состояла в основном из постоянных посетителей.\n\n«Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. Здесь предложили сразу два решения. Первое — перечень материалов. Второе — фотографии подходящих отходов. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 9. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Қалалық мұз айдыны». Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. «Бұрын» деген бағанда «дауыс зорайтқыштағы хабарландыру», ал «Қазір» деген бағанда «қайтаруға арналған бөлек жол» деп жазылған. Топ «қате орынға қайтару» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 5 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші топта тұрақты келушілер басым болды.\n\n«Қайта өңдеу орны». Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. Мұнда бірден екі шешім ұсынылған. Біріншісі — материалдар тізімі. Екіншісі — жарамды қалдық суреттері. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 9 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Town ice rink”. Beginners returned skates to the collection desk and held up the queue. The original approach was “a loudspeaker announcement”. Its replacement was “a separate return lane”. The team tracked the indicator “returns to the wrong desk”. They counted 20 cases in the first week and 5 in the next. One further note appears in the margin. Most members of the second group were regular visitors.\n\n“Recycling station”. People put plastic-lined packaging in the paper bin. Two solutions were proposed. The first was a list of materials. The second was pictures of accepted items. Both are still under discussion. The file contains 9 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

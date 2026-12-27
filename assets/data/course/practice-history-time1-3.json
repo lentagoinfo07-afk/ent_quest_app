@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time1-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nНачало правления Абулхаира в Восточном Дешт-и-Кыпчаке\nНачало восстания под руководством Кенесары",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nШығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\nКенесары бастаған көтерілістің басталуы",
+      "en": "Find the difference between the calendar years.\nStart of Abulkhair’s rule in eastern Dasht-i Qipchaq\nStart of the revolt led by Kenesary"
+    },
+    "options": [
+      {
+        "ru": "410",
+        "kk": "410",
+        "en": "410"
+      },
+      {
+        "ru": "408",
+        "kk": "408",
+        "en": "408"
+      },
+      {
+        "ru": "419",
+        "kk": "419",
+        "en": "419"
+      },
+      {
+        "ru": "409",
+        "kk": "409",
+        "en": "409"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1428 — Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n1837 — Начало восстания под руководством Кенесары\n1837 − 1428 = 409",
+      "kk": "1428 — Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n1837 — Кенесары бастаған көтерілістің басталуы\n1837 − 1428 = 409",
+      "en": "1428 — Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n1837 — Start of the revolt led by Kenesary\n1837 − 1428 = 409"
+    }
+  },
+  {
+    "id": "practice-history-time1-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nНачало ханствования Хакназара\nРождение педагога Ибрая Алтынсарина",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nХақназар хан билігінің басталуы\nАғартушы Ыбырай Алтынсариннің дүниеге келуі",
+      "en": "Find the difference between the calendar years.\nBeginning of Haqnazar Khan’s rule\nBirth of the educator Ybyrai Altynsarin"
+    },
+    "options": [
+      {
+        "ru": "304",
+        "kk": "304",
+        "en": "304"
+      },
+      {
+        "ru": "302",
+        "kk": "302",
+        "en": "302"
+      },
+      {
+        "ru": "313",
+        "kk": "313",
+        "en": "313"
+      },
+      {
+        "ru": "303",
+        "kk": "303",
+        "en": "303"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1538 — Начало ханствования Хакназара\n1841 — Рождение педагога Ибрая Алтынсарина\n1841 − 1538 = 303",
+      "kk": "1538 — Хақназар хан билігінің басталуы\n1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n1841 − 1538 = 303",
+      "en": "1538 — Beginning of Haqnazar Khan’s rule\n1841 — Birth of the educator Ybyrai Altynsarin\n1841 − 1538 = 303"
+    }
+  },
+  {
+    "id": "practice-history-time1-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nСражение Жангира с джунгарами у Орбулака\nРождение поэта Шакарима Кудайбердыулы",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nЖәңгірдің Орбұлақта жоңғарлармен шайқасы\nАқын Шәкәрім Құдайбердіұлының дүниеге келуі",
+      "en": "Find the difference between the calendar years.\nZhangir’s battle against the Dzungars at Orbulak\nBirth of the poet Shakarim Kudaiberdiuly"
+    },
+    "options": [
+      {
+        "ru": "216",
+        "kk": "216",
+        "en": "216"
+      },
+      {
+        "ru": "225",
+        "kk": "225",
+        "en": "225"
+      },
+      {
+        "ru": "214",
+        "kk": "214",
+        "en": "214"
+      },
+      {
+        "ru": "215",
+        "kk": "215",
+        "en": "215"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1643 — Сражение Жангира с джунгарами у Орбулака\n1858 — Рождение поэта Шакарима Кудайбердыулы\n1858 − 1643 = 215",
+      "kk": "1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n1858 − 1643 = 215",
+      "en": "1643 — Zhangir’s battle against the Dzungars at Orbulak\n1858 — Birth of the poet Shakarim Kudaiberdiuly\n1858 − 1643 = 215"
+    }
+  },
+  {
+    "id": "practice-history-time1-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nВступление Тауке на ханский престол\nРождение будущего лидера Алаш Алихана Букейхана",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nТәукенің хан тағына отыруы\nБолашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+      "en": "Find the difference between the calendar years.\nAccession of Tauke Khan\nBirth of future Alash leader Alikhan Bokeikhan"
+    },
+    "options": [
+      {
+        "ru": "196",
+        "kk": "196",
+        "en": "196"
+      },
+      {
+        "ru": "187",
+        "kk": "187",
+        "en": "187"
+      },
+      {
+        "ru": "185",
+        "kk": "185",
+        "en": "185"
+      },
+      {
+        "ru": "186",
+        "kk": "186",
+        "en": "186"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1680 — Вступление Тауке на ханский престол\n1866 — Рождение будущего лидера Алаш Алихана Букейхана\n1866 − 1680 = 186",
+      "kk": "1680 — Тәукенің хан тағына отыруы\n1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n1866 − 1680 = 186",
+      "en": "1680 — Accession of Tauke Khan\n1866 — Birth of future Alash leader Alikhan Bokeikhan\n1866 − 1680 = 186"
+    }
+  },
+  {
+    "id": "practice-history-time1-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nНачало бедствия «Ақтабан шұбырынды»\nРасшифровка древнетюркского письма Вильгельмом Томсеном",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\n«Ақтабан шұбырынды» апатының басталуы\nВильгельм Томсеннің көне түркі жазуын оқуы",
+      "en": "Find the difference between the calendar years.\nOnset of the Great Disaster\nVilhelm Thomsen’s decipherment of the Old Turkic script"
+    },
+    "options": [
+      {
+        "ru": "170",
+        "kk": "170",
+        "en": "170"
+      },
+      {
+        "ru": "180",
+        "kk": "180",
+        "en": "180"
+      },
+      {
+        "ru": "169",
+        "kk": "169",
+        "en": "169"
+      },
+      {
+        "ru": "171",
+        "kk": "171",
+        "en": "171"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1723 — Начало бедствия «Ақтабан шұбырынды»\n1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном\n1893 − 1723 = 170",
+      "kk": "1723 — «Ақтабан шұбырынды» апатының басталуы\n1893 — Вильгельм Томсеннің көне түркі жазуын оқуы\n1893 − 1723 = 170",
+      "en": "1723 — Onset of the Great Disaster\n1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script\n1893 − 1723 = 170"
+    }
+  }
+]

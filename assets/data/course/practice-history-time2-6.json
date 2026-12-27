@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time2-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало Тюргешского каганата\nПервое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТүргеш қағанатының құрылуы\nСемей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "Which event took place between these two?\nRise of the Turgesh Khaganate\nFirst atomic bomb test at Semipalatinsk"
+    },
+    "options": [
+      {
+        "ru": "Выступления рабочих в Темиртау",
+        "kk": "Теміртаудағы жұмысшылар толқуы",
+        "en": "Workers’ unrest in Temirtau"
+      },
+      {
+        "ru": "Возникновение Тюркского каганата",
+        "kk": "Түрік қағанатының құрылуы",
+        "en": "Formation of the Turkic Khaganate"
+      },
+      {
+        "ru": "Расшифровка древнетюркского письма Вильгельмом Томсеном",
+        "kk": "Вильгельм Томсеннің көне түркі жазуын оқуы",
+        "en": "Vilhelm Thomsen’s decipherment of the Old Turkic script"
+      },
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "704 — Начало Тюргешского каганата\n1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном\n1949 — Первое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "704 — Түргеш қағанатының құрылуы\n1893 — Вильгельм Томсеннің көне түркі жазуын оқуы\n1949 — Семей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "704 — Rise of the Turgesh Khaganate\n1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script\n1949 — First atomic bomb test at Semipalatinsk"
+    }
+  },
+  {
+    "id": "practice-history-time2-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nБитва у Атлаха на Таласе\nНачало массового освоения целины",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТалас бойындағы Атлах шайқасы\nТың игерудің жаппай басталуы",
+      "en": "Which event took place between these two?\nBattle of Atlakh on the Talas\nStart of the mass Virgin Lands campaign"
+    },
+    "options": [
+      {
+        "ru": "Выход первого номера газеты «Қазақ»",
+        "kk": "«Қазақ» газетінің алғашқы санының шығуы",
+        "en": "First issue of the newspaper Qazaq"
+      },
+      {
+        "ru": "Первый Всемирный курултай казахов в Алматы",
+        "kk": "Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+        "en": "First World Congress of Kazakhs in Almaty"
+      },
+      {
+        "ru": "Международная выставка ЭКСПО в Астане",
+        "kk": "Астанадағы халықаралық ЭКСПО көрмесі",
+        "en": "International EXPO in Astana"
+      },
+      {
+        "ru": "Проведение седьмых зимних Азиатских игр",
+        "kk": "Жетінші қысқы Азия ойындарының өтуі",
+        "en": "Hosting the seventh Asian Winter Games"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "751 — Битва у Атлаха на Таласе\n1913 — Выход первого номера газеты «Қазақ»\n1954 — Начало массового освоения целины",
+      "kk": "751 — Талас бойындағы Атлах шайқасы\n1913 — «Қазақ» газетінің алғашқы санының шығуы\n1954 — Тың игерудің жаппай басталуы",
+      "en": "751 — Battle of Atlakh on the Talas\n1913 — First issue of the newspaper Qazaq\n1954 — Start of the mass Virgin Lands campaign"
+    }
+  },
+  {
+    "id": "practice-history-time2-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало власти карлуков в Жетысу\nВыступления рабочих в Темиртау",
+      "kk": "Осы екі оқиғаның арасында не болды?\nЖетісуда қарлұқтар билігінің басталуы\nТеміртаудағы жұмысшылар толқуы",
+      "en": "Which event took place between these two?\nBeginning of Karluk rule in Zhetysu\nWorkers’ unrest in Temirtau"
+    },
+    "options": [
+      {
+        "ru": "Восстание после июньского указа о тыловых работах",
+        "kk": "Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+        "en": "Revolt after the June decree on rear labour"
+      },
+      {
+        "ru": "Разделение Тюркского каганата на западную и восточную части",
+        "kk": "Түрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+        "en": "Division into the Western and Eastern Turkic khaganates"
+      },
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      },
+      {
+        "ru": "Начало Тюргешского каганата",
+        "kk": "Түргеш қағанатының құрылуы",
+        "en": "Rise of the Turgesh Khaganate"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "756 — Начало власти карлуков в Жетысу\n1916 — Восстание после июньского указа о тыловых работах\n1959 — Выступления рабочих в Темиртау",
+      "kk": "756 — Жетісуда қарлұқтар билігінің басталуы\n1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n1959 — Теміртаудағы жұмысшылар толқуы",
+      "en": "756 — Beginning of Karluk rule in Zhetysu\n1916 — Revolt after the June decree on rear labour\n1959 — Workers’ unrest in Temirtau"
+    }
+  },
+  {
+    "id": "practice-history-time2-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nТрадиционная дата рождения аль-Фараби\nПринятие последней Конституции Казахской ССР",
+      "kk": "Осы екі оқиғаның арасында не болды?\nӘл-Фарабидің дәстүрлі туған жылы\nҚазақ КСР-інің соңғы Конституциясының қабылдануы",
+      "en": "Which event took place between these two?\nTraditional birth date of al-Farabi\nAdoption of the final constitution of the Kazakh SSR"
+    },
+    "options": [
+      {
+        "ru": "Решение Второго Всеказахского съезда об Алаш-Орде",
+        "kk": "Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+        "en": "Decision on Alash Orda by the Second All-Kazakh Congress"
+      },
+      {
+        "ru": "Возникновение Тюркского каганата",
+        "kk": "Түрік қағанатының құрылуы",
+        "en": "Formation of the Turkic Khaganate"
+      },
+      {
+        "ru": "Акмола становится столицей вместо Алматы",
+        "kk": "Алматының орнына Ақмоланың астана болуы",
+        "en": "Akmola replacing Almaty as capital"
+      },
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби\n1917 — Решение Второго Всеказахского съезда об Алаш-Орде\n1978 — Принятие последней Конституции Казахской ССР",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы\n1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі\n1978 — Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+      "en": "870 — Traditional birth date of al-Farabi\n1917 — Decision on Alash Orda by the Second All-Kazakh Congress\n1978 — Adoption of the final constitution of the Kazakh SSR"
+    }
+  },
+  {
+    "id": "practice-history-time2-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало государства Караханидов по школьной периодизации\nВыступления в Целинограде против проекта немецкой автономии",
+      "kk": "Осы екі оқиғаның арасында не болды?\nМектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\nЦелиноградтағы неміс автономиясы жобасына қарсылық",
+      "en": "Which event took place between these two?\nStart of the Karakhanid state in the school timeline\nProtests in Tselinograd against proposed German autonomy"
+    },
+    "options": [
+      {
+        "ru": "Учреждение Казревкома",
+        "kk": "Қазревкомның құрылуы",
+        "en": "Establishment of Kazrevkom"
+      },
+      {
+        "ru": "Битва у Атлаха на Таласе",
+        "kk": "Талас бойындағы Атлах шайқасы",
+        "en": "Battle of Atlakh on the Talas"
+      },
+      {
+        "ru": "Проведение седьмых зимних Азиатских игр",
+        "kk": "Жетінші қысқы Азия ойындарының өтуі",
+        "en": "Hosting the seventh Asian Winter Games"
+      },
+      {
+        "ru": "Декабрьские выступления молодёжи в Алма-Ате",
+        "kk": "Алматыдағы жастардың Желтоқсан көтерілісі",
+        "en": "December youth protests in Alma-Ata"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "942 — Начало государства Караханидов по школьной периодизации\n1919 — Учреждение Казревкома\n1979 — Выступления в Целинограде против проекта немецкой автономии",
+      "kk": "942 — Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n1919 — Қазревкомның құрылуы\n1979 — Целиноградтағы неміс автономиясы жобасына қарсылық",
+      "en": "942 — Start of the Karakhanid state in the school timeline\n1919 — Establishment of Kazrevkom\n1979 — Protests in Tselinograd against proposed German autonomy"
+    }
+  }
+]

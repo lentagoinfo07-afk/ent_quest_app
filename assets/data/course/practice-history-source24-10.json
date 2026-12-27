@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source24-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Различение эпох\nК какой позиции относится описание?\nВ древнем каменном веке получали отщепы ударом.",
+      "kk": "Дәуірлерді ажырату\nСипаттама қай атауға сәйкес келеді?\nЕжелгі тас дәуірінде соғып жаңқа алды.",
+      "en": "Distinguishing eras\nWhich entry fits the description?\nOld Stone Age knapping."
+    },
+    "options": [
+      {
+        "ru": "Мезолит",
+        "kk": "Мезолит",
+        "en": "Mesolithic"
+      },
+      {
+        "ru": "Энеолит",
+        "kk": "Энеолит",
+        "en": "Eneolithic"
+      },
+      {
+        "ru": "Палеолит",
+        "kk": "Палеолит",
+        "en": "Palaeolithic"
+      },
+      {
+        "ru": "Неолит",
+        "kk": "Неолит",
+        "en": "Neolithic"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Палеолит — В древнем каменном веке получали отщепы ударом.",
+      "kk": "Палеолит — Ежелгі тас дәуірінде соғып жаңқа алды.",
+      "en": "Palaeolithic — Old Stone Age knapping."
+    }
+  },
+  {
+    "id": "practice-history-source24-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Различение эпох\nК какой позиции относится описание?\nРаспространились орудия с мелкими вкладышами.",
+      "kk": "Дәуірлерді ажырату\nСипаттама қай атауға сәйкес келеді?\nҰсақ қалақшалы құрама құралдар тарады.",
+      "en": "Distinguishing eras\nWhich entry fits the description?\nSmall inserts became common."
+    },
+    "options": [
+      {
+        "ru": "Неолит",
+        "kk": "Неолит",
+        "en": "Neolithic"
+      },
+      {
+        "ru": "Мезолит",
+        "kk": "Мезолит",
+        "en": "Mesolithic"
+      },
+      {
+        "ru": "Палеолит",
+        "kk": "Палеолит",
+        "en": "Palaeolithic"
+      },
+      {
+        "ru": "Энеолит",
+        "kk": "Энеолит",
+        "en": "Eneolithic"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Мезолит — Распространились орудия с мелкими вкладышами.",
+      "kk": "Мезолит — Ұсақ қалақшалы құрама құралдар тарады.",
+      "en": "Mesolithic — Small inserts became common."
+    }
+  },
+  {
+    "id": "practice-history-source24-10-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Различение эпох\nК какой позиции относится описание?\nШироко применяли шлифование и сверление.",
+      "kk": "Дәуірлерді ажырату\nСипаттама қай атауға сәйкес келеді?\nЖаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.",
+      "en": "Distinguishing eras\nWhich entry fits the description?\nGrinding and drilling were widespread."
+    },
+    "options": [
+      {
+        "ru": "Неолит",
+        "kk": "Неолит",
+        "en": "Neolithic"
+      },
+      {
+        "ru": "Энеолит",
+        "kk": "Энеолит",
+        "en": "Eneolithic"
+      },
+      {
+        "ru": "Мезолит",
+        "kk": "Мезолит",
+        "en": "Mesolithic"
+      },
+      {
+        "ru": "Палеолит",
+        "kk": "Палеолит",
+        "en": "Palaeolithic"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Неолит — Широко применяли шлифование и сверление.",
+      "kk": "Неолит — Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.",
+      "en": "Neolithic — Grinding and drilling were widespread."
+    }
+  },
+  {
+    "id": "practice-history-source24-10-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Различение эпох\nК какой позиции относится описание?\nМедь применяли наряду с камнем.",
+      "kk": "Дәуірлерді ажырату\nСипаттама қай атауға сәйкес келеді?\nМысты таспен қатар қолданды.",
+      "en": "Distinguishing eras\nWhich entry fits the description?\nCopper and stone coexisted."
+    },
+    "options": [
+      {
+        "ru": "Энеолит",
+        "kk": "Энеолит",
+        "en": "Eneolithic"
+      },
+      {
+        "ru": "Палеолит",
+        "kk": "Палеолит",
+        "en": "Palaeolithic"
+      },
+      {
+        "ru": "Мезолит",
+        "kk": "Мезолит",
+        "en": "Mesolithic"
+      },
+      {
+        "ru": "Неолит",
+        "kk": "Неолит",
+        "en": "Neolithic"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Энеолит — Медь применяли наряду с камнем.",
+      "kk": "Энеолит — Мысты таспен қатар қолданды.",
+      "en": "Eneolithic — Copper and stone coexisted."
+    }
+  },
+  {
+    "id": "practice-history-source24-10-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Различение эпох\nУстановите соответствие.\n1. Палеолит\n2. Неолит\n3. Мезолит\nA. Широко применяли шлифование и сверление.\nB. В древнем каменном веке получали отщепы ударом.\nC. Распространились орудия с мелкими вкладышами.",
+      "kk": "Дәуірлерді ажырату\nСәйкестікті анықтаңыз.\n1. Палеолит\n2. Неолит\n3. Мезолит\nA. Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.\nB. Ежелгі тас дәуірінде соғып жаңқа алды.\nC. Ұсақ қалақшалы құрама құралдар тарады.",
+      "en": "Distinguishing eras\nMatch the two lists.\n1. Palaeolithic\n2. Neolithic\n3. Mesolithic\nA. Grinding and drilling were widespread.\nB. Old Stone Age knapping.\nC. Small inserts became common."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Палеолит — В древнем каменном веке получали отщепы ударом.\nМезолит — Распространились орудия с мелкими вкладышами.\nНеолит — Широко применяли шлифование и сверление.",
+      "kk": "Палеолит — Ежелгі тас дәуірінде соғып жаңқа алды.\nМезолит — Ұсақ қалақшалы құрама құралдар тарады.\nНеолит — Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.",
+      "en": "Palaeolithic — Old Stone Age knapping.\nMesolithic — Small inserts became common.\nNeolithic — Grinding and drilling were widespread."
+    }
+  },
+  {
+    "id": "practice-history-source24-10-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Различение эпох\nУстановите соответствие.\n1. Мезолит\n2. Энеолит\n3. Неолит\nA. Широко применяли шлифование и сверление.\nB. Медь применяли наряду с камнем.\nC. Распространились орудия с мелкими вкладышами.",
+      "kk": "Дәуірлерді ажырату\nСәйкестікті анықтаңыз.\n1. Мезолит\n2. Энеолит\n3. Неолит\nA. Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.\nB. Мысты таспен қатар қолданды.\nC. Ұсақ қалақшалы құрама құралдар тарады.",
+      "en": "Distinguishing eras\nMatch the two lists.\n1. Mesolithic\n2. Eneolithic\n3. Neolithic\nA. Grinding and drilling were widespread.\nB. Copper and stone coexisted.\nC. Small inserts became common."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Мезолит — Распространились орудия с мелкими вкладышами.\nНеолит — Широко применяли шлифование и сверление.\nЭнеолит — Медь применяли наряду с камнем.",
+      "kk": "Мезолит — Ұсақ қалақшалы құрама құралдар тарады.\nНеолит — Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.\nЭнеолит — Мысты таспен қатар қолданды.",
+      "en": "Mesolithic — Small inserts became common.\nNeolithic — Grinding and drilling were widespread.\nEneolithic — Copper and stone coexisted."
+    }
+  },
+  {
+    "id": "practice-history-source24-10-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Различение эпох\nУстановите соответствие.\n1. Неолит\n2. Палеолит\n3. Энеолит\nA. В древнем каменном веке получали отщепы ударом.\nB. Широко применяли шлифование и сверление.\nC. Медь применяли наряду с камнем.",
+      "kk": "Дәуірлерді ажырату\nСәйкестікті анықтаңыз.\n1. Неолит\n2. Палеолит\n3. Энеолит\nA. Ежелгі тас дәуірінде соғып жаңқа алды.\nB. Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.\nC. Мысты таспен қатар қолданды.",
+      "en": "Distinguishing eras\nMatch the two lists.\n1. Neolithic\n2. Palaeolithic\n3. Eneolithic\nA. Old Stone Age knapping.\nB. Grinding and drilling were widespread.\nC. Copper and stone coexisted."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Неолит — Широко применяли шлифование и сверление.\nЭнеолит — Медь применяли наряду с камнем.\nПалеолит — В древнем каменном веке получали отщепы ударом.",
+      "kk": "Неолит — Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.\nЭнеолит — Мысты таспен қатар қолданды.\nПалеолит — Ежелгі тас дәуірінде соғып жаңқа алды.",
+      "en": "Neolithic — Grinding and drilling were widespread.\nEneolithic — Copper and stone coexisted.\nPalaeolithic — Old Stone Age knapping."
+    }
+  },
+  {
+    "id": "practice-history-source24-10-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Различение эпох\nУстановите соответствие.\n1. Энеолит\n2. Мезолит\n3. Палеолит\nA. Медь применяли наряду с камнем.\nB. В древнем каменном веке получали отщепы ударом.\nC. Распространились орудия с мелкими вкладышами.",
+      "kk": "Дәуірлерді ажырату\nСәйкестікті анықтаңыз.\n1. Энеолит\n2. Мезолит\n3. Палеолит\nA. Мысты таспен қатар қолданды.\nB. Ежелгі тас дәуірінде соғып жаңқа алды.\nC. Ұсақ қалақшалы құрама құралдар тарады.",
+      "en": "Distinguishing eras\nMatch the two lists.\n1. Eneolithic\n2. Mesolithic\n3. Palaeolithic\nA. Copper and stone coexisted.\nB. Old Stone Age knapping.\nC. Small inserts became common."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Энеолит — Медь применяли наряду с камнем.\nПалеолит — В древнем каменном веке получали отщепы ударом.\nМезолит — Распространились орудия с мелкими вкладышами.",
+      "kk": "Энеолит — Мысты таспен қатар қолданды.\nПалеолит — Ежелгі тас дәуірінде соғып жаңқа алды.\nМезолит — Ұсақ қалақшалы құрама құралдар тарады.",
+      "en": "Eneolithic — Copper and stone coexisted.\nPalaeolithic — Old Stone Age knapping.\nMesolithic — Small inserts became common."
+    }
+  },
+  {
+    "id": "practice-history-source24-10-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Различение эпох\nВ какой строке нарушено соответствие?\n1. Палеолит — Широко применяли шлифование и сверление.\n2. Неолит — Широко применяли шлифование и сверление.\n3. Мезолит — Распространились орудия с мелкими вкладышами.\n4. Энеолит — Медь применяли наряду с камнем.",
+      "kk": "Дәуірлерді ажырату\nҚай жолдағы сәйкестік қате?\n1. Палеолит — Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.\n2. Неолит — Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.\n3. Мезолит — Ұсақ қалақшалы құрама құралдар тарады.\n4. Энеолит — Мысты таспен қатар қолданды.",
+      "en": "Distinguishing eras\nWhich entry is mismatched?\n1. Palaeolithic — Grinding and drilling were widespread.\n2. Neolithic — Grinding and drilling were widespread.\n3. Mesolithic — Small inserts became common.\n4. Eneolithic — Copper and stone coexisted."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Палеолит — В древнем каменном веке получали отщепы ударом.\nНеолит — Широко применяли шлифование и сверление.",
+      "kk": "Палеолит — Ежелгі тас дәуірінде соғып жаңқа алды.\nНеолит — Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.",
+      "en": "Palaeolithic — Old Stone Age knapping.\nNeolithic — Grinding and drilling were widespread."
+    }
+  },
+  {
+    "id": "practice-history-source24-10-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Различение эпох\nВ какой строке нарушено соответствие?\n1. Неолит — Широко применяли шлифование и сверление.\n2. Мезолит — Медь применяли наряду с камнем.\n3. Палеолит — В древнем каменном веке получали отщепы ударом.\n4. Энеолит — Медь применяли наряду с камнем.",
+      "kk": "Дәуірлерді ажырату\nҚай жолдағы сәйкестік қате?\n1. Неолит — Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.\n2. Мезолит — Мысты таспен қатар қолданды.\n3. Палеолит — Ежелгі тас дәуірінде соғып жаңқа алды.\n4. Энеолит — Мысты таспен қатар қолданды.",
+      "en": "Distinguishing eras\nWhich entry is mismatched?\n1. Neolithic — Grinding and drilling were widespread.\n2. Mesolithic — Copper and stone coexisted.\n3. Palaeolithic — Old Stone Age knapping.\n4. Eneolithic — Copper and stone coexisted."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Мезолит — Распространились орудия с мелкими вкладышами.\nЭнеолит — Медь применяли наряду с камнем.",
+      "kk": "Мезолит — Ұсақ қалақшалы құрама құралдар тарады.\nЭнеолит — Мысты таспен қатар қолданды.",
+      "en": "Mesolithic — Small inserts became common.\nEneolithic — Copper and stone coexisted."
+    }
+  },
+  {
+    "id": "practice-history-source24-10-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Различение эпох\nВ какой строке нарушено соответствие?\n1. Мезолит — Распространились орудия с мелкими вкладышами.\n2. Неолит — В древнем каменном веке получали отщепы ударом.\n3. Палеолит — В древнем каменном веке получали отщепы ударом.\n4. Энеолит — Медь применяли наряду с камнем.",
+      "kk": "Дәуірлерді ажырату\nҚай жолдағы сәйкестік қате?\n1. Мезолит — Ұсақ қалақшалы құрама құралдар тарады.\n2. Неолит — Ежелгі тас дәуірінде соғып жаңқа алды.\n3. Палеолит — Ежелгі тас дәуірінде соғып жаңқа алды.\n4. Энеолит — Мысты таспен қатар қолданды.",
+      "en": "Distinguishing eras\nWhich entry is mismatched?\n1. Mesolithic — Small inserts became common.\n2. Neolithic — Old Stone Age knapping.\n3. Palaeolithic — Old Stone Age knapping.\n4. Eneolithic — Copper and stone coexisted."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Неолит — Широко применяли шлифование и сверление.\nПалеолит — В древнем каменном веке получали отщепы ударом.",
+      "kk": "Неолит — Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.\nПалеолит — Ежелгі тас дәуірінде соғып жаңқа алды.",
+      "en": "Neolithic — Grinding and drilling were widespread.\nPalaeolithic — Old Stone Age knapping."
+    }
+  },
+  {
+    "id": "practice-history-source24-10-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Различение эпох\nВ какой строке нарушено соответствие?\n1. Энеолит — Распространились орудия с мелкими вкладышами.\n2. Палеолит — В древнем каменном веке получали отщепы ударом.\n3. Неолит — Широко применяли шлифование и сверление.\n4. Мезолит — Распространились орудия с мелкими вкладышами.",
+      "kk": "Дәуірлерді ажырату\nҚай жолдағы сәйкестік қате?\n1. Энеолит — Ұсақ қалақшалы құрама құралдар тарады.\n2. Палеолит — Ежелгі тас дәуірінде соғып жаңқа алды.\n3. Неолит — Жаңа тас дәуірінде тегістеу мен бұрғылау кең қолданылды.\n4. Мезолит — Ұсақ қалақшалы құрама құралдар тарады.",
+      "en": "Distinguishing eras\nWhich entry is mismatched?\n1. Eneolithic — Small inserts became common.\n2. Palaeolithic — Old Stone Age knapping.\n3. Neolithic — Grinding and drilling were widespread.\n4. Mesolithic — Small inserts became common."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Энеолит — Медь применяли наряду с камнем.\nМезолит — Распространились орудия с мелкими вкладышами.",
+      "kk": "Энеолит — Мысты таспен қатар қолданды.\nМезолит — Ұсақ қалақшалы құрама құралдар тарады.",
+      "en": "Eneolithic — Copper and stone coexisted.\nMesolithic — Small inserts became common."
+    }
+  }
+]

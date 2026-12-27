@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-5-3-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». Какой способ упомянут как прежний?",
+      "kk": "«Табылған заттар бөлімі». Бұрынғы тәсіл қайсы?",
+      "en": "«Lost property desk». Which approach was used before?"
+    },
+    "options": [
+      {
+        "ru": "распределение по типу вещи",
+        "kk": "зат түріне қарай бөлу",
+        "en": "grouping by item type"
+      },
+      {
+        "ru": "личные заметки",
+        "kk": "жеке жазбалар",
+        "en": "personal notes"
+      },
+      {
+        "ru": "хранение по дате",
+        "kk": "күн бойынша сақтау",
+        "en": "storage by date"
+      },
+      {
+        "ru": "общий словарь группы",
+        "kk": "топтың ортақ сөздігі",
+        "en": "a shared glossary"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Проблема описана в начале. Посетители долго ждали, пока отыщется их вещь. Прежний способ — хранение по дате. На смену ему предложен новый — распределение по типу вещи.",
+      "kk": "Мәселе басында айтылған. Адамдар өз заты табылғанша ұзақ күтетін. Бұрынғы амал — күн бойынша сақтау. Жаңа ұсыныс — зат түріне қарай бөлу.",
+      "en": "The notice starts with the issue. Visitors waited a long time for staff to locate their belongings. The previous approach was storage by date. Its proposed replacement is grouping by item type."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок · Объявление",
+        "kk": "Табылған заттар бөлімі · Хабарландыру",
+        "en": "Lost property desk · Notice"
+      },
+      "body": {
+        "ru": "Посетители долго ждали, пока отыщется их вещь. Поэтому команда «Бюро находок» приглашает помощников. В субботу в 10:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (хранение по дате). Теперь проверяется новая идея — распределение по типу вещи. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Адамдар өз заты табылғанша ұзақ күтетін. Сол себепті «Табылған заттар бөлімі» тобы көмекшілерді шақырады. Сенбі күні сағат 10:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (күн бойынша сақтау). Енді жаңа ұсыныс сыналады. Ол — зат түріне қарай бөлу. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Visitors waited a long time for staff to locate their belongings. That is why the team behind “Lost property desk” is inviting volunteers. On Saturday at 10:00 the coordinator will demonstrate the new approach. Last season the team used storage by date. The new proposal is grouping by item type. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-3-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». Что можно сделать без регистрации?",
+      "kk": "«Табылған заттар бөлімі». Тіркелмей не істеуге болады?",
+      "en": "«Lost property desk». What can you do without registering?"
+    },
+    "options": [
+      {
+        "ru": "Снять лица крупным планом",
+        "kk": "Адамның жүзін жақыннан түсіру",
+        "en": "Photograph faces"
+      },
+      {
+        "ru": "Заполнить лист без инструктажа",
+        "kk": "Кіріспе сабақсыз парақ толтыру",
+        "en": "Record data without a briefing"
+      },
+      {
+        "ru": "Прийти на встречу",
+        "kk": "Кездесуге келу",
+        "en": "Attend the meeting"
+      },
+      {
+        "ru": "Получить удостоверение",
+        "kk": "Куәлік алу",
+        "en": "Receive a certificate"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок · Объявление",
+        "kk": "Табылған заттар бөлімі · Хабарландыру",
+        "en": "Lost property desk · Notice"
+      },
+      "body": {
+        "ru": "Посетители долго ждали, пока отыщется их вещь. Поэтому команда «Бюро находок» приглашает помощников. В субботу в 10:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (хранение по дате). Теперь проверяется новая идея — распределение по типу вещи. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Адамдар өз заты табылғанша ұзақ күтетін. Сол себепті «Табылған заттар бөлімі» тобы көмекшілерді шақырады. Сенбі күні сағат 10:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (күн бойынша сақтау). Енді жаңа ұсыныс сыналады. Ол — зат түріне қарай бөлу. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Visitors waited a long time for staff to locate their belongings. That is why the team behind “Lost property desk” is inviting volunteers. On Saturday at 10:00 the coordinator will demonstrate the new approach. Last season the team used storage by date. The new proposal is grouping by item type. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-3-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». Что именно отмечали в журнале?",
+      "kk": "«Табылған заттар бөлімі». Журналда нақты нені белгіледі?",
+      "en": "«Lost property desk». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "находки мусора у воды",
+        "kk": "су маңынан табылған қоқыс",
+        "en": "pieces of litter near water"
+      },
+      {
+        "ru": "ошибки выбора подъезда",
+        "kk": "кіреберісті таңдау қателері",
+        "en": "entrance errors"
+      },
+      {
+        "ru": "возвраты не на ту стойку",
+        "kk": "қате орынға қайтару",
+        "en": "returns to the wrong desk"
+      },
+      {
+        "ru": "поиски дольше десяти минут",
+        "kk": "он минуттан асқан іздеу",
+        "en": "searches over ten minutes"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Для этого выделили строку «поиски дольше десяти минут».",
+      "kk": "Оған «он минуттан асқан іздеу» деген жол бөлінді.",
+      "en": "The dedicated line was for “searches over ten minutes”."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок · Записи группы",
+        "kk": "Табылған заттар бөлімі · Топ жазбалары",
+        "en": "Lost property desk · Team log"
+      },
+      "body": {
+        "ru": "Группа «Бюро находок» решила проверить впечатления с помощью журнала. Посетители долго ждали, пока отыщется их вещь. В журнале была отдельная строка «поиски дольше десяти минут». Сначала действовал прежний способ (хранение по дате). В ста наблюдениях отметку в этой строке поставили 39 раз. Затем появился новый вариант (распределение по типу вещи). На следующую сотню наблюдений пришлось 8 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Второй сотрудник стал помогать в часы пик. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Табылған заттар бөлімі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Адамдар өз заты табылғанша ұзақ күтетін. Журналда «он минуттан асқан іздеу» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (күн бойынша сақтау). Алғашқы жүз бақылаудың ішінде осы жолға 39 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (зат түріне қарай бөлу). Келесі жүз бақылауда 8 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Қарбалас уақытта екінші қызметкер көмектесе бастады. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Lost property desk” team checked its impressions against a log. Visitors waited a long time for staff to locate their belongings. The log had a separate line for “searches over ten minutes”. The first method was storage by date. In a hundred observations that line was marked 39 times. The team then introduced grouping by item type. In the next hundred observations there were 8 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Another employee began helping at peak times. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-3-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». Сколько отметок было после изменения?",
+      "kk": "«Табылған заттар бөлімі». Өзгерістен кейін неше белгі болды?",
+      "en": "«Lost property desk». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "39",
+        "kk": "39",
+        "en": "39"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "47",
+        "kk": "47",
+        "en": "47"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Вторая сотня дала 8 отметок, первая — 39.",
+      "kk": "Екінші жүздікте 8, алғашқы жүздікте 39 белгі болды.",
+      "en": "The second hundred yielded 8 marks compared with 39 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок · Записи группы",
+        "kk": "Табылған заттар бөлімі · Топ жазбалары",
+        "en": "Lost property desk · Team log"
+      },
+      "body": {
+        "ru": "Группа «Бюро находок» решила проверить впечатления с помощью журнала. Посетители долго ждали, пока отыщется их вещь. В журнале была отдельная строка «поиски дольше десяти минут». Сначала действовал прежний способ (хранение по дате). В ста наблюдениях отметку в этой строке поставили 39 раз. Затем появился новый вариант (распределение по типу вещи). На следующую сотню наблюдений пришлось 8 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Второй сотрудник стал помогать в часы пик. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Табылған заттар бөлімі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Адамдар өз заты табылғанша ұзақ күтетін. Журналда «он минуттан асқан іздеу» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (күн бойынша сақтау). Алғашқы жүз бақылаудың ішінде осы жолға 39 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (зат түріне қарай бөлу). Келесі жүз бақылауда 8 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Қарбалас уақытта екінші қызметкер көмектесе бастады. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Lost property desk” team checked its impressions against a log. Visitors waited a long time for staff to locate their belongings. The log had a separate line for “searches over ten minutes”. The first method was storage by date. In a hundred observations that line was marked 39 times. The team then introduced grouping by item type. In the next hundred observations there were 8 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Another employee began helping at peak times. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-3-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». Что помешало доказать причину изменения?",
+      "kk": "«Табылған заттар бөлімі». Өзгерістің себебін дәлелдеуге не кедергі болды?",
+      "en": "«Lost property desk». What prevented a causal conclusion?"
+    },
+    "options": [
+      {
+        "ru": "график уборки",
+        "kk": "тазалау кестесі",
+        "en": "cleaning schedule"
+      },
+      {
+        "ru": "опыт посетителей",
+        "kk": "келушілер тәжірибесі",
+        "en": "visitor experience"
+      },
+      {
+        "ru": "география заказов",
+        "kk": "тапсырыстар аумағы",
+        "en": "delivery area"
+      },
+      {
+        "ru": "число сотрудников",
+        "kk": "қызметкерлер саны",
+        "en": "staff numbers"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Второй сотрудник стал помогать в часы пик.",
+      "kk": "Қарбалас уақытта екінші қызметкер көмектесе бастады.",
+      "en": "Another employee began helping at peak times."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок · Записи группы",
+        "kk": "Табылған заттар бөлімі · Топ жазбалары",
+        "en": "Lost property desk · Team log"
+      },
+      "body": {
+        "ru": "Группа «Бюро находок» решила проверить впечатления с помощью журнала. Посетители долго ждали, пока отыщется их вещь. В журнале была отдельная строка «поиски дольше десяти минут». Сначала действовал прежний способ (хранение по дате). В ста наблюдениях отметку в этой строке поставили 39 раз. Затем появился новый вариант (распределение по типу вещи). На следующую сотню наблюдений пришлось 8 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Второй сотрудник стал помогать в часы пик. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Табылған заттар бөлімі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Адамдар өз заты табылғанша ұзақ күтетін. Журналда «он минуттан асқан іздеу» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (күн бойынша сақтау). Алғашқы жүз бақылаудың ішінде осы жолға 39 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (зат түріне қарай бөлу). Келесі жүз бақылауда 8 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Қарбалас уақытта екінші қызметкер көмектесе бастады. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Lost property desk” team checked its impressions against a log. Visitors waited a long time for staff to locate their belongings. The log had a separate line for “searches over ten minutes”. The first method was storage by date. In a hundred observations that line was marked 39 times. The team then introduced grouping by item type. In the next hundred observations there were 8 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Another employee began helping at peak times. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

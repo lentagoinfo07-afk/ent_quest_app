@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source36-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Решение об автономии Алаш\nК какой позиции относится описание?\nГород встречи делегатов в декабре 1917 года.",
+      "kk": "Алаш автономиясы туралы шешім\nСипаттама қай атауға сәйкес келеді?\n1917 жылғы желтоқсанда делегаттар жиналған қала.",
+      "en": "Alash autonomy\nWhich entry fits the description?\nDelegates met here in December 1917."
+    },
+    "options": [
+      {
+        "ru": "Алихан Букейханов",
+        "kk": "Әлихан Бөкейхан",
+        "en": "Alikhan Bokeikhan"
+      },
+      {
+        "ru": "Второй Всеказахский съезд",
+        "kk": "Екінші жалпықазақ съезі",
+        "en": "Second All-Kazakh Congress"
+      },
+      {
+        "ru": "Алаш Орда",
+        "kk": "Алаш Орда",
+        "en": "Alash Orda"
+      },
+      {
+        "ru": "Оренбург",
+        "kk": "Орынбор",
+        "en": "Orenburg"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Оренбург — Город встречи делегатов в декабре 1917 года.",
+      "kk": "Орынбор — 1917 жылғы желтоқсанда делегаттар жиналған қала.",
+      "en": "Orenburg — Delegates met here in December 1917."
+    }
+  },
+  {
+    "id": "practice-history-source36-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Решение об автономии Алаш\nК какой позиции относится описание?\nПринял решение об образовании автономии.",
+      "kk": "Алаш автономиясы туралы шешім\nСипаттама қай атауға сәйкес келеді?\nАвтономия құру жөнінде шешім қабылдады.",
+      "en": "Alash autonomy\nWhich entry fits the description?\nDecided to establish autonomy."
+    },
+    "options": [
+      {
+        "ru": "Оренбург",
+        "kk": "Орынбор",
+        "en": "Orenburg"
+      },
+      {
+        "ru": "Алаш Орда",
+        "kk": "Алаш Орда",
+        "en": "Alash Orda"
+      },
+      {
+        "ru": "Алихан Букейханов",
+        "kk": "Әлихан Бөкейхан",
+        "en": "Alikhan Bokeikhan"
+      },
+      {
+        "ru": "Второй Всеказахский съезд",
+        "kk": "Екінші жалпықазақ съезі",
+        "en": "Second All-Kazakh Congress"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Второй Всеказахский съезд — Принял решение об образовании автономии.",
+      "kk": "Екінші жалпықазақ съезі — Автономия құру жөнінде шешім қабылдады.",
+      "en": "Second All-Kazakh Congress — Decided to establish autonomy."
+    }
+  },
+  {
+    "id": "practice-history-source36-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Решение об автономии Алаш\nК какой позиции относится описание?\nВременный народный совет, избранный съездом.",
+      "kk": "Алаш автономиясы туралы шешім\nСипаттама қай атауға сәйкес келеді?\nСъезд сайлаған уақытша халық кеңесі.",
+      "en": "Alash autonomy\nWhich entry fits the description?\nProvisional council elected by the congress."
+    },
+    "options": [
+      {
+        "ru": "Второй Всеказахский съезд",
+        "kk": "Екінші жалпықазақ съезі",
+        "en": "Second All-Kazakh Congress"
+      },
+      {
+        "ru": "Алихан Букейханов",
+        "kk": "Әлихан Бөкейхан",
+        "en": "Alikhan Bokeikhan"
+      },
+      {
+        "ru": "Оренбург",
+        "kk": "Орынбор",
+        "en": "Orenburg"
+      },
+      {
+        "ru": "Алаш Орда",
+        "kk": "Алаш Орда",
+        "en": "Alash Orda"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Алаш Орда — Временный народный совет, избранный съездом.",
+      "kk": "Алаш Орда — Съезд сайлаған уақытша халық кеңесі.",
+      "en": "Alash Orda — Provisional council elected by the congress."
+    }
+  },
+  {
+    "id": "practice-history-source36-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Решение об автономии Алаш\nК какой позиции относится описание?\nИзбран руководителем совета.",
+      "kk": "Алаш автономиясы туралы шешім\nСипаттама қай атауға сәйкес келеді?\nКеңес жұмысын басқаруға сайланды.",
+      "en": "Alash autonomy\nWhich entry fits the description?\nElected head of the council."
+    },
+    "options": [
+      {
+        "ru": "Алаш Орда",
+        "kk": "Алаш Орда",
+        "en": "Alash Orda"
+      },
+      {
+        "ru": "Второй Всеказахский съезд",
+        "kk": "Екінші жалпықазақ съезі",
+        "en": "Second All-Kazakh Congress"
+      },
+      {
+        "ru": "Оренбург",
+        "kk": "Орынбор",
+        "en": "Orenburg"
+      },
+      {
+        "ru": "Алихан Букейханов",
+        "kk": "Әлихан Бөкейхан",
+        "en": "Alikhan Bokeikhan"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Алихан Букейханов — Избран руководителем совета.",
+      "kk": "Әлихан Бөкейхан — Кеңес жұмысын басқаруға сайланды.",
+      "en": "Alikhan Bokeikhan — Elected head of the council."
+    }
+  },
+  {
+    "id": "practice-history-source36-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Решение об автономии Алаш\nУстановите соответствие.\n1. Оренбург\n2. Алаш Орда\n3. Второй Всеказахский съезд\nA. Временный народный совет, избранный съездом.\nB. Город встречи делегатов в декабре 1917 года.\nC. Принял решение об образовании автономии.",
+      "kk": "Алаш автономиясы туралы шешім\nСәйкестікті анықтаңыз.\n1. Орынбор\n2. Алаш Орда\n3. Екінші жалпықазақ съезі\nA. Съезд сайлаған уақытша халық кеңесі.\nB. 1917 жылғы желтоқсанда делегаттар жиналған қала.\nC. Автономия құру жөнінде шешім қабылдады.",
+      "en": "Alash autonomy\nMatch the two lists.\n1. Orenburg\n2. Alash Orda\n3. Second All-Kazakh Congress\nA. Provisional council elected by the congress.\nB. Delegates met here in December 1917.\nC. Decided to establish autonomy."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Оренбург — Город встречи делегатов в декабре 1917 года.\nВторой Всеказахский съезд — Принял решение об образовании автономии.\nАлаш Орда — Временный народный совет, избранный съездом.",
+      "kk": "Орынбор — 1917 жылғы желтоқсанда делегаттар жиналған қала.\nЕкінші жалпықазақ съезі — Автономия құру жөнінде шешім қабылдады.\nАлаш Орда — Съезд сайлаған уақытша халық кеңесі.",
+      "en": "Orenburg — Delegates met here in December 1917.\nSecond All-Kazakh Congress — Decided to establish autonomy.\nAlash Orda — Provisional council elected by the congress."
+    }
+  },
+  {
+    "id": "practice-history-source36-7-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Решение об автономии Алаш\nУстановите соответствие.\n1. Второй Всеказахский съезд\n2. Алихан Букейханов\n3. Алаш Орда\nA. Временный народный совет, избранный съездом.\nB. Избран руководителем совета.\nC. Принял решение об образовании автономии.",
+      "kk": "Алаш автономиясы туралы шешім\nСәйкестікті анықтаңыз.\n1. Екінші жалпықазақ съезі\n2. Әлихан Бөкейхан\n3. Алаш Орда\nA. Съезд сайлаған уақытша халық кеңесі.\nB. Кеңес жұмысын басқаруға сайланды.\nC. Автономия құру жөнінде шешім қабылдады.",
+      "en": "Alash autonomy\nMatch the two lists.\n1. Second All-Kazakh Congress\n2. Alikhan Bokeikhan\n3. Alash Orda\nA. Provisional council elected by the congress.\nB. Elected head of the council.\nC. Decided to establish autonomy."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Второй Всеказахский съезд — Принял решение об образовании автономии.\nАлаш Орда — Временный народный совет, избранный съездом.\nАлихан Букейханов — Избран руководителем совета.",
+      "kk": "Екінші жалпықазақ съезі — Автономия құру жөнінде шешім қабылдады.\nАлаш Орда — Съезд сайлаған уақытша халық кеңесі.\nӘлихан Бөкейхан — Кеңес жұмысын басқаруға сайланды.",
+      "en": "Second All-Kazakh Congress — Decided to establish autonomy.\nAlash Orda — Provisional council elected by the congress.\nAlikhan Bokeikhan — Elected head of the council."
+    }
+  },
+  {
+    "id": "practice-history-source36-7-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Решение об автономии Алаш\nУстановите соответствие.\n1. Алаш Орда\n2. Оренбург\n3. Алихан Букейханов\nA. Временный народный совет, избранный съездом.\nB. Город встречи делегатов в декабре 1917 года.\nC. Избран руководителем совета.",
+      "kk": "Алаш автономиясы туралы шешім\nСәйкестікті анықтаңыз.\n1. Алаш Орда\n2. Орынбор\n3. Әлихан Бөкейхан\nA. Съезд сайлаған уақытша халық кеңесі.\nB. 1917 жылғы желтоқсанда делегаттар жиналған қала.\nC. Кеңес жұмысын басқаруға сайланды.",
+      "en": "Alash autonomy\nMatch the two lists.\n1. Alash Orda\n2. Orenburg\n3. Alikhan Bokeikhan\nA. Provisional council elected by the congress.\nB. Delegates met here in December 1917.\nC. Elected head of the council."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Алаш Орда — Временный народный совет, избранный съездом.\nАлихан Букейханов — Избран руководителем совета.\nОренбург — Город встречи делегатов в декабре 1917 года.",
+      "kk": "Алаш Орда — Съезд сайлаған уақытша халық кеңесі.\nӘлихан Бөкейхан — Кеңес жұмысын басқаруға сайланды.\nОрынбор — 1917 жылғы желтоқсанда делегаттар жиналған қала.",
+      "en": "Alash Orda — Provisional council elected by the congress.\nAlikhan Bokeikhan — Elected head of the council.\nOrenburg — Delegates met here in December 1917."
+    }
+  },
+  {
+    "id": "practice-history-source36-7-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Решение об автономии Алаш\nУстановите соответствие.\n1. Алихан Букейханов\n2. Второй Всеказахский съезд\n3. Оренбург\nA. Город встречи делегатов в декабре 1917 года.\nB. Избран руководителем совета.\nC. Принял решение об образовании автономии.",
+      "kk": "Алаш автономиясы туралы шешім\nСәйкестікті анықтаңыз.\n1. Әлихан Бөкейхан\n2. Екінші жалпықазақ съезі\n3. Орынбор\nA. 1917 жылғы желтоқсанда делегаттар жиналған қала.\nB. Кеңес жұмысын басқаруға сайланды.\nC. Автономия құру жөнінде шешім қабылдады.",
+      "en": "Alash autonomy\nMatch the two lists.\n1. Alikhan Bokeikhan\n2. Second All-Kazakh Congress\n3. Orenburg\nA. Delegates met here in December 1917.\nB. Elected head of the council.\nC. Decided to establish autonomy."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Алихан Букейханов — Избран руководителем совета.\nОренбург — Город встречи делегатов в декабре 1917 года.\nВторой Всеказахский съезд — Принял решение об образовании автономии.",
+      "kk": "Әлихан Бөкейхан — Кеңес жұмысын басқаруға сайланды.\nОрынбор — 1917 жылғы желтоқсанда делегаттар жиналған қала.\nЕкінші жалпықазақ съезі — Автономия құру жөнінде шешім қабылдады.",
+      "en": "Alikhan Bokeikhan — Elected head of the council.\nOrenburg — Delegates met here in December 1917.\nSecond All-Kazakh Congress — Decided to establish autonomy."
+    }
+  },
+  {
+    "id": "practice-history-source36-7-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Решение об автономии Алаш\nВ какой строке нарушено соответствие?\n1. Алаш Орда — Временный народный совет, избранный съездом.\n2. Оренбург — Временный народный совет, избранный съездом.\n3. Второй Всеказахский съезд — Принял решение об образовании автономии.\n4. Алихан Букейханов — Избран руководителем совета.",
+      "kk": "Алаш автономиясы туралы шешім\nҚай жолдағы сәйкестік қате?\n1. Алаш Орда — Съезд сайлаған уақытша халық кеңесі.\n2. Орынбор — Съезд сайлаған уақытша халық кеңесі.\n3. Екінші жалпықазақ съезі — Автономия құру жөнінде шешім қабылдады.\n4. Әлихан Бөкейхан — Кеңес жұмысын басқаруға сайланды.",
+      "en": "Alash autonomy\nWhich entry is mismatched?\n1. Alash Orda — Provisional council elected by the congress.\n2. Orenburg — Provisional council elected by the congress.\n3. Second All-Kazakh Congress — Decided to establish autonomy.\n4. Alikhan Bokeikhan — Elected head of the council."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Оренбург — Город встречи делегатов в декабре 1917 года.\nАлаш Орда — Временный народный совет, избранный съездом.",
+      "kk": "Орынбор — 1917 жылғы желтоқсанда делегаттар жиналған қала.\nАлаш Орда — Съезд сайлаған уақытша халық кеңесі.",
+      "en": "Orenburg — Delegates met here in December 1917.\nAlash Orda — Provisional council elected by the congress."
+    }
+  },
+  {
+    "id": "practice-history-source36-7-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Решение об автономии Алаш\nВ какой строке нарушено соответствие?\n1. Алихан Букейханов — Избран руководителем совета.\n2. Алаш Орда — Временный народный совет, избранный съездом.\n3. Оренбург — Город встречи делегатов в декабре 1917 года.\n4. Второй Всеказахский съезд — Избран руководителем совета.",
+      "kk": "Алаш автономиясы туралы шешім\nҚай жолдағы сәйкестік қате?\n1. Әлихан Бөкейхан — Кеңес жұмысын басқаруға сайланды.\n2. Алаш Орда — Съезд сайлаған уақытша халық кеңесі.\n3. Орынбор — 1917 жылғы желтоқсанда делегаттар жиналған қала.\n4. Екінші жалпықазақ съезі — Кеңес жұмысын басқаруға сайланды.",
+      "en": "Alash autonomy\nWhich entry is mismatched?\n1. Alikhan Bokeikhan — Elected head of the council.\n2. Alash Orda — Provisional council elected by the congress.\n3. Orenburg — Delegates met here in December 1917.\n4. Second All-Kazakh Congress — Elected head of the council."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Второй Всеказахский съезд — Принял решение об образовании автономии.\nАлихан Букейханов — Избран руководителем совета.",
+      "kk": "Екінші жалпықазақ съезі — Автономия құру жөнінде шешім қабылдады.\nӘлихан Бөкейхан — Кеңес жұмысын басқаруға сайланды.",
+      "en": "Second All-Kazakh Congress — Decided to establish autonomy.\nAlikhan Bokeikhan — Elected head of the council."
+    }
+  },
+  {
+    "id": "practice-history-source36-7-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Решение об автономии Алаш\nВ какой строке нарушено соответствие?\n1. Второй Всеказахский съезд — Принял решение об образовании автономии.\n2. Алаш Орда — Город встречи делегатов в декабре 1917 года.\n3. Оренбург — Город встречи делегатов в декабре 1917 года.\n4. Алихан Букейханов — Избран руководителем совета.",
+      "kk": "Алаш автономиясы туралы шешім\nҚай жолдағы сәйкестік қате?\n1. Екінші жалпықазақ съезі — Автономия құру жөнінде шешім қабылдады.\n2. Алаш Орда — 1917 жылғы желтоқсанда делегаттар жиналған қала.\n3. Орынбор — 1917 жылғы желтоқсанда делегаттар жиналған қала.\n4. Әлихан Бөкейхан — Кеңес жұмысын басқаруға сайланды.",
+      "en": "Alash autonomy\nWhich entry is mismatched?\n1. Second All-Kazakh Congress — Decided to establish autonomy.\n2. Alash Orda — Delegates met here in December 1917.\n3. Orenburg — Delegates met here in December 1917.\n4. Alikhan Bokeikhan — Elected head of the council."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Алаш Орда — Временный народный совет, избранный съездом.\nОренбург — Город встречи делегатов в декабре 1917 года.",
+      "kk": "Алаш Орда — Съезд сайлаған уақытша халық кеңесі.\nОрынбор — 1917 жылғы желтоқсанда делегаттар жиналған қала.",
+      "en": "Alash Orda — Provisional council elected by the congress.\nOrenburg — Delegates met here in December 1917."
+    }
+  },
+  {
+    "id": "practice-history-source36-7-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Решение об автономии Алаш\nВ какой строке нарушено соответствие?\n1. Оренбург — Город встречи делегатов в декабре 1917 года.\n2. Алихан Букейханов — Принял решение об образовании автономии.\n3. Алаш Орда — Временный народный совет, избранный съездом.\n4. Второй Всеказахский съезд — Принял решение об образовании автономии.",
+      "kk": "Алаш автономиясы туралы шешім\nҚай жолдағы сәйкестік қате?\n1. Орынбор — 1917 жылғы желтоқсанда делегаттар жиналған қала.\n2. Әлихан Бөкейхан — Автономия құру жөнінде шешім қабылдады.\n3. Алаш Орда — Съезд сайлаған уақытша халық кеңесі.\n4. Екінші жалпықазақ съезі — Автономия құру жөнінде шешім қабылдады.",
+      "en": "Alash autonomy\nWhich entry is mismatched?\n1. Orenburg — Delegates met here in December 1917.\n2. Alikhan Bokeikhan — Decided to establish autonomy.\n3. Alash Orda — Provisional council elected by the congress.\n4. Second All-Kazakh Congress — Decided to establish autonomy."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Алихан Букейханов — Избран руководителем совета.\nВторой Всеказахский съезд — Принял решение об образовании автономии.",
+      "kk": "Әлихан Бөкейхан — Кеңес жұмысын басқаруға сайланды.\nЕкінші жалпықазақ съезі — Автономия құру жөнінде шешім қабылдады.",
+      "en": "Alikhan Bokeikhan — Elected head of the council.\nSecond All-Kazakh Congress — Decided to establish autonomy."
+    }
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time1-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nСобрание представителей жузов в Ордабасы\nВыход первого номера газеты «Қазақ»",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nОрдабасыда жүз өкілдерінің бас қосуы\n«Қазақ» газетінің алғашқы санының шығуы",
+      "en": "Find the difference between the calendar years.\nAssembly of representatives of the zhuzes at Ordabasy\nFirst issue of the newspaper Qazaq"
+    },
+    "options": [
+      {
+        "ru": "187",
+        "kk": "187",
+        "en": "187"
+      },
+      {
+        "ru": "197",
+        "kk": "197",
+        "en": "197"
+      },
+      {
+        "ru": "186",
+        "kk": "186",
+        "en": "186"
+      },
+      {
+        "ru": "188",
+        "kk": "188",
+        "en": "188"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1726 — Собрание представителей жузов в Ордабасы\n1913 — Выход первого номера газеты «Қазақ»\n1913 − 1726 = 187",
+      "kk": "1726 — Ордабасыда жүз өкілдерінің бас қосуы\n1913 — «Қазақ» газетінің алғашқы санының шығуы\n1913 − 1726 = 187",
+      "en": "1726 — Assembly of representatives of the zhuzes at Ordabasy\n1913 — First issue of the newspaper Qazaq\n1913 − 1726 = 187"
+    }
+  },
+  {
+    "id": "practice-history-time1-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nИзбрание Абылая ханом в Туркестане\nВосстание после июньского указа о тыловых работах",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nТүркістанда Абылайдың хан сайлануы\nМаусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+      "en": "Find the difference between the calendar years.\nElection of Abylai as khan in Turkestan\nRevolt after the June decree on rear labour"
+    },
+    "options": [
+      {
+        "ru": "145",
+        "kk": "145",
+        "en": "145"
+      },
+      {
+        "ru": "144",
+        "kk": "144",
+        "en": "144"
+      },
+      {
+        "ru": "155",
+        "kk": "155",
+        "en": "155"
+      },
+      {
+        "ru": "146",
+        "kk": "146",
+        "en": "146"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1771 — Избрание Абылая ханом в Туркестане\n1916 — Восстание после июньского указа о тыловых работах\n1916 − 1771 = 145",
+      "kk": "1771 — Түркістанда Абылайдың хан сайлануы\n1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n1916 − 1771 = 145",
+      "en": "1771 — Election of Abylai as khan in Turkestan\n1916 — Revolt after the June decree on rear labour\n1916 − 1771 = 145"
+    }
+  },
+  {
+    "id": "practice-history-time1-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nНачало движения Сырыма Датулы\nРешение Второго Всеказахского съезда об Алаш-Орде",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nСырым Датұлы қозғалысының басталуы\nЕкінші жалпықазақ съезінің Алашорда туралы шешімі",
+      "en": "Find the difference between the calendar years.\nOutbreak of Syrym Datuly’s uprising\nDecision on Alash Orda by the Second All-Kazakh Congress"
+    },
+    "options": [
+      {
+        "ru": "134",
+        "kk": "134",
+        "en": "134"
+      },
+      {
+        "ru": "133",
+        "kk": "133",
+        "en": "133"
+      },
+      {
+        "ru": "144",
+        "kk": "144",
+        "en": "144"
+      },
+      {
+        "ru": "135",
+        "kk": "135",
+        "en": "135"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1783 — Начало движения Сырыма Датулы\n1917 — Решение Второго Всеказахского съезда об Алаш-Орде\n1917 − 1783 = 134",
+      "kk": "1783 — Сырым Датұлы қозғалысының басталуы\n1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі\n1917 − 1783 = 134",
+      "en": "1783 — Outbreak of Syrym Datuly’s uprising\n1917 — Decision on Alash Orda by the Second All-Kazakh Congress\n1917 − 1783 = 134"
+    }
+  },
+  {
+    "id": "practice-history-time1-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nУстав о сибирских киргизах и реформа в Среднем жузе\nУчреждение Казревкома",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nСібір қырғыздары туралы жарғы және Орта жүздегі реформа\nҚазревкомның құрылуы",
+      "en": "Find the difference between the calendar years.\nSiberian Kirghiz charter and reform in the Middle Zhuz\nEstablishment of Kazrevkom"
+    },
+    "options": [
+      {
+        "ru": "97",
+        "kk": "97",
+        "en": "97"
+      },
+      {
+        "ru": "96",
+        "kk": "96",
+        "en": "96"
+      },
+      {
+        "ru": "107",
+        "kk": "107",
+        "en": "107"
+      },
+      {
+        "ru": "98",
+        "kk": "98",
+        "en": "98"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1822 — Устав о сибирских киргизах и реформа в Среднем жузе\n1919 — Учреждение Казревкома\n1919 − 1822 = 97",
+      "kk": "1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа\n1919 — Қазревкомның құрылуы\n1919 − 1822 = 97",
+      "en": "1822 — Siberian Kirghiz charter and reform in the Middle Zhuz\n1919 — Establishment of Kazrevkom\n1919 − 1822 = 97"
+    }
+  },
+  {
+    "id": "practice-history-time1-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nОренбургский устав и реформа в Младшем жузе\nДекрет об образовании автономии со столицей в Оренбурге",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nОрынбор жарғысы және Кіші жүздегі реформа\nАстанасы Орынбор болған автономияны құру туралы декрет",
+      "en": "Find the difference between the calendar years.\nOrenburg charter and reform in the Junior Zhuz\nDecree establishing the autonomous republic centred in Orenburg"
+    },
+    "options": [
+      {
+        "ru": "95",
+        "kk": "95",
+        "en": "95"
+      },
+      {
+        "ru": "106",
+        "kk": "106",
+        "en": "106"
+      },
+      {
+        "ru": "96",
+        "kk": "96",
+        "en": "96"
+      },
+      {
+        "ru": "97",
+        "kk": "97",
+        "en": "97"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1824 — Оренбургский устав и реформа в Младшем жузе\n1920 — Декрет об образовании автономии со столицей в Оренбурге\n1920 − 1824 = 96",
+      "kk": "1824 — Орынбор жарғысы және Кіші жүздегі реформа\n1920 — Астанасы Орынбор болған автономияны құру туралы декрет\n1920 − 1824 = 96",
+      "en": "1824 — Orenburg charter and reform in the Junior Zhuz\n1920 — Decree establishing the autonomous republic centred in Orenburg\n1920 − 1824 = 96"
+    }
+  }
+]

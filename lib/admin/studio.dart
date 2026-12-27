@@ -1,3 +1,4 @@
+import 'workspace.dart';
 import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter/material.dart';
@@ -39,6 +40,7 @@ class _StudioState extends State<Studio> {
 
   List<Json> students = [];
   String? subject;
+  String draftSearch = '';
   @override
   void initState() {
     super.initState();
@@ -71,7 +73,9 @@ class _StudioState extends State<Studio> {
       base = await ContentRepository.load();
       entries = await Publications.read();
       catalog = await Publications.bundle(entries);
-      students = await Publications.students();
+      students = Publications.local && Publications.demo
+          ? demoStudents
+          : await Publications.students();
       if (!mounted) return;
       message.text = entries['notice']?['text'] ?? '';
     } catch (_) {
@@ -257,7 +261,10 @@ class _StudioState extends State<Studio> {
   @override
   Widget build(BuildContext context) => StudioShell(
     tab: tab,
+    drafts: drafts.length,
+    showHeader: error != null,
     select: (i) => setState(() {
+      draftSearch = '';
       tab = i;
       subject = null;
     }),
@@ -276,6 +283,9 @@ class _StudioState extends State<Studio> {
             absorbing: busy,
             child: switch (tab) {
               0 => Overview(
+                refresh: busy ? null : load,
+                viewStudents: () => setState(() => tab = 2),
+                published: entries["notice"]?["text"] ?? "",
                 catalog: catalog,
                 students: students,
                 message: message,
@@ -294,73 +304,113 @@ class _StudioState extends State<Studio> {
                 hide: hide,
                 restore: restore,
                 history: () =>
-                    editHistory(context, catalog, entries, editDraft),
+                    editHistory(context, catalog, entries, editDraft, editor),
               ),
-              2 => Students(students: students),
+              2 => Students(
+                students: students,
+                demo: Publications.local && Publications.demo,
+              ),
               _ => ListView(
                 children: [
-                  const Text(
-                    'Черновики хранятся только на этом устройстве. Ученики их не видят.',
-                  ),
-                  const SizedBox(height: 16),
                   if (drafts.isEmpty)
-                    const Text(
-                      'В редакторе нажмите значок сохранения, чтобы отложить публикацию.',
+                    EmptyPanel(
+                      Icons.edit_note_rounded,
+                      'Нет черновиков',
+                      'В редакторе урока нажмите «В черновики». Сохранённые материалы видны только вам на этом устройстве.',
+                      action: FilledButton.icon(
+                        onPressed: () => setState(() => tab = 1),
+                        icon: const Icon(Icons.menu_book_outlined),
+                        label: const Text('Открыть каталог'),
+                      ),
+                    )
+                  else ...[
+                    const Padding(
+                      padding: EdgeInsets.only(bottom: 16),
+                      child: Text(
+                        'Черновики хранятся на этом устройстве. Ученики их не видят.',
+                        style: caption,
+                      ),
                     ),
+                    Finder(
+                      'Поиск по названию урока',
+                      (v) => setState(() => draftSearch = v),
+                    ),
+                    const SizedBox(height: 16),
+                    if (!drafts.values.any(
+                      (e) => e['data']['title'].values
+                          .join(' ')
+                          .toLowerCase()
+                          .contains(draftSearch),
+                    ))
+                      const EmptyPanel(
+                        Icons.search_off,
+                        'Ничего не найдено',
+                        'Попробуйте другое название.',
+                      ),
+                  ],
                   for (final e in drafts.entries.toList().reversed)
-                    StudioPanel(
-                      children: [
-                        ListTile(
-                          contentPadding: EdgeInsets.zero,
-                          title: Text(
-                            [
-                                      for (final l in ['ru', 'kk', 'en'])
-                                        e.value['data']['title'][l],
-                                    ]
-                                    .whereType<String>()
-                                    .where((s) => s.isNotEmpty)
-                                    .firstOrNull ??
-                                'Без названия',
-                          ),
-                          subtitle: Text(
-                            "${base.subjects.firstWhere((s) => s.id == e.value['subject']).title.ru} · Вопросов — ${e.value['data']['questions'].length}",
-                          ),
-                          onTap: () => editDraft(
-                            e.key,
-                            e.value['subject'],
-                            e.value['data'],
-                          ),
-                          trailing: IconButton(
-                            tooltip: 'Удалить черновик',
-                            icon: const Icon(Icons.delete_outline),
-                            onPressed: () async {
-                              final yes = await showDialog<bool>(
-                                context: context,
-                                builder: (ctx) => AlertDialog(
-                                  title: const Text('Удалить черновик?'),
-                                  content: const Text(
-                                    'Опубликованные материалы останутся без изменений.',
+                    if (e.value['data']['title'].values
+                        .join(' ')
+                        .toLowerCase()
+                        .contains(draftSearch))
+                      StudioPanel(
+                        children: [
+                          ListTile(
+                            contentPadding: EdgeInsets.zero,
+                            leading: BadgeIcon(subjectIcon(e.value["subject"])),
+                            titleTextStyle: strong,
+                            subtitleTextStyle: caption,
+                            title: Text(
+                              [
+                                        for (final l in ['ru', 'kk', 'en'])
+                                          e.value['data']['title'][l],
+                                      ]
+                                      .whereType<String>()
+                                      .where((s) => s.isNotEmpty)
+                                      .firstOrNull ??
+                                  'Без названия',
+                            ),
+                            subtitle: Text(
+                              "${base.subjects.firstWhere((s) => s.id == e.value['subject']).title.ru} · Вопросов — ${e.value['data']['questions'].length}",
+                            ),
+                            onTap: () => editDraft(
+                              e.key,
+                              e.value['subject'],
+                              e.value['data'],
+                            ),
+                            trailing: IconButton(
+                              color: muted,
+                              tooltip: 'Удалить черновик',
+                              icon: const Icon(Icons.delete_outline),
+                              onPressed: () async {
+                                final yes = await showDialog<bool>(
+                                  context: context,
+                                  builder: (ctx) => AlertDialog(
+                                    title: const Text('Удалить черновик?'),
+                                    content: const Text(
+                                      'Опубликованные материалы останутся без изменений.',
+                                    ),
+                                    actions: [
+                                      TextButton(
+                                        onPressed: () => Navigator.pop(ctx),
+                                        child: const Text('Отмена'),
+                                      ),
+                                      FilledButton(
+                                        onPressed: () =>
+                                            Navigator.pop(ctx, true),
+                                        child: const Text('Удалить'),
+                                      ),
+                                    ],
                                   ),
-                                  actions: [
-                                    TextButton(
-                                      onPressed: () => Navigator.pop(ctx),
-                                      child: const Text('Отмена'),
-                                    ),
-                                    FilledButton(
-                                      onPressed: () => Navigator.pop(ctx, true),
-                                      child: const Text('Удалить'),
-                                    ),
-                                  ],
-                                ),
-                              );
-                              if (yes == true && mounted) {
-                                await saveDrafts({...drafts}..remove(e.key));
-                              }
-                            },
+                                );
+                                if (yes == true && mounted) {
+                                  await saveDrafts({...drafts}..remove(e.key));
+                                }
+                              },
+                            ),
                           ),
-                        ),
-                      ],
-                    ),
+                        ],
+                      ),
                 ],
               ),
             },

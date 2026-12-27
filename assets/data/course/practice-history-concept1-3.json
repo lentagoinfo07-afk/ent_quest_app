@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept1-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nМезолит — древний каменный век",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nМезолит — ежелгі тас ғасыры",
+      "en": "Which replacement heading corrects this entry?\nMesolithic — Old Stone Age"
+    },
+    "options": [
+      {
+        "ru": "Бронзовый век",
+        "kk": "Қола дәуірі",
+        "en": "Bronze Age"
+      },
+      {
+        "ru": "Энеолит",
+        "kk": "Энеолит",
+        "en": "Eneolithic"
+      },
+      {
+        "ru": "Неолит",
+        "kk": "Неолит",
+        "en": "Neolithic"
+      },
+      {
+        "ru": "Палеолит",
+        "kk": "Палеолит",
+        "en": "Palaeolithic"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Палеолит — древний каменный век\nМезолит — средний каменный век",
+      "kk": "Палеолит — ежелгі тас ғасыры\nМезолит — орта тас ғасыры",
+      "en": "Palaeolithic — Old Stone Age\nMesolithic — Middle Stone Age"
+    }
+  },
+  {
+    "id": "practice-history-concept1-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nНеолит — средний каменный век",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nНеолит — орта тас ғасыры",
+      "en": "Which replacement heading corrects this entry?\nNeolithic — Middle Stone Age"
+    },
+    "options": [
+      {
+        "ru": "Палеолит",
+        "kk": "Палеолит",
+        "en": "Palaeolithic"
+      },
+      {
+        "ru": "Бронзовый век",
+        "kk": "Қола дәуірі",
+        "en": "Bronze Age"
+      },
+      {
+        "ru": "Энеолит",
+        "kk": "Энеолит",
+        "en": "Eneolithic"
+      },
+      {
+        "ru": "Мезолит",
+        "kk": "Мезолит",
+        "en": "Mesolithic"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Мезолит — средний каменный век\nНеолит — новый каменный век",
+      "kk": "Мезолит — орта тас ғасыры\nНеолит — жаңа тас ғасыры",
+      "en": "Mesolithic — Middle Stone Age\nNeolithic — New Stone Age"
+    }
+  },
+  {
+    "id": "practice-history-concept1-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nЭнеолит — новый каменный век",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nЭнеолит — жаңа тас ғасыры",
+      "en": "Which replacement heading corrects this entry?\nEneolithic — New Stone Age"
+    },
+    "options": [
+      {
+        "ru": "Бронзовый век",
+        "kk": "Қола дәуірі",
+        "en": "Bronze Age"
+      },
+      {
+        "ru": "Палеолит",
+        "kk": "Палеолит",
+        "en": "Palaeolithic"
+      },
+      {
+        "ru": "Мезолит",
+        "kk": "Мезолит",
+        "en": "Mesolithic"
+      },
+      {
+        "ru": "Неолит",
+        "kk": "Неолит",
+        "en": "Neolithic"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Неолит — новый каменный век\nЭнеолит — медно-каменный век",
+      "kk": "Неолит — жаңа тас ғасыры\nЭнеолит — мыс-тас ғасыры",
+      "en": "Neolithic — New Stone Age\nEneolithic — Copper Stone Age"
+    }
+  },
+  {
+    "id": "practice-history-concept1-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nБронзовый век — медно-каменный век",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nҚола дәуірі — мыс-тас ғасыры",
+      "en": "Which replacement heading corrects this entry?\nBronze Age — Copper Stone Age"
+    },
+    "options": [
+      {
+        "ru": "Палеолит",
+        "kk": "Палеолит",
+        "en": "Palaeolithic"
+      },
+      {
+        "ru": "Мезолит",
+        "kk": "Мезолит",
+        "en": "Mesolithic"
+      },
+      {
+        "ru": "Неолит",
+        "kk": "Неолит",
+        "en": "Neolithic"
+      },
+      {
+        "ru": "Энеолит",
+        "kk": "Энеолит",
+        "en": "Eneolithic"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Энеолит — медно-каменный век\nБронзовый век — эпоха после энеолита до железного века",
+      "kk": "Энеолит — мыс-тас ғасыры\nҚола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+      "en": "Eneolithic — Copper Stone Age\nBronze Age — period between the Copper Stone Age and Iron Age"
+    }
+  },
+  {
+    "id": "practice-history-concept1-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nПалеолит — эпоха после энеолита до железного века",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nПалеолит — энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+      "en": "Which replacement heading corrects this entry?\nPalaeolithic — period between the Copper Stone Age and Iron Age"
+    },
+    "options": [
+      {
+        "ru": "Мезолит",
+        "kk": "Мезолит",
+        "en": "Mesolithic"
+      },
+      {
+        "ru": "Неолит",
+        "kk": "Неолит",
+        "en": "Neolithic"
+      },
+      {
+        "ru": "Энеолит",
+        "kk": "Энеолит",
+        "en": "Eneolithic"
+      },
+      {
+        "ru": "Бронзовый век",
+        "kk": "Қола дәуірі",
+        "en": "Bronze Age"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Бронзовый век — эпоха после энеолита до железного века\nПалеолит — древний каменный век",
+      "kk": "Қола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең\nПалеолит — ежелгі тас ғасыры",
+      "en": "Bronze Age — period between the Copper Stone Age and Iron Age\nPalaeolithic — Old Stone Age"
+    }
+  }
+]

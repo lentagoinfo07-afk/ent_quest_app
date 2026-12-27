@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-12-20-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами / Школьный музей». Что пришло на смену прежнему способу в первой группе?",
+      "kk": "«Кітап алмасу / Мектеп музейі». Бірінші топта бұрынғы тәсілді не алмастырды?",
+      "en": "«Book exchange / School museum». What replaced the original method in the first group?"
+    },
+    "options": [
+      {
+        "ru": "наклейки на полках",
+        "kk": "сөрелердегі жапсырмалар",
+        "en": "shelf labels"
+      },
+      {
+        "ru": "карточка с примером заполнения",
+        "kk": "толтыру үлгісі бар карточка",
+        "en": "a sample record card"
+      },
+      {
+        "ru": "бумажная анкета",
+        "kk": "қағаз сауалнама",
+        "en": "a paper questionnaire"
+      },
+      {
+        "ru": "корзины с образцами книг",
+        "kk": "кітап үлгілері бар себеттер",
+        "en": "baskets with sample books"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Раньше — наклейки на полках. Теперь — корзины с образцами книг.",
+      "kk": "Бұрын — сөрелердегі жапсырмалар. Қазір — кітап үлгілері бар себеттер.",
+      "en": "Before — shelf labels. Now — baskets with sample books."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами / Школьный музей",
+        "kk": "Кітап алмасу / Мектеп музейі",
+        "en": "Book exchange / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. В графе «Было» значится «наклейки на полках», а в графе «Стало» — «корзины с образцами книг». Команда вела учёт по показателю «ошибки сортировки». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. На этот раз почти все книги принесли уже разобранными по жанрам.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. «Бұрын» деген бағанда «сөрелердегі жапсырмалар», ал «Қазір» деген бағанда «кітап үлгілері бар себеттер» деп жазылған. Топ «сұрыптау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. The original approach was “shelf labels”. Its replacement was “baskets with sample books”. The team tracked the indicator “sorting mistakes”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. This time most donations arrived sorted by genre.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-20-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами / Школьный музей». Сколько случаев зарегистрировали сначала?",
+      "kk": "«Кітап алмасу / Мектеп музейі». Алғашқы аптада қанша жағдай тіркелді?",
+      "en": "«Book exchange / School museum». How many cases were recorded initially?"
+    },
+    "options": [
+      {
+        "ru": "10",
+        "kk": "10",
+        "en": "10"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "24",
+        "kk": "24",
+        "en": "24"
+      },
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 18 / 6 / 10",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 18 / 6 / 10",
+      "en": "First week / second week / comments — 18 / 6 / 10"
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами / Школьный музей",
+        "kk": "Кітап алмасу / Мектеп музейі",
+        "en": "Book exchange / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. В графе «Было» значится «наклейки на полках», а в графе «Стало» — «корзины с образцами книг». Команда вела учёт по показателю «ошибки сортировки». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. На этот раз почти все книги принесли уже разобранными по жанрам.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. «Бұрын» деген бағанда «сөрелердегі жапсырмалар», ал «Қазір» деген бағанда «кітап үлгілері бар себеттер» деп жазылған. Топ «сұрыптау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. The original approach was “shelf labels”. Its replacement was “baskets with sample books”. The team tracked the indicator “sorting mistakes”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. This time most donations arrived sorted by genre.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-20-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами / Школьный музей». Что считали каждую неделю?",
+      "kk": "«Кітап алмасу / Мектеп музейі». Апта сайын нені есептеген?",
+      "en": "«Book exchange / School museum». What did the team count each week?"
+    },
+    "options": [
+      {
+        "ru": "наложения голосов",
+        "kk": "дауыстардың қабаттасуы",
+        "en": "overlapping voices"
+      },
+      {
+        "ru": "ошибки сортировки",
+        "kk": "сұрыптау қателері",
+        "en": "sorting mistakes"
+      },
+      {
+        "ru": "ошибки возврата инструмента",
+        "kk": "құралды қайтару қателері",
+        "en": "misplaced tools"
+      },
+      {
+        "ru": "записи без имени дарителя",
+        "kk": "сыйлаушының аты жоқ жазбалар",
+        "en": "records without donor names"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В первом отчёте указан показатель «ошибки сортировки».",
+      "kk": "Алғашқы есепте «сұрыптау қателері» көрсеткіші берілген.",
+      "en": "The first report specifies “sorting mistakes”."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами / Школьный музей",
+        "kk": "Кітап алмасу / Мектеп музейі",
+        "en": "Book exchange / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. В графе «Было» значится «наклейки на полках», а в графе «Стало» — «корзины с образцами книг». Команда вела учёт по показателю «ошибки сортировки». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. На этот раз почти все книги принесли уже разобранными по жанрам.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. «Бұрын» деген бағанда «сөрелердегі жапсырмалар», ал «Қазір» деген бағанда «кітап үлгілері бар себеттер» деп жазылған. Топ «сұрыптау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. The original approach was “shelf labels”. Its replacement was “baskets with sample books”. The team tracked the indicator “sorting mistakes”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. This time most donations arrived sorted by genre.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-20-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами / Школьный музей». Зачем автор оставляет место рядом с итогами?",
+      "kk": "«Кітап алмасу / Мектеп музейі». Автор қорытындының қасына неге бос орын қалдырады?",
+      "en": "«Book exchange / School museum». Why leave space beside the results?"
+    },
+    "options": [
+      {
+        "ru": "Для продолжения проверки",
+        "kk": "Тексеруді жалғастыру үшін",
+        "en": "To continue the investigation"
+      },
+      {
+        "ru": "Для рейтинга команд",
+        "kk": "Топтар рейтингі үшін",
+        "en": "To rank the teams"
+      },
+      {
+        "ru": "Для списка участников",
+        "kk": "Қатысушылар тізімі үшін",
+        "en": "To list participants"
+      },
+      {
+        "ru": "Для подписи фотографа",
+        "kk": "Фотографтың қолы үшін",
+        "en": "For a photographer’s signature"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Обе строки содержат предложения по проверке.",
+      "kk": "Екі жолда да тексеру ұсыныстары бар.",
+      "en": "Both lines suggest further tests."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами / Школьный музей",
+        "kk": "Кітап алмасу / Мектеп музейі",
+        "en": "Book exchange / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. В графе «Было» значится «наклейки на полках», а в графе «Стало» — «корзины с образцами книг». Команда вела учёт по показателю «ошибки сортировки». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. На этот раз почти все книги принесли уже разобранными по жанрам.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. «Бұрын» деген бағанда «сөрелердегі жапсырмалар», ал «Қазір» деген бағанда «кітап үлгілері бар себеттер» деп жазылған. Топ «сұрыптау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. The original approach was “shelf labels”. Its replacement was “baskets with sample books”. The team tracked the indicator “sorting mistakes”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. This time most donations arrived sorted by genre.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-20-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами / Школьный музей». Что побудило вернуться к записям?",
+      "kk": "«Кітап алмасу / Мектеп музейі». Жазбаларды қайта қарауға не түрткі болды?",
+      "en": "«Book exchange / School museum». What prompted a review of the notes?"
+    },
+    "options": [
+      {
+        "ru": "Перенос срока печати",
+        "kk": "Басу мерзімінің өзгеруі",
+        "en": "A change of printing date"
+      },
+      {
+        "ru": "Ошибка в имени",
+        "kk": "Есімдегі қате",
+        "en": "A misspelled name"
+      },
+      {
+        "ru": "Сомнение собеседника",
+        "kk": "Қоңырау шалған адамның күмәні",
+        "en": "A caller’s doubt"
+      },
+      {
+        "ru": "Потеря фотографий",
+        "kk": "Суреттердің жоғалуы",
+        "en": "Missing photographs"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Звонок заставил проверить заголовок.",
+      "kk": "Қоңырау тақырыпты тексеруге түрткі болды.",
+      "en": "The call prompted a check of the headline."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами / Школьный музей",
+        "kk": "Кітап алмасу / Мектеп музейі",
+        "en": "Book exchange / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Обмен книгами». Взрослые романы попадали на полку детских сказок. В графе «Было» значится «наклейки на полках», а в графе «Стало» — «корзины с образцами книг». Команда вела учёт по показателю «ошибки сортировки». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. На этот раз почти все книги принесли уже разобранными по жанрам.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 10. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Кітап алмасу». Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді. «Бұрын» деген бағанда «сөрелердегі жапсырмалар», ал «Қазір» деген бағанда «кітап үлгілері бар себеттер» деп жазылған. Топ «сұрыптау қателері» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 10 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Book exchange”. Novels for adults ended up on the shelf for children's stories. The original approach was “shelf labels”. Its replacement was “baskets with sample books”. The team tracked the indicator “sorting mistakes”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. This time most donations arrived sorted by genre.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 10 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

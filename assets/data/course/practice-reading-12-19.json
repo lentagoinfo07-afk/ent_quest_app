@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-12-19-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Обмен книгами · фойе». Кто покажет изменения?",
+      "kk": "«Хабарландыру · Кітап алмасу · кіреберіс зал». Өзгерістерді кім көрсетеді?",
+      "en": "«Notice · Book exchange · lobby». Who will present the changes?"
+    },
+    "options": [
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      },
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "После вступления изменения покажет Мира.",
+      "kk": "Кіріспеден кейін өзгерістерді Мира көрсетеді.",
+      "en": "Mira presents the changes after the opening."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Обмен книгами · фойе",
+        "kk": "Хабарландыру · Кітап алмасу · кіреберіс зал",
+        "en": "Notice · Book exchange · lobby"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Обмен книгами». В старой программе остались две строки: «малый зал» и «16:00». Пожалуйста, зачеркните их. Теперь место встречи — мастерская. Двери откроются в 15:00, а обсуждение начнётся в 17:00. Сначала выступит Лаура. Затем Мира покажет, как изменился проект. Тимур запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Кітап алмасу» жобасының ашық кездесуі өтеді. Ескі бағдарламада «кіші зал» және «16:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — шеберхана. Есіктің ашылу уақыты — 15:00, ал талқылаудың басталуы — 17:00. Алдымен Лаура сөз сөйлейді. Содан кейін Мира жобаның қалай өзгергенін көрсетеді. Тимур залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “Book exchange” takes place on Saturday. The old programme still says “small hall” and “16:00”. Please cross out both lines. The new meeting place is the workshop. Doors open at 15:00 and discussion starts at 17:00. First Laura will speak. Then Mira will show how the project changed. Timur will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-19-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Обмен книгами · фойе». Где состоится встреча?",
+      "kk": "«Хабарландыру · Кітап алмасу · кіреберіс зал». Кездесу қайда өтеді?",
+      "en": "«Notice · Book exchange · lobby». Where will the meeting take place?"
+    },
+    "options": [
+      {
+        "ru": "малый зал",
+        "kk": "кіші зал",
+        "en": "small hall"
+      },
+      {
+        "ru": "внутренний двор",
+        "kk": "ішкі аула",
+        "en": "courtyard"
+      },
+      {
+        "ru": "фойе",
+        "kk": "кіреберіс зал",
+        "en": "lobby"
+      },
+      {
+        "ru": "мастерская",
+        "kk": "шеберхана",
+        "en": "workshop"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "В исправленной программе указано новое место — мастерская.",
+      "kk": "Түзетілген бағдарламадағы орын — шеберхана.",
+      "en": "The revised venue is the workshop."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Обмен книгами · фойе",
+        "kk": "Хабарландыру · Кітап алмасу · кіреберіс зал",
+        "en": "Notice · Book exchange · lobby"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Обмен книгами». В старой программе остались две строки: «малый зал» и «16:00». Пожалуйста, зачеркните их. Теперь место встречи — мастерская. Двери откроются в 15:00, а обсуждение начнётся в 17:00. Сначала выступит Лаура. Затем Мира покажет, как изменился проект. Тимур запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Кітап алмасу» жобасының ашық кездесуі өтеді. Ескі бағдарламада «кіші зал» және «16:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — шеберхана. Есіктің ашылу уақыты — 15:00, ал талқылаудың басталуы — 17:00. Алдымен Лаура сөз сөйлейді. Содан кейін Мира жобаның қалай өзгергенін көрсетеді. Тимур залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “Book exchange” takes place on Saturday. The old programme still says “small hall” and “16:00”. Please cross out both lines. The new meeting place is the workshop. Doors open at 15:00 and discussion starts at 17:00. First Laura will speak. Then Mira will show how the project changed. Timur will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-19-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». Какой фрагмент теперь звучит первым?",
+      "kk": "«Кітап алмасу». Енді қай үзінді бірінші естіледі?",
+      "en": "«Book exchange». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первоначальный выбор «Второе решение» заменили на «Проблема».",
+      "kk": "Алғашқы «Екінші шешім» жазбасын «Мәселе» алмастырды.",
+      "en": "The initial choice “Second solution” was replaced by “Problem”."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами",
+        "kk": "Кітап алмасу",
+        "en": "Book exchange"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Проблема». Раньше первой шла запись «Второе решение».\nПроблема — Взрослые романы попадали на полку детских сказок.\nПервое решение — наклейки на полках\nВторое решение — корзины с образцами книг\nИзменение условий — На этот раз почти все книги принесли уже разобранными по жанрам.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Мәселе» жазбасы ашады. Бұрын алдымен «Екінші шешім» берілетін.\nМәселе — Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді.\nАлғашқы шешім — сөрелердегі жапсырмалар\nЕкінші шешім — кітап үлгілері бар себеттер\nЖағдайдың өзгеруі — Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Problem” will open the programme. Originally “Second solution” came first.\nProblem — Novels for adults ended up on the shelf for children's stories.\nFirst solution — shelf labels\nSecond solution — baskets with sample books\nChange in conditions — This time most donations arrived sorted by genre.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-19-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». Какой фрагмент относится к записи «Изменение условий»?",
+      "kk": "«Кітап алмасу». «Жағдайдың өзгеруі» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Book exchange». Which detail belongs to “Change in conditions”?"
+    },
+    "options": [
+      {
+        "ru": "корзины с образцами книг",
+        "kk": "кітап үлгілері бар себеттер",
+        "en": "baskets with sample books"
+      },
+      {
+        "ru": "наклейки на полках",
+        "kk": "сөрелердегі жапсырмалар",
+        "en": "shelf labels"
+      },
+      {
+        "ru": "Взрослые романы попадали на полку детских сказок.",
+        "kk": "Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді.",
+        "en": "Novels for adults ended up on the shelf for children's stories."
+      },
+      {
+        "ru": "На этот раз почти все книги принесли уже разобранными по жанрам.",
+        "kk": "Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.",
+        "en": "This time most donations arrived sorted by genre."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Изменение условий — На этот раз почти все книги принесли уже разобранными по жанрам.",
+      "kk": "Жағдайдың өзгеруі — Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.",
+      "en": "Change in conditions — This time most donations arrived sorted by genre."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами",
+        "kk": "Кітап алмасу",
+        "en": "Book exchange"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Проблема». Раньше первой шла запись «Второе решение».\nПроблема — Взрослые романы попадали на полку детских сказок.\nПервое решение — наклейки на полках\nВторое решение — корзины с образцами книг\nИзменение условий — На этот раз почти все книги принесли уже разобранными по жанрам.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Мәселе» жазбасы ашады. Бұрын алдымен «Екінші шешім» берілетін.\nМәселе — Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді.\nАлғашқы шешім — сөрелердегі жапсырмалар\nЕкінші шешім — кітап үлгілері бар себеттер\nЖағдайдың өзгеруі — Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Problem” will open the programme. Originally “Second solution” came first.\nProblem — Novels for adults ended up on the shelf for children's stories.\nFirst solution — shelf labels\nSecond solution — baskets with sample books\nChange in conditions — This time most donations arrived sorted by genre.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-19-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Обмен книгами». Для чего в тексте использован цвет?",
+      "kk": "«Кітап алмасу». Мәтінде түс не үшін қолданылған?",
+      "en": "«Book exchange». What does colour indicate in this edition?"
+    },
+    "options": [
+      {
+        "ru": "Хронологию событий",
+        "kk": "Оқиғалар ретін",
+        "en": "Chronology"
+      },
+      {
+        "ru": "Сомнение в точности",
+        "kk": "Дәлдігіне күмәнді",
+        "en": "Doubt about accuracy"
+      },
+      {
+        "ru": "Важность записи",
+        "kk": "Жазба маңызын",
+        "en": "Importance"
+      },
+      {
+        "ru": "Читатели попросили разъяснить слова",
+        "kk": "Оқырмандар сөздерді түсіндіруді сұрады",
+        "en": "Readers asked for clarification"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Редактор выделил слова по просьбе аудитории.",
+      "kk": "Редактор оқырман өтініші бойынша сөздерді белгіледі.",
+      "en": "Readers wanted the marked words explained."
+    },
+    "context": {
+      "title": {
+        "ru": "Обмен книгами",
+        "kk": "Кітап алмасу",
+        "en": "Book exchange"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Проблема». Раньше первой шла запись «Второе решение».\nПроблема — Взрослые романы попадали на полку детских сказок.\nПервое решение — наклейки на полках\nВторое решение — корзины с образцами книг\nИзменение условий — На этот раз почти все книги принесли уже разобранными по жанрам.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Мәселе» жазбасы ашады. Бұрын алдымен «Екінші шешім» берілетін.\nМәселе — Ересектерге арналған романдар балалар ертегілерінің сөресіне түсіп жүрді.\nАлғашқы шешім — сөрелердегі жапсырмалар\nЕкінші шешім — кітап үлгілері бар себеттер\nЖағдайдың өзгеруі — Бұл жолы кітаптардың көбі жанр бойынша бөлініп келді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Problem” will open the programme. Originally “Second solution” came first.\nProblem — Novels for adults ended up on the shelf for children's stories.\nFirst solution — shelf labels\nSecond solution — baskets with sample books\nChange in conditions — This time most donations arrived sorted by genre.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

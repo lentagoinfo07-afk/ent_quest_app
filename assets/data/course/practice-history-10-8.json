@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-10-8-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Мотивы музейных предметов. Выберите две позиции в порядке описаний.\n1. Застёжка выполнена в форме оленя.\n2. На сосуде силуэт человека.",
+      "kk": "Көрме бұйымдарының өрнектері. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. Қапсырма иілген бұғы пішінінде.\n2. Ыдыста адам сұлбасы бар.",
+      "en": "Museum motifs. Select the two labels in the order described.\n1. A clasp forms a curved deer.\n2. A vessel bears a human figure."
+    },
+    "options": [
+      {
+        "ru": "B / D",
+        "kk": "B / D",
+        "en": "B / D"
+      },
+      {
+        "ru": "D / А",
+        "kk": "D / А",
+        "en": "D / А"
+      },
+      {
+        "ru": "А / C",
+        "kk": "А / C",
+        "en": "А / C"
+      },
+      {
+        "ru": "А / D",
+        "kk": "А / D",
+        "en": "А / D"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "А — Застёжка выполнена в форме оленя.\nD — На сосуде силуэт человека.",
+      "kk": "А — Қапсырма иілген бұғы пішінінде.\nD — Ыдыста адам сұлбасы бар.",
+      "en": "А — A clasp forms a curved deer.\nD — A vessel bears a human figure."
+    },
+    "context": {
+      "title": {
+        "kk": "Көрме бұйымдарының өрнектері",
+        "ru": "Мотивы музейных предметов",
+        "en": "Museum motifs"
+      },
+      "body": {
+        "kk": "А — Қапсырма иілген бұғы пішінінде.\nB — Белдіктегі үшбұрыштар кезектеседі.\nC — Сапқа жапырақтар қашалған.\nD — Ыдыста адам сұлбасы бар.",
+        "ru": "А — Застёжка выполнена в форме оленя.\nB — На поясе чередуются треугольники.\nC — На рукояти вырезаны листья.\nD — На сосуде силуэт человека.",
+        "en": "А — A clasp forms a curved deer.\nB — A belt has repeating triangles.\nC — Leaves are carved on a handle.\nD — A vessel bears a human figure."
+      }
+    }
+  },
+  {
+    "id": "practice-history-10-8-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Мотивы музейных предметов. Выберите описания в порядке указанных позиций.\n1. C\n2. B",
+      "kk": "Көрме бұйымдарының өрнектері. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. C\n2. B",
+      "en": "Museum motifs. Match the descriptions in the given order.\n1. C\n2. B"
+    },
+    "options": [
+      {
+        "ru": "На сосуде силуэт человека. / На поясе чередуются треугольники.",
+        "kk": "Ыдыста адам сұлбасы бар. / Белдіктегі үшбұрыштар кезектеседі.",
+        "en": "A vessel bears a human figure. / A belt has repeating triangles."
+      },
+      {
+        "ru": "На поясе чередуются треугольники. / На рукояти вырезаны листья.",
+        "kk": "Белдіктегі үшбұрыштар кезектеседі. / Сапқа жапырақтар қашалған.",
+        "en": "A belt has repeating triangles. / Leaves are carved on a handle."
+      },
+      {
+        "ru": "На рукояти вырезаны листья. / Застёжка выполнена в форме оленя.",
+        "kk": "Сапқа жапырақтар қашалған. / Қапсырма иілген бұғы пішінінде.",
+        "en": "Leaves are carved on a handle. / A clasp forms a curved deer."
+      },
+      {
+        "ru": "На рукояти вырезаны листья. / На поясе чередуются треугольники.",
+        "kk": "Сапқа жапырақтар қашалған. / Белдіктегі үшбұрыштар кезектеседі.",
+        "en": "Leaves are carved on a handle. / A belt has repeating triangles."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "C — На рукояти вырезаны листья.\nB — На поясе чередуются треугольники.",
+      "kk": "C — Сапқа жапырақтар қашалған.\nB — Белдіктегі үшбұрыштар кезектеседі.",
+      "en": "C — Leaves are carved on a handle.\nB — A belt has repeating triangles."
+    },
+    "context": {
+      "title": {
+        "kk": "Көрме бұйымдарының өрнектері",
+        "ru": "Мотивы музейных предметов",
+        "en": "Museum motifs"
+      },
+      "body": {
+        "kk": "А — Қапсырма иілген бұғы пішінінде.\nB — Белдіктегі үшбұрыштар кезектеседі.\nC — Сапқа жапырақтар қашалған.\nD — Ыдыста адам сұлбасы бар.",
+        "ru": "А — Застёжка выполнена в форме оленя.\nB — На поясе чередуются треугольники.\nC — На рукояти вырезаны листья.\nD — На сосуде силуэт человека.",
+        "en": "А — A clasp forms a curved deer.\nB — A belt has repeating triangles.\nC — Leaves are carved on a handle.\nD — A vessel bears a human figure."
+      }
+    }
+  }
+]

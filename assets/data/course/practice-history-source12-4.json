@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source12-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nК какой позиции относится описание?\nВерх заострён.",
+      "kk": "Сақ бейнесін талдау\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nСипаттама қай атауға сәйкес келеді?\nТөбесі сүйір.",
+      "en": "Studying a Saka image\nHeadgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nWhich entry fits the description?\nPointed top."
+    },
+    "options": [
+      {
+        "ru": "Узда",
+        "kk": "Жүген",
+        "en": "Bridle"
+      },
+      {
+        "ru": "Колчан",
+        "kk": "Қорамсақ",
+        "en": "Quiver"
+      },
+      {
+        "ru": "Головной убор",
+        "kk": "Бас киім",
+        "en": "Headgear"
+      },
+      {
+        "ru": "Застёжка",
+        "kk": "Қапсырма",
+        "en": "Clasp"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Головной убор — Верх заострён.",
+      "kk": "Бас киім — Төбесі сүйір.",
+      "en": "Headgear — Pointed top."
+    }
+  },
+  {
+    "id": "practice-history-source12-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nК какой позиции относится описание?\nСодержит стрелы.",
+      "kk": "Сақ бейнесін талдау\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nСипаттама қай атауға сәйкес келеді?\nЖебелер салынған.",
+      "en": "Studying a Saka image\nHeadgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nWhich entry fits the description?\nContains arrows."
+    },
+    "options": [
+      {
+        "ru": "Застёжка",
+        "kk": "Қапсырма",
+        "en": "Clasp"
+      },
+      {
+        "ru": "Узда",
+        "kk": "Жүген",
+        "en": "Bridle"
+      },
+      {
+        "ru": "Головной убор",
+        "kk": "Бас киім",
+        "en": "Headgear"
+      },
+      {
+        "ru": "Колчан",
+        "kk": "Қорамсақ",
+        "en": "Quiver"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Колчан — Содержит стрелы.",
+      "kk": "Қорамсақ — Жебелер салынған.",
+      "en": "Quiver — Contains arrows."
+    }
+  },
+  {
+    "id": "practice-history-source12-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nК какой позиции относится описание?\nНадета на голову коня.",
+      "kk": "Сақ бейнесін талдау\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nСипаттама қай атауға сәйкес келеді?\nАттың басына кигізілген.",
+      "en": "Studying a Saka image\nHeadgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nWhich entry fits the description?\nFitted on a horse."
+    },
+    "options": [
+      {
+        "ru": "Застёжка",
+        "kk": "Қапсырма",
+        "en": "Clasp"
+      },
+      {
+        "ru": "Головной убор",
+        "kk": "Бас киім",
+        "en": "Headgear"
+      },
+      {
+        "ru": "Колчан",
+        "kk": "Қорамсақ",
+        "en": "Quiver"
+      },
+      {
+        "ru": "Узда",
+        "kk": "Жүген",
+        "en": "Bridle"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Узда — Надета на голову коня.",
+      "kk": "Жүген — Аттың басына кигізілген.",
+      "en": "Bridle — Fitted on a horse."
+    }
+  },
+  {
+    "id": "practice-history-source12-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nК какой позиции относится описание?\nСкрепляет одежду, украшена оленем.",
+      "kk": "Сақ бейнесін талдау\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nСипаттама қай атауға сәйкес келеді?\nКиімді бекітеді, бетінде бұғы бар.",
+      "en": "Studying a Saka image\nHeadgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nWhich entry fits the description?\nFastens clothes and depicts a deer."
+    },
+    "options": [
+      {
+        "ru": "Головной убор",
+        "kk": "Бас киім",
+        "en": "Headgear"
+      },
+      {
+        "ru": "Узда",
+        "kk": "Жүген",
+        "en": "Bridle"
+      },
+      {
+        "ru": "Колчан",
+        "kk": "Қорамсақ",
+        "en": "Quiver"
+      },
+      {
+        "ru": "Застёжка",
+        "kk": "Қапсырма",
+        "en": "Clasp"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Застёжка — Скрепляет одежду, украшена оленем.",
+      "kk": "Қапсырма — Киімді бекітеді, бетінде бұғы бар.",
+      "en": "Clasp — Fastens clothes and depicts a deer."
+    }
+  },
+  {
+    "id": "practice-history-source12-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nУстановите соответствие.\n1. Головной убор\n2. Узда\n3. Колчан\nA. Верх заострён.\nB. Надета на голову коня.\nC. Содержит стрелы.",
+      "kk": "Сақ бейнесін талдау\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nСәйкестікті анықтаңыз.\n1. Бас киім\n2. Жүген\n3. Қорамсақ\nA. Төбесі сүйір.\nB. Аттың басына кигізілген.\nC. Жебелер салынған.",
+      "en": "Studying a Saka image\nHeadgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nMatch the two lists.\n1. Headgear\n2. Bridle\n3. Quiver\nA. Pointed top.\nB. Fitted on a horse.\nC. Contains arrows."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Головной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.",
+      "kk": "Бас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.",
+      "en": "Headgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse."
+    }
+  },
+  {
+    "id": "practice-history-source12-4-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nУстановите соответствие.\n1. Колчан\n2. Застёжка\n3. Узда\nA. Надета на голову коня.\nB. Содержит стрелы.\nC. Скрепляет одежду, украшена оленем.",
+      "kk": "Сақ бейнесін талдау\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nСәйкестікті анықтаңыз.\n1. Қорамсақ\n2. Қапсырма\n3. Жүген\nA. Аттың басына кигізілген.\nB. Жебелер салынған.\nC. Киімді бекітеді, бетінде бұғы бар.",
+      "en": "Studying a Saka image\nHeadgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nMatch the two lists.\n1. Quiver\n2. Clasp\n3. Bridle\nA. Fitted on a horse.\nB. Contains arrows.\nC. Fastens clothes and depicts a deer."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Колчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.",
+      "kk": "Қорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.",
+      "en": "Quiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer."
+    }
+  },
+  {
+    "id": "practice-history-source12-4-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nУстановите соответствие.\n1. Узда\n2. Головной убор\n3. Застёжка\nA. Верх заострён.\nB. Надета на голову коня.\nC. Скрепляет одежду, украшена оленем.",
+      "kk": "Сақ бейнесін талдау\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nСәйкестікті анықтаңыз.\n1. Жүген\n2. Бас киім\n3. Қапсырма\nA. Төбесі сүйір.\nB. Аттың басына кигізілген.\nC. Киімді бекітеді, бетінде бұғы бар.",
+      "en": "Studying a Saka image\nHeadgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nMatch the two lists.\n1. Bridle\n2. Headgear\n3. Clasp\nA. Pointed top.\nB. Fitted on a horse.\nC. Fastens clothes and depicts a deer."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Узда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nГоловной убор — Верх заострён.",
+      "kk": "Жүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nБас киім — Төбесі сүйір.",
+      "en": "Bridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nHeadgear — Pointed top."
+    }
+  },
+  {
+    "id": "practice-history-source12-4-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nУстановите соответствие.\n1. Застёжка\n2. Колчан\n3. Головной убор\nA. Скрепляет одежду, украшена оленем.\nB. Верх заострён.\nC. Содержит стрелы.",
+      "kk": "Сақ бейнесін талдау\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nСәйкестікті анықтаңыз.\n1. Қапсырма\n2. Қорамсақ\n3. Бас киім\nA. Киімді бекітеді, бетінде бұғы бар.\nB. Төбесі сүйір.\nC. Жебелер салынған.",
+      "en": "Studying a Saka image\nHeadgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nMatch the two lists.\n1. Clasp\n2. Quiver\n3. Headgear\nA. Fastens clothes and depicts a deer.\nB. Pointed top.\nC. Contains arrows."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Застёжка — Скрепляет одежду, украшена оленем.\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.",
+      "kk": "Қапсырма — Киімді бекітеді, бетінде бұғы бар.\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.",
+      "en": "Clasp — Fastens clothes and depicts a deer.\nHeadgear — Pointed top.\nQuiver — Contains arrows."
+    }
+  },
+  {
+    "id": "practice-history-source12-4-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nВ какой строке нарушено соответствие?\n1. Застёжка — Скрепляет одежду, украшена оленем.\n2. Головной убор — Надета на голову коня.\n3. Узда — Надета на голову коня.\n4. Колчан — Содержит стрелы.",
+      "kk": "Сақ бейнесін талдау\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nҚай жолдағы сәйкестік қате?\n1. Қапсырма — Киімді бекітеді, бетінде бұғы бар.\n2. Бас киім — Аттың басына кигізілген.\n3. Жүген — Аттың басына кигізілген.\n4. Қорамсақ — Жебелер салынған.",
+      "en": "Studying a Saka image\nHeadgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nWhich entry is mismatched?\n1. Clasp — Fastens clothes and depicts a deer.\n2. Headgear — Fitted on a horse.\n3. Bridle — Fitted on a horse.\n4. Quiver — Contains arrows."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Головной убор — Верх заострён.\nУзда — Надета на голову коня.",
+      "kk": "Бас киім — Төбесі сүйір.\nЖүген — Аттың басына кигізілген.",
+      "en": "Headgear — Pointed top.\nBridle — Fitted on a horse."
+    }
+  },
+  {
+    "id": "practice-history-source12-4-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nВ какой строке нарушено соответствие?\n1. Головной убор — Верх заострён.\n2. Узда — Надета на голову коня.\n3. Колчан — Скрепляет одежду, украшена оленем.\n4. Застёжка — Скрепляет одежду, украшена оленем.",
+      "kk": "Сақ бейнесін талдау\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nҚай жолдағы сәйкестік қате?\n1. Бас киім — Төбесі сүйір.\n2. Жүген — Аттың басына кигізілген.\n3. Қорамсақ — Киімді бекітеді, бетінде бұғы бар.\n4. Қапсырма — Киімді бекітеді, бетінде бұғы бар.",
+      "en": "Studying a Saka image\nHeadgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nWhich entry is mismatched?\n1. Headgear — Pointed top.\n2. Bridle — Fitted on a horse.\n3. Quiver — Fastens clothes and depicts a deer.\n4. Clasp — Fastens clothes and depicts a deer."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Колчан — Содержит стрелы.\nЗастёжка — Скрепляет одежду, украшена оленем.",
+      "kk": "Қорамсақ — Жебелер салынған.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.",
+      "en": "Quiver — Contains arrows.\nClasp — Fastens clothes and depicts a deer."
+    }
+  },
+  {
+    "id": "practice-history-source12-4-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nВ какой строке нарушено соответствие?\n1. Узда — Верх заострён.\n2. Колчан — Содержит стрелы.\n3. Головной убор — Верх заострён.\n4. Застёжка — Скрепляет одежду, украшена оленем.",
+      "kk": "Сақ бейнесін талдау\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nҚай жолдағы сәйкестік қате?\n1. Жүген — Төбесі сүйір.\n2. Қорамсақ — Жебелер салынған.\n3. Бас киім — Төбесі сүйір.\n4. Қапсырма — Киімді бекітеді, бетінде бұғы бар.",
+      "en": "Studying a Saka image\nHeadgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nWhich entry is mismatched?\n1. Bridle — Pointed top.\n2. Quiver — Contains arrows.\n3. Headgear — Pointed top.\n4. Clasp — Fastens clothes and depicts a deer."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Узда — Надета на голову коня.\nГоловной убор — Верх заострён.",
+      "kk": "Жүген — Аттың басына кигізілген.\nБас киім — Төбесі сүйір.",
+      "en": "Bridle — Fitted on a horse.\nHeadgear — Pointed top."
+    }
+  },
+  {
+    "id": "practice-history-source12-4-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака\nГоловной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.\nВ какой строке нарушено соответствие?\n1. Головной убор — Верх заострён.\n2. Застёжка — Содержит стрелы.\n3. Узда — Надета на голову коня.\n4. Колчан — Содержит стрелы.",
+      "kk": "Сақ бейнесін талдау\nБас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.\nҚай жолдағы сәйкестік қате?\n1. Бас киім — Төбесі сүйір.\n2. Қапсырма — Жебелер салынған.\n3. Жүген — Аттың басына кигізілген.\n4. Қорамсақ — Жебелер салынған.",
+      "en": "Studying a Saka image\nHeadgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer.\nWhich entry is mismatched?\n1. Headgear — Pointed top.\n2. Clasp — Contains arrows.\n3. Bridle — Fitted on a horse.\n4. Quiver — Contains arrows."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Застёжка — Скрепляет одежду, украшена оленем.\nКолчан — Содержит стрелы.",
+      "kk": "Қапсырма — Киімді бекітеді, бетінде бұғы бар.\nҚорамсақ — Жебелер салынған.",
+      "en": "Clasp — Fastens clothes and depicts a deer.\nQuiver — Contains arrows."
+    }
+  }
+]

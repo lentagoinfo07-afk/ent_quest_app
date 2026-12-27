@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'workspace.dart';
+import 'studio_shell.dart';
 import '../data/publications.dart';
 import '../data/history_topics.dart';
 import '../data/repository.dart';
@@ -6,7 +8,7 @@ import '../data/repository.dart';
 Json historyDraft(Json ru, Json kk, Json? saved, Set<String> caseIds) {
   List core(Json t) => [
     for (final q in t['quiz'])
-      if (!caseIds.contains(q['contextId'])) q,
+      if (q['practice'] != true && !caseIds.contains(q['contextId'])) q,
   ];
   final r = core(ru), k = core(kk);
   List aligned(int i) {
@@ -46,6 +48,7 @@ Future<void> editHistory(
   ContentBundle catalog,
   Json entries,
   Future<void> Function(String, String, Json) edit,
+  Future<void> Function(CourseSection, LessonRef) editLesson,
 ) async {
   final books = await Future.wait([
     historyBook(catalog, true),
@@ -54,11 +57,19 @@ Future<void> editHistory(
   if (!context.mounted) return;
   final topics = (books.last['items'] as List).cast<Json>();
   final kaz = {for (final t in books.first['items']) t['number']: t};
+  final practice = {
+    for (final section in catalog.forSubject('history'))
+      for (final lesson in section.lessons)
+        if (lesson.historyTopic != null)
+          lesson.historyTopic!: (section, lesson),
+  };
   final cases = {for (final ref in catalog.historyCases) ref.id: ref};
   String query = '';
-  final choice = await showModalBottomSheet<(Json, bool)>(
+  final choice = await showModalBottomSheet<(Json, String)>(
     context: context,
     showDragHandle: true,
+    backgroundColor: Colors.white,
+    constraints: const BoxConstraints(maxWidth: 800),
     useSafeArea: true,
     isScrollControlled: true,
     builder: (ctx) => StatefulBuilder(
@@ -68,6 +79,11 @@ Future<void> editHistory(
           heightFactor: .88,
           child: Column(
             children: [
+              const Text(
+                'Темы по истории Казахстана',
+                style: heading,
+                textAlign: TextAlign.center,
+              ),
               Padding(
                 padding: const EdgeInsets.all(14),
                 child: TextField(
@@ -90,7 +106,10 @@ Future<void> editHistory(
                         kaz[t['number']]['chapter'],
                       ].join(' ').toLowerCase().contains(query))
                         ExpansionTile(
-                          title: Text(t['title']),
+                          leading: const BadgeIcon(Icons.auto_stories_outlined),
+                          backgroundColor: soft,
+                          iconColor: pine,
+                          title: Text(t['title'], style: strong),
                           subtitle: Text(t['chapter']),
                           children: [
                             ListTile(
@@ -99,7 +118,7 @@ Future<void> editHistory(
                               subtitle: const Text(
                                 'Название, видео, конспект и вопросы',
                               ),
-                              onTap: () => Navigator.pop(ctx, (t, false)),
+                              onTap: () => Navigator.pop(ctx, (t, 'lesson')),
                             ),
                             if (cases.containsKey(
                               "history-case-${t['number']}",
@@ -110,7 +129,17 @@ Future<void> editHistory(
                                 subtitle: const Text(
                                   'Общий текст и пять вопросов',
                                 ),
-                                onTap: () => Navigator.pop(ctx, (t, true)),
+                                onTap: () => Navigator.pop(ctx, (t, 'case')),
+                              ),
+                            if (practice.containsKey(t['number']))
+                              ListTile(
+                                leading: const Icon(Icons.compare_arrows),
+                                title: const Text('Дополнительная практика'),
+                                subtitle: const Text(
+                                  'Сопоставление сведений из текста',
+                                ),
+                                onTap: () =>
+                                    Navigator.pop(ctx, (t, 'practice')),
                               ),
                           ],
                         ),
@@ -134,10 +163,15 @@ Future<void> editHistory(
     ),
   );
   if (choice == null || !context.mounted) return;
-  final (t, isCase) = choice;
+  final (t, kind) = choice;
+  if (kind == 'practice') {
+    final (section, lesson) = practice[t['number']]!;
+    await editLesson(section, lesson);
+    return;
+  }
   final n = t['number'];
   final ref = cases['history-case-$n'];
-  if (isCase && ref != null) {
+  if (kind == 'case' && ref != null) {
     final qs = await ref.rawQuestions();
     final source = qs.first['context'];
     await edit(ref.id, 'history', {

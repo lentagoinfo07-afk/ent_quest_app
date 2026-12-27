@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-12-13-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Тихая библиотека · галерея». Кто покажет изменения?",
+      "kk": "«Хабарландыру · Тыныш кітапхана · галерея». Өзгерістерді кім көрсетеді?",
+      "en": "«Notice · Quiet library · gallery». Who will present the changes?"
+    },
+    "options": [
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      },
+      {
+        "ru": "Амина",
+        "kk": "Әмина",
+        "en": "Amina"
+      },
+      {
+        "ru": "Олжас",
+        "kk": "Олжас",
+        "en": "Olzhas"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "После вступления изменения покажет Дана.",
+      "kk": "Кіріспеден кейін өзгерістерді Дана көрсетеді.",
+      "en": "Dana presents the changes after the opening."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Тихая библиотека · галерея",
+        "kk": "Хабарландыру · Тыныш кітапхана · галерея",
+        "en": "Notice · Quiet library · gallery"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Тихая библиотека». В старой программе остались две строки: «балкон» и «13:00». Пожалуйста, зачеркните их. Теперь место встречи — фойе. Двери откроются в 12:00, а обсуждение начнётся в 14:00. Сначала выступит Олжас. Затем Дана покажет, как изменился проект. Амина запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Тыныш кітапхана» жобасының ашық кездесуі өтеді. Ескі бағдарламада «балкон» және «13:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — кіреберіс зал. Есіктің ашылу уақыты — 12:00, ал талқылаудың басталуы — 14:00. Алдымен Олжас сөз сөйлейді. Содан кейін Дана жобаның қалай өзгергенін көрсетеді. Әмина залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “Quiet library” takes place on Saturday. The old programme still says “balcony” and “13:00”. Please cross out both lines. The new meeting place is the lobby. Doors open at 12:00 and discussion starts at 14:00. First Olzhas will speak. Then Dana will show how the project changed. Amina will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-13-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Тихая библиотека · галерея». Когда начнётся обсуждение?",
+      "kk": "«Хабарландыру · Тыныш кітапхана · галерея». Талқылау қашан басталады?",
+      "en": "«Notice · Quiet library · gallery». When does the discussion start?"
+    },
+    "options": [
+      {
+        "ru": "14:00",
+        "kk": "14:00",
+        "en": "14:00"
+      },
+      {
+        "ru": "15:00",
+        "kk": "15:00",
+        "en": "15:00"
+      },
+      {
+        "ru": "13:00",
+        "kk": "13:00",
+        "en": "13:00"
+      },
+      {
+        "ru": "12:00",
+        "kk": "12:00",
+        "en": "12:00"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Двери откроются раньше, обсуждение начнётся в 14:00.",
+      "kk": "Есік ерте ашылады. Талқылау уақыты — 14:00.",
+      "en": "Doors open earlier. Discussion begins at 14:00."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Тихая библиотека · галерея",
+        "kk": "Хабарландыру · Тыныш кітапхана · галерея",
+        "en": "Notice · Quiet library · gallery"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Тихая библиотека». В старой программе остались две строки: «балкон» и «13:00». Пожалуйста, зачеркните их. Теперь место встречи — фойе. Двери откроются в 12:00, а обсуждение начнётся в 14:00. Сначала выступит Олжас. Затем Дана покажет, как изменился проект. Амина запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Тыныш кітапхана» жобасының ашық кездесуі өтеді. Ескі бағдарламада «балкон» және «13:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — кіреберіс зал. Есіктің ашылу уақыты — 12:00, ал талқылаудың басталуы — 14:00. Алдымен Олжас сөз сөйлейді. Содан кейін Дана жобаның қалай өзгергенін көрсетеді. Әмина залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “Quiet library” takes place on Saturday. The old programme still says “balcony” and “13:00”. Please cross out both lines. The new meeting place is the lobby. Doors open at 12:00 and discussion starts at 14:00. First Olzhas will speak. Then Dana will show how the project changed. Amina will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-13-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». Что теперь вынесено на обложку?",
+      "kk": "«Тыныш кітапхана». Мұқабада қазір қай жазба бар?",
+      "en": "«Quiet library». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первоначальный выбор «Изменение условий» заменили на «Первое решение».",
+      "kk": "Алғашқы «Жағдайдың өзгеруі» жазбасын «Алғашқы шешім» алмастырды.",
+      "en": "The initial choice “Change in conditions” was replaced by “First solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека",
+        "kk": "Тыныш кітапхана",
+        "en": "Quiet library"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Изменение условий» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Первое решение».\nПроблема — Читатели долго искали тихие места перед экзаменом.\nПервое решение — план зала у входа\nВторое решение — цветные метки на столах\nИзменение условий — Начались каникулы, и свободных мест стало больше.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Жағдайдың өзгеруі» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Алғашқы шешім» деп жазылған.\nМәселе — Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.\nАлғашқы шешім — кіреберістегі зал сызбасы\nЕкінші шешім — үстелдегі түрлі түсті белгілер\nЖағдайдың өзгеруі — Демалыс басталып, бос орын көбейді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Change in conditions”, but after discussion it moved inside. The cover now reads “First solution”.\nProblem — Readers spent a long time looking for quiet seats before exams.\nFirst solution — a floor plan at the entrance\nSecond solution — colour markers on tables\nChange in conditions — The holidays began and more seats became available.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-13-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». Какой фрагмент относится к записи «Проблема»?",
+      "kk": "«Тыныш кітапхана». «Мәселе» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Quiet library». Which detail belongs to “Problem”?"
+    },
+    "options": [
+      {
+        "ru": "Читатели долго искали тихие места перед экзаменом.",
+        "kk": "Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.",
+        "en": "Readers spent a long time looking for quiet seats before exams."
+      },
+      {
+        "ru": "цветные метки на столах",
+        "kk": "үстелдегі түрлі түсті белгілер",
+        "en": "colour markers on tables"
+      },
+      {
+        "ru": "Начались каникулы, и свободных мест стало больше.",
+        "kk": "Демалыс басталып, бос орын көбейді.",
+        "en": "The holidays began and more seats became available."
+      },
+      {
+        "ru": "план зала у входа",
+        "kk": "кіреберістегі зал сызбасы",
+        "en": "a floor plan at the entrance"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Проблема — Читатели долго искали тихие места перед экзаменом.",
+      "kk": "Мәселе — Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.",
+      "en": "Problem — Readers spent a long time looking for quiet seats before exams."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека",
+        "kk": "Тыныш кітапхана",
+        "en": "Quiet library"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Изменение условий» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Первое решение».\nПроблема — Читатели долго искали тихие места перед экзаменом.\nПервое решение — план зала у входа\nВторое решение — цветные метки на столах\nИзменение условий — Начались каникулы, и свободных мест стало больше.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Жағдайдың өзгеруі» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Алғашқы шешім» деп жазылған.\nМәселе — Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.\nАлғашқы шешім — кіреберістегі зал сызбасы\nЕкінші шешім — үстелдегі түрлі түсті белгілер\nЖағдайдың өзгеруі — Демалыс басталып, бос орын көбейді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Change in conditions”, but after discussion it moved inside. The cover now reads “First solution”.\nProblem — Readers spent a long time looking for quiet seats before exams.\nFirst solution — a floor plan at the entrance\nSecond solution — colour markers on tables\nChange in conditions — The holidays began and more seats became available.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-13-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Тихая библиотека». Для чего в тексте использован цвет?",
+      "kk": "«Тыныш кітапхана». Мәтінде түс не үшін қолданылған?",
+      "en": "«Quiet library». What does colour indicate in this edition?"
+    },
+    "options": [
+      {
+        "ru": "Читатели попросили разъяснить слова",
+        "kk": "Оқырмандар сөздерді түсіндіруді сұрады",
+        "en": "Readers asked for clarification"
+      },
+      {
+        "ru": "Сомнение в точности",
+        "kk": "Дәлдігіне күмәнді",
+        "en": "Doubt about accuracy"
+      },
+      {
+        "ru": "Хронологию событий",
+        "kk": "Оқиғалар ретін",
+        "en": "Chronology"
+      },
+      {
+        "ru": "Важность записи",
+        "kk": "Жазба маңызын",
+        "en": "Importance"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Редактор выделил слова по просьбе аудитории.",
+      "kk": "Редактор оқырман өтініші бойынша сөздерді белгіледі.",
+      "en": "Readers wanted the marked words explained."
+    },
+    "context": {
+      "title": {
+        "ru": "Тихая библиотека",
+        "kk": "Тыныш кітапхана",
+        "en": "Quiet library"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Изменение условий» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Первое решение».\nПроблема — Читатели долго искали тихие места перед экзаменом.\nПервое решение — план зала у входа\nВторое решение — цветные метки на столах\nИзменение условий — Начались каникулы, и свободных мест стало больше.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Жағдайдың өзгеруі» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Алғашқы шешім» деп жазылған.\nМәселе — Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.\nАлғашқы шешім — кіреберістегі зал сызбасы\nЕкінші шешім — үстелдегі түрлі түсті белгілер\nЖағдайдың өзгеруі — Демалыс басталып, бос орын көбейді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Change in conditions”, but after discussion it moved inside. The cover now reads “First solution”.\nProblem — Readers spent a long time looking for quiet seats before exams.\nFirst solution — a floor plan at the entrance\nSecond solution — colour markers on tables\nChange in conditions — The holidays began and more seats became available.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-11-7-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Пункт переработки · фойе». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Қайта өңдеу орны · кіреберіс зал». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Recycling station · lobby». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Амина",
+        "kk": "Әмина",
+        "en": "Amina"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В письме назван гость — Али.",
+      "kk": "Хатта қонақтың есімі аталған — Әли.",
+      "en": "The letter credits guest Ali."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Пункт переработки · фойе",
+        "kk": "Хат · Қайта өңдеу орны · кіреберіс зал",
+        "en": "Letter · Recycling station · lobby"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Пункт переработки». В подписи к снимку перепутаны роли. Автор фотографии — Айша. На переднем плане стоит Дамир, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Али. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Қайта өңдеу орны» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Айша. Алдыңғы қатарда Дамир тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Әли есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Recycling station”. The caption mixes up several roles. The photographer is Aisha. The person in the foreground is Damir, with a timetable on the board behind them. The words below the photograph are those of our guest Ali. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-7-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Пункт переработки · фойе». Кого указать как фотографа?",
+      "kk": "«Хат · Қайта өңдеу орны · кіреберіс зал». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Recycling station · lobby». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Амина",
+        "kk": "Әмина",
+        "en": "Amina"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Автор кадра — Айша.",
+      "kk": "Сурет авторы — Айша.",
+      "en": "The picture was taken by Aisha."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Пункт переработки · фойе",
+        "kk": "Хат · Қайта өңдеу орны · кіреберіс зал",
+        "en": "Letter · Recycling station · lobby"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Пункт переработки». В подписи к снимку перепутаны роли. Автор фотографии — Айша. На переднем плане стоит Дамир, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Али. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Қайта өңдеу орны» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Айша. Алдыңғы қатарда Дамир тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Әли есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Recycling station”. The caption mixes up several roles. The photographer is Aisha. The person in the foreground is Damir, with a timetable on the board behind them. The words below the photograph are those of our guest Ali. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-7-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки». Какой фрагмент теперь звучит первым?",
+      "kk": "«Қайта өңдеу орны». Енді қай үзінді бірінші естіледі?",
+      "en": "«Recycling station». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первоначальный выбор «Изменение условий» заменили на «Второе решение».",
+      "kk": "Алғашқы «Жағдайдың өзгеруі» жазбасын «Екінші шешім» алмастырды.",
+      "en": "The initial choice “Change in conditions” was replaced by “Second solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки",
+        "kk": "Қайта өңдеу орны",
+        "en": "Recycling station"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Изменение условий».\nПроблема — В контейнер для бумаги часто бросали упаковку с пластиком.\nПервое решение — перечень материалов\nВторое решение — фотографии подходящих отходов\nИзменение условий — Столовая одновременно заменила упаковку на бумажную.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Жағдайдың өзгеруі» берілетін.\nМәселе — Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын.\nАлғашқы шешім — материалдар тізімі\nЕкінші шешім — жарамды қалдық суреттері\nЖағдайдың өзгеруі — Асхана сол кезде қағаз қаптамаға көшті.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “Change in conditions” came first.\nProblem — People put plastic-lined packaging in the paper bin.\nFirst solution — a list of materials\nSecond solution — pictures of accepted items\nChange in conditions — The canteen switched to paper packaging at the same time.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-7-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки». Какой фрагмент относится к записи «Проблема»?",
+      "kk": "«Қайта өңдеу орны». «Мәселе» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Recycling station». Which detail belongs to “Problem”?"
+    },
+    "options": [
+      {
+        "ru": "Столовая одновременно заменила упаковку на бумажную.",
+        "kk": "Асхана сол кезде қағаз қаптамаға көшті.",
+        "en": "The canteen switched to paper packaging at the same time."
+      },
+      {
+        "ru": "В контейнер для бумаги часто бросали упаковку с пластиком.",
+        "kk": "Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын.",
+        "en": "People put plastic-lined packaging in the paper bin."
+      },
+      {
+        "ru": "перечень материалов",
+        "kk": "материалдар тізімі",
+        "en": "a list of materials"
+      },
+      {
+        "ru": "фотографии подходящих отходов",
+        "kk": "жарамды қалдық суреттері",
+        "en": "pictures of accepted items"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Проблема — В контейнер для бумаги часто бросали упаковку с пластиком.",
+      "kk": "Мәселе — Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын.",
+      "en": "Problem — People put plastic-lined packaging in the paper bin."
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки",
+        "kk": "Қайта өңдеу орны",
+        "en": "Recycling station"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Изменение условий».\nПроблема — В контейнер для бумаги часто бросали упаковку с пластиком.\nПервое решение — перечень материалов\nВторое решение — фотографии подходящих отходов\nИзменение условий — Столовая одновременно заменила упаковку на бумажную.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Жағдайдың өзгеруі» берілетін.\nМәселе — Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын.\nАлғашқы шешім — материалдар тізімі\nЕкінші шешім — жарамды қалдық суреттері\nЖағдайдың өзгеруі — Асхана сол кезде қағаз қаптамаға көшті.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “Change in conditions” came first.\nProblem — People put plastic-lined packaging in the paper bin.\nFirst solution — a list of materials\nSecond solution — pictures of accepted items\nChange in conditions — The canteen switched to paper packaging at the same time.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-7-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки». Как обозначена запись со словами «перечень материалов»?",
+      "kk": "«Қайта өңдеу орны». «материалдар тізімі» деген сөздер қай жазбада берілген?",
+      "en": "«Recycling station». Which label accompanies “a list of materials”?"
+    },
+    "options": [
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первое решение — перечень материалов",
+      "kk": "Алғашқы шешім — материалдар тізімі",
+      "en": "First solution — a list of materials"
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки",
+        "kk": "Қайта өңдеу орны",
+        "en": "Recycling station"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Изменение условий».\nПроблема — В контейнер для бумаги часто бросали упаковку с пластиком.\nПервое решение — перечень материалов\nВторое решение — фотографии подходящих отходов\nИзменение условий — Столовая одновременно заменила упаковку на бумажную.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Жағдайдың өзгеруі» берілетін.\nМәселе — Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын.\nАлғашқы шешім — материалдар тізімі\nЕкінші шешім — жарамды қалдық суреттері\nЖағдайдың өзгеруі — Асхана сол кезде қағаз қаптамаға көшті.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “Change in conditions” came first.\nProblem — People put plastic-lined packaging in the paper bin.\nFirst solution — a list of materials\nSecond solution — pictures of accepted items\nChange in conditions — The canteen switched to paper packaging at the same time.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

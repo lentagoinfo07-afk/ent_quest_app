@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-12-11-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Курьерская служба · галерея». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Жеткізу қызметі · галерея». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Delivery service · gallery». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Амина",
+        "kk": "Әмина",
+        "en": "Amina"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В письме назван гость — Амина.",
+      "kk": "Хатта қонақтың есімі аталған — Әмина.",
+      "en": "The letter credits guest Amina."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Курьерская служба · галерея",
+        "kk": "Хат · Жеткізу қызметі · галерея",
+        "en": "Letter · Delivery service · gallery"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Курьерская служба». В подписи к снимку перепутаны роли. Автор фотографии — Тимур. На переднем плане стоит Дамир, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Амина. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Жеткізу қызметі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Тимур. Алдыңғы қатарда Дамир тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Әмина есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Delivery service”. The caption mixes up several roles. The photographer is Timur. The person in the foreground is Damir, with a timetable on the board behind them. The words below the photograph are those of our guest Amina. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-11-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Курьерская служба · галерея». Кого указать как фотографа?",
+      "kk": "«Хат · Жеткізу қызметі · галерея». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Delivery service · gallery». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      },
+      {
+        "ru": "Амина",
+        "kk": "Әмина",
+        "en": "Amina"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Автор кадра — Тимур.",
+      "kk": "Сурет авторы — Тимур.",
+      "en": "The picture was taken by Timur."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Курьерская служба · галерея",
+        "kk": "Хат · Жеткізу қызметі · галерея",
+        "en": "Letter · Delivery service · gallery"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Курьерская служба». В подписи к снимку перепутаны роли. Автор фотографии — Тимур. На переднем плане стоит Дамир, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Амина. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Жеткізу қызметі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Тимур. Алдыңғы қатарда Дамир тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Әмина есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Delivery service”. The caption mixes up several roles. The photographer is Timur. The person in the foreground is Damir, with a timetable on the board behind them. The words below the photograph are those of our guest Amina. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-11-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Курьерская служба». Какой фрагмент теперь звучит первым?",
+      "kk": "«Жеткізу қызметі». Енді қай үзінді бірінші естіледі?",
+      "en": "«Delivery service». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первоначальный выбор «Изменение условий» заменили на «Первое решение».",
+      "kk": "Алғашқы «Жағдайдың өзгеруі» жазбасын «Алғашқы шешім» алмастырды.",
+      "en": "The initial choice “Change in conditions” was replaced by “First solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Курьерская служба",
+        "kk": "Жеткізу қызметі",
+        "en": "Delivery service"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Первое решение». Раньше первой шла запись «Изменение условий».\nПроблема — Курьеры ошибались при выборе подъезда.\nПервое решение — адрес в сообщении\nВторое решение — фотография нужного входа\nИзменение условий — В этот период заказы принимали только из одного микрорайона.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Алғашқы шешім» жазбасы ашады. Бұрын алдымен «Жағдайдың өзгеруі» берілетін.\nМәселе — Жеткізушілер кіреберісті жиі шатастыратын.\nАлғашқы шешім — хабарламадағы мекенжай\nЕкінші шешім — қажетті кіреберіс суреті\nЖағдайдың өзгеруі — Осы кезеңде тапсырыстар тек бір шағын ауданнан қабылданды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “First solution” will open the programme. Originally “Change in conditions” came first.\nProblem — Couriers went to the wrong entrances.\nFirst solution — an address in a message\nSecond solution — a photo of the correct entrance\nChange in conditions — Orders during this period came from just one neighbourhood.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-11-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Курьерская служба». Какой фрагмент относится к записи «Второе решение»?",
+      "kk": "«Жеткізу қызметі». «Екінші шешім» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Delivery service». Which detail belongs to “Second solution”?"
+    },
+    "options": [
+      {
+        "ru": "адрес в сообщении",
+        "kk": "хабарламадағы мекенжай",
+        "en": "an address in a message"
+      },
+      {
+        "ru": "фотография нужного входа",
+        "kk": "қажетті кіреберіс суреті",
+        "en": "a photo of the correct entrance"
+      },
+      {
+        "ru": "Курьеры ошибались при выборе подъезда.",
+        "kk": "Жеткізушілер кіреберісті жиі шатастыратын.",
+        "en": "Couriers went to the wrong entrances."
+      },
+      {
+        "ru": "В этот период заказы принимали только из одного микрорайона.",
+        "kk": "Осы кезеңде тапсырыстар тек бір шағын ауданнан қабылданды.",
+        "en": "Orders during this period came from just one neighbourhood."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Второе решение — фотография нужного входа",
+      "kk": "Екінші шешім — қажетті кіреберіс суреті",
+      "en": "Second solution — a photo of the correct entrance"
+    },
+    "context": {
+      "title": {
+        "ru": "Курьерская служба",
+        "kk": "Жеткізу қызметі",
+        "en": "Delivery service"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Первое решение». Раньше первой шла запись «Изменение условий».\nПроблема — Курьеры ошибались при выборе подъезда.\nПервое решение — адрес в сообщении\nВторое решение — фотография нужного входа\nИзменение условий — В этот период заказы принимали только из одного микрорайона.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Алғашқы шешім» жазбасы ашады. Бұрын алдымен «Жағдайдың өзгеруі» берілетін.\nМәселе — Жеткізушілер кіреберісті жиі шатастыратын.\nАлғашқы шешім — хабарламадағы мекенжай\nЕкінші шешім — қажетті кіреберіс суреті\nЖағдайдың өзгеруі — Осы кезеңде тапсырыстар тек бір шағын ауданнан қабылданды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “First solution” will open the programme. Originally “Change in conditions” came first.\nProblem — Couriers went to the wrong entrances.\nFirst solution — an address in a message\nSecond solution — a photo of the correct entrance\nChange in conditions — Orders during this period came from just one neighbourhood.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-11-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Курьерская служба». Как обозначена запись со словами «Курьеры ошибались при выборе подъезда.»?",
+      "kk": "«Жеткізу қызметі». «Жеткізушілер кіреберісті жиі шатастыратын.» деген сөздер қай жазбада берілген?",
+      "en": "«Delivery service». Which label accompanies “Couriers went to the wrong entrances.”?"
+    },
+    "options": [
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Проблема — Курьеры ошибались при выборе подъезда.",
+      "kk": "Мәселе — Жеткізушілер кіреберісті жиі шатастыратын.",
+      "en": "Problem — Couriers went to the wrong entrances."
+    },
+    "context": {
+      "title": {
+        "ru": "Курьерская служба",
+        "kk": "Жеткізу қызметі",
+        "en": "Delivery service"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Первое решение». Раньше первой шла запись «Изменение условий».\nПроблема — Курьеры ошибались при выборе подъезда.\nПервое решение — адрес в сообщении\nВторое решение — фотография нужного входа\nИзменение условий — В этот период заказы принимали только из одного микрорайона.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Алғашқы шешім» жазбасы ашады. Бұрын алдымен «Жағдайдың өзгеруі» берілетін.\nМәселе — Жеткізушілер кіреберісті жиі шатастыратын.\nАлғашқы шешім — хабарламадағы мекенжай\nЕкінші шешім — қажетті кіреберіс суреті\nЖағдайдың өзгеруі — Осы кезеңде тапсырыстар тек бір шағын ауданнан қабылданды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “First solution” will open the programme. Originally “Change in conditions” came first.\nProblem — Couriers went to the wrong entrances.\nFirst solution — an address in a message\nSecond solution — a photo of the correct entrance\nChange in conditions — Orders during this period came from just one neighbourhood.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

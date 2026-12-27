@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source0-8-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Неолитическая мастерская\nК какой позиции относится описание?\nРазделяет камень по линии.",
+      "kk": "Неолит шеберханасы\nСипаттама қай атауға сәйкес келеді?\nТасты сызық бойымен бөледі.",
+      "en": "Neolithic workshop\nWhich entry fits the description?\nDivides stone along a line."
+    },
+    "options": [
+      {
+        "ru": "Шлифование",
+        "kk": "Тегістеу",
+        "en": "Grinding"
+      },
+      {
+        "ru": "Сверление",
+        "kk": "Бұрғылау",
+        "en": "Drilling"
+      },
+      {
+        "ru": "Пиление",
+        "kk": "Аралау",
+        "en": "Sawing"
+      },
+      {
+        "ru": "Крепление",
+        "kk": "Бекіту",
+        "en": "Fastening"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Пиление — Разделяет камень по линии.",
+      "kk": "Аралау — Тасты сызық бойымен бөледі.",
+      "en": "Sawing — Divides stone along a line."
+    }
+  },
+  {
+    "id": "practice-history-source0-8-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Неолитическая мастерская\nК какой позиции относится описание?\nУбирает неровности.",
+      "kk": "Неолит шеберханасы\nСипаттама қай атауға сәйкес келеді?\nКедір-бұдырды кетіреді.",
+      "en": "Neolithic workshop\nWhich entry fits the description?\nRemoves roughness."
+    },
+    "options": [
+      {
+        "ru": "Сверление",
+        "kk": "Бұрғылау",
+        "en": "Drilling"
+      },
+      {
+        "ru": "Крепление",
+        "kk": "Бекіту",
+        "en": "Fastening"
+      },
+      {
+        "ru": "Шлифование",
+        "kk": "Тегістеу",
+        "en": "Grinding"
+      },
+      {
+        "ru": "Пиление",
+        "kk": "Аралау",
+        "en": "Sawing"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Шлифование — Убирает неровности.",
+      "kk": "Тегістеу — Кедір-бұдырды кетіреді.",
+      "en": "Grinding — Removes roughness."
+    }
+  },
+  {
+    "id": "practice-history-source0-8-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Неолитическая мастерская\nК какой позиции относится описание?\nВращением получают отверстие.",
+      "kk": "Неолит шеберханасы\nСипаттама қай атауға сәйкес келеді?\nАйналмалы қозғалыспен тесік жасайды.",
+      "en": "Neolithic workshop\nWhich entry fits the description?\nRotation makes a hole."
+    },
+    "options": [
+      {
+        "ru": "Крепление",
+        "kk": "Бекіту",
+        "en": "Fastening"
+      },
+      {
+        "ru": "Сверление",
+        "kk": "Бұрғылау",
+        "en": "Drilling"
+      },
+      {
+        "ru": "Пиление",
+        "kk": "Аралау",
+        "en": "Sawing"
+      },
+      {
+        "ru": "Шлифование",
+        "kk": "Тегістеу",
+        "en": "Grinding"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Сверление — Вращением получают отверстие.",
+      "kk": "Бұрғылау — Айналмалы қозғалыспен тесік жасайды.",
+      "en": "Drilling — Rotation makes a hole."
+    }
+  },
+  {
+    "id": "practice-history-source0-8-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Неолитическая мастерская\nК какой позиции относится описание?\nСоединяет камень с деревом.",
+      "kk": "Неолит шеберханасы\nСипаттама қай атауға сәйкес келеді?\nТас пен ағашты біріктіреді.",
+      "en": "Neolithic workshop\nWhich entry fits the description?\nJoins stone and wood."
+    },
+    "options": [
+      {
+        "ru": "Пиление",
+        "kk": "Аралау",
+        "en": "Sawing"
+      },
+      {
+        "ru": "Крепление",
+        "kk": "Бекіту",
+        "en": "Fastening"
+      },
+      {
+        "ru": "Шлифование",
+        "kk": "Тегістеу",
+        "en": "Grinding"
+      },
+      {
+        "ru": "Сверление",
+        "kk": "Бұрғылау",
+        "en": "Drilling"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Крепление — Соединяет камень с деревом.",
+      "kk": "Бекіту — Тас пен ағашты біріктіреді.",
+      "en": "Fastening — Joins stone and wood."
+    }
+  },
+  {
+    "id": "practice-history-source0-8-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Неолитическая мастерская\nУстановите соответствие.\n1. Пиление\n2. Сверление\n3. Шлифование\nA. Вращением получают отверстие.\nB. Убирает неровности.\nC. Разделяет камень по линии.",
+      "kk": "Неолит шеберханасы\nСәйкестікті анықтаңыз.\n1. Аралау\n2. Бұрғылау\n3. Тегістеу\nA. Айналмалы қозғалыспен тесік жасайды.\nB. Кедір-бұдырды кетіреді.\nC. Тасты сызық бойымен бөледі.",
+      "en": "Neolithic workshop\nMatch the two lists.\n1. Sawing\n2. Drilling\n3. Grinding\nA. Rotation makes a hole.\nB. Removes roughness.\nC. Divides stone along a line."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Пиление — Разделяет камень по линии.\nШлифование — Убирает неровности.\nСверление — Вращением получают отверстие.",
+      "kk": "Аралау — Тасты сызық бойымен бөледі.\nТегістеу — Кедір-бұдырды кетіреді.\nБұрғылау — Айналмалы қозғалыспен тесік жасайды.",
+      "en": "Sawing — Divides stone along a line.\nGrinding — Removes roughness.\nDrilling — Rotation makes a hole."
+    }
+  },
+  {
+    "id": "practice-history-source0-8-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Неолитическая мастерская\nУстановите соответствие.\n1. Шлифование\n2. Крепление\n3. Сверление\nA. Убирает неровности.\nB. Соединяет камень с деревом.\nC. Вращением получают отверстие.",
+      "kk": "Неолит шеберханасы\nСәйкестікті анықтаңыз.\n1. Тегістеу\n2. Бекіту\n3. Бұрғылау\nA. Кедір-бұдырды кетіреді.\nB. Тас пен ағашты біріктіреді.\nC. Айналмалы қозғалыспен тесік жасайды.",
+      "en": "Neolithic workshop\nMatch the two lists.\n1. Grinding\n2. Fastening\n3. Drilling\nA. Removes roughness.\nB. Joins stone and wood.\nC. Rotation makes a hole."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Шлифование — Убирает неровности.\nСверление — Вращением получают отверстие.\nКрепление — Соединяет камень с деревом.",
+      "kk": "Тегістеу — Кедір-бұдырды кетіреді.\nБұрғылау — Айналмалы қозғалыспен тесік жасайды.\nБекіту — Тас пен ағашты біріктіреді.",
+      "en": "Grinding — Removes roughness.\nDrilling — Rotation makes a hole.\nFastening — Joins stone and wood."
+    }
+  },
+  {
+    "id": "practice-history-source0-8-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Неолитическая мастерская\nУстановите соответствие.\n1. Сверление\n2. Пиление\n3. Крепление\nA. Разделяет камень по линии.\nB. Соединяет камень с деревом.\nC. Вращением получают отверстие.",
+      "kk": "Неолит шеберханасы\nСәйкестікті анықтаңыз.\n1. Бұрғылау\n2. Аралау\n3. Бекіту\nA. Тасты сызық бойымен бөледі.\nB. Тас пен ағашты біріктіреді.\nC. Айналмалы қозғалыспен тесік жасайды.",
+      "en": "Neolithic workshop\nMatch the two lists.\n1. Drilling\n2. Sawing\n3. Fastening\nA. Divides stone along a line.\nB. Joins stone and wood.\nC. Rotation makes a hole."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Сверление — Вращением получают отверстие.\nКрепление — Соединяет камень с деревом.\nПиление — Разделяет камень по линии.",
+      "kk": "Бұрғылау — Айналмалы қозғалыспен тесік жасайды.\nБекіту — Тас пен ағашты біріктіреді.\nАралау — Тасты сызық бойымен бөледі.",
+      "en": "Drilling — Rotation makes a hole.\nFastening — Joins stone and wood.\nSawing — Divides stone along a line."
+    }
+  },
+  {
+    "id": "practice-history-source0-8-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Неолитическая мастерская\nУстановите соответствие.\n1. Крепление\n2. Шлифование\n3. Пиление\nA. Соединяет камень с деревом.\nB. Убирает неровности.\nC. Разделяет камень по линии.",
+      "kk": "Неолит шеберханасы\nСәйкестікті анықтаңыз.\n1. Бекіту\n2. Тегістеу\n3. Аралау\nA. Тас пен ағашты біріктіреді.\nB. Кедір-бұдырды кетіреді.\nC. Тасты сызық бойымен бөледі.",
+      "en": "Neolithic workshop\nMatch the two lists.\n1. Fastening\n2. Grinding\n3. Sawing\nA. Joins stone and wood.\nB. Removes roughness.\nC. Divides stone along a line."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Крепление — Соединяет камень с деревом.\nПиление — Разделяет камень по линии.\nШлифование — Убирает неровности.",
+      "kk": "Бекіту — Тас пен ағашты біріктіреді.\nАралау — Тасты сызық бойымен бөледі.\nТегістеу — Кедір-бұдырды кетіреді.",
+      "en": "Fastening — Joins stone and wood.\nSawing — Divides stone along a line.\nGrinding — Removes roughness."
+    }
+  },
+  {
+    "id": "practice-history-source0-8-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Неолитическая мастерская\nВ какой строке нарушено соответствие?\n1. Сверление — Вращением получают отверстие.\n2. Крепление — Соединяет камень с деревом.\n3. Шлифование — Убирает неровности.\n4. Пиление — Вращением получают отверстие.",
+      "kk": "Неолит шеберханасы\nҚай жолдағы сәйкестік қате?\n1. Бұрғылау — Айналмалы қозғалыспен тесік жасайды.\n2. Бекіту — Тас пен ағашты біріктіреді.\n3. Тегістеу — Кедір-бұдырды кетіреді.\n4. Аралау — Айналмалы қозғалыспен тесік жасайды.",
+      "en": "Neolithic workshop\nWhich entry is mismatched?\n1. Drilling — Rotation makes a hole.\n2. Fastening — Joins stone and wood.\n3. Grinding — Removes roughness.\n4. Sawing — Rotation makes a hole."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Пиление — Разделяет камень по линии.\nСверление — Вращением получают отверстие.",
+      "kk": "Аралау — Тасты сызық бойымен бөледі.\nБұрғылау — Айналмалы қозғалыспен тесік жасайды.",
+      "en": "Sawing — Divides stone along a line.\nDrilling — Rotation makes a hole."
+    }
+  },
+  {
+    "id": "practice-history-source0-8-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Неолитическая мастерская\nВ какой строке нарушено соответствие?\n1. Сверление — Вращением получают отверстие.\n2. Шлифование — Соединяет камень с деревом.\n3. Крепление — Соединяет камень с деревом.\n4. Пиление — Разделяет камень по линии.",
+      "kk": "Неолит шеберханасы\nҚай жолдағы сәйкестік қате?\n1. Бұрғылау — Айналмалы қозғалыспен тесік жасайды.\n2. Тегістеу — Тас пен ағашты біріктіреді.\n3. Бекіту — Тас пен ағашты біріктіреді.\n4. Аралау — Тасты сызық бойымен бөледі.",
+      "en": "Neolithic workshop\nWhich entry is mismatched?\n1. Drilling — Rotation makes a hole.\n2. Grinding — Joins stone and wood.\n3. Fastening — Joins stone and wood.\n4. Sawing — Divides stone along a line."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Шлифование — Убирает неровности.\nКрепление — Соединяет камень с деревом.",
+      "kk": "Тегістеу — Кедір-бұдырды кетіреді.\nБекіту — Тас пен ағашты біріктіреді.",
+      "en": "Grinding — Removes roughness.\nFastening — Joins stone and wood."
+    }
+  },
+  {
+    "id": "practice-history-source0-8-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Неолитическая мастерская\nВ какой строке нарушено соответствие?\n1. Шлифование — Убирает неровности.\n2. Крепление — Соединяет камень с деревом.\n3. Пиление — Разделяет камень по линии.\n4. Сверление — Разделяет камень по линии.",
+      "kk": "Неолит шеберханасы\nҚай жолдағы сәйкестік қате?\n1. Тегістеу — Кедір-бұдырды кетіреді.\n2. Бекіту — Тас пен ағашты біріктіреді.\n3. Аралау — Тасты сызық бойымен бөледі.\n4. Бұрғылау — Тасты сызық бойымен бөледі.",
+      "en": "Neolithic workshop\nWhich entry is mismatched?\n1. Grinding — Removes roughness.\n2. Fastening — Joins stone and wood.\n3. Sawing — Divides stone along a line.\n4. Drilling — Divides stone along a line."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Сверление — Вращением получают отверстие.\nПиление — Разделяет камень по линии.",
+      "kk": "Бұрғылау — Айналмалы қозғалыспен тесік жасайды.\nАралау — Тасты сызық бойымен бөледі.",
+      "en": "Drilling — Rotation makes a hole.\nSawing — Divides stone along a line."
+    }
+  },
+  {
+    "id": "practice-history-source0-8-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Неолитическая мастерская\nВ какой строке нарушено соответствие?\n1. Крепление — Убирает неровности.\n2. Шлифование — Убирает неровности.\n3. Пиление — Разделяет камень по линии.\n4. Сверление — Вращением получают отверстие.",
+      "kk": "Неолит шеберханасы\nҚай жолдағы сәйкестік қате?\n1. Бекіту — Кедір-бұдырды кетіреді.\n2. Тегістеу — Кедір-бұдырды кетіреді.\n3. Аралау — Тасты сызық бойымен бөледі.\n4. Бұрғылау — Айналмалы қозғалыспен тесік жасайды.",
+      "en": "Neolithic workshop\nWhich entry is mismatched?\n1. Fastening — Removes roughness.\n2. Grinding — Removes roughness.\n3. Sawing — Divides stone along a line.\n4. Drilling — Rotation makes a hole."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Крепление — Соединяет камень с деревом.\nШлифование — Убирает неровности.",
+      "kk": "Бекіту — Тас пен ағашты біріктіреді.\nТегістеу — Кедір-бұдырды кетіреді.",
+      "en": "Fastening — Joins stone and wood.\nGrinding — Removes roughness."
+    }
+  }
+]

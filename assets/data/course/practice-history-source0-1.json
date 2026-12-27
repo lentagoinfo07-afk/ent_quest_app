@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source0-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Находки на стоянке\nК какой позиции относится описание?\nНа каменном лезвии видны следы обработки шкур.",
+      "kk": "Қазбадағы олжалар\nСипаттама қай атауға сәйкес келеді?\nТастың жүзінде тері өңдеуден қалған із бар.",
+      "en": "Site finds\nWhich entry fits the description?\nThe stone edge shows hide wear."
+    },
+    "options": [
+      {
+        "ru": "Очаг",
+        "kk": "Ошақ",
+        "en": "Hearth"
+      },
+      {
+        "ru": "Кость",
+        "kk": "Сүйек",
+        "en": "Bone"
+      },
+      {
+        "ru": "Ямка от столба",
+        "kk": "Бағана шұңқыры",
+        "en": "Posthole"
+      },
+      {
+        "ru": "Скребок",
+        "kk": "Қырғыш",
+        "en": "Scraper"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Скребок — На каменном лезвии видны следы обработки шкур.",
+      "kk": "Қырғыш — Тастың жүзінде тері өңдеуден қалған із бар.",
+      "en": "Scraper — The stone edge shows hide wear."
+    }
+  },
+  {
+    "id": "practice-history-source0-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Находки на стоянке\nК какой позиции относится описание?\nПод золой лежит обожжённый грунт.",
+      "kk": "Қазбадағы олжалар\nСипаттама қай атауға сәйкес келеді?\nКүлдің астында күйген топырақ жатыр.",
+      "en": "Site finds\nWhich entry fits the description?\nBurnt soil lies under ash."
+    },
+    "options": [
+      {
+        "ru": "Кость",
+        "kk": "Сүйек",
+        "en": "Bone"
+      },
+      {
+        "ru": "Скребок",
+        "kk": "Қырғыш",
+        "en": "Scraper"
+      },
+      {
+        "ru": "Ямка от столба",
+        "kk": "Бағана шұңқыры",
+        "en": "Posthole"
+      },
+      {
+        "ru": "Очаг",
+        "kk": "Ошақ",
+        "en": "Hearth"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Очаг — Под золой лежит обожжённый грунт.",
+      "kk": "Ошақ — Күлдің астында күйген топырақ жатыр.",
+      "en": "Hearth — Burnt soil lies under ash."
+    }
+  },
+  {
+    "id": "practice-history-source0-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Находки на стоянке\nК какой позиции относится описание?\nМожно установить вид животного.",
+      "kk": "Қазбадағы олжалар\nСипаттама қай атауға сәйкес келеді?\nЖануардың түрін анықтауға болады.",
+      "en": "Site finds\nWhich entry fits the description?\nThe animal species can be identified."
+    },
+    "options": [
+      {
+        "ru": "Ямка от столба",
+        "kk": "Бағана шұңқыры",
+        "en": "Posthole"
+      },
+      {
+        "ru": "Очаг",
+        "kk": "Ошақ",
+        "en": "Hearth"
+      },
+      {
+        "ru": "Скребок",
+        "kk": "Қырғыш",
+        "en": "Scraper"
+      },
+      {
+        "ru": "Кость",
+        "kk": "Сүйек",
+        "en": "Bone"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Кость — Можно установить вид животного.",
+      "kk": "Сүйек — Жануардың түрін анықтауға болады.",
+      "en": "Bone — The animal species can be identified."
+    }
+  },
+  {
+    "id": "practice-history-source0-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Находки на стоянке\nК какой позиции относится описание?\nУглубления идут по периметру жилища.",
+      "kk": "Қазбадағы олжалар\nСипаттама қай атауға сәйкес келеді?\nБірдей ойықтар үйдің шетін бойлай орналасқан.",
+      "en": "Site finds\nWhich entry fits the description?\nHoles trace the dwelling perimeter."
+    },
+    "options": [
+      {
+        "ru": "Скребок",
+        "kk": "Қырғыш",
+        "en": "Scraper"
+      },
+      {
+        "ru": "Кость",
+        "kk": "Сүйек",
+        "en": "Bone"
+      },
+      {
+        "ru": "Очаг",
+        "kk": "Ошақ",
+        "en": "Hearth"
+      },
+      {
+        "ru": "Ямка от столба",
+        "kk": "Бағана шұңқыры",
+        "en": "Posthole"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Ямка от столба — Углубления идут по периметру жилища.",
+      "kk": "Бағана шұңқыры — Бірдей ойықтар үйдің шетін бойлай орналасқан.",
+      "en": "Posthole — Holes trace the dwelling perimeter."
+    }
+  },
+  {
+    "id": "practice-history-source0-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Находки на стоянке\nУстановите соответствие.\n1. Скребок\n2. Кость\n3. Очаг\nA. На каменном лезвии видны следы обработки шкур.\nB. Можно установить вид животного.\nC. Под золой лежит обожжённый грунт.",
+      "kk": "Қазбадағы олжалар\nСәйкестікті анықтаңыз.\n1. Қырғыш\n2. Сүйек\n3. Ошақ\nA. Тастың жүзінде тері өңдеуден қалған із бар.\nB. Жануардың түрін анықтауға болады.\nC. Күлдің астында күйген топырақ жатыр.",
+      "en": "Site finds\nMatch the two lists.\n1. Scraper\n2. Bone\n3. Hearth\nA. The stone edge shows hide wear.\nB. The animal species can be identified.\nC. Burnt soil lies under ash."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Скребок — На каменном лезвии видны следы обработки шкур.\nОчаг — Под золой лежит обожжённый грунт.\nКость — Можно установить вид животного.",
+      "kk": "Қырғыш — Тастың жүзінде тері өңдеуден қалған із бар.\nОшақ — Күлдің астында күйген топырақ жатыр.\nСүйек — Жануардың түрін анықтауға болады.",
+      "en": "Scraper — The stone edge shows hide wear.\nHearth — Burnt soil lies under ash.\nBone — The animal species can be identified."
+    }
+  },
+  {
+    "id": "practice-history-source0-1-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Находки на стоянке\nУстановите соответствие.\n1. Очаг\n2. Ямка от столба\n3. Кость\nA. Под золой лежит обожжённый грунт.\nB. Можно установить вид животного.\nC. Углубления идут по периметру жилища.",
+      "kk": "Қазбадағы олжалар\nСәйкестікті анықтаңыз.\n1. Ошақ\n2. Бағана шұңқыры\n3. Сүйек\nA. Күлдің астында күйген топырақ жатыр.\nB. Жануардың түрін анықтауға болады.\nC. Бірдей ойықтар үйдің шетін бойлай орналасқан.",
+      "en": "Site finds\nMatch the two lists.\n1. Hearth\n2. Posthole\n3. Bone\nA. Burnt soil lies under ash.\nB. The animal species can be identified.\nC. Holes trace the dwelling perimeter."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Очаг — Под золой лежит обожжённый грунт.\nКость — Можно установить вид животного.\nЯмка от столба — Углубления идут по периметру жилища.",
+      "kk": "Ошақ — Күлдің астында күйген топырақ жатыр.\nСүйек — Жануардың түрін анықтауға болады.\nБағана шұңқыры — Бірдей ойықтар үйдің шетін бойлай орналасқан.",
+      "en": "Hearth — Burnt soil lies under ash.\nBone — The animal species can be identified.\nPosthole — Holes trace the dwelling perimeter."
+    }
+  },
+  {
+    "id": "practice-history-source0-1-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Находки на стоянке\nУстановите соответствие.\n1. Кость\n2. Скребок\n3. Ямка от столба\nA. На каменном лезвии видны следы обработки шкур.\nB. Можно установить вид животного.\nC. Углубления идут по периметру жилища.",
+      "kk": "Қазбадағы олжалар\nСәйкестікті анықтаңыз.\n1. Сүйек\n2. Қырғыш\n3. Бағана шұңқыры\nA. Тастың жүзінде тері өңдеуден қалған із бар.\nB. Жануардың түрін анықтауға болады.\nC. Бірдей ойықтар үйдің шетін бойлай орналасқан.",
+      "en": "Site finds\nMatch the two lists.\n1. Bone\n2. Scraper\n3. Posthole\nA. The stone edge shows hide wear.\nB. The animal species can be identified.\nC. Holes trace the dwelling perimeter."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Кость — Можно установить вид животного.\nЯмка от столба — Углубления идут по периметру жилища.\nСкребок — На каменном лезвии видны следы обработки шкур.",
+      "kk": "Сүйек — Жануардың түрін анықтауға болады.\nБағана шұңқыры — Бірдей ойықтар үйдің шетін бойлай орналасқан.\nҚырғыш — Тастың жүзінде тері өңдеуден қалған із бар.",
+      "en": "Bone — The animal species can be identified.\nPosthole — Holes trace the dwelling perimeter.\nScraper — The stone edge shows hide wear."
+    }
+  },
+  {
+    "id": "practice-history-source0-1-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Находки на стоянке\nУстановите соответствие.\n1. Ямка от столба\n2. Очаг\n3. Скребок\nA. Углубления идут по периметру жилища.\nB. На каменном лезвии видны следы обработки шкур.\nC. Под золой лежит обожжённый грунт.",
+      "kk": "Қазбадағы олжалар\nСәйкестікті анықтаңыз.\n1. Бағана шұңқыры\n2. Ошақ\n3. Қырғыш\nA. Бірдей ойықтар үйдің шетін бойлай орналасқан.\nB. Тастың жүзінде тері өңдеуден қалған із бар.\nC. Күлдің астында күйген топырақ жатыр.",
+      "en": "Site finds\nMatch the two lists.\n1. Posthole\n2. Hearth\n3. Scraper\nA. Holes trace the dwelling perimeter.\nB. The stone edge shows hide wear.\nC. Burnt soil lies under ash."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Ямка от столба — Углубления идут по периметру жилища.\nСкребок — На каменном лезвии видны следы обработки шкур.\nОчаг — Под золой лежит обожжённый грунт.",
+      "kk": "Бағана шұңқыры — Бірдей ойықтар үйдің шетін бойлай орналасқан.\nҚырғыш — Тастың жүзінде тері өңдеуден қалған із бар.\nОшақ — Күлдің астында күйген топырақ жатыр.",
+      "en": "Posthole — Holes trace the dwelling perimeter.\nScraper — The stone edge shows hide wear.\nHearth — Burnt soil lies under ash."
+    }
+  },
+  {
+    "id": "practice-history-source0-1-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Находки на стоянке\nВ какой строке нарушено соответствие?\n1. Очаг — Под золой лежит обожжённый грунт.\n2. Скребок — Можно установить вид животного.\n3. Кость — Можно установить вид животного.\n4. Ямка от столба — Углубления идут по периметру жилища.",
+      "kk": "Қазбадағы олжалар\nҚай жолдағы сәйкестік қате?\n1. Ошақ — Күлдің астында күйген топырақ жатыр.\n2. Қырғыш — Жануардың түрін анықтауға болады.\n3. Сүйек — Жануардың түрін анықтауға болады.\n4. Бағана шұңқыры — Бірдей ойықтар үйдің шетін бойлай орналасқан.",
+      "en": "Site finds\nWhich entry is mismatched?\n1. Hearth — Burnt soil lies under ash.\n2. Scraper — The animal species can be identified.\n3. Bone — The animal species can be identified.\n4. Posthole — Holes trace the dwelling perimeter."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Скребок — На каменном лезвии видны следы обработки шкур.\nКость — Можно установить вид животного.",
+      "kk": "Қырғыш — Тастың жүзінде тері өңдеуден қалған із бар.\nСүйек — Жануардың түрін анықтауға болады.",
+      "en": "Scraper — The stone edge shows hide wear.\nBone — The animal species can be identified."
+    }
+  },
+  {
+    "id": "practice-history-source0-1-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Находки на стоянке\nВ какой строке нарушено соответствие?\n1. Кость — Можно установить вид животного.\n2. Скребок — На каменном лезвии видны следы обработки шкур.\n3. Ямка от столба — Углубления идут по периметру жилища.\n4. Очаг — Углубления идут по периметру жилища.",
+      "kk": "Қазбадағы олжалар\nҚай жолдағы сәйкестік қате?\n1. Сүйек — Жануардың түрін анықтауға болады.\n2. Қырғыш — Тастың жүзінде тері өңдеуден қалған із бар.\n3. Бағана шұңқыры — Бірдей ойықтар үйдің шетін бойлай орналасқан.\n4. Ошақ — Бірдей ойықтар үйдің шетін бойлай орналасқан.",
+      "en": "Site finds\nWhich entry is mismatched?\n1. Bone — The animal species can be identified.\n2. Scraper — The stone edge shows hide wear.\n3. Posthole — Holes trace the dwelling perimeter.\n4. Hearth — Holes trace the dwelling perimeter."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Очаг — Под золой лежит обожжённый грунт.\nЯмка от столба — Углубления идут по периметру жилища.",
+      "kk": "Ошақ — Күлдің астында күйген топырақ жатыр.\nБағана шұңқыры — Бірдей ойықтар үйдің шетін бойлай орналасқан.",
+      "en": "Hearth — Burnt soil lies under ash.\nPosthole — Holes trace the dwelling perimeter."
+    }
+  },
+  {
+    "id": "practice-history-source0-1-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Находки на стоянке\nВ какой строке нарушено соответствие?\n1. Кость — На каменном лезвии видны следы обработки шкур.\n2. Скребок — На каменном лезвии видны следы обработки шкур.\n3. Ямка от столба — Углубления идут по периметру жилища.\n4. Очаг — Под золой лежит обожжённый грунт.",
+      "kk": "Қазбадағы олжалар\nҚай жолдағы сәйкестік қате?\n1. Сүйек — Тастың жүзінде тері өңдеуден қалған із бар.\n2. Қырғыш — Тастың жүзінде тері өңдеуден қалған із бар.\n3. Бағана шұңқыры — Бірдей ойықтар үйдің шетін бойлай орналасқан.\n4. Ошақ — Күлдің астында күйген топырақ жатыр.",
+      "en": "Site finds\nWhich entry is mismatched?\n1. Bone — The stone edge shows hide wear.\n2. Scraper — The stone edge shows hide wear.\n3. Posthole — Holes trace the dwelling perimeter.\n4. Hearth — Burnt soil lies under ash."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Кость — Можно установить вид животного.\nСкребок — На каменном лезвии видны следы обработки шкур.",
+      "kk": "Сүйек — Жануардың түрін анықтауға болады.\nҚырғыш — Тастың жүзінде тері өңдеуден қалған із бар.",
+      "en": "Bone — The animal species can be identified.\nScraper — The stone edge shows hide wear."
+    }
+  },
+  {
+    "id": "practice-history-source0-1-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Находки на стоянке\nВ какой строке нарушено соответствие?\n1. Скребок — На каменном лезвии видны следы обработки шкур.\n2. Очаг — Под золой лежит обожжённый грунт.\n3. Кость — Можно установить вид животного.\n4. Ямка от столба — Под золой лежит обожжённый грунт.",
+      "kk": "Қазбадағы олжалар\nҚай жолдағы сәйкестік қате?\n1. Қырғыш — Тастың жүзінде тері өңдеуден қалған із бар.\n2. Ошақ — Күлдің астында күйген топырақ жатыр.\n3. Сүйек — Жануардың түрін анықтауға болады.\n4. Бағана шұңқыры — Күлдің астында күйген топырақ жатыр.",
+      "en": "Site finds\nWhich entry is mismatched?\n1. Scraper — The stone edge shows hide wear.\n2. Hearth — Burnt soil lies under ash.\n3. Bone — The animal species can be identified.\n4. Posthole — Burnt soil lies under ash."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Ямка от столба — Углубления идут по периметру жилища.\nОчаг — Под золой лежит обожжённый грунт.",
+      "kk": "Бағана шұңқыры — Бірдей ойықтар үйдің шетін бойлай орналасқан.\nОшақ — Күлдің астында күйген топырақ жатыр.",
+      "en": "Posthole — Holes trace the dwelling perimeter.\nHearth — Burnt soil lies under ash."
+    }
+  }
+]

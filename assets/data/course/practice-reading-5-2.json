@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-5-2-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». Какой вывод первой команды редакция считает преждевременным?",
+      "kk": "«Мектеп музейі». Редакция бірінші топтың қай тұжырымын асығыс деп санайды?",
+      "en": "«School museum». Which proposal from the first team did the editors consider premature?"
+    },
+    "options": [
+      {
+        "ru": "карточка с примером заполнения",
+        "kk": "толтыру үлгісі бар карточка",
+        "en": "a sample record card"
+      },
+      {
+        "ru": "бумажная анкета",
+        "kk": "қағаз сауалнама",
+        "en": "a paper questionnaire"
+      },
+      {
+        "ru": "персональные талоны с номером",
+        "kk": "нөмірі бар жеке талондар",
+        "en": "individual numbered slips"
+      },
+      {
+        "ru": "список в коридоре",
+        "kk": "дәліздегі тізім",
+        "en": "a list in the corridor"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Авторы предложили повсеместно внедрить новый способ — карточка с примером заполнения. Часть новых экспонатов поступила вместе с готовыми описаниями.",
+      "kk": "Авторлар жаңа тәсілді барлық топқа ұсынды (толтыру үлгісі бар карточка). Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді.",
+      "en": "The writers wanted everyone to adopt a sample record card. Some new exhibits arrived with completed descriptions."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей · Письма в редакцию",
+        "kk": "Мектеп музейі · Редакцияға хаттар",
+        "en": "School museum · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Школьный музей», описана такая ситуация. В каталоге экспонатов часто забывали указывать дарителя. Прежнее решение (бумажная анкета) заменили новым (карточка с примером заполнения). В отчёте показатель «записи без имени дарителя» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Часть новых экспонатов поступила вместе с готовыми описаниями.\n\nВторое письмо пришло из проекта «Шахматный турнир». Игроки путали номера столов перед началом тура. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (список в коридоре), во второй опробовали новый (персональные талоны с номером). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки рассадки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Мектеп музейі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Бұрынғы шешімнің (қағаз сауалнама) орнына жаңа тәсіл енгізілді (толтыру үлгісі бар карточка). Есепте «сыйлаушының аты жоқ жазбалар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді.\n\nЕкінші хат «Шахмат турнирі» жобасынан келді. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (дәліздегі тізім), ал екінші топ жаңа нұсқаны сынады (нөмірі бар жеке талондар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «орынға қате отыру» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “School museum”, described a problem. The catalogue often omitted the donor of an exhibit. The club replaced a paper questionnaire with a sample record card. The reported figure for “records without donor names” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Some new exhibits arrived with completed descriptions.\n\nThe second letter came from “Chess tournament”. Players mixed up table numbers before each round. This team tested things differently. For one week they compared two approaches side by side. One group used a list in the corridor while the other tried individual numbered slips. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “seating errors” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-2-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». О какой проблеме написали во втором письме?",
+      "kk": "«Мектеп музейі». Екінші хатта қандай мәселе көтерілді?",
+      "en": "«School museum». Which problem was raised in the second letter?"
+    },
+    "options": [
+      {
+        "ru": "Игроки путали номера столов перед началом тура.",
+        "kk": "Ойыншылар тур басталарда үстел нөмірлерін шатастыратын.",
+        "en": "Players mixed up table numbers before each round."
+      },
+      {
+        "ru": "В каталоге экспонатов часто забывали указывать дарителя.",
+        "kk": "Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін.",
+        "en": "The catalogue often omitted the donor of an exhibit."
+      },
+      {
+        "ru": "Посетители долго ждали, пока отыщется их вещь.",
+        "kk": "Адамдар өз заты табылғанша ұзақ күтетін.",
+        "en": "Visitors waited a long time for staff to locate their belongings."
+      },
+      {
+        "ru": "Читатели долго искали тихие места перед экзаменом.",
+        "kk": "Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.",
+        "en": "Readers spent a long time looking for quiet seats before exams."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Игроки путали номера столов перед началом тура.",
+      "kk": "Ойыншылар тур басталарда үстел нөмірлерін шатастыратын.",
+      "en": "Players mixed up table numbers before each round."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей · Письма в редакцию",
+        "kk": "Мектеп музейі · Редакцияға хаттар",
+        "en": "School museum · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Школьный музей», описана такая ситуация. В каталоге экспонатов часто забывали указывать дарителя. Прежнее решение (бумажная анкета) заменили новым (карточка с примером заполнения). В отчёте показатель «записи без имени дарителя» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Часть новых экспонатов поступила вместе с готовыми описаниями.\n\nВторое письмо пришло из проекта «Шахматный турнир». Игроки путали номера столов перед началом тура. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (список в коридоре), во второй опробовали новый (персональные талоны с номером). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки рассадки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Мектеп музейі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Бұрынғы шешімнің (қағаз сауалнама) орнына жаңа тәсіл енгізілді (толтыру үлгісі бар карточка). Есепте «сыйлаушының аты жоқ жазбалар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді.\n\nЕкінші хат «Шахмат турнирі» жобасынан келді. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (дәліздегі тізім), ал екінші топ жаңа нұсқаны сынады (нөмірі бар жеке талондар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «орынға қате отыру» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “School museum”, described a problem. The catalogue often omitted the donor of an exhibit. The club replaced a paper questionnaire with a sample record card. The reported figure for “records without donor names” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Some new exhibits arrived with completed descriptions.\n\nThe second letter came from “Chess tournament”. Players mixed up table numbers before each round. This team tested things differently. For one week they compared two approaches side by side. One group used a list in the corridor while the other tried individual numbered slips. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “seating errors” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-2-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». Что использовала первая группа второго проекта на второй неделе?",
+      "kk": "«Мектеп музейі». Екінші жобаның бірінші тобы екінші аптада нені қолданды?",
+      "en": "«School museum». What did group one of the second project use in week two?"
+    },
+    "options": [
+      {
+        "ru": "персональные талоны с номером",
+        "kk": "нөмірі бар жеке талондар",
+        "en": "individual numbered slips"
+      },
+      {
+        "ru": "карточка с примером заполнения",
+        "kk": "толтыру үлгісі бар карточка",
+        "en": "a sample record card"
+      },
+      {
+        "ru": "список в коридоре",
+        "kk": "дәліздегі тізім",
+        "en": "a list in the corridor"
+      },
+      {
+        "ru": "бумажная анкета",
+        "kk": "қағаз сауалнама",
+        "en": "a paper questionnaire"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "После обмена первая группа получила новый способ — персональные талоны с номером.",
+      "kk": "Алмасудан кейін бірінші топ жаңа тәсілге көшті (нөмірі бар жеке талондар).",
+      "en": "After the exchange group one used individual numbered slips."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей · Письма в редакцию",
+        "kk": "Мектеп музейі · Редакцияға хаттар",
+        "en": "School museum · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Школьный музей», описана такая ситуация. В каталоге экспонатов часто забывали указывать дарителя. Прежнее решение (бумажная анкета) заменили новым (карточка с примером заполнения). В отчёте показатель «записи без имени дарителя» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Часть новых экспонатов поступила вместе с готовыми описаниями.\n\nВторое письмо пришло из проекта «Шахматный турнир». Игроки путали номера столов перед началом тура. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (список в коридоре), во второй опробовали новый (персональные талоны с номером). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки рассадки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Мектеп музейі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Бұрынғы шешімнің (қағаз сауалнама) орнына жаңа тәсіл енгізілді (толтыру үлгісі бар карточка). Есепте «сыйлаушының аты жоқ жазбалар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді.\n\nЕкінші хат «Шахмат турнирі» жобасынан келді. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (дәліздегі тізім), ал екінші топ жаңа нұсқаны сынады (нөмірі бар жеке талондар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «орынға қате отыру» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “School museum”, described a problem. The catalogue often omitted the donor of an exhibit. The club replaced a paper questionnaire with a sample record card. The reported figure for “records without donor names” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Some new exhibits arrived with completed descriptions.\n\nThe second letter came from “Chess tournament”. Players mixed up table numbers before each round. This team tested things differently. For one week they compared two approaches side by side. One group used a list in the corridor while the other tried individual numbered slips. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “seating errors” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-2-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». Зачем группы поменялись способами?",
+      "kk": "«Мектеп музейі». Топтар неліктен әдістерін алмастырды?",
+      "en": "«School museum». Why did the groups swap methods?"
+    },
+    "options": [
+      {
+        "ru": "Проверить влияние опыта",
+        "kk": "Тәжірибе әсерін тексеру",
+        "en": "To check the effect of experience"
+      },
+      {
+        "ru": "Заменить редактора",
+        "kk": "Редакторды ауыстыру",
+        "en": "To replace the editor"
+      },
+      {
+        "ru": "Сократить число участников",
+        "kk": "Қатысушыларды азайту",
+        "en": "To reduce group sizes"
+      },
+      {
+        "ru": "Скрыть ошибку",
+        "kk": "Қатені жасыру",
+        "en": "To hide an error"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сравнивали методы в обеих группах, чтобы отделить эффект метода от опыта группы.",
+      "kk": "Әдіс ықпалын топ тәжірибесінен ажырату үшін екі топта да салыстырды.",
+      "en": "Both groups tried both methods to distinguish experience from the method itself."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей · Письма в редакцию",
+        "kk": "Мектеп музейі · Редакцияға хаттар",
+        "en": "School museum · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Школьный музей», описана такая ситуация. В каталоге экспонатов часто забывали указывать дарителя. Прежнее решение (бумажная анкета) заменили новым (карточка с примером заполнения). В отчёте показатель «записи без имени дарителя» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Часть новых экспонатов поступила вместе с готовыми описаниями.\n\nВторое письмо пришло из проекта «Шахматный турнир». Игроки путали номера столов перед началом тура. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (список в коридоре), во второй опробовали новый (персональные талоны с номером). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки рассадки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Мектеп музейі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Бұрынғы шешімнің (қағаз сауалнама) орнына жаңа тәсіл енгізілді (толтыру үлгісі бар карточка). Есепте «сыйлаушының аты жоқ жазбалар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді.\n\nЕкінші хат «Шахмат турнирі» жобасынан келді. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (дәліздегі тізім), ал екінші топ жаңа нұсқаны сынады (нөмірі бар жеке талондар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «орынға қате отыру» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “School museum”, described a problem. The catalogue often omitted the donor of an exhibit. The club replaced a paper questionnaire with a sample record card. The reported figure for “records without donor names” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Some new exhibits arrived with completed descriptions.\n\nThe second letter came from “Chess tournament”. Players mixed up table numbers before each round. This team tested things differently. For one week they compared two approaches side by side. One group used a list in the corridor while the other tried individual numbered slips. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “seating errors” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-2-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». Какое обстоятельство первой проверки важно учесть при повторении?",
+      "kk": "«Мектеп музейі». Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?",
+      "en": "«School museum». Which condition in the first trial should be considered in a repeat?"
+    },
+    "options": [
+      {
+        "ru": "наличие готовых описаний",
+        "kk": "дайын сипаттаманың болуы",
+        "en": "availability of descriptions"
+      },
+      {
+        "ru": "число редакторов",
+        "kk": "редакторлар саны",
+        "en": "number of editors"
+      },
+      {
+        "ru": "число сотрудников",
+        "kk": "қызметкерлер саны",
+        "en": "staff numbers"
+      },
+      {
+        "ru": "предварительная сортировка",
+        "kk": "алдын ала сұрыптау",
+        "en": "advance sorting"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Часть новых экспонатов поступила вместе с готовыми описаниями.",
+      "kk": "Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді.",
+      "en": "Some new exhibits arrived with completed descriptions."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей · Письма в редакцию",
+        "kk": "Мектеп музейі · Редакцияға хаттар",
+        "en": "School museum · Letters to the editor"
+      },
+      "body": {
+        "ru": "В редакции школьного журнала поспорили о том, что значит удачный опыт. Поводом стали два письма из разных кружков. В первом, с пометкой «Школьный музей», описана такая ситуация. В каталоге экспонатов часто забывали указывать дарителя. Прежнее решение (бумажная анкета) заменили новым (карточка с примером заполнения). В отчёте показатель «записи без имени дарителя» стал ниже. Авторы сразу предложили применить новинку во всех группах. В конце письма была приписка, которую легко пропустить. Часть новых экспонатов поступила вместе с готовыми описаниями.\n\nВторое письмо пришло из проекта «Шахматный турнир». Игроки путали номера столов перед началом тура. Его участники выбрали другой порядок проверки. За одну неделю они сравнили два подхода. В первой группе использовали прежний вариант (список в коридоре), во второй опробовали новый (персональные талоны с номером). На следующей неделе группы обменялись способами. Так хотели выяснить, не объясняется ли преимущество одной группы её прежним опытом. В обоих случаях показатель «ошибки рассадки» оказался ниже с новым способом. Однако наблюдения длились всего две недели.\n\nРедакция напечатала оба письма рядом. Под ними оставили вопрос для читателя. Какой результат вы согласились бы назвать обнадёживающим, а какой сочли бы окончательным? Сама редакция предложила первой команде повторить сравнение при сходных условиях, а второй — вернуться к наблюдениям через месяц. Авторы писем согласились прислать продолжение, даже если новые результаты будут расходиться с первыми.",
+        "kk": "Мектеп журналының редакциясында сәтті тәжірибе деген не екені туралы пікірталас басталды. Оған екі үйірмеден келген хат себеп болды. «Мектеп музейі» деп белгіленген бірінші хатта мынадай жағдай сипатталды. Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Бұрынғы шешімнің (қағаз сауалнама) орнына жаңа тәсіл енгізілді (толтыру үлгісі бар карточка). Есепте «сыйлаушының аты жоқ жазбалар» көрсеткіші төмендеді. Авторлар жаңалықты барлық топқа бірден ұсынды. Бірақ хат соңында көзге бірден түспейтін шағын ескерту бар еді. Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді.\n\nЕкінші хат «Шахмат турнирі» жобасынан келді. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Бұл топ тексерудің басқа тәртібін таңдады. Бір апта бойы екі тәсілді қатар салыстырды. Бірінші топ бұрынғы нұсқаны қолданды (дәліздегі тізім), ал екінші топ жаңа нұсқаны сынады (нөмірі бар жеке талондар). Келесі аптада топтар өзара әдістерін алмастырды. Осылайша бір топтың артықшылығы оның бұрынғы тәжірибесіне байланысты ма деген сұрақты тексергісі келді. Екі жағдайда да жаңа тәсіл қолданылғанда «орынға қате отыру» көрсеткіші төмен болды. Дегенмен бақылау небәрі екі аптаға созылды.\n\nРедакция екі хатты қатар жариялады. Соңында оқырманға сұрақ қойды. Қай нәтижені үміт күттіретін, ал қайсысын түпкілікті деп атар едіңіз? Редакция бірінші топқа ұқсас жағдайда қайта салыстыруды, ал екінші топқа бір айдан кейін бақылауды жалғастыруды ұсынды. Екі хаттың авторлары да жаңа нәтиже бұрынғы дерекке қайшы келсе де, жалғасын жіберуге келісті.",
+        "en": "The school magazine debated what counts as a successful trial. Two letters from different clubs sparked the discussion. The first, labelled “School museum”, described a problem. The catalogue often omitted the donor of an exhibit. The club replaced a paper questionnaire with a sample record card. The reported figure for “records without donor names” went down. The writers immediately recommended the change for every group. But a short note at the end of the letter was easy to overlook. Some new exhibits arrived with completed descriptions.\n\nThe second letter came from “Chess tournament”. Players mixed up table numbers before each round. This team tested things differently. For one week they compared two approaches side by side. One group used a list in the corridor while the other tried individual numbered slips. The following week they exchanged methods. They wanted to see whether one group simply had more experience. In both comparisons the figure for “seating errors” was lower with the new method. Yet the trial lasted just two weeks.\n\nThe editors printed the letters together and asked readers which result looked promising and which they would consider conclusive. They advised the first team to repeat the comparison under similar conditions and the second to take another look a month later. The writers promised a follow-up even if the findings contradicted their earlier reports."
+      }
+    }
+  }
+]

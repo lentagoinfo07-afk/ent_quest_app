@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time0-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "1913 — Выход первого номера газеты «Қазақ»\nЛет до события: 187. Какое событие пропущено?",
+      "kk": "1913 — «Қазақ» газетінің алғашқы санының шығуы\nОқиғаға дейінгі жыл саны: 187. Қай оқиға түсіп қалған?",
+      "en": "1913 — First issue of the newspaper Qazaq\nYears before the event: 187. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало движения Сырыма Датулы",
+        "kk": "Сырым Датұлы қозғалысының басталуы",
+        "en": "Outbreak of Syrym Datuly’s uprising"
+      },
+      {
+        "ru": "Устав о сибирских киргизах и реформа в Среднем жузе",
+        "kk": "Сібір қырғыздары туралы жарғы және Орта жүздегі реформа",
+        "en": "Siberian Kirghiz charter and reform in the Middle Zhuz"
+      },
+      {
+        "ru": "Избрание Абылая ханом в Туркестане",
+        "kk": "Түркістанда Абылайдың хан сайлануы",
+        "en": "Election of Abylai as khan in Turkestan"
+      },
+      {
+        "ru": "Собрание представителей жузов в Ордабасы",
+        "kk": "Ордабасыда жүз өкілдерінің бас қосуы",
+        "en": "Assembly of representatives of the zhuzes at Ordabasy"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1726 — Собрание представителей жузов в Ордабасы\n1913 — Выход первого номера газеты «Қазақ»",
+      "kk": "1726 — Ордабасыда жүз өкілдерінің бас қосуы\n1913 — «Қазақ» газетінің алғашқы санының шығуы",
+      "en": "1726 — Assembly of representatives of the zhuzes at Ordabasy\n1913 — First issue of the newspaper Qazaq"
+    }
+  },
+  {
+    "id": "practice-history-time0-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "1916 — Восстание после июньского указа о тыловых работах\nЛет до события: 145. Какое событие пропущено?",
+      "kk": "1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\nОқиғаға дейінгі жыл саны: 145. Қай оқиға түсіп қалған?",
+      "en": "1916 — Revolt after the June decree on rear labour\nYears before the event: 145. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало движения Сырыма Датулы",
+        "kk": "Сырым Датұлы қозғалысының басталуы",
+        "en": "Outbreak of Syrym Datuly’s uprising"
+      },
+      {
+        "ru": "Устав о сибирских киргизах и реформа в Среднем жузе",
+        "kk": "Сібір қырғыздары туралы жарғы және Орта жүздегі реформа",
+        "en": "Siberian Kirghiz charter and reform in the Middle Zhuz"
+      },
+      {
+        "ru": "Оренбургский устав и реформа в Младшем жузе",
+        "kk": "Орынбор жарғысы және Кіші жүздегі реформа",
+        "en": "Orenburg charter and reform in the Junior Zhuz"
+      },
+      {
+        "ru": "Избрание Абылая ханом в Туркестане",
+        "kk": "Түркістанда Абылайдың хан сайлануы",
+        "en": "Election of Abylai as khan in Turkestan"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1771 — Избрание Абылая ханом в Туркестане\n1916 — Восстание после июньского указа о тыловых работах",
+      "kk": "1771 — Түркістанда Абылайдың хан сайлануы\n1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+      "en": "1771 — Election of Abylai as khan in Turkestan\n1916 — Revolt after the June decree on rear labour"
+    }
+  },
+  {
+    "id": "practice-history-time0-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "1917 — Решение Второго Всеказахского съезда об Алаш-Орде\nЛет до события: 134. Какое событие пропущено?",
+      "kk": "1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі\nОқиғаға дейінгі жыл саны: 134. Қай оқиға түсіп қалған?",
+      "en": "1917 — Decision on Alash Orda by the Second All-Kazakh Congress\nYears before the event: 134. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Устав о сибирских киргизах и реформа в Среднем жузе",
+        "kk": "Сібір қырғыздары туралы жарғы және Орта жүздегі реформа",
+        "en": "Siberian Kirghiz charter and reform in the Middle Zhuz"
+      },
+      {
+        "ru": "Оренбургский устав и реформа в Младшем жузе",
+        "kk": "Орынбор жарғысы және Кіші жүздегі реформа",
+        "en": "Orenburg charter and reform in the Junior Zhuz"
+      },
+      {
+        "ru": "Собрание представителей жузов в Ордабасы",
+        "kk": "Ордабасыда жүз өкілдерінің бас қосуы",
+        "en": "Assembly of representatives of the zhuzes at Ordabasy"
+      },
+      {
+        "ru": "Начало движения Сырыма Датулы",
+        "kk": "Сырым Датұлы қозғалысының басталуы",
+        "en": "Outbreak of Syrym Datuly’s uprising"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1783 — Начало движения Сырыма Датулы\n1917 — Решение Второго Всеказахского съезда об Алаш-Орде",
+      "kk": "1783 — Сырым Датұлы қозғалысының басталуы\n1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+      "en": "1783 — Outbreak of Syrym Datuly’s uprising\n1917 — Decision on Alash Orda by the Second All-Kazakh Congress"
+    }
+  },
+  {
+    "id": "practice-history-time0-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "1919 — Учреждение Казревкома\nЛет до события: 97. Какое событие пропущено?",
+      "kk": "1919 — Қазревкомның құрылуы\nОқиғаға дейінгі жыл саны: 97. Қай оқиға түсіп қалған?",
+      "en": "1919 — Establishment of Kazrevkom\nYears before the event: 97. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Избрание Абылая ханом в Туркестане",
+        "kk": "Түркістанда Абылайдың хан сайлануы",
+        "en": "Election of Abylai as khan in Turkestan"
+      },
+      {
+        "ru": "Собрание представителей жузов в Ордабасы",
+        "kk": "Ордабасыда жүз өкілдерінің бас қосуы",
+        "en": "Assembly of representatives of the zhuzes at Ordabasy"
+      },
+      {
+        "ru": "Устав о сибирских киргизах и реформа в Среднем жузе",
+        "kk": "Сібір қырғыздары туралы жарғы және Орта жүздегі реформа",
+        "en": "Siberian Kirghiz charter and reform in the Middle Zhuz"
+      },
+      {
+        "ru": "Оренбургский устав и реформа в Младшем жузе",
+        "kk": "Орынбор жарғысы және Кіші жүздегі реформа",
+        "en": "Orenburg charter and reform in the Junior Zhuz"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1822 — Устав о сибирских киргизах и реформа в Среднем жузе\n1919 — Учреждение Казревкома",
+      "kk": "1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа\n1919 — Қазревкомның құрылуы",
+      "en": "1822 — Siberian Kirghiz charter and reform in the Middle Zhuz\n1919 — Establishment of Kazrevkom"
+    }
+  },
+  {
+    "id": "practice-history-time0-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "1920 — Декрет об образовании автономии со столицей в Оренбурге\nЛет до события: 96. Какое событие пропущено?",
+      "kk": "1920 — Астанасы Орынбор болған автономияны құру туралы декрет\nОқиғаға дейінгі жыл саны: 96. Қай оқиға түсіп қалған?",
+      "en": "1920 — Decree establishing the autonomous republic centred in Orenburg\nYears before the event: 96. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало движения Сырыма Датулы",
+        "kk": "Сырым Датұлы қозғалысының басталуы",
+        "en": "Outbreak of Syrym Datuly’s uprising"
+      },
+      {
+        "ru": "Оренбургский устав и реформа в Младшем жузе",
+        "kk": "Орынбор жарғысы және Кіші жүздегі реформа",
+        "en": "Orenburg charter and reform in the Junior Zhuz"
+      },
+      {
+        "ru": "Избрание Абылая ханом в Туркестане",
+        "kk": "Түркістанда Абылайдың хан сайлануы",
+        "en": "Election of Abylai as khan in Turkestan"
+      },
+      {
+        "ru": "Собрание представителей жузов в Ордабасы",
+        "kk": "Ордабасыда жүз өкілдерінің бас қосуы",
+        "en": "Assembly of representatives of the zhuzes at Ordabasy"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1824 — Оренбургский устав и реформа в Младшем жузе\n1920 — Декрет об образовании автономии со столицей в Оренбурге",
+      "kk": "1824 — Орынбор жарғысы және Кіші жүздегі реформа\n1920 — Астанасы Орынбор болған автономияны құру туралы декрет",
+      "en": "1824 — Orenburg charter and reform in the Junior Zhuz\n1920 — Decree establishing the autonomous republic centred in Orenburg"
+    }
+  }
+]

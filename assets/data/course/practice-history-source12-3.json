@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source12-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Проверка сведений о саках\nК какой позиции относится описание?\nОтражает позицию царской власти.",
+      "kk": "Сақтар туралы деректерді тексеру\nСипаттама қай атауға сәйкес келеді?\nПатша билігінің көзқарасын білдіреді.",
+      "en": "Checking Saka evidence\nWhich entry fits the description?\nReflects royal views."
+    },
+    "options": [
+      {
+        "ru": "Труд Геродота",
+        "kk": "Геродот еңбегі",
+        "en": "Herodotus’ account"
+      },
+      {
+        "ru": "Исследовательская карта",
+        "kk": "Зерттеу картасы",
+        "en": "Research map"
+      },
+      {
+        "ru": "Персидская надпись",
+        "kk": "Парсы жазбасы",
+        "en": "Persian inscription"
+      },
+      {
+        "ru": "Курган",
+        "kk": "Қорған",
+        "en": "Burial mound"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Персидская надпись — Отражает позицию царской власти.",
+      "kk": "Парсы жазбасы — Патша билігінің көзқарасын білдіреді.",
+      "en": "Persian inscription — Reflects royal views."
+    }
+  },
+  {
+    "id": "practice-history-source12-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Проверка сведений о саках\nК какой позиции относится описание?\nРассказ античного автора.",
+      "kk": "Сақтар туралы деректерді тексеру\nСипаттама қай атауға сәйкес келеді?\nАнтикалық автордың баяндауы.",
+      "en": "Checking Saka evidence\nWhich entry fits the description?\nA classical narrative."
+    },
+    "options": [
+      {
+        "ru": "Курган",
+        "kk": "Қорған",
+        "en": "Burial mound"
+      },
+      {
+        "ru": "Персидская надпись",
+        "kk": "Парсы жазбасы",
+        "en": "Persian inscription"
+      },
+      {
+        "ru": "Труд Геродота",
+        "kk": "Геродот еңбегі",
+        "en": "Herodotus’ account"
+      },
+      {
+        "ru": "Исследовательская карта",
+        "kk": "Зерттеу картасы",
+        "en": "Research map"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Труд Геродота — Рассказ античного автора.",
+      "kk": "Геродот еңбегі — Антикалық автордың баяндауы.",
+      "en": "Herodotus’ account — A classical narrative."
+    }
+  },
+  {
+    "id": "practice-history-source12-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Проверка сведений о саках\nК какой позиции относится описание?\nСодержит сооружение и вещи.",
+      "kk": "Сақтар туралы деректерді тексеру\nСипаттама қай атауға сәйкес келеді?\nЖерлеу құрылысы мен бұйымдар сақталады.",
+      "en": "Checking Saka evidence\nWhich entry fits the description?\nContains a structure and artefacts."
+    },
+    "options": [
+      {
+        "ru": "Исследовательская карта",
+        "kk": "Зерттеу картасы",
+        "en": "Research map"
+      },
+      {
+        "ru": "Персидская надпись",
+        "kk": "Парсы жазбасы",
+        "en": "Persian inscription"
+      },
+      {
+        "ru": "Курган",
+        "kk": "Қорған",
+        "en": "Burial mound"
+      },
+      {
+        "ru": "Труд Геродота",
+        "kk": "Геродот еңбегі",
+        "en": "Herodotus’ account"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Курган — Содержит сооружение и вещи.",
+      "kk": "Қорған — Жерлеу құрылысы мен бұйымдар сақталады.",
+      "en": "Burial mound — Contains a structure and artefacts."
+    }
+  },
+  {
+    "id": "practice-history-source12-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Проверка сведений о саках\nК какой позиции относится описание?\nСовременный учёный отметил места находок.",
+      "kk": "Сақтар туралы деректерді тексеру\nСипаттама қай атауға сәйкес келеді?\nҚазіргі ғалым олжа табылған орындарды белгіледі.",
+      "en": "Checking Saka evidence\nWhich entry fits the description?\nA modern scholar plotted the finds."
+    },
+    "options": [
+      {
+        "ru": "Персидская надпись",
+        "kk": "Парсы жазбасы",
+        "en": "Persian inscription"
+      },
+      {
+        "ru": "Труд Геродота",
+        "kk": "Геродот еңбегі",
+        "en": "Herodotus’ account"
+      },
+      {
+        "ru": "Исследовательская карта",
+        "kk": "Зерттеу картасы",
+        "en": "Research map"
+      },
+      {
+        "ru": "Курган",
+        "kk": "Қорған",
+        "en": "Burial mound"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Исследовательская карта — Современный учёный отметил места находок.",
+      "kk": "Зерттеу картасы — Қазіргі ғалым олжа табылған орындарды белгіледі.",
+      "en": "Research map — A modern scholar plotted the finds."
+    }
+  },
+  {
+    "id": "practice-history-source12-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Проверка сведений о саках\nУстановите соответствие.\n1. Персидская надпись\n2. Курган\n3. Труд Геродота\nA. Рассказ античного автора.\nB. Отражает позицию царской власти.\nC. Содержит сооружение и вещи.",
+      "kk": "Сақтар туралы деректерді тексеру\nСәйкестікті анықтаңыз.\n1. Парсы жазбасы\n2. Қорған\n3. Геродот еңбегі\nA. Антикалық автордың баяндауы.\nB. Патша билігінің көзқарасын білдіреді.\nC. Жерлеу құрылысы мен бұйымдар сақталады.",
+      "en": "Checking Saka evidence\nMatch the two lists.\n1. Persian inscription\n2. Burial mound\n3. Herodotus’ account\nA. A classical narrative.\nB. Reflects royal views.\nC. Contains a structure and artefacts."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Персидская надпись — Отражает позицию царской власти.\nТруд Геродота — Рассказ античного автора.\nКурган — Содержит сооружение и вещи.",
+      "kk": "Парсы жазбасы — Патша билігінің көзқарасын білдіреді.\nГеродот еңбегі — Антикалық автордың баяндауы.\nҚорған — Жерлеу құрылысы мен бұйымдар сақталады.",
+      "en": "Persian inscription — Reflects royal views.\nHerodotus’ account — A classical narrative.\nBurial mound — Contains a structure and artefacts."
+    }
+  },
+  {
+    "id": "practice-history-source12-3-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Проверка сведений о саках\nУстановите соответствие.\n1. Труд Геродота\n2. Исследовательская карта\n3. Курган\nA. Содержит сооружение и вещи.\nB. Современный учёный отметил места находок.\nC. Рассказ античного автора.",
+      "kk": "Сақтар туралы деректерді тексеру\nСәйкестікті анықтаңыз.\n1. Геродот еңбегі\n2. Зерттеу картасы\n3. Қорған\nA. Жерлеу құрылысы мен бұйымдар сақталады.\nB. Қазіргі ғалым олжа табылған орындарды белгіледі.\nC. Антикалық автордың баяндауы.",
+      "en": "Checking Saka evidence\nMatch the two lists.\n1. Herodotus’ account\n2. Research map\n3. Burial mound\nA. Contains a structure and artefacts.\nB. A modern scholar plotted the finds.\nC. A classical narrative."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Труд Геродота — Рассказ античного автора.\nКурган — Содержит сооружение и вещи.\nИсследовательская карта — Современный учёный отметил места находок.",
+      "kk": "Геродот еңбегі — Антикалық автордың баяндауы.\nҚорған — Жерлеу құрылысы мен бұйымдар сақталады.\nЗерттеу картасы — Қазіргі ғалым олжа табылған орындарды белгіледі.",
+      "en": "Herodotus’ account — A classical narrative.\nBurial mound — Contains a structure and artefacts.\nResearch map — A modern scholar plotted the finds."
+    }
+  },
+  {
+    "id": "practice-history-source12-3-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Проверка сведений о саках\nУстановите соответствие.\n1. Курган\n2. Персидская надпись\n3. Исследовательская карта\nA. Содержит сооружение и вещи.\nB. Современный учёный отметил места находок.\nC. Отражает позицию царской власти.",
+      "kk": "Сақтар туралы деректерді тексеру\nСәйкестікті анықтаңыз.\n1. Қорған\n2. Парсы жазбасы\n3. Зерттеу картасы\nA. Жерлеу құрылысы мен бұйымдар сақталады.\nB. Қазіргі ғалым олжа табылған орындарды белгіледі.\nC. Патша билігінің көзқарасын білдіреді.",
+      "en": "Checking Saka evidence\nMatch the two lists.\n1. Burial mound\n2. Persian inscription\n3. Research map\nA. Contains a structure and artefacts.\nB. A modern scholar plotted the finds.\nC. Reflects royal views."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Курган — Содержит сооружение и вещи.\nИсследовательская карта — Современный учёный отметил места находок.\nПерсидская надпись — Отражает позицию царской власти.",
+      "kk": "Қорған — Жерлеу құрылысы мен бұйымдар сақталады.\nЗерттеу картасы — Қазіргі ғалым олжа табылған орындарды белгіледі.\nПарсы жазбасы — Патша билігінің көзқарасын білдіреді.",
+      "en": "Burial mound — Contains a structure and artefacts.\nResearch map — A modern scholar plotted the finds.\nPersian inscription — Reflects royal views."
+    }
+  },
+  {
+    "id": "practice-history-source12-3-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Проверка сведений о саках\nУстановите соответствие.\n1. Исследовательская карта\n2. Труд Геродота\n3. Персидская надпись\nA. Рассказ античного автора.\nB. Отражает позицию царской власти.\nC. Современный учёный отметил места находок.",
+      "kk": "Сақтар туралы деректерді тексеру\nСәйкестікті анықтаңыз.\n1. Зерттеу картасы\n2. Геродот еңбегі\n3. Парсы жазбасы\nA. Антикалық автордың баяндауы.\nB. Патша билігінің көзқарасын білдіреді.\nC. Қазіргі ғалым олжа табылған орындарды белгіледі.",
+      "en": "Checking Saka evidence\nMatch the two lists.\n1. Research map\n2. Herodotus’ account\n3. Persian inscription\nA. A classical narrative.\nB. Reflects royal views.\nC. A modern scholar plotted the finds."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Исследовательская карта — Современный учёный отметил места находок.\nПерсидская надпись — Отражает позицию царской власти.\nТруд Геродота — Рассказ античного автора.",
+      "kk": "Зерттеу картасы — Қазіргі ғалым олжа табылған орындарды белгіледі.\nПарсы жазбасы — Патша билігінің көзқарасын білдіреді.\nГеродот еңбегі — Антикалық автордың баяндауы.",
+      "en": "Research map — A modern scholar plotted the finds.\nPersian inscription — Reflects royal views.\nHerodotus’ account — A classical narrative."
+    }
+  },
+  {
+    "id": "practice-history-source12-3-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Проверка сведений о саках\nВ какой строке нарушено соответствие?\n1. Персидская надпись — Содержит сооружение и вещи.\n2. Труд Геродота — Рассказ античного автора.\n3. Курган — Содержит сооружение и вещи.\n4. Исследовательская карта — Современный учёный отметил места находок.",
+      "kk": "Сақтар туралы деректерді тексеру\nҚай жолдағы сәйкестік қате?\n1. Парсы жазбасы — Жерлеу құрылысы мен бұйымдар сақталады.\n2. Геродот еңбегі — Антикалық автордың баяндауы.\n3. Қорған — Жерлеу құрылысы мен бұйымдар сақталады.\n4. Зерттеу картасы — Қазіргі ғалым олжа табылған орындарды белгіледі.",
+      "en": "Checking Saka evidence\nWhich entry is mismatched?\n1. Persian inscription — Contains a structure and artefacts.\n2. Herodotus’ account — A classical narrative.\n3. Burial mound — Contains a structure and artefacts.\n4. Research map — A modern scholar plotted the finds."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Персидская надпись — Отражает позицию царской власти.\nКурган — Содержит сооружение и вещи.",
+      "kk": "Парсы жазбасы — Патша билігінің көзқарасын білдіреді.\nҚорған — Жерлеу құрылысы мен бұйымдар сақталады.",
+      "en": "Persian inscription — Reflects royal views.\nBurial mound — Contains a structure and artefacts."
+    }
+  },
+  {
+    "id": "practice-history-source12-3-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Проверка сведений о саках\nВ какой строке нарушено соответствие?\n1. Персидская надпись — Отражает позицию царской власти.\n2. Исследовательская карта — Современный учёный отметил места находок.\n3. Курган — Содержит сооружение и вещи.\n4. Труд Геродота — Современный учёный отметил места находок.",
+      "kk": "Сақтар туралы деректерді тексеру\nҚай жолдағы сәйкестік қате?\n1. Парсы жазбасы — Патша билігінің көзқарасын білдіреді.\n2. Зерттеу картасы — Қазіргі ғалым олжа табылған орындарды белгіледі.\n3. Қорған — Жерлеу құрылысы мен бұйымдар сақталады.\n4. Геродот еңбегі — Қазіргі ғалым олжа табылған орындарды белгіледі.",
+      "en": "Checking Saka evidence\nWhich entry is mismatched?\n1. Persian inscription — Reflects royal views.\n2. Research map — A modern scholar plotted the finds.\n3. Burial mound — Contains a structure and artefacts.\n4. Herodotus’ account — A modern scholar plotted the finds."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Труд Геродота — Рассказ античного автора.\nИсследовательская карта — Современный учёный отметил места находок.",
+      "kk": "Геродот еңбегі — Антикалық автордың баяндауы.\nЗерттеу картасы — Қазіргі ғалым олжа табылған орындарды белгіледі.",
+      "en": "Herodotus’ account — A classical narrative.\nResearch map — A modern scholar plotted the finds."
+    }
+  },
+  {
+    "id": "practice-history-source12-3-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Проверка сведений о саках\nВ какой строке нарушено соответствие?\n1. Курган — Отражает позицию царской власти.\n2. Исследовательская карта — Современный учёный отметил места находок.\n3. Персидская надпись — Отражает позицию царской власти.\n4. Труд Геродота — Рассказ античного автора.",
+      "kk": "Сақтар туралы деректерді тексеру\nҚай жолдағы сәйкестік қате?\n1. Қорған — Патша билігінің көзқарасын білдіреді.\n2. Зерттеу картасы — Қазіргі ғалым олжа табылған орындарды белгіледі.\n3. Парсы жазбасы — Патша билігінің көзқарасын білдіреді.\n4. Геродот еңбегі — Антикалық автордың баяндауы.",
+      "en": "Checking Saka evidence\nWhich entry is mismatched?\n1. Burial mound — Reflects royal views.\n2. Research map — A modern scholar plotted the finds.\n3. Persian inscription — Reflects royal views.\n4. Herodotus’ account — A classical narrative."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Курган — Содержит сооружение и вещи.\nПерсидская надпись — Отражает позицию царской власти.",
+      "kk": "Қорған — Жерлеу құрылысы мен бұйымдар сақталады.\nПарсы жазбасы — Патша билігінің көзқарасын білдіреді.",
+      "en": "Burial mound — Contains a structure and artefacts.\nPersian inscription — Reflects royal views."
+    }
+  },
+  {
+    "id": "practice-history-source12-3-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Проверка сведений о саках\nВ какой строке нарушено соответствие?\n1. Курган — Содержит сооружение и вещи.\n2. Персидская надпись — Отражает позицию царской власти.\n3. Исследовательская карта — Рассказ античного автора.\n4. Труд Геродота — Рассказ античного автора.",
+      "kk": "Сақтар туралы деректерді тексеру\nҚай жолдағы сәйкестік қате?\n1. Қорған — Жерлеу құрылысы мен бұйымдар сақталады.\n2. Парсы жазбасы — Патша билігінің көзқарасын білдіреді.\n3. Зерттеу картасы — Антикалық автордың баяндауы.\n4. Геродот еңбегі — Антикалық автордың баяндауы.",
+      "en": "Checking Saka evidence\nWhich entry is mismatched?\n1. Burial mound — Contains a structure and artefacts.\n2. Persian inscription — Reflects royal views.\n3. Research map — A classical narrative.\n4. Herodotus’ account — A classical narrative."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Исследовательская карта — Современный учёный отметил места находок.\nТруд Геродота — Рассказ античного автора.",
+      "kk": "Зерттеу картасы — Қазіргі ғалым олжа табылған орындарды белгіледі.\nГеродот еңбегі — Антикалық автордың баяндауы.",
+      "en": "Research map — A modern scholar plotted the finds.\nHerodotus’ account — A classical narrative."
+    }
+  }
+]

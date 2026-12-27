@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source12-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nК какой позиции относится описание?\nВ Центральном Казахстане от насыпи отходят длинные ряды камней.",
+      "kk": "Екі қорғанды салыстыру\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nСипаттама қай атауға сәйкес келеді?\nОрталық Қазақстанда үйіндіден ұзын тас қатары тарайды.",
+      "en": "Comparing two mounds\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nWhich entry fits the description?\nLong stone rows extend from a mound in Central Kazakhstan."
+    },
+    "options": [
+      {
+        "ru": "Объект Б",
+        "kk": "Ә нысаны",
+        "en": "Site B"
+      },
+      {
+        "ru": "Объект А",
+        "kk": "А нысаны",
+        "en": "Site A"
+      },
+      {
+        "ru": "Каталог",
+        "kk": "Каталог",
+        "en": "Catalogue"
+      },
+      {
+        "ru": "План",
+        "kk": "Жоспар",
+        "en": "Plan"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Объект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.",
+      "kk": "А нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.",
+      "en": "Site A — Long stone rows extend from a mound in Central Kazakhstan."
+    }
+  },
+  {
+    "id": "practice-history-source12-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nК какой позиции относится описание?\nВ сакском погребении у Иссыка найдены золотые украшения одежды.",
+      "kk": "Екі қорғанды салыстыру\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nСипаттама қай атауға сәйкес келеді?\nЕсік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.",
+      "en": "Comparing two mounds\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nWhich entry fits the description?\nGold clothing ornaments came from an Issyk burial."
+    },
+    "options": [
+      {
+        "ru": "План",
+        "kk": "Жоспар",
+        "en": "Plan"
+      },
+      {
+        "ru": "Объект Б",
+        "kk": "Ә нысаны",
+        "en": "Site B"
+      },
+      {
+        "ru": "Объект А",
+        "kk": "А нысаны",
+        "en": "Site A"
+      },
+      {
+        "ru": "Каталог",
+        "kk": "Каталог",
+        "en": "Catalogue"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Объект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.",
+      "kk": "Ә нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.",
+      "en": "Site B — Gold clothing ornaments came from an Issyk burial."
+    }
+  },
+  {
+    "id": "practice-history-source12-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nК какой позиции относится описание?\nПоказаны длина и направление каменных рядов.",
+      "kk": "Екі қорғанды салыстыру\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nСипаттама қай атауға сәйкес келеді?\nТас қатарларының ұзындығы мен бағыты сызылған.",
+      "en": "Comparing two mounds\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nWhich entry fits the description?\nShows length and direction of stone rows."
+    },
+    "options": [
+      {
+        "ru": "Каталог",
+        "kk": "Каталог",
+        "en": "Catalogue"
+      },
+      {
+        "ru": "План",
+        "kk": "Жоспар",
+        "en": "Plan"
+      },
+      {
+        "ru": "Объект Б",
+        "kk": "Ә нысаны",
+        "en": "Site B"
+      },
+      {
+        "ru": "Объект А",
+        "kk": "А нысаны",
+        "en": "Site A"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "План — Показаны длина и направление каменных рядов.",
+      "kk": "Жоспар — Тас қатарларының ұзындығы мен бағыты сызылған.",
+      "en": "Plan — Shows length and direction of stone rows."
+    }
+  },
+  {
+    "id": "practice-history-source12-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nК какой позиции относится описание?\nЗаписаны масса и форма каждого украшения.",
+      "kk": "Екі қорғанды салыстыру\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nСипаттама қай атауға сәйкес келеді?\nӘр әшекейдің салмағы мен пішіні жазылған.",
+      "en": "Comparing two mounds\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nWhich entry fits the description?\nLists weight and shape of each ornament."
+    },
+    "options": [
+      {
+        "ru": "Объект А",
+        "kk": "А нысаны",
+        "en": "Site A"
+      },
+      {
+        "ru": "Каталог",
+        "kk": "Каталог",
+        "en": "Catalogue"
+      },
+      {
+        "ru": "План",
+        "kk": "Жоспар",
+        "en": "Plan"
+      },
+      {
+        "ru": "Объект Б",
+        "kk": "Ә нысаны",
+        "en": "Site B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Каталог — Записаны масса и форма каждого украшения.",
+      "kk": "Каталог — Әр әшекейдің салмағы мен пішіні жазылған.",
+      "en": "Catalogue — Lists weight and shape of each ornament."
+    }
+  },
+  {
+    "id": "practice-history-source12-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nУстановите соответствие.\n1. Объект А\n2. План\n3. Объект Б\nA. В Центральном Казахстане от насыпи отходят длинные ряды камней.\nB. В сакском погребении у Иссыка найдены золотые украшения одежды.\nC. Показаны длина и направление каменных рядов.",
+      "kk": "Екі қорғанды салыстыру\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nСәйкестікті анықтаңыз.\n1. А нысаны\n2. Жоспар\n3. Ә нысаны\nA. Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nB. Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nC. Тас қатарларының ұзындығы мен бағыты сызылған.",
+      "en": "Comparing two mounds\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nMatch the two lists.\n1. Site A\n2. Plan\n3. Site B\nA. Long stone rows extend from a mound in Central Kazakhstan.\nB. Gold clothing ornaments came from an Issyk burial.\nC. Shows length and direction of stone rows."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Объект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.",
+      "kk": "А нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.",
+      "en": "Site A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows."
+    }
+  },
+  {
+    "id": "practice-history-source12-6-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nУстановите соответствие.\n1. Объект Б\n2. Каталог\n3. План\nA. Записаны масса и форма каждого украшения.\nB. Показаны длина и направление каменных рядов.\nC. В сакском погребении у Иссыка найдены золотые украшения одежды.",
+      "kk": "Екі қорғанды салыстыру\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nСәйкестікті анықтаңыз.\n1. Ә нысаны\n2. Каталог\n3. Жоспар\nA. Әр әшекейдің салмағы мен пішіні жазылған.\nB. Тас қатарларының ұзындығы мен бағыты сызылған.\nC. Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.",
+      "en": "Comparing two mounds\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nMatch the two lists.\n1. Site B\n2. Catalogue\n3. Plan\nA. Lists weight and shape of each ornament.\nB. Shows length and direction of stone rows.\nC. Gold clothing ornaments came from an Issyk burial."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Объект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.",
+      "kk": "Ә нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.",
+      "en": "Site B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament."
+    }
+  },
+  {
+    "id": "practice-history-source12-6-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nУстановите соответствие.\n1. План\n2. Объект А\n3. Каталог\nA. Показаны длина и направление каменных рядов.\nB. Записаны масса и форма каждого украшения.\nC. В Центральном Казахстане от насыпи отходят длинные ряды камней.",
+      "kk": "Екі қорғанды салыстыру\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nСәйкестікті анықтаңыз.\n1. Жоспар\n2. А нысаны\n3. Каталог\nA. Тас қатарларының ұзындығы мен бағыты сызылған.\nB. Әр әшекейдің салмағы мен пішіні жазылған.\nC. Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.",
+      "en": "Comparing two mounds\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nMatch the two lists.\n1. Plan\n2. Site A\n3. Catalogue\nA. Shows length and direction of stone rows.\nB. Lists weight and shape of each ornament.\nC. Long stone rows extend from a mound in Central Kazakhstan."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "План — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.",
+      "kk": "Жоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.",
+      "en": "Plan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nSite A — Long stone rows extend from a mound in Central Kazakhstan."
+    }
+  },
+  {
+    "id": "practice-history-source12-6-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nУстановите соответствие.\n1. Каталог\n2. Объект Б\n3. Объект А\nA. В Центральном Казахстане от насыпи отходят длинные ряды камней.\nB. В сакском погребении у Иссыка найдены золотые украшения одежды.\nC. Записаны масса и форма каждого украшения.",
+      "kk": "Екі қорғанды салыстыру\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nСәйкестікті анықтаңыз.\n1. Каталог\n2. Ә нысаны\n3. А нысаны\nA. Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nB. Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nC. Әр әшекейдің салмағы мен пішіні жазылған.",
+      "en": "Comparing two mounds\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nMatch the two lists.\n1. Catalogue\n2. Site B\n3. Site A\nA. Long stone rows extend from a mound in Central Kazakhstan.\nB. Gold clothing ornaments came from an Issyk burial.\nC. Lists weight and shape of each ornament."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Каталог — Записаны масса и форма каждого украшения.\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.",
+      "kk": "Каталог — Әр әшекейдің салмағы мен пішіні жазылған.\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.",
+      "en": "Catalogue — Lists weight and shape of each ornament.\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial."
+    }
+  },
+  {
+    "id": "practice-history-source12-6-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nВ какой строке нарушено соответствие?\n1. Объект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\n2. План — Показаны длина и направление каменных рядов.\n3. Каталог — Записаны масса и форма каждого украшения.\n4. Объект А — Показаны длина и направление каменных рядов.",
+      "kk": "Екі қорғанды салыстыру\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nҚай жолдағы сәйкестік қате?\n1. Ә нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\n2. Жоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\n3. Каталог — Әр әшекейдің салмағы мен пішіні жазылған.\n4. А нысаны — Тас қатарларының ұзындығы мен бағыты сызылған.",
+      "en": "Comparing two mounds\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nWhich entry is mismatched?\n1. Site B — Gold clothing ornaments came from an Issyk burial.\n2. Plan — Shows length and direction of stone rows.\n3. Catalogue — Lists weight and shape of each ornament.\n4. Site A — Shows length and direction of stone rows."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Объект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nПлан — Показаны длина и направление каменных рядов.",
+      "kk": "А нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.",
+      "en": "Site A — Long stone rows extend from a mound in Central Kazakhstan.\nPlan — Shows length and direction of stone rows."
+    }
+  },
+  {
+    "id": "practice-history-source12-6-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nВ какой строке нарушено соответствие?\n1. Объект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\n2. Объект Б — Записаны масса и форма каждого украшения.\n3. Каталог — Записаны масса и форма каждого украшения.\n4. План — Показаны длина и направление каменных рядов.",
+      "kk": "Екі қорғанды салыстыру\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nҚай жолдағы сәйкестік қате?\n1. А нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\n2. Ә нысаны — Әр әшекейдің салмағы мен пішіні жазылған.\n3. Каталог — Әр әшекейдің салмағы мен пішіні жазылған.\n4. Жоспар — Тас қатарларының ұзындығы мен бағыты сызылған.",
+      "en": "Comparing two mounds\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nWhich entry is mismatched?\n1. Site A — Long stone rows extend from a mound in Central Kazakhstan.\n2. Site B — Lists weight and shape of each ornament.\n3. Catalogue — Lists weight and shape of each ornament.\n4. Plan — Shows length and direction of stone rows."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Объект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nКаталог — Записаны масса и форма каждого украшения.",
+      "kk": "Ә нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.",
+      "en": "Site B — Gold clothing ornaments came from an Issyk burial.\nCatalogue — Lists weight and shape of each ornament."
+    }
+  },
+  {
+    "id": "practice-history-source12-6-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nВ какой строке нарушено соответствие?\n1. План — В Центральном Казахстане от насыпи отходят длинные ряды камней.\n2. Каталог — Записаны масса и форма каждого украшения.\n3. Объект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\n4. Объект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.",
+      "kk": "Екі қорғанды салыстыру\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nҚай жолдағы сәйкестік қате?\n1. Жоспар — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\n2. Каталог — Әр әшекейдің салмағы мен пішіні жазылған.\n3. Ә нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\n4. А нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.",
+      "en": "Comparing two mounds\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nWhich entry is mismatched?\n1. Plan — Long stone rows extend from a mound in Central Kazakhstan.\n2. Catalogue — Lists weight and shape of each ornament.\n3. Site B — Gold clothing ornaments came from an Issyk burial.\n4. Site A — Long stone rows extend from a mound in Central Kazakhstan."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "План — Показаны длина и направление каменных рядов.\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.",
+      "kk": "Жоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.",
+      "en": "Plan — Shows length and direction of stone rows.\nSite A — Long stone rows extend from a mound in Central Kazakhstan."
+    }
+  },
+  {
+    "id": "practice-history-source12-6-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов\nОбъект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.\nВ какой строке нарушено соответствие?\n1. Объект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\n2. План — Показаны длина и направление каменных рядов.\n3. Каталог — В сакском погребении у Иссыка найдены золотые украшения одежды.\n4. Объект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.",
+      "kk": "Екі қорғанды салыстыру\nА нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.\nҚай жолдағы сәйкестік қате?\n1. Ә нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\n2. Жоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\n3. Каталог — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\n4. А нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.",
+      "en": "Comparing two mounds\nSite A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament.\nWhich entry is mismatched?\n1. Site B — Gold clothing ornaments came from an Issyk burial.\n2. Plan — Shows length and direction of stone rows.\n3. Catalogue — Gold clothing ornaments came from an Issyk burial.\n4. Site A — Long stone rows extend from a mound in Central Kazakhstan."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Каталог — Записаны масса и форма каждого украшения.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.",
+      "kk": "Каталог — Әр әшекейдің салмағы мен пішіні жазылған.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.",
+      "en": "Catalogue — Lists weight and shape of each ornament.\nSite B — Gold clothing ornaments came from an Issyk burial."
+    }
+  }
+]

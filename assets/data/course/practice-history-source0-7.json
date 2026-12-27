@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source0-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сборка орудия мезолита\nК какой позиции относится описание?\nДелают из дерева или кости.",
+      "kk": "Мезолит құралын құрастыру\nСипаттама қай атауға сәйкес келеді?\nАғаштан не сүйектен жасалады.",
+      "en": "Mesolithic tool assembly\nWhich entry fits the description?\nMade of wood or bone."
+    },
+    "options": [
+      {
+        "ru": "Составной нож",
+        "kk": "Құрама пышақ",
+        "en": "Composite knife"
+      },
+      {
+        "ru": "Паз",
+        "kk": "Ойық",
+        "en": "Groove"
+      },
+      {
+        "ru": "Рукоять",
+        "kk": "Сап",
+        "en": "Handle"
+      },
+      {
+        "ru": "Микролит",
+        "kk": "Микролит",
+        "en": "Microlith"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Рукоять — Делают из дерева или кости.",
+      "kk": "Сап — Ағаштан не сүйектен жасалады.",
+      "en": "Handle — Made of wood or bone."
+    }
+  },
+  {
+    "id": "practice-history-source0-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сборка орудия мезолита\nК какой позиции относится описание?\nПрорезается вдоль рукояти.",
+      "kk": "Мезолит құралын құрастыру\nСипаттама қай атауға сәйкес келеді?\nСаптың бойымен тілінеді.",
+      "en": "Mesolithic tool assembly\nWhich entry fits the description?\nCut along the handle."
+    },
+    "options": [
+      {
+        "ru": "Рукоять",
+        "kk": "Сап",
+        "en": "Handle"
+      },
+      {
+        "ru": "Микролит",
+        "kk": "Микролит",
+        "en": "Microlith"
+      },
+      {
+        "ru": "Паз",
+        "kk": "Ойық",
+        "en": "Groove"
+      },
+      {
+        "ru": "Составной нож",
+        "kk": "Құрама пышақ",
+        "en": "Composite knife"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Паз — Прорезается вдоль рукояти.",
+      "kk": "Ойық — Саптың бойымен тілінеді.",
+      "en": "Groove — Cut along the handle."
+    }
+  },
+  {
+    "id": "practice-history-source0-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сборка орудия мезолита\nК какой позиции относится описание?\nМаленькую каменную пластину вставляют в паз.",
+      "kk": "Мезолит құралын құрастыру\nСипаттама қай атауға сәйкес келеді?\nҰсақ тас қалақша ойыққа салынады.",
+      "en": "Mesolithic tool assembly\nWhich entry fits the description?\nA small stone blade fits in the groove."
+    },
+    "options": [
+      {
+        "ru": "Паз",
+        "kk": "Ойық",
+        "en": "Groove"
+      },
+      {
+        "ru": "Составной нож",
+        "kk": "Құрама пышақ",
+        "en": "Composite knife"
+      },
+      {
+        "ru": "Микролит",
+        "kk": "Микролит",
+        "en": "Microlith"
+      },
+      {
+        "ru": "Рукоять",
+        "kk": "Сап",
+        "en": "Handle"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Микролит — Маленькую каменную пластину вставляют в паз.",
+      "kk": "Микролит — Ұсақ тас қалақша ойыққа салынады.",
+      "en": "Microlith — A small stone blade fits in the groove."
+    }
+  },
+  {
+    "id": "practice-history-source0-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сборка орудия мезолита\nК какой позиции относится описание?\nНесколько деталей образуют общее лезвие.",
+      "kk": "Мезолит құралын құрастыру\nСипаттама қай атауға сәйкес келеді?\nБірнеше бөлшек тұтас жүз құрайды.",
+      "en": "Mesolithic tool assembly\nWhich entry fits the description?\nParts form one cutting edge."
+    },
+    "options": [
+      {
+        "ru": "Микролит",
+        "kk": "Микролит",
+        "en": "Microlith"
+      },
+      {
+        "ru": "Рукоять",
+        "kk": "Сап",
+        "en": "Handle"
+      },
+      {
+        "ru": "Составной нож",
+        "kk": "Құрама пышақ",
+        "en": "Composite knife"
+      },
+      {
+        "ru": "Паз",
+        "kk": "Ойық",
+        "en": "Groove"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Составной нож — Несколько деталей образуют общее лезвие.",
+      "kk": "Құрама пышақ — Бірнеше бөлшек тұтас жүз құрайды.",
+      "en": "Composite knife — Parts form one cutting edge."
+    }
+  },
+  {
+    "id": "practice-history-source0-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сборка орудия мезолита\nУстановите соответствие.\n1. Рукоять\n2. Микролит\n3. Паз\nA. Делают из дерева или кости.\nB. Маленькую каменную пластину вставляют в паз.\nC. Прорезается вдоль рукояти.",
+      "kk": "Мезолит құралын құрастыру\nСәйкестікті анықтаңыз.\n1. Сап\n2. Микролит\n3. Ойық\nA. Ағаштан не сүйектен жасалады.\nB. Ұсақ тас қалақша ойыққа салынады.\nC. Саптың бойымен тілінеді.",
+      "en": "Mesolithic tool assembly\nMatch the two lists.\n1. Handle\n2. Microlith\n3. Groove\nA. Made of wood or bone.\nB. A small stone blade fits in the groove.\nC. Cut along the handle."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Рукоять — Делают из дерева или кости.\nПаз — Прорезается вдоль рукояти.\nМикролит — Маленькую каменную пластину вставляют в паз.",
+      "kk": "Сап — Ағаштан не сүйектен жасалады.\nОйық — Саптың бойымен тілінеді.\nМикролит — Ұсақ тас қалақша ойыққа салынады.",
+      "en": "Handle — Made of wood or bone.\nGroove — Cut along the handle.\nMicrolith — A small stone blade fits in the groove."
+    }
+  },
+  {
+    "id": "practice-history-source0-7-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сборка орудия мезолита\nУстановите соответствие.\n1. Паз\n2. Составной нож\n3. Микролит\nA. Маленькую каменную пластину вставляют в паз.\nB. Прорезается вдоль рукояти.\nC. Несколько деталей образуют общее лезвие.",
+      "kk": "Мезолит құралын құрастыру\nСәйкестікті анықтаңыз.\n1. Ойық\n2. Құрама пышақ\n3. Микролит\nA. Ұсақ тас қалақша ойыққа салынады.\nB. Саптың бойымен тілінеді.\nC. Бірнеше бөлшек тұтас жүз құрайды.",
+      "en": "Mesolithic tool assembly\nMatch the two lists.\n1. Groove\n2. Composite knife\n3. Microlith\nA. A small stone blade fits in the groove.\nB. Cut along the handle.\nC. Parts form one cutting edge."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Паз — Прорезается вдоль рукояти.\nМикролит — Маленькую каменную пластину вставляют в паз.\nСоставной нож — Несколько деталей образуют общее лезвие.",
+      "kk": "Ойық — Саптың бойымен тілінеді.\nМикролит — Ұсақ тас қалақша ойыққа салынады.\nҚұрама пышақ — Бірнеше бөлшек тұтас жүз құрайды.",
+      "en": "Groove — Cut along the handle.\nMicrolith — A small stone blade fits in the groove.\nComposite knife — Parts form one cutting edge."
+    }
+  },
+  {
+    "id": "practice-history-source0-7-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сборка орудия мезолита\nУстановите соответствие.\n1. Микролит\n2. Рукоять\n3. Составной нож\nA. Маленькую каменную пластину вставляют в паз.\nB. Делают из дерева или кости.\nC. Несколько деталей образуют общее лезвие.",
+      "kk": "Мезолит құралын құрастыру\nСәйкестікті анықтаңыз.\n1. Микролит\n2. Сап\n3. Құрама пышақ\nA. Ұсақ тас қалақша ойыққа салынады.\nB. Ағаштан не сүйектен жасалады.\nC. Бірнеше бөлшек тұтас жүз құрайды.",
+      "en": "Mesolithic tool assembly\nMatch the two lists.\n1. Microlith\n2. Handle\n3. Composite knife\nA. A small stone blade fits in the groove.\nB. Made of wood or bone.\nC. Parts form one cutting edge."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Микролит — Маленькую каменную пластину вставляют в паз.\nСоставной нож — Несколько деталей образуют общее лезвие.\nРукоять — Делают из дерева или кости.",
+      "kk": "Микролит — Ұсақ тас қалақша ойыққа салынады.\nҚұрама пышақ — Бірнеше бөлшек тұтас жүз құрайды.\nСап — Ағаштан не сүйектен жасалады.",
+      "en": "Microlith — A small stone blade fits in the groove.\nComposite knife — Parts form one cutting edge.\nHandle — Made of wood or bone."
+    }
+  },
+  {
+    "id": "practice-history-source0-7-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сборка орудия мезолита\nУстановите соответствие.\n1. Составной нож\n2. Паз\n3. Рукоять\nA. Несколько деталей образуют общее лезвие.\nB. Делают из дерева или кости.\nC. Прорезается вдоль рукояти.",
+      "kk": "Мезолит құралын құрастыру\nСәйкестікті анықтаңыз.\n1. Құрама пышақ\n2. Ойық\n3. Сап\nA. Бірнеше бөлшек тұтас жүз құрайды.\nB. Ағаштан не сүйектен жасалады.\nC. Саптың бойымен тілінеді.",
+      "en": "Mesolithic tool assembly\nMatch the two lists.\n1. Composite knife\n2. Groove\n3. Handle\nA. Parts form one cutting edge.\nB. Made of wood or bone.\nC. Cut along the handle."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Составной нож — Несколько деталей образуют общее лезвие.\nРукоять — Делают из дерева или кости.\nПаз — Прорезается вдоль рукояти.",
+      "kk": "Құрама пышақ — Бірнеше бөлшек тұтас жүз құрайды.\nСап — Ағаштан не сүйектен жасалады.\nОйық — Саптың бойымен тілінеді.",
+      "en": "Composite knife — Parts form one cutting edge.\nHandle — Made of wood or bone.\nGroove — Cut along the handle."
+    }
+  },
+  {
+    "id": "practice-history-source0-7-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сборка орудия мезолита\nВ какой строке нарушено соответствие?\n1. Рукоять — Маленькую каменную пластину вставляют в паз.\n2. Микролит — Маленькую каменную пластину вставляют в паз.\n3. Составной нож — Несколько деталей образуют общее лезвие.\n4. Паз — Прорезается вдоль рукояти.",
+      "kk": "Мезолит құралын құрастыру\nҚай жолдағы сәйкестік қате?\n1. Сап — Ұсақ тас қалақша ойыққа салынады.\n2. Микролит — Ұсақ тас қалақша ойыққа салынады.\n3. Құрама пышақ — Бірнеше бөлшек тұтас жүз құрайды.\n4. Ойық — Саптың бойымен тілінеді.",
+      "en": "Mesolithic tool assembly\nWhich entry is mismatched?\n1. Handle — A small stone blade fits in the groove.\n2. Microlith — A small stone blade fits in the groove.\n3. Composite knife — Parts form one cutting edge.\n4. Groove — Cut along the handle."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Рукоять — Делают из дерева или кости.\nМикролит — Маленькую каменную пластину вставляют в паз.",
+      "kk": "Сап — Ағаштан не сүйектен жасалады.\nМикролит — Ұсақ тас қалақша ойыққа салынады.",
+      "en": "Handle — Made of wood or bone.\nMicrolith — A small stone blade fits in the groove."
+    }
+  },
+  {
+    "id": "practice-history-source0-7-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сборка орудия мезолита\nВ какой строке нарушено соответствие?\n1. Рукоять — Делают из дерева или кости.\n2. Микролит — Маленькую каменную пластину вставляют в паз.\n3. Паз — Несколько деталей образуют общее лезвие.\n4. Составной нож — Несколько деталей образуют общее лезвие.",
+      "kk": "Мезолит құралын құрастыру\nҚай жолдағы сәйкестік қате?\n1. Сап — Ағаштан не сүйектен жасалады.\n2. Микролит — Ұсақ тас қалақша ойыққа салынады.\n3. Ойық — Бірнеше бөлшек тұтас жүз құрайды.\n4. Құрама пышақ — Бірнеше бөлшек тұтас жүз құрайды.",
+      "en": "Mesolithic tool assembly\nWhich entry is mismatched?\n1. Handle — Made of wood or bone.\n2. Microlith — A small stone blade fits in the groove.\n3. Groove — Parts form one cutting edge.\n4. Composite knife — Parts form one cutting edge."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Паз — Прорезается вдоль рукояти.\nСоставной нож — Несколько деталей образуют общее лезвие.",
+      "kk": "Ойық — Саптың бойымен тілінеді.\nҚұрама пышақ — Бірнеше бөлшек тұтас жүз құрайды.",
+      "en": "Groove — Cut along the handle.\nComposite knife — Parts form one cutting edge."
+    }
+  },
+  {
+    "id": "practice-history-source0-7-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сборка орудия мезолита\nВ какой строке нарушено соответствие?\n1. Паз — Прорезается вдоль рукояти.\n2. Микролит — Делают из дерева или кости.\n3. Рукоять — Делают из дерева или кости.\n4. Составной нож — Несколько деталей образуют общее лезвие.",
+      "kk": "Мезолит құралын құрастыру\nҚай жолдағы сәйкестік қате?\n1. Ойық — Саптың бойымен тілінеді.\n2. Микролит — Ағаштан не сүйектен жасалады.\n3. Сап — Ағаштан не сүйектен жасалады.\n4. Құрама пышақ — Бірнеше бөлшек тұтас жүз құрайды.",
+      "en": "Mesolithic tool assembly\nWhich entry is mismatched?\n1. Groove — Cut along the handle.\n2. Microlith — Made of wood or bone.\n3. Handle — Made of wood or bone.\n4. Composite knife — Parts form one cutting edge."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Микролит — Маленькую каменную пластину вставляют в паз.\nРукоять — Делают из дерева или кости.",
+      "kk": "Микролит — Ұсақ тас қалақша ойыққа салынады.\nСап — Ағаштан не сүйектен жасалады.",
+      "en": "Microlith — A small stone blade fits in the groove.\nHandle — Made of wood or bone."
+    }
+  },
+  {
+    "id": "practice-history-source0-7-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сборка орудия мезолита\nВ какой строке нарушено соответствие?\n1. Составной нож — Прорезается вдоль рукояти.\n2. Рукоять — Делают из дерева или кости.\n3. Паз — Прорезается вдоль рукояти.\n4. Микролит — Маленькую каменную пластину вставляют в паз.",
+      "kk": "Мезолит құралын құрастыру\nҚай жолдағы сәйкестік қате?\n1. Құрама пышақ — Саптың бойымен тілінеді.\n2. Сап — Ағаштан не сүйектен жасалады.\n3. Ойық — Саптың бойымен тілінеді.\n4. Микролит — Ұсақ тас қалақша ойыққа салынады.",
+      "en": "Mesolithic tool assembly\nWhich entry is mismatched?\n1. Composite knife — Cut along the handle.\n2. Handle — Made of wood or bone.\n3. Groove — Cut along the handle.\n4. Microlith — A small stone blade fits in the groove."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Составной нож — Несколько деталей образуют общее лезвие.\nПаз — Прорезается вдоль рукояти.",
+      "kk": "Құрама пышақ — Бірнеше бөлшек тұтас жүз құрайды.\nОйық — Саптың бойымен тілінеді.",
+      "en": "Composite knife — Parts form one cutting edge.\nGroove — Cut along the handle."
+    }
+  }
+]

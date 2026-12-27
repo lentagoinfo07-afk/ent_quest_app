@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept0-8-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Керей и Жанибек\n2. Касым-хан\n3. Жангир-хан\nA. предводитель казахского отряда при Орбулаке\nB. правитель, с которым связан «Қасқа жол»\nC. основатели Казахского ханства",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Керей мен Жәнібек\n2. Қасым хан\n3. Жәңгір хан\nA. Орбұлақта қазақ жасағын басқарған қолбасшы\nB. «Қасқа жол» заңдарымен белгілі билеуші\nC. Қазақ хандығының негізін қалаушылар",
+      "en": "Match the two lists.\n1. Kerei and Zhanibek\n2. Kassym Khan\n3. Zhangir Khan\nA. leader of the Kazakh force at Orbulak\nB. ruler associated with the Bright Path code\nC. founders of the Kazakh Khanate"
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Керей и Жанибек — основатели Казахского ханства\nКасым-хан — правитель, с которым связан «Қасқа жол»\nЖангир-хан — предводитель казахского отряда при Орбулаке",
+      "kk": "Керей мен Жәнібек — Қазақ хандығының негізін қалаушылар\nҚасым хан — «Қасқа жол» заңдарымен белгілі билеуші\nЖәңгір хан — Орбұлақта қазақ жасағын басқарған қолбасшы",
+      "en": "Kerei and Zhanibek — founders of the Kazakh Khanate\nKassym Khan — ruler associated with the Bright Path code\nZhangir Khan — leader of the Kazakh force at Orbulak"
+    }
+  },
+  {
+    "id": "practice-history-concept0-8-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Касым-хан\n2. Тауке-хан\n3. Кенесары Касымов\nA. правитель, с которым связан «Қасқа жол»\nB. руководитель восстания 1837–1847 годов\nC. правитель, с которым связывают «Жеті жарғы»",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Қасым хан\n2. Тәуке хан\n3. Кенесары Қасымұлы\nA. «Қасқа жол» заңдарымен белгілі билеуші\nB. 1837–1847 жылдардағы көтеріліс басшысы\nC. «Жеті жарғы» қабылданған кездегі билеуші",
+      "en": "Match the two lists.\n1. Kassym Khan\n2. Tauke Khan\n3. Kenesary Kasymuly\nA. ruler associated with the Bright Path code\nB. leader of the uprising of 1837–1847\nC. ruler associated with the Seven Charters"
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Касым-хан — правитель, с которым связан «Қасқа жол»\nТауке-хан — правитель, с которым связывают «Жеті жарғы»\nКенесары Касымов — руководитель восстания 1837–1847 годов",
+      "kk": "Қасым хан — «Қасқа жол» заңдарымен белгілі билеуші\nТәуке хан — «Жеті жарғы» қабылданған кездегі билеуші\nКенесары Қасымұлы — 1837–1847 жылдардағы көтеріліс басшысы",
+      "en": "Kassym Khan — ruler associated with the Bright Path code\nTauke Khan — ruler associated with the Seven Charters\nKenesary Kasymuly — leader of the uprising of 1837–1847"
+    }
+  },
+  {
+    "id": "practice-history-concept0-8-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Тауке-хан\n2. Жангир-хан\n3. Керей и Жанибек\nA. правитель, с которым связывают «Жеті жарғы»\nB. предводитель казахского отряда при Орбулаке\nC. основатели Казахского ханства",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Тәуке хан\n2. Жәңгір хан\n3. Керей мен Жәнібек\nA. «Жеті жарғы» қабылданған кездегі билеуші\nB. Орбұлақта қазақ жасағын басқарған қолбасшы\nC. Қазақ хандығының негізін қалаушылар",
+      "en": "Match the two lists.\n1. Tauke Khan\n2. Zhangir Khan\n3. Kerei and Zhanibek\nA. ruler associated with the Seven Charters\nB. leader of the Kazakh force at Orbulak\nC. founders of the Kazakh Khanate"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Тауке-хан — правитель, с которым связывают «Жеті жарғы»\nЖангир-хан — предводитель казахского отряда при Орбулаке\nКерей и Жанибек — основатели Казахского ханства",
+      "kk": "Тәуке хан — «Жеті жарғы» қабылданған кездегі билеуші\nЖәңгір хан — Орбұлақта қазақ жасағын басқарған қолбасшы\nКерей мен Жәнібек — Қазақ хандығының негізін қалаушылар",
+      "en": "Tauke Khan — ruler associated with the Seven Charters\nZhangir Khan — leader of the Kazakh force at Orbulak\nKerei and Zhanibek — founders of the Kazakh Khanate"
+    }
+  },
+  {
+    "id": "practice-history-concept0-8-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Жангир-хан\n2. Кенесары Касымов\n3. Касым-хан\nA. правитель, с которым связан «Қасқа жол»\nB. руководитель восстания 1837–1847 годов\nC. предводитель казахского отряда при Орбулаке",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Жәңгір хан\n2. Кенесары Қасымұлы\n3. Қасым хан\nA. «Қасқа жол» заңдарымен белгілі билеуші\nB. 1837–1847 жылдардағы көтеріліс басшысы\nC. Орбұлақта қазақ жасағын басқарған қолбасшы",
+      "en": "Match the two lists.\n1. Zhangir Khan\n2. Kenesary Kasymuly\n3. Kassym Khan\nA. ruler associated with the Bright Path code\nB. leader of the uprising of 1837–1847\nC. leader of the Kazakh force at Orbulak"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Жангир-хан — предводитель казахского отряда при Орбулаке\nКенесары Касымов — руководитель восстания 1837–1847 годов\nКасым-хан — правитель, с которым связан «Қасқа жол»",
+      "kk": "Жәңгір хан — Орбұлақта қазақ жасағын басқарған қолбасшы\nКенесары Қасымұлы — 1837–1847 жылдардағы көтеріліс басшысы\nҚасым хан — «Қасқа жол» заңдарымен белгілі билеуші",
+      "en": "Zhangir Khan — leader of the Kazakh force at Orbulak\nKenesary Kasymuly — leader of the uprising of 1837–1847\nKassym Khan — ruler associated with the Bright Path code"
+    }
+  },
+  {
+    "id": "practice-history-concept0-8-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Кенесары Касымов\n2. Керей и Жанибек\n3. Тауке-хан\nA. руководитель восстания 1837–1847 годов\nB. основатели Казахского ханства\nC. правитель, с которым связывают «Жеті жарғы»",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Кенесары Қасымұлы\n2. Керей мен Жәнібек\n3. Тәуке хан\nA. 1837–1847 жылдардағы көтеріліс басшысы\nB. Қазақ хандығының негізін қалаушылар\nC. «Жеті жарғы» қабылданған кездегі билеуші",
+      "en": "Match the two lists.\n1. Kenesary Kasymuly\n2. Kerei and Zhanibek\n3. Tauke Khan\nA. leader of the uprising of 1837–1847\nB. founders of the Kazakh Khanate\nC. ruler associated with the Seven Charters"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Кенесары Касымов — руководитель восстания 1837–1847 годов\nКерей и Жанибек — основатели Казахского ханства\nТауке-хан — правитель, с которым связывают «Жеті жарғы»",
+      "kk": "Кенесары Қасымұлы — 1837–1847 жылдардағы көтеріліс басшысы\nКерей мен Жәнібек — Қазақ хандығының негізін қалаушылар\nТәуке хан — «Жеті жарғы» қабылданған кездегі билеуші",
+      "en": "Kenesary Kasymuly — leader of the uprising of 1837–1847\nKerei and Zhanibek — founders of the Kazakh Khanate\nTauke Khan — ruler associated with the Seven Charters"
+    }
+  }
+]

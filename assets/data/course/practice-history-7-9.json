@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-7-9-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Начало восстания под руководством Кенесары\n2. Выступления рабочих в Темиртау\n3. Открытие первого высшего учебного заведения в Алма-Ате\n4. Восстание после июньского указа о тыловых работах",
+      "kk": "Қай оқиға ең кейін болды?\n1. Кенесары бастаған көтерілістің басталуы\n2. Теміртаудағы жұмысшылар толқуы\n3. Алматыда алғашқы жоғары оқу орнының ашылуы\n4. Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+      "en": "Which event came last?\n1. Start of the revolt led by Kenesary\n2. Workers’ unrest in Temirtau\n3. Opening of the first higher education institution in Alma-Ata\n4. Revolt after the June decree on rear labour"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1837 — Начало восстания под руководством Кенесары. 1916 — Восстание после июньского указа о тыловых работах. 1928 — Открытие первого высшего учебного заведения в Алма-Ате. 1959 — Выступления рабочих в Темиртау.",
+      "kk": "1837 — Кенесары бастаған көтерілістің басталуы. 1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс. 1928 — Алматыда алғашқы жоғары оқу орнының ашылуы. 1959 — Теміртаудағы жұмысшылар толқуы.",
+      "en": "1837 — Start of the revolt led by Kenesary. 1916 — Revolt after the June decree on rear labour. 1928 — Opening of the first higher education institution in Alma-Ata. 1959 — Workers’ unrest in Temirtau."
+    }
+  },
+  {
+    "id": "practice-history-7-9-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Перенос столицы из Кызылорды в Алма-Ату\n2. Принятие последней Конституции Казахской ССР\n3. Решение Второго Всеказахского съезда об Алаш-Орде\n4. Рождение педагога Ибрая Алтынсарина",
+      "kk": "Қай оқиға ең кейін болды?\n1. Астананың Қызылордадан Алматыға көшуі\n2. Қазақ КСР-інің соңғы Конституциясының қабылдануы\n3. Екінші жалпықазақ съезінің Алашорда туралы шешімі\n4. Ағартушы Ыбырай Алтынсариннің дүниеге келуі",
+      "en": "Which event came last?\n1. Transfer of the capital from Kyzylorda to Alma-Ata\n2. Adoption of the final constitution of the Kazakh SSR\n3. Decision on Alash Orda by the Second All-Kazakh Congress\n4. Birth of the educator Ybyrai Altynsarin"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1841 — Рождение педагога Ибрая Алтынсарина. 1917 — Решение Второго Всеказахского съезда об Алаш-Орде. 1929 — Перенос столицы из Кызылорды в Алма-Ату. 1978 — Принятие последней Конституции Казахской ССР.",
+      "kk": "1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі. 1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі. 1929 — Астананың Қызылордадан Алматыға көшуі. 1978 — Қазақ КСР-інің соңғы Конституциясының қабылдануы.",
+      "en": "1841 — Birth of the educator Ybyrai Altynsarin. 1917 — Decision on Alash Orda by the Second All-Kazakh Congress. 1929 — Transfer of the capital from Kyzylorda to Alma-Ata. 1978 — Adoption of the final constitution of the Kazakh SSR."
+    }
+  },
+  {
+    "id": "practice-history-7-9-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Выступления в Целинограде против проекта немецкой автономии\n2. Учреждение Казревкома\n3. Рождение поэта Шакарима Кудайбердыулы\n4. Получение Казахстаном статуса союзной республики",
+      "kk": "Қай оқиға ең кейін болды?\n1. Целиноградтағы неміс автономиясы жобасына қарсылық\n2. Қазревкомның құрылуы\n3. Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n4. Қазақстанның одақтас республика мәртебесін алуы",
+      "en": "Which event came last?\n1. Protests in Tselinograd against proposed German autonomy\n2. Establishment of Kazrevkom\n3. Birth of the poet Shakarim Kudaiberdiuly\n4. Kazakhstan gaining Union republic status"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1858 — Рождение поэта Шакарима Кудайбердыулы. 1919 — Учреждение Казревкома. 1936 — Получение Казахстаном статуса союзной республики. 1979 — Выступления в Целинограде против проекта немецкой автономии.",
+      "kk": "1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі. 1919 — Қазревкомның құрылуы. 1936 — Қазақстанның одақтас республика мәртебесін алуы. 1979 — Целиноградтағы неміс автономиясы жобасына қарсылық.",
+      "en": "1858 — Birth of the poet Shakarim Kudaiberdiuly. 1919 — Establishment of Kazrevkom. 1936 — Kazakhstan gaining Union republic status. 1979 — Protests in Tselinograd against proposed German autonomy."
+    }
+  },
+  {
+    "id": "practice-history-7-9-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Декабрьские выступления молодёжи в Алма-Ате\n2. Первая Конституция Казахстана в статусе союзной республики\n3. Рождение будущего лидера Алаш Алихана Букейхана\n4. Декрет об образовании автономии со столицей в Оренбурге",
+      "kk": "Қай оқиға ең кейін болды?\n1. Алматыдағы жастардың Желтоқсан көтерілісі\n2. Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n3. Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n4. Астанасы Орынбор болған автономияны құру туралы декрет",
+      "en": "Which event came last?\n1. December youth protests in Alma-Ata\n2. First constitution of Kazakhstan as a Union republic\n3. Birth of future Alash leader Alikhan Bokeikhan\n4. Decree establishing the autonomous republic centred in Orenburg"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1866 — Рождение будущего лидера Алаш Алихана Букейхана. 1920 — Декрет об образовании автономии со столицей в Оренбурге. 1937 — Первая Конституция Казахстана в статусе союзной республики. 1986 — Декабрьские выступления молодёжи в Алма-Ате.",
+      "kk": "1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі. 1920 — Астанасы Орынбор болған автономияны құру туралы декрет. 1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы. 1986 — Алматыдағы жастардың Желтоқсан көтерілісі.",
+      "en": "1866 — Birth of future Alash leader Alikhan Bokeikhan. 1920 — Decree establishing the autonomous republic centred in Orenburg. 1937 — First constitution of Kazakhstan as a Union republic. 1986 — December youth protests in Alma-Ata."
+    }
+  },
+  {
+    "id": "practice-history-7-9-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Создание республиканской Академии наук\n2. Перенос республиканской столицы из Оренбурга в Кызылорду\n3. Признание казахского языка государственным по закону о языках Казахской ССР\n4. Расшифровка древнетюркского письма Вильгельмом Томсеном",
+      "kk": "Қай оқиға ең кейін болды?\n1. Республикалық Ғылым академиясының құрылуы\n2. Республика астанасының Орынбордан Қызылордаға көшуі\n3. Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі\n4. Вильгельм Томсеннің көне түркі жазуын оқуы",
+      "en": "Which event came last?\n1. Founding of the republic’s Academy of Sciences\n2. Transfer of the capital from Orenburg to Kyzylorda\n3. Recognition of Kazakh as the state language under the Kazakh SSR language law\n4. Vilhelm Thomsen’s decipherment of the Old Turkic script"
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном. 1925 — Перенос республиканской столицы из Оренбурга в Кызылорду. 1946 — Создание республиканской Академии наук. 1989 — Признание казахского языка государственным по закону о языках Казахской ССР.",
+      "kk": "1893 — Вильгельм Томсеннің көне түркі жазуын оқуы. 1925 — Республика астанасының Орынбордан Қызылордаға көшуі. 1946 — Республикалық Ғылым академиясының құрылуы. 1989 — Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі.",
+      "en": "1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script. 1925 — Transfer of the capital from Orenburg to Kyzylorda. 1946 — Founding of the republic’s Academy of Sciences. 1989 — Recognition of Kazakh as the state language under the Kazakh SSR language law."
+    }
+  }
+]

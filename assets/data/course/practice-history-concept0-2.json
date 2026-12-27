@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept0-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Микролит\n2. Керамика\n3. Литейная форма\nA. приспособление для придания расплаву очертаний предмета\nB. миниатюрная каменная вставка в составное орудие\nC. изделия из обожжённой глины",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Микролит\n2. Керамика\n3. Құю қалыбы\nA. балқымаға бұйымның пішінін беретін жабдық\nB. құрама құралға салынатын ұсақ тас\nC. күйдірілген саздан жасалған бұйымдар",
+      "en": "Match the two lists.\n1. Microlith\n2. Ceramics\n3. Casting mould\nA. device that shapes molten metal\nB. small stone insert in a composite tool\nC. objects made of fired clay"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Микролит — миниатюрная каменная вставка в составное орудие\nКерамика — изделия из обожжённой глины\nЛитейная форма — приспособление для придания расплаву очертаний предмета",
+      "kk": "Микролит — құрама құралға салынатын ұсақ тас\nКерамика — күйдірілген саздан жасалған бұйымдар\nҚұю қалыбы — балқымаға бұйымның пішінін беретін жабдық",
+      "en": "Microlith — small stone insert in a composite tool\nCeramics — objects made of fired clay\nCasting mould — device that shapes molten metal"
+    }
+  },
+  {
+    "id": "practice-history-concept0-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Керамика\n2. Бронза\n3. Сверление\nA. сплав меди с оловом\nB. изделия из обожжённой глины\nC. получение отверстия вращением инструмента",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Керамика\n2. Қола\n3. Бұрғылау\nA. мыс пен қалайы қорытпасы\nB. күйдірілген саздан жасалған бұйымдар\nC. құралды айналдырып тесік жасау",
+      "en": "Match the two lists.\n1. Ceramics\n2. Bronze\n3. Drilling\nA. alloy of copper and tin\nB. objects made of fired clay\nC. making a hole by rotating a tool"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Керамика — изделия из обожжённой глины\nБронза — сплав меди с оловом\nСверление — получение отверстия вращением инструмента",
+      "kk": "Керамика — күйдірілген саздан жасалған бұйымдар\nҚола — мыс пен қалайы қорытпасы\nБұрғылау — құралды айналдырып тесік жасау",
+      "en": "Ceramics — objects made of fired clay\nBronze — alloy of copper and tin\nDrilling — making a hole by rotating a tool"
+    }
+  },
+  {
+    "id": "practice-history-concept0-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Бронза\n2. Литейная форма\n3. Микролит\nA. приспособление для придания расплаву очертаний предмета\nB. миниатюрная каменная вставка в составное орудие\nC. сплав меди с оловом",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Қола\n2. Құю қалыбы\n3. Микролит\nA. балқымаға бұйымның пішінін беретін жабдық\nB. құрама құралға салынатын ұсақ тас\nC. мыс пен қалайы қорытпасы",
+      "en": "Match the two lists.\n1. Bronze\n2. Casting mould\n3. Microlith\nA. device that shapes molten metal\nB. small stone insert in a composite tool\nC. alloy of copper and tin"
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Бронза — сплав меди с оловом\nЛитейная форма — приспособление для придания расплаву очертаний предмета\nМикролит — миниатюрная каменная вставка в составное орудие",
+      "kk": "Қола — мыс пен қалайы қорытпасы\nҚұю қалыбы — балқымаға бұйымның пішінін беретін жабдық\nМикролит — құрама құралға салынатын ұсақ тас",
+      "en": "Bronze — alloy of copper and tin\nCasting mould — device that shapes molten metal\nMicrolith — small stone insert in a composite tool"
+    }
+  },
+  {
+    "id": "practice-history-concept0-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Литейная форма\n2. Сверление\n3. Керамика\nA. получение отверстия вращением инструмента\nB. приспособление для придания расплаву очертаний предмета\nC. изделия из обожжённой глины",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Құю қалыбы\n2. Бұрғылау\n3. Керамика\nA. құралды айналдырып тесік жасау\nB. балқымаға бұйымның пішінін беретін жабдық\nC. күйдірілген саздан жасалған бұйымдар",
+      "en": "Match the two lists.\n1. Casting mould\n2. Drilling\n3. Ceramics\nA. making a hole by rotating a tool\nB. device that shapes molten metal\nC. objects made of fired clay"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Литейная форма — приспособление для придания расплаву очертаний предмета\nСверление — получение отверстия вращением инструмента\nКерамика — изделия из обожжённой глины",
+      "kk": "Құю қалыбы — балқымаға бұйымның пішінін беретін жабдық\nБұрғылау — құралды айналдырып тесік жасау\nКерамика — күйдірілген саздан жасалған бұйымдар",
+      "en": "Casting mould — device that shapes molten metal\nDrilling — making a hole by rotating a tool\nCeramics — objects made of fired clay"
+    }
+  },
+  {
+    "id": "practice-history-concept0-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Сверление\n2. Микролит\n3. Бронза\nA. миниатюрная каменная вставка в составное орудие\nB. сплав меди с оловом\nC. получение отверстия вращением инструмента",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Бұрғылау\n2. Микролит\n3. Қола\nA. құрама құралға салынатын ұсақ тас\nB. мыс пен қалайы қорытпасы\nC. құралды айналдырып тесік жасау",
+      "en": "Match the two lists.\n1. Drilling\n2. Microlith\n3. Bronze\nA. small stone insert in a composite tool\nB. alloy of copper and tin\nC. making a hole by rotating a tool"
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Сверление — получение отверстия вращением инструмента\nМикролит — миниатюрная каменная вставка в составное орудие\nБронза — сплав меди с оловом",
+      "kk": "Бұрғылау — құралды айналдырып тесік жасау\nМикролит — құрама құралға салынатын ұсақ тас\nҚола — мыс пен қалайы қорытпасы",
+      "en": "Drilling — making a hole by rotating a tool\nMicrolith — small stone insert in a composite tool\nBronze — alloy of copper and tin"
+    }
+  }
+]

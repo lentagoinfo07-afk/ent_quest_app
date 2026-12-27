@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-6-10-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток / Радиостудия». Какой подход первым использовали в проекте «Городской каток»?",
+      "kk": "«Қалалық мұз айдыны / Радиостудия». «Қалалық мұз айдыны» жобасында бастапқыда қай тәсіл қолданылды?",
+      "en": "«Town ice rink / Radio studio». Which approach was originally used in “Town ice rink”?"
+    },
+    "options": [
+      {
+        "ru": "световой сигнал",
+        "kk": "жарық белгісі",
+        "en": "a light signal"
+      },
+      {
+        "ru": "порядок имён на бумаге",
+        "kk": "қағаздағы есімдер реті",
+        "en": "a printed speaking order"
+      },
+      {
+        "ru": "отдельная дорожка для возврата",
+        "kk": "қайтаруға арналған бөлек жол",
+        "en": "a separate return lane"
+      },
+      {
+        "ru": "объявление по громкой связи",
+        "kk": "дауыс зорайтқыштағы хабарландыру",
+        "en": "a loudspeaker announcement"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Раньше — объявление по громкой связи. Теперь — отдельная дорожка для возврата.",
+      "kk": "Бұрын — дауыс зорайтқыштағы хабарландыру. Қазір — қайтаруға арналған бөлек жол.",
+      "en": "Before — a loudspeaker announcement. Now — a separate return lane."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток / Радиостудия",
+        "kk": "Қалалық мұз айдыны / Радиостудия",
+        "en": "Town ice rink / Radio studio"
+      },
+      "body": {
+        "ru": "На выставке школьных проектов мне дали две наклейки. Зелёную просили приклеить рядом с самым убедительным доказательством, синюю — рядом с вопросом, который стоит изучить дальше. Я сразу потянулся к самой яркой диаграмме. Но соседка по очереди попросила прочитать мелкую подпись под ней. Я убрал наклейки в карман и пошёл искать авторов.\n\n«Городской каток». Новички возвращали коньки на стойку выдачи и задерживали очередь. В графе «Было» значится «объявление по громкой связи», а в графе «Стало» — «отдельная дорожка для возврата». Команда вела учёт по показателю «возвраты не на ту стойку». Число случаев за первую неделю — 16, за вторую — 7. На полях есть ещё одна пометка. Вторая группа состояла в основном из постоянных посетителей.\n\n«Радиостудия». Во время записи ведущие иногда начинали говорить одновременно. Здесь предложили сразу два решения. Первое — порядок имён на бумаге. Второе — световой сигнал. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Мектеп жобаларының көрмесінде маған екі жапсырма берді. Жасылын ең нанымды дәлелдің қасына, көгін әрі қарай зерттеуге тұрарлық сұрақтың қасына жапсыру керек еді. Мен ең жарқын диаграммаға қол создым. Бірақ кезектегі көршім оның астындағы ұсақ жазуды оқуды өтінді. Жапсырмаларды қалтама салып, авторларды іздеп кеттім.\n\n«Қалалық мұз айдыны». Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. «Бұрын» деген бағанда «дауыс зорайтқыштағы хабарландыру», ал «Қазір» деген бағанда «қайтаруға арналған бөлек жол» деп жазылған. Топ «қате орынға қайтару» деген көрсеткішті есепке алған. Алғашқы аптада 16 жағдай, келесі аптада 7 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші топта тұрақты келушілер басым болды.\n\n«Радиостудия». Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаздағы есімдер реті. Екіншісі — жарық белгісі. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the school exhibition I received two stickers. Green was for the strongest evidence and blue for a question worth exploring further. I reached for the brightest chart. Then someone in the queue asked me to read the small print underneath. I put the stickers in my pocket and went looking for the authors.\n\n“Town ice rink”. Beginners returned skates to the collection desk and held up the queue. The original approach was “a loudspeaker announcement”. Its replacement was “a separate return lane”. The team tracked the indicator “returns to the wrong desk”. They counted 16 cases in the first week and 7 in the next. One further note appears in the margin. Most members of the second group were regular visitors.\n\n“Radio studio”. Presenters sometimes started speaking at the same time during recording. Two solutions were proposed. The first was a printed speaking order. The second was a light signal. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-6-10-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток / Радиостудия». Сколько случаев зафиксировали во вторую неделю?",
+      "kk": "«Қалалық мұз айдыны / Радиостудия». Екінші аптада қанша жағдай тіркелді?",
+      "en": "«Town ice rink / Radio studio». How many cases were recorded in week two?"
+    },
+    "options": [
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "16",
+        "kk": "16",
+        "en": "16"
+      },
+      {
+        "ru": "23",
+        "kk": "23",
+        "en": "23"
+      },
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 16 / 7 / 8",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 16 / 7 / 8",
+      "en": "First week / second week / comments — 16 / 7 / 8"
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток / Радиостудия",
+        "kk": "Қалалық мұз айдыны / Радиостудия",
+        "en": "Town ice rink / Radio studio"
+      },
+      "body": {
+        "ru": "На выставке школьных проектов мне дали две наклейки. Зелёную просили приклеить рядом с самым убедительным доказательством, синюю — рядом с вопросом, который стоит изучить дальше. Я сразу потянулся к самой яркой диаграмме. Но соседка по очереди попросила прочитать мелкую подпись под ней. Я убрал наклейки в карман и пошёл искать авторов.\n\n«Городской каток». Новички возвращали коньки на стойку выдачи и задерживали очередь. В графе «Было» значится «объявление по громкой связи», а в графе «Стало» — «отдельная дорожка для возврата». Команда вела учёт по показателю «возвраты не на ту стойку». Число случаев за первую неделю — 16, за вторую — 7. На полях есть ещё одна пометка. Вторая группа состояла в основном из постоянных посетителей.\n\n«Радиостудия». Во время записи ведущие иногда начинали говорить одновременно. Здесь предложили сразу два решения. Первое — порядок имён на бумаге. Второе — световой сигнал. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Мектеп жобаларының көрмесінде маған екі жапсырма берді. Жасылын ең нанымды дәлелдің қасына, көгін әрі қарай зерттеуге тұрарлық сұрақтың қасына жапсыру керек еді. Мен ең жарқын диаграммаға қол создым. Бірақ кезектегі көршім оның астындағы ұсақ жазуды оқуды өтінді. Жапсырмаларды қалтама салып, авторларды іздеп кеттім.\n\n«Қалалық мұз айдыны». Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. «Бұрын» деген бағанда «дауыс зорайтқыштағы хабарландыру», ал «Қазір» деген бағанда «қайтаруға арналған бөлек жол» деп жазылған. Топ «қате орынға қайтару» деген көрсеткішті есепке алған. Алғашқы аптада 16 жағдай, келесі аптада 7 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші топта тұрақты келушілер басым болды.\n\n«Радиостудия». Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаздағы есімдер реті. Екіншісі — жарық белгісі. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the school exhibition I received two stickers. Green was for the strongest evidence and blue for a question worth exploring further. I reached for the brightest chart. Then someone in the queue asked me to read the small print underneath. I put the stickers in my pocket and went looking for the authors.\n\n“Town ice rink”. Beginners returned skates to the collection desk and held up the queue. The original approach was “a loudspeaker announcement”. Its replacement was “a separate return lane”. The team tracked the indicator “returns to the wrong desk”. They counted 16 cases in the first week and 7 in the next. One further note appears in the margin. Most members of the second group were regular visitors.\n\n“Radio studio”. Presenters sometimes started speaking at the same time during recording. Two solutions were proposed. The first was a printed speaking order. The second was a light signal. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-6-10-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток / Радиостудия». Что ещё могло повлиять на результат первой команды?",
+      "kk": "«Қалалық мұз айдыны / Радиостудия». Бірінші топтың нәтижесіне тағы не әсер етуі мүмкін?",
+      "en": "«Town ice rink / Radio studio». What else might have affected the first result?"
+    },
+    "options": [
+      {
+        "ru": "контроль преподавателя",
+        "kk": "мұғалім бақылауы",
+        "en": "teacher supervision"
+      },
+      {
+        "ru": "число ведущих",
+        "kk": "жүргізушілер саны",
+        "en": "number of presenters"
+      },
+      {
+        "ru": "число снимков",
+        "kk": "суреттер саны",
+        "en": "number of photographs"
+      },
+      {
+        "ru": "опыт посетителей",
+        "kk": "келушілер тәжірибесі",
+        "en": "visitor experience"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Пометка на полях даёт подсказку. Вторая группа состояла в основном из постоянных посетителей.",
+      "kk": "Бет шетіндегі ескертпеге назар аударыңыз. Екінші топта тұрақты келушілер басым болды.",
+      "en": "Consider the marginal note. Most members of the second group were regular visitors."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток / Радиостудия",
+        "kk": "Қалалық мұз айдыны / Радиостудия",
+        "en": "Town ice rink / Radio studio"
+      },
+      "body": {
+        "ru": "На выставке школьных проектов мне дали две наклейки. Зелёную просили приклеить рядом с самым убедительным доказательством, синюю — рядом с вопросом, который стоит изучить дальше. Я сразу потянулся к самой яркой диаграмме. Но соседка по очереди попросила прочитать мелкую подпись под ней. Я убрал наклейки в карман и пошёл искать авторов.\n\n«Городской каток». Новички возвращали коньки на стойку выдачи и задерживали очередь. В графе «Было» значится «объявление по громкой связи», а в графе «Стало» — «отдельная дорожка для возврата». Команда вела учёт по показателю «возвраты не на ту стойку». Число случаев за первую неделю — 16, за вторую — 7. На полях есть ещё одна пометка. Вторая группа состояла в основном из постоянных посетителей.\n\n«Радиостудия». Во время записи ведущие иногда начинали говорить одновременно. Здесь предложили сразу два решения. Первое — порядок имён на бумаге. Второе — световой сигнал. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Мектеп жобаларының көрмесінде маған екі жапсырма берді. Жасылын ең нанымды дәлелдің қасына, көгін әрі қарай зерттеуге тұрарлық сұрақтың қасына жапсыру керек еді. Мен ең жарқын диаграммаға қол создым. Бірақ кезектегі көршім оның астындағы ұсақ жазуды оқуды өтінді. Жапсырмаларды қалтама салып, авторларды іздеп кеттім.\n\n«Қалалық мұз айдыны». Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. «Бұрын» деген бағанда «дауыс зорайтқыштағы хабарландыру», ал «Қазір» деген бағанда «қайтаруға арналған бөлек жол» деп жазылған. Топ «қате орынға қайтару» деген көрсеткішті есепке алған. Алғашқы аптада 16 жағдай, келесі аптада 7 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші топта тұрақты келушілер басым болды.\n\n«Радиостудия». Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаздағы есімдер реті. Екіншісі — жарық белгісі. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the school exhibition I received two stickers. Green was for the strongest evidence and blue for a question worth exploring further. I reached for the brightest chart. Then someone in the queue asked me to read the small print underneath. I put the stickers in my pocket and went looking for the authors.\n\n“Town ice rink”. Beginners returned skates to the collection desk and held up the queue. The original approach was “a loudspeaker announcement”. Its replacement was “a separate return lane”. The team tracked the indicator “returns to the wrong desk”. They counted 16 cases in the first week and 7 in the next. One further note appears in the margin. Most members of the second group were regular visitors.\n\n“Radio studio”. Presenters sometimes started speaking at the same time during recording. Two solutions were proposed. The first was a printed speaking order. The second was a light signal. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-6-10-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток / Радиостудия». Почему нельзя сравнить отзывы о двух предложениях?",
+      "kk": "«Қалалық мұз айдыны / Радиостудия». Екі ұсыныс туралы пікірлерді неге салыстыруға болмайды?",
+      "en": "«Town ice rink / Radio studio». Why cannot the feedback on both proposals be compared?"
+    },
+    "options": [
+      {
+        "ru": "Опрос был анонимным",
+        "kk": "Сауалнама жасырын өтті",
+        "en": "It was anonymous"
+      },
+      {
+        "ru": "Часть ответов утеряна",
+        "kk": "Жауаптардың бір бөлігі жоғалған",
+        "en": "Some answers were lost"
+      },
+      {
+        "ru": "Оба решения уже внедрили",
+        "kk": "Екі шешім де енгізілген",
+        "en": "Both were implemented"
+      },
+      {
+        "ru": "Вторую идею не показывали опрошенным",
+        "kk": "Екінші ойды қатысушыларға көрсетпеген",
+        "en": "Respondents never saw the second idea"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Вторая идея возникла после опроса.",
+      "kk": "Екінші ұсыныс сауалнамадан кейін түскен.",
+      "en": "The second proposal came after the survey."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток / Радиостудия",
+        "kk": "Қалалық мұз айдыны / Радиостудия",
+        "en": "Town ice rink / Radio studio"
+      },
+      "body": {
+        "ru": "На выставке школьных проектов мне дали две наклейки. Зелёную просили приклеить рядом с самым убедительным доказательством, синюю — рядом с вопросом, который стоит изучить дальше. Я сразу потянулся к самой яркой диаграмме. Но соседка по очереди попросила прочитать мелкую подпись под ней. Я убрал наклейки в карман и пошёл искать авторов.\n\n«Городской каток». Новички возвращали коньки на стойку выдачи и задерживали очередь. В графе «Было» значится «объявление по громкой связи», а в графе «Стало» — «отдельная дорожка для возврата». Команда вела учёт по показателю «возвраты не на ту стойку». Число случаев за первую неделю — 16, за вторую — 7. На полях есть ещё одна пометка. Вторая группа состояла в основном из постоянных посетителей.\n\n«Радиостудия». Во время записи ведущие иногда начинали говорить одновременно. Здесь предложили сразу два решения. Первое — порядок имён на бумаге. Второе — световой сигнал. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Мектеп жобаларының көрмесінде маған екі жапсырма берді. Жасылын ең нанымды дәлелдің қасына, көгін әрі қарай зерттеуге тұрарлық сұрақтың қасына жапсыру керек еді. Мен ең жарқын диаграммаға қол создым. Бірақ кезектегі көршім оның астындағы ұсақ жазуды оқуды өтінді. Жапсырмаларды қалтама салып, авторларды іздеп кеттім.\n\n«Қалалық мұз айдыны». Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. «Бұрын» деген бағанда «дауыс зорайтқыштағы хабарландыру», ал «Қазір» деген бағанда «қайтаруға арналған бөлек жол» деп жазылған. Топ «қате орынға қайтару» деген көрсеткішті есепке алған. Алғашқы аптада 16 жағдай, келесі аптада 7 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші топта тұрақты келушілер басым болды.\n\n«Радиостудия». Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаздағы есімдер реті. Екіншісі — жарық белгісі. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the school exhibition I received two stickers. Green was for the strongest evidence and blue for a question worth exploring further. I reached for the brightest chart. Then someone in the queue asked me to read the small print underneath. I put the stickers in my pocket and went looking for the authors.\n\n“Town ice rink”. Beginners returned skates to the collection desk and held up the queue. The original approach was “a loudspeaker announcement”. Its replacement was “a separate return lane”. The team tracked the indicator “returns to the wrong desk”. They counted 16 cases in the first week and 7 in the next. One further note appears in the margin. Most members of the second group were regular visitors.\n\n“Radio studio”. Presenters sometimes started speaking at the same time during recording. Two solutions were proposed. The first was a printed speaking order. The second was a light signal. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-6-10-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Городской каток / Радиостудия». Для чего предназначалась синяя наклейка?",
+      "kk": "«Қалалық мұз айдыны / Радиостудия». Көк жапсырма неге арналған?",
+      "en": "«Town ice rink / Radio studio». What was the blue sticker for?"
+    },
+    "options": [
+      {
+        "ru": "Для исправления даты",
+        "kk": "Күнді түзету үшін",
+        "en": "To correct a date"
+      },
+      {
+        "ru": "Для выбора победителя",
+        "kk": "Жеңімпазды таңдау үшін",
+        "en": "To select a winner"
+      },
+      {
+        "ru": "Для подсчёта гостей",
+        "kk": "Қонақтарды санау үшін",
+        "en": "To count visitors"
+      },
+      {
+        "ru": "Для перспективного вопроса",
+        "kk": "Зерттеуге тұрарлық сұраққа",
+        "en": "A question worth investigating"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Цвета различали доказательство и будущий вопрос.",
+      "kk": "Түстер дәлел мен келесі сұрақты ажыратты.",
+      "en": "The colours distinguish evidence from further inquiry."
+    },
+    "context": {
+      "title": {
+        "ru": "Городской каток / Радиостудия",
+        "kk": "Қалалық мұз айдыны / Радиостудия",
+        "en": "Town ice rink / Radio studio"
+      },
+      "body": {
+        "ru": "На выставке школьных проектов мне дали две наклейки. Зелёную просили приклеить рядом с самым убедительным доказательством, синюю — рядом с вопросом, который стоит изучить дальше. Я сразу потянулся к самой яркой диаграмме. Но соседка по очереди попросила прочитать мелкую подпись под ней. Я убрал наклейки в карман и пошёл искать авторов.\n\n«Городской каток». Новички возвращали коньки на стойку выдачи и задерживали очередь. В графе «Было» значится «объявление по громкой связи», а в графе «Стало» — «отдельная дорожка для возврата». Команда вела учёт по показателю «возвраты не на ту стойку». Число случаев за первую неделю — 16, за вторую — 7. На полях есть ещё одна пометка. Вторая группа состояла в основном из постоянных посетителей.\n\n«Радиостудия». Во время записи ведущие иногда начинали говорить одновременно. Здесь предложили сразу два решения. Первое — порядок имён на бумаге. Второе — световой сигнал. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Мектеп жобаларының көрмесінде маған екі жапсырма берді. Жасылын ең нанымды дәлелдің қасына, көгін әрі қарай зерттеуге тұрарлық сұрақтың қасына жапсыру керек еді. Мен ең жарқын диаграммаға қол создым. Бірақ кезектегі көршім оның астындағы ұсақ жазуды оқуды өтінді. Жапсырмаларды қалтама салып, авторларды іздеп кеттім.\n\n«Қалалық мұз айдыны». Жаңадан келгендер конькиді беру орнына қайтарып, кезекті бөгеді. «Бұрын» деген бағанда «дауыс зорайтқыштағы хабарландыру», ал «Қазір» деген бағанда «қайтаруға арналған бөлек жол» деп жазылған. Топ «қате орынға қайтару» деген көрсеткішті есепке алған. Алғашқы аптада 16 жағдай, келесі аптада 7 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Екінші топта тұрақты келушілер басым болды.\n\n«Радиостудия». Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаздағы есімдер реті. Екіншісі — жарық белгісі. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the school exhibition I received two stickers. Green was for the strongest evidence and blue for a question worth exploring further. I reached for the brightest chart. Then someone in the queue asked me to read the small print underneath. I put the stickers in my pocket and went looking for the authors.\n\n“Town ice rink”. Beginners returned skates to the collection desk and held up the queue. The original approach was “a loudspeaker announcement”. Its replacement was “a separate return lane”. The team tracked the indicator “returns to the wrong desk”. They counted 16 cases in the first week and 7 in the next. One further note appears in the margin. Most members of the second group were regular visitors.\n\n“Radio studio”. Presenters sometimes started speaking at the same time during recording. Two solutions were proposed. The first was a printed speaking order. The second was a light signal. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

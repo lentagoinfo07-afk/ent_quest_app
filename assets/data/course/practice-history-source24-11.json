@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source24-11-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исторический паспорт мавзолея\nК какой позиции относится описание?\nСредневековое название города строительства.",
+      "kk": "Кесененің тарихи паспорты\nСипаттама қай атауға сәйкес келеді?\nҚұрылыс басталған қаланың ортағасырлық атауы.",
+      "en": "Mausoleum record\nWhich entry fits the description?\nMedieval city name."
+    },
+    "options": [
+      {
+        "ru": "Амир Тимур",
+        "kk": "Әмір Темір",
+        "en": "Timur"
+      },
+      {
+        "ru": "Ясы",
+        "kk": "Ясы",
+        "en": "Yasi"
+      },
+      {
+        "ru": "Ходжа Ахмед Ясави",
+        "kk": "Қожа Ахмет Ясауи",
+        "en": "Khoja Ahmed Yasawi"
+      },
+      {
+        "ru": "ЮНЕСКО",
+        "kk": "ЮНЕСКО",
+        "en": "UNESCO"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Ясы — Средневековое название города строительства.",
+      "kk": "Ясы — Құрылыс басталған қаланың ортағасырлық атауы.",
+      "en": "Yasi — Medieval city name."
+    }
+  },
+  {
+    "id": "practice-history-source24-11-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исторический паспорт мавзолея\nК какой позиции относится описание?\nРаспорядился начать строительство в конце XIV века.",
+      "kk": "Кесененің тарихи паспорты\nСипаттама қай атауға сәйкес келеді?\nXIV ғасырдың соңында құрылысқа бұйрық берді.",
+      "en": "Mausoleum record\nWhich entry fits the description?\nCommissioned construction in the late 14th century."
+    },
+    "options": [
+      {
+        "ru": "Ходжа Ахмед Ясави",
+        "kk": "Қожа Ахмет Ясауи",
+        "en": "Khoja Ahmed Yasawi"
+      },
+      {
+        "ru": "Амир Тимур",
+        "kk": "Әмір Темір",
+        "en": "Timur"
+      },
+      {
+        "ru": "ЮНЕСКО",
+        "kk": "ЮНЕСКО",
+        "en": "UNESCO"
+      },
+      {
+        "ru": "Ясы",
+        "kk": "Ясы",
+        "en": "Yasi"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Амир Тимур — Распорядился начать строительство в конце XIV века.",
+      "kk": "Әмір Темір — XIV ғасырдың соңында құрылысқа бұйрық берді.",
+      "en": "Timur — Commissioned construction in the late 14th century."
+    }
+  },
+  {
+    "id": "practice-history-source24-11-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исторический паспорт мавзолея\nК какой позиции относится описание?\nВ его честь возведён мавзолей.",
+      "kk": "Кесененің тарихи паспорты\nСипаттама қай атауға сәйкес келеді?\nКесене осы тұлғаның құрметіне салынды.",
+      "en": "Mausoleum record\nWhich entry fits the description?\nHonoured by the monument."
+    },
+    "options": [
+      {
+        "ru": "ЮНЕСКО",
+        "kk": "ЮНЕСКО",
+        "en": "UNESCO"
+      },
+      {
+        "ru": "Амир Тимур",
+        "kk": "Әмір Темір",
+        "en": "Timur"
+      },
+      {
+        "ru": "Ясы",
+        "kk": "Ясы",
+        "en": "Yasi"
+      },
+      {
+        "ru": "Ходжа Ахмед Ясави",
+        "kk": "Қожа Ахмет Ясауи",
+        "en": "Khoja Ahmed Yasawi"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Ходжа Ахмед Ясави — В его честь возведён мавзолей.",
+      "kk": "Қожа Ахмет Ясауи — Кесене осы тұлғаның құрметіне салынды.",
+      "en": "Khoja Ahmed Yasawi — Honoured by the monument."
+    }
+  },
+  {
+    "id": "practice-history-source24-11-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исторический паспорт мавзолея\nК какой позиции относится описание?\nВ 2003 году памятник внесён в список наследия организации.",
+      "kk": "Кесененің тарихи паспорты\nСипаттама қай атауға сәйкес келеді?\n2003 жылы нысан ұйымның мұра тізіміне енді.",
+      "en": "Mausoleum record\nWhich entry fits the description?\nThe monument entered its heritage list in 2003."
+    },
+    "options": [
+      {
+        "ru": "Амир Тимур",
+        "kk": "Әмір Темір",
+        "en": "Timur"
+      },
+      {
+        "ru": "Ходжа Ахмед Ясави",
+        "kk": "Қожа Ахмет Ясауи",
+        "en": "Khoja Ahmed Yasawi"
+      },
+      {
+        "ru": "Ясы",
+        "kk": "Ясы",
+        "en": "Yasi"
+      },
+      {
+        "ru": "ЮНЕСКО",
+        "kk": "ЮНЕСКО",
+        "en": "UNESCO"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "ЮНЕСКО — В 2003 году памятник внесён в список наследия организации.",
+      "kk": "ЮНЕСКО — 2003 жылы нысан ұйымның мұра тізіміне енді.",
+      "en": "UNESCO — The monument entered its heritage list in 2003."
+    }
+  },
+  {
+    "id": "practice-history-source24-11-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исторический паспорт мавзолея\nУстановите соответствие.\n1. Ясы\n2. Ходжа Ахмед Ясави\n3. Амир Тимур\nA. Распорядился начать строительство в конце XIV века.\nB. В его честь возведён мавзолей.\nC. Средневековое название города строительства.",
+      "kk": "Кесененің тарихи паспорты\nСәйкестікті анықтаңыз.\n1. Ясы\n2. Қожа Ахмет Ясауи\n3. Әмір Темір\nA. XIV ғасырдың соңында құрылысқа бұйрық берді.\nB. Кесене осы тұлғаның құрметіне салынды.\nC. Құрылыс басталған қаланың ортағасырлық атауы.",
+      "en": "Mausoleum record\nMatch the two lists.\n1. Yasi\n2. Khoja Ahmed Yasawi\n3. Timur\nA. Commissioned construction in the late 14th century.\nB. Honoured by the monument.\nC. Medieval city name."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Ясы — Средневековое название города строительства.\nАмир Тимур — Распорядился начать строительство в конце XIV века.\nХоджа Ахмед Ясави — В его честь возведён мавзолей.",
+      "kk": "Ясы — Құрылыс басталған қаланың ортағасырлық атауы.\nӘмір Темір — XIV ғасырдың соңында құрылысқа бұйрық берді.\nҚожа Ахмет Ясауи — Кесене осы тұлғаның құрметіне салынды.",
+      "en": "Yasi — Medieval city name.\nTimur — Commissioned construction in the late 14th century.\nKhoja Ahmed Yasawi — Honoured by the monument."
+    }
+  },
+  {
+    "id": "practice-history-source24-11-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исторический паспорт мавзолея\nУстановите соответствие.\n1. Амир Тимур\n2. ЮНЕСКО\n3. Ходжа Ахмед Ясави\nA. В его честь возведён мавзолей.\nB. Распорядился начать строительство в конце XIV века.\nC. В 2003 году памятник внесён в список наследия организации.",
+      "kk": "Кесененің тарихи паспорты\nСәйкестікті анықтаңыз.\n1. Әмір Темір\n2. ЮНЕСКО\n3. Қожа Ахмет Ясауи\nA. Кесене осы тұлғаның құрметіне салынды.\nB. XIV ғасырдың соңында құрылысқа бұйрық берді.\nC. 2003 жылы нысан ұйымның мұра тізіміне енді.",
+      "en": "Mausoleum record\nMatch the two lists.\n1. Timur\n2. UNESCO\n3. Khoja Ahmed Yasawi\nA. Honoured by the monument.\nB. Commissioned construction in the late 14th century.\nC. The monument entered its heritage list in 2003."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Амир Тимур — Распорядился начать строительство в конце XIV века.\nХоджа Ахмед Ясави — В его честь возведён мавзолей.\nЮНЕСКО — В 2003 году памятник внесён в список наследия организации.",
+      "kk": "Әмір Темір — XIV ғасырдың соңында құрылысқа бұйрық берді.\nҚожа Ахмет Ясауи — Кесене осы тұлғаның құрметіне салынды.\nЮНЕСКО — 2003 жылы нысан ұйымның мұра тізіміне енді.",
+      "en": "Timur — Commissioned construction in the late 14th century.\nKhoja Ahmed Yasawi — Honoured by the monument.\nUNESCO — The monument entered its heritage list in 2003."
+    }
+  },
+  {
+    "id": "practice-history-source24-11-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исторический паспорт мавзолея\nУстановите соответствие.\n1. Ходжа Ахмед Ясави\n2. Ясы\n3. ЮНЕСКО\nA. В 2003 году памятник внесён в список наследия организации.\nB. Средневековое название города строительства.\nC. В его честь возведён мавзолей.",
+      "kk": "Кесененің тарихи паспорты\nСәйкестікті анықтаңыз.\n1. Қожа Ахмет Ясауи\n2. Ясы\n3. ЮНЕСКО\nA. 2003 жылы нысан ұйымның мұра тізіміне енді.\nB. Құрылыс басталған қаланың ортағасырлық атауы.\nC. Кесене осы тұлғаның құрметіне салынды.",
+      "en": "Mausoleum record\nMatch the two lists.\n1. Khoja Ahmed Yasawi\n2. Yasi\n3. UNESCO\nA. The monument entered its heritage list in 2003.\nB. Medieval city name.\nC. Honoured by the monument."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Ходжа Ахмед Ясави — В его честь возведён мавзолей.\nЮНЕСКО — В 2003 году памятник внесён в список наследия организации.\nЯсы — Средневековое название города строительства.",
+      "kk": "Қожа Ахмет Ясауи — Кесене осы тұлғаның құрметіне салынды.\nЮНЕСКО — 2003 жылы нысан ұйымның мұра тізіміне енді.\nЯсы — Құрылыс басталған қаланың ортағасырлық атауы.",
+      "en": "Khoja Ahmed Yasawi — Honoured by the monument.\nUNESCO — The monument entered its heritage list in 2003.\nYasi — Medieval city name."
+    }
+  },
+  {
+    "id": "practice-history-source24-11-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исторический паспорт мавзолея\nУстановите соответствие.\n1. ЮНЕСКО\n2. Амир Тимур\n3. Ясы\nA. Распорядился начать строительство в конце XIV века.\nB. В 2003 году памятник внесён в список наследия организации.\nC. Средневековое название города строительства.",
+      "kk": "Кесененің тарихи паспорты\nСәйкестікті анықтаңыз.\n1. ЮНЕСКО\n2. Әмір Темір\n3. Ясы\nA. XIV ғасырдың соңында құрылысқа бұйрық берді.\nB. 2003 жылы нысан ұйымның мұра тізіміне енді.\nC. Құрылыс басталған қаланың ортағасырлық атауы.",
+      "en": "Mausoleum record\nMatch the two lists.\n1. UNESCO\n2. Timur\n3. Yasi\nA. Commissioned construction in the late 14th century.\nB. The monument entered its heritage list in 2003.\nC. Medieval city name."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "ЮНЕСКО — В 2003 году памятник внесён в список наследия организации.\nЯсы — Средневековое название города строительства.\nАмир Тимур — Распорядился начать строительство в конце XIV века.",
+      "kk": "ЮНЕСКО — 2003 жылы нысан ұйымның мұра тізіміне енді.\nЯсы — Құрылыс басталған қаланың ортағасырлық атауы.\nӘмір Темір — XIV ғасырдың соңында құрылысқа бұйрық берді.",
+      "en": "UNESCO — The monument entered its heritage list in 2003.\nYasi — Medieval city name.\nTimur — Commissioned construction in the late 14th century."
+    }
+  },
+  {
+    "id": "practice-history-source24-11-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исторический паспорт мавзолея\nВ какой строке нарушено соответствие?\n1. Ходжа Ахмед Ясави — В его честь возведён мавзолей.\n2. ЮНЕСКО — В 2003 году памятник внесён в список наследия организации.\n3. Ясы — В его честь возведён мавзолей.\n4. Амир Тимур — Распорядился начать строительство в конце XIV века.",
+      "kk": "Кесененің тарихи паспорты\nҚай жолдағы сәйкестік қате?\n1. Қожа Ахмет Ясауи — Кесене осы тұлғаның құрметіне салынды.\n2. ЮНЕСКО — 2003 жылы нысан ұйымның мұра тізіміне енді.\n3. Ясы — Кесене осы тұлғаның құрметіне салынды.\n4. Әмір Темір — XIV ғасырдың соңында құрылысқа бұйрық берді.",
+      "en": "Mausoleum record\nWhich entry is mismatched?\n1. Khoja Ahmed Yasawi — Honoured by the monument.\n2. UNESCO — The monument entered its heritage list in 2003.\n3. Yasi — Honoured by the monument.\n4. Timur — Commissioned construction in the late 14th century."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Ясы — Средневековое название города строительства.\nХоджа Ахмед Ясави — В его честь возведён мавзолей.",
+      "kk": "Ясы — Құрылыс басталған қаланың ортағасырлық атауы.\nҚожа Ахмет Ясауи — Кесене осы тұлғаның құрметіне салынды.",
+      "en": "Yasi — Medieval city name.\nKhoja Ahmed Yasawi — Honoured by the monument."
+    }
+  },
+  {
+    "id": "practice-history-source24-11-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исторический паспорт мавзолея\nВ какой строке нарушено соответствие?\n1. Ясы — Средневековое название города строительства.\n2. Амир Тимур — В 2003 году памятник внесён в список наследия организации.\n3. Ходжа Ахмед Ясави — В его честь возведён мавзолей.\n4. ЮНЕСКО — В 2003 году памятник внесён в список наследия организации.",
+      "kk": "Кесененің тарихи паспорты\nҚай жолдағы сәйкестік қате?\n1. Ясы — Құрылыс басталған қаланың ортағасырлық атауы.\n2. Әмір Темір — 2003 жылы нысан ұйымның мұра тізіміне енді.\n3. Қожа Ахмет Ясауи — Кесене осы тұлғаның құрметіне салынды.\n4. ЮНЕСКО — 2003 жылы нысан ұйымның мұра тізіміне енді.",
+      "en": "Mausoleum record\nWhich entry is mismatched?\n1. Yasi — Medieval city name.\n2. Timur — The monument entered its heritage list in 2003.\n3. Khoja Ahmed Yasawi — Honoured by the monument.\n4. UNESCO — The monument entered its heritage list in 2003."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Амир Тимур — Распорядился начать строительство в конце XIV века.\nЮНЕСКО — В 2003 году памятник внесён в список наследия организации.",
+      "kk": "Әмір Темір — XIV ғасырдың соңында құрылысқа бұйрық берді.\nЮНЕСКО — 2003 жылы нысан ұйымның мұра тізіміне енді.",
+      "en": "Timur — Commissioned construction in the late 14th century.\nUNESCO — The monument entered its heritage list in 2003."
+    }
+  },
+  {
+    "id": "practice-history-source24-11-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исторический паспорт мавзолея\nВ какой строке нарушено соответствие?\n1. Амир Тимур — Распорядился начать строительство в конце XIV века.\n2. ЮНЕСКО — В 2003 году памятник внесён в список наследия организации.\n3. Ясы — Средневековое название города строительства.\n4. Ходжа Ахмед Ясави — Средневековое название города строительства.",
+      "kk": "Кесененің тарихи паспорты\nҚай жолдағы сәйкестік қате?\n1. Әмір Темір — XIV ғасырдың соңында құрылысқа бұйрық берді.\n2. ЮНЕСКО — 2003 жылы нысан ұйымның мұра тізіміне енді.\n3. Ясы — Құрылыс басталған қаланың ортағасырлық атауы.\n4. Қожа Ахмет Ясауи — Құрылыс басталған қаланың ортағасырлық атауы.",
+      "en": "Mausoleum record\nWhich entry is mismatched?\n1. Timur — Commissioned construction in the late 14th century.\n2. UNESCO — The monument entered its heritage list in 2003.\n3. Yasi — Medieval city name.\n4. Khoja Ahmed Yasawi — Medieval city name."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Ходжа Ахмед Ясави — В его честь возведён мавзолей.\nЯсы — Средневековое название города строительства.",
+      "kk": "Қожа Ахмет Ясауи — Кесене осы тұлғаның құрметіне салынды.\nЯсы — Құрылыс басталған қаланың ортағасырлық атауы.",
+      "en": "Khoja Ahmed Yasawi — Honoured by the monument.\nYasi — Medieval city name."
+    }
+  },
+  {
+    "id": "practice-history-source24-11-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Исторический паспорт мавзолея\nВ какой строке нарушено соответствие?\n1. Амир Тимур — Распорядился начать строительство в конце XIV века.\n2. ЮНЕСКО — Распорядился начать строительство в конце XIV века.\n3. Ясы — Средневековое название города строительства.\n4. Ходжа Ахмед Ясави — В его честь возведён мавзолей.",
+      "kk": "Кесененің тарихи паспорты\nҚай жолдағы сәйкестік қате?\n1. Әмір Темір — XIV ғасырдың соңында құрылысқа бұйрық берді.\n2. ЮНЕСКО — XIV ғасырдың соңында құрылысқа бұйрық берді.\n3. Ясы — Құрылыс басталған қаланың ортағасырлық атауы.\n4. Қожа Ахмет Ясауи — Кесене осы тұлғаның құрметіне салынды.",
+      "en": "Mausoleum record\nWhich entry is mismatched?\n1. Timur — Commissioned construction in the late 14th century.\n2. UNESCO — Commissioned construction in the late 14th century.\n3. Yasi — Medieval city name.\n4. Khoja Ahmed Yasawi — Honoured by the monument."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "ЮНЕСКО — В 2003 году памятник внесён в список наследия организации.\nАмир Тимур — Распорядился начать строительство в конце XIV века.",
+      "kk": "ЮНЕСКО — 2003 жылы нысан ұйымның мұра тізіміне енді.\nӘмір Темір — XIV ғасырдың соңында құрылысқа бұйрық берді.",
+      "en": "UNESCO — The monument entered its heritage list in 2003.\nTimur — Commissioned construction in the late 14th century."
+    }
+  }
+]

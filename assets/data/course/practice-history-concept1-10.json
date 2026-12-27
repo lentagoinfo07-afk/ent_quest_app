@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept1-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nИбрай Алтынсарин — автор «Слов назидания»",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nЫбырай Алтынсарин — «Қара сөздердің» авторы",
+      "en": "Which replacement heading corrects this entry?\nYbyrai Altynsarin — author of the Book of Words"
+    },
+    "options": [
+      {
+        "ru": "Юрий Гагарин",
+        "kk": "Юрий Гагарин",
+        "en": "Yuri Gagarin"
+      },
+      {
+        "ru": "Алихан Букейханов",
+        "kk": "Әлихан Бөкейхан",
+        "en": "Alikhan Bokeikhan"
+      },
+      {
+        "ru": "Абай Кунанбаев",
+        "kk": "Абай Құнанбайұлы",
+        "en": "Abai Kunanbaiuly"
+      },
+      {
+        "ru": "Модэ",
+        "kk": "Мөде",
+        "en": "Modu"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Абай Кунанбаев — автор «Слов назидания»\nИбрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году",
+      "kk": "Абай Құнанбайұлы — «Қара сөздердің» авторы\nЫбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы",
+      "en": "Abai Kunanbaiuly — author of the Book of Words\nYbyrai Altynsarin — educator who opened a school in Turgai in 1864"
+    }
+  },
+  {
+    "id": "practice-history-concept1-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nАлихан Букейханов — просветитель, открывший школу в Тургае в 1864 году",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nӘлихан Бөкейхан — 1864 жылы Торғайда мектеп ашқан ағартушы",
+      "en": "Which replacement heading corrects this entry?\nAlikhan Bokeikhan — educator who opened a school in Turgai in 1864"
+    },
+    "options": [
+      {
+        "ru": "Модэ",
+        "kk": "Мөде",
+        "en": "Modu"
+      },
+      {
+        "ru": "Юрий Гагарин",
+        "kk": "Юрий Гагарин",
+        "en": "Yuri Gagarin"
+      },
+      {
+        "ru": "Ибрай Алтынсарин",
+        "kk": "Ыбырай Алтынсарин",
+        "en": "Ybyrai Altynsarin"
+      },
+      {
+        "ru": "Абай Кунанбаев",
+        "kk": "Абай Құнанбайұлы",
+        "en": "Abai Kunanbaiuly"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году\nАлихан Букейханов — председатель совета Алаш-Орда",
+      "kk": "Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы\nӘлихан Бөкейхан — Алашорда кеңесінің төрағасы",
+      "en": "Ybyrai Altynsarin — educator who opened a school in Turgai in 1864\nAlikhan Bokeikhan — chairman of the Alash Orda council"
+    }
+  },
+  {
+    "id": "practice-history-concept1-10-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nЮрий Гагарин — председатель совета Алаш-Орда",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nЮрий Гагарин — Алашорда кеңесінің төрағасы",
+      "en": "Which replacement heading corrects this entry?\nYuri Gagarin — chairman of the Alash Orda council"
+    },
+    "options": [
+      {
+        "ru": "Абай Кунанбаев",
+        "kk": "Абай Құнанбайұлы",
+        "en": "Abai Kunanbaiuly"
+      },
+      {
+        "ru": "Модэ",
+        "kk": "Мөде",
+        "en": "Modu"
+      },
+      {
+        "ru": "Алихан Букейханов",
+        "kk": "Әлихан Бөкейхан",
+        "en": "Alikhan Bokeikhan"
+      },
+      {
+        "ru": "Ибрай Алтынсарин",
+        "kk": "Ыбырай Алтынсарин",
+        "en": "Ybyrai Altynsarin"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Алихан Букейханов — председатель совета Алаш-Орда\nЮрий Гагарин — первый космонавт, стартовавший на «Востоке-1»",
+      "kk": "Әлихан Бөкейхан — Алашорда кеңесінің төрағасы\nЮрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+      "en": "Alikhan Bokeikhan — chairman of the Alash Orda council\nYuri Gagarin — first human in space aboard Vostok 1"
+    }
+  },
+  {
+    "id": "practice-history-concept1-10-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nМодэ — первый космонавт, стартовавший на «Востоке-1»",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nМөде — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+      "en": "Which replacement heading corrects this entry?\nModu — first human in space aboard Vostok 1"
+    },
+    "options": [
+      {
+        "ru": "Юрий Гагарин",
+        "kk": "Юрий Гагарин",
+        "en": "Yuri Gagarin"
+      },
+      {
+        "ru": "Абай Кунанбаев",
+        "kk": "Абай Құнанбайұлы",
+        "en": "Abai Kunanbaiuly"
+      },
+      {
+        "ru": "Ибрай Алтынсарин",
+        "kk": "Ыбырай Алтынсарин",
+        "en": "Ybyrai Altynsarin"
+      },
+      {
+        "ru": "Алихан Букейханов",
+        "kk": "Әлихан Бөкейхан",
+        "en": "Alikhan Bokeikhan"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1»\nМодэ — шаньюй, объединивший племена хунну",
+      "kk": "Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер\nМөде — ғұн тайпаларын біріктірген шаньюй",
+      "en": "Yuri Gagarin — first human in space aboard Vostok 1\nModu — chanyu who united Xiongnu tribes"
+    }
+  },
+  {
+    "id": "practice-history-concept1-10-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nАбай Кунанбаев — шаньюй, объединивший племена хунну",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nАбай Құнанбайұлы — ғұн тайпаларын біріктірген шаньюй",
+      "en": "Which replacement heading corrects this entry?\nAbai Kunanbaiuly — chanyu who united Xiongnu tribes"
+    },
+    "options": [
+      {
+        "ru": "Модэ",
+        "kk": "Мөде",
+        "en": "Modu"
+      },
+      {
+        "ru": "Ибрай Алтынсарин",
+        "kk": "Ыбырай Алтынсарин",
+        "en": "Ybyrai Altynsarin"
+      },
+      {
+        "ru": "Алихан Букейханов",
+        "kk": "Әлихан Бөкейхан",
+        "en": "Alikhan Bokeikhan"
+      },
+      {
+        "ru": "Юрий Гагарин",
+        "kk": "Юрий Гагарин",
+        "en": "Yuri Gagarin"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Модэ — шаньюй, объединивший племена хунну\nАбай Кунанбаев — автор «Слов назидания»",
+      "kk": "Мөде — ғұн тайпаларын біріктірген шаньюй\nАбай Құнанбайұлы — «Қара сөздердің» авторы",
+      "en": "Modu — chanyu who united Xiongnu tribes\nAbai Kunanbaiuly — author of the Book of Words"
+    }
+  }
+]

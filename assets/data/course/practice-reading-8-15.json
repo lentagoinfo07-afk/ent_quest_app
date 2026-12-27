@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-8-15-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Дневник · Радиостудия · медиатека». Кто первым выступил перед зрителями?",
+      "kk": "«Күнделік · Радиостудия · медиатека». Көрермен алдында бірінші кім сөйледі?",
+      "en": "«Diary · Radio studio · media library». Who spoke first?"
+    },
+    "options": [
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      },
+      {
+        "ru": "Амина",
+        "kk": "Әмина",
+        "en": "Amina"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В журнале первым стоит имя Зере.",
+      "kk": "Журналдағы бірінші есім — Зере.",
+      "en": "The log lists Zere first."
+    },
+    "context": {
+      "title": {
+        "ru": "Дневник · Радиостудия · медиатека",
+        "kk": "Күнделік · Радиостудия · медиатека",
+        "en": "Diary · Radio studio · media library"
+      },
+      "body": {
+        "ru": "Сегодня я впервые отвечаю за звук на встрече «Радиостудия». В 15:00 мы с командой проверили микрофоны. Из первого ряда поступило сообщение о неполадке. Его автор — Амина. На замену кабеля ушёл час. Зрителей впустили в 16:00. Я думал, что первым на сцену выйдет Мира, но ведущий передал слово другому участнику. Это был наш фотограф. В журнале выступлений теперь такой порядок: Зере, Мира, Дамир. Завтра я подпишу записи по журналу.",
+        "kk": "Бүгін «Радиостудия» кездесуінде дыбысқа алғаш рет мен жауап бердім. Сағат 15:00 болғанда топпен бірге микрофондарды тексердік. Алдыңғы қатардағы ақауды Әмина байқады. Сымды ауыстыруға бір сағат кетті. Сағат 16:00 болғанда көрермендерді кіргіздік. Сахнаға бірінші болып Мира шығады деп ойладым. Бірақ жүргізуші сөзді басқа қатысушыға берді. Ол біздің фотограф еді. Журналдағы рет енді мынадай: Зере, Мира, Дамир. Ертең әр дыбыс жазбасына осы журнал бойынша атау беремін.",
+        "en": "Today I managed sound for “Radio studio” for the first time. At 15:00 our team tested the microphones. Amina noticed a fault in the front row. It took an hour to replace the cable. We let the audience in at 16:00. I expected Mira to take the stage first but the host invited our photographer instead. The running order in the log now reads Zere, Mira, Damir. Tomorrow I will use the log to label the recordings."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-15-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Дневник · Радиостудия · медиатека». От кого поступило сообщение о неполадке?",
+      "kk": "«Күнделік · Радиостудия · медиатека». Ақауды кім байқады?",
+      "en": "«Diary · Radio studio · media library». Who noticed the fault?"
+    },
+    "options": [
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Амина",
+        "kk": "Әмина",
+        "en": "Amina"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "О проблеме сообщил участник по имени Амина.",
+      "kk": "Ақауды байқаған адам — Әмина.",
+      "en": "The account attributes the discovery to Amina."
+    },
+    "context": {
+      "title": {
+        "ru": "Дневник · Радиостудия · медиатека",
+        "kk": "Күнделік · Радиостудия · медиатека",
+        "en": "Diary · Radio studio · media library"
+      },
+      "body": {
+        "ru": "Сегодня я впервые отвечаю за звук на встрече «Радиостудия». В 15:00 мы с командой проверили микрофоны. Из первого ряда поступило сообщение о неполадке. Его автор — Амина. На замену кабеля ушёл час. Зрителей впустили в 16:00. Я думал, что первым на сцену выйдет Мира, но ведущий передал слово другому участнику. Это был наш фотограф. В журнале выступлений теперь такой порядок: Зере, Мира, Дамир. Завтра я подпишу записи по журналу.",
+        "kk": "Бүгін «Радиостудия» кездесуінде дыбысқа алғаш рет мен жауап бердім. Сағат 15:00 болғанда топпен бірге микрофондарды тексердік. Алдыңғы қатардағы ақауды Әмина байқады. Сымды ауыстыруға бір сағат кетті. Сағат 16:00 болғанда көрермендерді кіргіздік. Сахнаға бірінші болып Мира шығады деп ойладым. Бірақ жүргізуші сөзді басқа қатысушыға берді. Ол біздің фотограф еді. Журналдағы рет енді мынадай: Зере, Мира, Дамир. Ертең әр дыбыс жазбасына осы журнал бойынша атау беремін.",
+        "en": "Today I managed sound for “Radio studio” for the first time. At 15:00 our team tested the microphones. Amina noticed a fault in the front row. It took an hour to replace the cable. We let the audience in at 16:00. I expected Mira to take the stage first but the host invited our photographer instead. The running order in the log now reads Zere, Mira, Damir. Tomorrow I will use the log to label the recordings."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-15-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Четыре суждения о сарматском обществе». Какой фрагмент теперь звучит первым?",
+      "kk": "«Сармат қоғамы туралы төрт пайым». Енді қай үзінді бірінші естіледі?",
+      "en": "«Four claims about Sarmatians». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "II",
+        "kk": "II",
+        "en": "II"
+      },
+      {
+        "ru": "III",
+        "kk": "III",
+        "en": "III"
+      },
+      {
+        "ru": "I",
+        "kk": "I",
+        "en": "I"
+      },
+      {
+        "ru": "IV",
+        "kk": "IV",
+        "en": "IV"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Первоначальный выбор «III» заменили на «I».",
+      "kk": "Алғашқы «III» жазбасын «I» алмастырды.",
+      "en": "The initial choice “III” was replaced by “I”."
+    },
+    "context": {
+      "title": {
+        "kk": "Сармат қоғамы туралы төрт пайым",
+        "ru": "Четыре суждения о сарматском обществе",
+        "en": "Four claims about Sarmatians"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «I». Раньше первой шла запись «III».\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе. В следующем выпуске редактор обещал ответить на вопросы о значении выделенных слов и привести примеры.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «I» жазбасы ашады. Бұрын алдымен «III» берілетін.\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “I” will open the programme. Originally “III” came first.\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-15-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Четыре суждения о сарматском обществе». Какой фрагмент относится к записи «II»?",
+      "kk": "«Сармат қоғамы туралы төрт пайым». «II» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Four claims about Sarmatians». Which detail belongs to “II”?"
+    },
+    "options": [
+      {
+        "ru": "В женском погребении найдено оружие.",
+        "kk": "Әйел қабірінен қару табылды.",
+        "en": "A weapon was found in a woman’s grave."
+      },
+      {
+        "ru": "Некоторые женщины могли участвовать в военном деле.",
+        "kk": "Кей әйелдер әскери іске қатысқан болуы мүмкін.",
+        "en": "Some women may have taken military roles."
+      },
+      {
+        "ru": "Все женщины обязательно были воинами.",
+        "kk": "Барлық әйел міндетті түрде жауынгер болған.",
+        "en": "All women must have been warriors."
+      },
+      {
+        "ru": "На кости виден след зажившей травмы.",
+        "kk": "Сүйекте жазылған жарақат ізі байқалды.",
+        "en": "A bone shows a healed injury."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "II — На кости виден след зажившей травмы.",
+      "kk": "II — Сүйекте жазылған жарақат ізі байқалды.",
+      "en": "II — A bone shows a healed injury."
+    },
+    "context": {
+      "title": {
+        "kk": "Сармат қоғамы туралы төрт пайым",
+        "ru": "Четыре суждения о сарматском обществе",
+        "en": "Four claims about Sarmatians"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «I». Раньше первой шла запись «III».\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе. В следующем выпуске редактор обещал ответить на вопросы о значении выделенных слов и привести примеры.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «I» жазбасы ашады. Бұрын алдымен «III» берілетін.\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “I” will open the programme. Originally “III” came first.\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-15-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Четыре суждения о сарматском обществе». Для чего в тексте использован цвет?",
+      "kk": "«Сармат қоғамы туралы төрт пайым». Мәтінде түс не үшін қолданылған?",
+      "en": "«Four claims about Sarmatians». What does colour indicate in this edition?"
+    },
+    "options": [
+      {
+        "ru": "Важность записи",
+        "kk": "Жазба маңызын",
+        "en": "Importance"
+      },
+      {
+        "ru": "Хронологию событий",
+        "kk": "Оқиғалар ретін",
+        "en": "Chronology"
+      },
+      {
+        "ru": "Сомнение в точности",
+        "kk": "Дәлдігіне күмәнді",
+        "en": "Doubt about accuracy"
+      },
+      {
+        "ru": "Читатели попросили разъяснить слова",
+        "kk": "Оқырмандар сөздерді түсіндіруді сұрады",
+        "en": "Readers asked for clarification"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Редактор выделил слова по просьбе аудитории.",
+      "kk": "Редактор оқырман өтініші бойынша сөздерді белгіледі.",
+      "en": "Readers wanted the marked words explained."
+    },
+    "context": {
+      "title": {
+        "kk": "Сармат қоғамы туралы төрт пайым",
+        "ru": "Четыре суждения о сарматском обществе",
+        "en": "Four claims about Sarmatians"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «I». Раньше первой шла запись «III».\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе. В следующем выпуске редактор обещал ответить на вопросы о значении выделенных слов и привести примеры.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «I» жазбасы ашады. Бұрын алдымен «III» берілетін.\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “I” will open the programme. Originally “III” came first.\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

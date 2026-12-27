@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-5-9-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». Что будут проверять в субботу?",
+      "kk": "«Аударма үйірмесі». Сенбіде нені сынайды?",
+      "en": "«Translation club». What will be tested on Saturday?"
+    },
+    "options": [
+      {
+        "ru": "поворотные таблички у грядок",
+        "kk": "жүйек жанындағы бұрылмалы тақтайшалар",
+        "en": "rotating signs beside the beds"
+      },
+      {
+        "ru": "общий словарь группы",
+        "kk": "топтың ортақ сөздігі",
+        "en": "a shared glossary"
+      },
+      {
+        "ru": "личные заметки",
+        "kk": "жеке жазбалар",
+        "en": "personal notes"
+      },
+      {
+        "ru": "журнал у двери",
+        "kk": "есік жанындағы журнал",
+        "en": "a log by the door"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Проблема описана в начале. Один термин переводили по-разному в соседних главах. Прежний способ — личные заметки. На смену ему предложен новый — общий словарь группы.",
+      "kk": "Мәселе басында айтылған. Көршілес тарауларда бір термин әртүрлі аударылатын. Бұрынғы амал — жеке жазбалар. Жаңа ұсыныс — топтың ортақ сөздігі.",
+      "en": "The notice starts with the issue. The same term was translated differently in adjacent chapters. The previous approach was personal notes. Its proposed replacement is a shared glossary."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода · Объявление",
+        "kk": "Аударма үйірмесі · Хабарландыру",
+        "en": "Translation club · Notice"
+      },
+      "body": {
+        "ru": "Один термин переводили по-разному в соседних главах. Поэтому команда «Кружок перевода» приглашает помощников. В субботу в 9:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (личные заметки). Теперь проверяется новая идея — общий словарь группы. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Көршілес тарауларда бір термин әртүрлі аударылатын. Сол себепті «Аударма үйірмесі» тобы көмекшілерді шақырады. Сенбі күні сағат 9:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (жеке жазбалар). Енді жаңа ұсыныс сыналады. Ол — топтың ортақ сөздігі. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "The same term was translated differently in adjacent chapters. That is why the team behind “Translation club” is inviting volunteers. On Saturday at 9:00 the coordinator will demonstrate the new approach. Last season the team used personal notes. The new proposal is a shared glossary. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-9-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». Кому разрешено заполнять лист?",
+      "kk": "«Аударма үйірмесі». Парақты кім толтыра алады?",
+      "en": "«Translation club». Who may fill in a sheet?"
+    },
+    "options": [
+      {
+        "ru": "Прошедшим инструктаж",
+        "kk": "Кіріспе сабақтан өткендер",
+        "en": "People who completed the briefing"
+      },
+      {
+        "ru": "Только авторам отзывов",
+        "kk": "Тек пікір жазғандар",
+        "en": "Only feedback writers"
+      },
+      {
+        "ru": "Всем зрителям",
+        "kk": "Барлық көрермен",
+        "en": "All spectators"
+      },
+      {
+        "ru": "Только фотографам",
+        "kk": "Тек фотографтар",
+        "en": "Only photographers"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода · Объявление",
+        "kk": "Аударма үйірмесі · Хабарландыру",
+        "en": "Translation club · Notice"
+      },
+      "body": {
+        "ru": "Один термин переводили по-разному в соседних главах. Поэтому команда «Кружок перевода» приглашает помощников. В субботу в 9:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (личные заметки). Теперь проверяется новая идея — общий словарь группы. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Көршілес тарауларда бір термин әртүрлі аударылатын. Сол себепті «Аударма үйірмесі» тобы көмекшілерді шақырады. Сенбі күні сағат 9:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (жеке жазбалар). Енді жаңа ұсыныс сыналады. Ол — топтың ортақ сөздігі. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "The same term was translated differently in adjacent chapters. That is why the team behind “Translation club” is inviting volunteers. On Saturday at 9:00 the coordinator will demonstrate the new approach. Last season the team used personal notes. The new proposal is a shared glossary. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-9-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». Что именно отмечали в журнале?",
+      "kk": "«Аударма үйірмесі». Журналда нақты нені белгіледі?",
+      "en": "«Translation club». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "исправления номера в бюллетене",
+        "kk": "бюллетеньдегі нөмірді түзету",
+        "en": "corrected ballot numbers"
+      },
+      {
+        "ru": "ошибки выбора подъезда",
+        "kk": "кіреберісті таңдау қателері",
+        "en": "entrance errors"
+      },
+      {
+        "ru": "расхождения в терминах",
+        "kk": "терминдердегі алшақтық",
+        "en": "terminology inconsistencies"
+      },
+      {
+        "ru": "неверные повороты",
+        "kk": "қате бұрылыстар",
+        "en": "wrong turns"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Для этого выделили строку «расхождения в терминах».",
+      "kk": "Оған «терминдердегі алшақтық» деген жол бөлінді.",
+      "en": "The dedicated line was for “terminology inconsistencies”."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода · Записи группы",
+        "kk": "Аударма үйірмесі · Топ жазбалары",
+        "en": "Translation club · Team log"
+      },
+      "body": {
+        "ru": "Группа «Кружок перевода» решила проверить впечатления с помощью журнала. Один термин переводили по-разному в соседних главах. В журнале была отдельная строка «расхождения в терминах». Сначала действовал прежний способ (личные заметки). В ста наблюдениях отметку в этой строке поставили 42 раз. Затем появился новый вариант (общий словарь группы). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Новые главы редактировал один человек вместо трёх. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Аударма үйірмесі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Көршілес тарауларда бір термин әртүрлі аударылатын. Журналда «терминдердегі алшақтық» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (жеке жазбалар). Алғашқы жүз бақылаудың ішінде осы жолға 42 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (топтың ортақ сөздігі). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жаңа тарауларды үш адамның орнына бір адам өңдеді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Translation club” team checked its impressions against a log. The same term was translated differently in adjacent chapters. The log had a separate line for “terminology inconsistencies”. The first method was personal notes. In a hundred observations that line was marked 42 times. The team then introduced a shared glossary. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. One person edited the new chapters instead of three. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-9-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». Сколько отметок было после изменения?",
+      "kk": "«Аударма үйірмесі». Өзгерістен кейін неше белгі болды?",
+      "en": "«Translation club». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "48",
+        "kk": "48",
+        "en": "48"
+      },
+      {
+        "ru": "42",
+        "kk": "42",
+        "en": "42"
+      },
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Вторая сотня дала 6 отметок, первая — 42.",
+      "kk": "Екінші жүздікте 6, алғашқы жүздікте 42 белгі болды.",
+      "en": "The second hundred yielded 6 marks compared with 42 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода · Записи группы",
+        "kk": "Аударма үйірмесі · Топ жазбалары",
+        "en": "Translation club · Team log"
+      },
+      "body": {
+        "ru": "Группа «Кружок перевода» решила проверить впечатления с помощью журнала. Один термин переводили по-разному в соседних главах. В журнале была отдельная строка «расхождения в терминах». Сначала действовал прежний способ (личные заметки). В ста наблюдениях отметку в этой строке поставили 42 раз. Затем появился новый вариант (общий словарь группы). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Новые главы редактировал один человек вместо трёх. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Аударма үйірмесі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Көршілес тарауларда бір термин әртүрлі аударылатын. Журналда «терминдердегі алшақтық» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (жеке жазбалар). Алғашқы жүз бақылаудың ішінде осы жолға 42 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (топтың ортақ сөздігі). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жаңа тарауларды үш адамның орнына бір адам өңдеді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Translation club” team checked its impressions against a log. The same term was translated differently in adjacent chapters. The log had a separate line for “terminology inconsistencies”. The first method was personal notes. In a hundred observations that line was marked 42 times. The team then introduced a shared glossary. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. One person edited the new chapters instead of three. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-9-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». Почему первый день оставили?",
+      "kk": "«Аударма үйірмесі». Бірінші күнді неге қалдырды?",
+      "en": "«Translation club». Why was the first day retained?"
+    },
+    "options": [
+      {
+        "ru": "Других дней не было",
+        "kk": "Басқа күн болмады",
+        "en": "It was the only day"
+      },
+      {
+        "ru": "Журнал потеряли",
+        "kk": "Журнал жоғалды",
+        "en": "The log was lost"
+      },
+      {
+        "ru": "Исключение не согласовали заранее",
+        "kk": "Алып тастау алдын ала келісілмеді",
+        "en": "No exclusion was agreed in advance"
+      },
+      {
+        "ru": "Все результаты равны",
+        "kk": "Нәтиже бірдей",
+        "en": "All results matched"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Редактор отверг изменение правил после сбора данных.",
+      "kk": "Редактор дерек жиналған соң ережені өзгертуді қолдамады.",
+      "en": "The editor opposed changing the rules after collection."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода · Записи группы",
+        "kk": "Аударма үйірмесі · Топ жазбалары",
+        "en": "Translation club · Team log"
+      },
+      "body": {
+        "ru": "Группа «Кружок перевода» решила проверить впечатления с помощью журнала. Один термин переводили по-разному в соседних главах. В журнале была отдельная строка «расхождения в терминах». Сначала действовал прежний способ (личные заметки). В ста наблюдениях отметку в этой строке поставили 42 раз. Затем появился новый вариант (общий словарь группы). На следующую сотню наблюдений пришлось 6 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Новые главы редактировал один человек вместо трёх. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Аударма үйірмесі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Көршілес тарауларда бір термин әртүрлі аударылатын. Журналда «терминдердегі алшақтық» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (жеке жазбалар). Алғашқы жүз бақылаудың ішінде осы жолға 42 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (топтың ортақ сөздігі). Келесі жүз бақылауда 6 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жаңа тарауларды үш адамның орнына бір адам өңдеді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Translation club” team checked its impressions against a log. The same term was translated differently in adjacent chapters. The log had a separate line for “terminology inconsistencies”. The first method was personal notes. In a hundred observations that line was marked 42 times. The team then introduced a shared glossary. In the next hundred observations there were 6 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. One person edited the new chapters instead of three. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

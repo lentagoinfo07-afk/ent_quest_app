@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-10-19-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Радиостудия · студия». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Радиостудия · студия». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Radio studio · studio». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В письме назван гость — Дана.",
+      "kk": "Хатта қонақтың есімі аталған — Дана.",
+      "en": "The letter credits guest Dana."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Радиостудия · студия",
+        "kk": "Хат · Радиостудия · студия",
+        "en": "Letter · Radio studio · studio"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Радиостудия». В подписи к снимку перепутаны роли. Автор фотографии — Аслан. На переднем плане стоит Мира, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Дана. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Радиостудия» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Аслан. Алдыңғы қатарда Мира тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Дана есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Radio studio”. The caption mixes up several roles. The photographer is Aslan. The person in the foreground is Mira, with a timetable on the board behind them. The words below the photograph are those of our guest Dana. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-19-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Радиостудия · студия». Кого указать как фотографа?",
+      "kk": "«Хат · Радиостудия · студия». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Radio studio · studio». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Автор кадра — Аслан.",
+      "kk": "Сурет авторы — Аслан.",
+      "en": "The picture was taken by Aslan."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Радиостудия · студия",
+        "kk": "Хат · Радиостудия · студия",
+        "en": "Letter · Radio studio · studio"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Радиостудия». В подписи к снимку перепутаны роли. Автор фотографии — Аслан. На переднем плане стоит Мира, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Дана. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Радиостудия» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Аслан. Алдыңғы қатарда Мира тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Дана есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Radio studio”. The caption mixes up several roles. The photographer is Aslan. The person in the foreground is Mira, with a timetable on the board behind them. The words below the photograph are those of our guest Dana. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-19-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». Какой фрагмент теперь звучит первым?",
+      "kk": "«Радиостудия». Енді қай үзінді бірінші естіледі?",
+      "en": "«Radio studio». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первоначальный выбор «Изменение условий» заменили на «Второе решение».",
+      "kk": "Алғашқы «Жағдайдың өзгеруі» жазбасын «Екінші шешім» алмастырды.",
+      "en": "The initial choice “Change in conditions” was replaced by “Second solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия",
+        "kk": "Радиостудия",
+        "en": "Radio studio"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Изменение условий».\nПроблема — Во время записи ведущие иногда начинали говорить одновременно.\nПервое решение — порядок имён на бумаге\nВторое решение — световой сигнал\nИзменение условий — В новых выпусках было меньше ведущих.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Жағдайдың өзгеруі» берілетін.\nМәселе — Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын.\nАлғашқы шешім — қағаздағы есімдер реті\nЕкінші шешім — жарық белгісі\nЖағдайдың өзгеруі — Жаңа шығарылымдарда жүргізуші саны азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “Change in conditions” came first.\nProblem — Presenters sometimes started speaking at the same time during recording.\nFirst solution — a printed speaking order\nSecond solution — a light signal\nChange in conditions — The new episodes featured fewer presenters.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-19-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». Какой фрагмент относится к записи «Первое решение»?",
+      "kk": "«Радиостудия». «Алғашқы шешім» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Radio studio». Which detail belongs to “First solution”?"
+    },
+    "options": [
+      {
+        "ru": "порядок имён на бумаге",
+        "kk": "қағаздағы есімдер реті",
+        "en": "a printed speaking order"
+      },
+      {
+        "ru": "световой сигнал",
+        "kk": "жарық белгісі",
+        "en": "a light signal"
+      },
+      {
+        "ru": "В новых выпусках было меньше ведущих.",
+        "kk": "Жаңа шығарылымдарда жүргізуші саны азайды.",
+        "en": "The new episodes featured fewer presenters."
+      },
+      {
+        "ru": "Во время записи ведущие иногда начинали говорить одновременно.",
+        "kk": "Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын.",
+        "en": "Presenters sometimes started speaking at the same time during recording."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первое решение — порядок имён на бумаге",
+      "kk": "Алғашқы шешім — қағаздағы есімдер реті",
+      "en": "First solution — a printed speaking order"
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия",
+        "kk": "Радиостудия",
+        "en": "Radio studio"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Изменение условий».\nПроблема — Во время записи ведущие иногда начинали говорить одновременно.\nПервое решение — порядок имён на бумаге\nВторое решение — световой сигнал\nИзменение условий — В новых выпусках было меньше ведущих.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Жағдайдың өзгеруі» берілетін.\nМәселе — Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын.\nАлғашқы шешім — қағаздағы есімдер реті\nЕкінші шешім — жарық белгісі\nЖағдайдың өзгеруі — Жаңа шығарылымдарда жүргізуші саны азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “Change in conditions” came first.\nProblem — Presenters sometimes started speaking at the same time during recording.\nFirst solution — a printed speaking order\nSecond solution — a light signal\nChange in conditions — The new episodes featured fewer presenters.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-10-19-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Радиостудия». Где можно найти все записи вместе?",
+      "kk": "«Радиостудия». Барлық жазбаны бірге қайдан табуға болады?",
+      "en": "«Radio studio». Where can all the entries be found together?"
+    },
+    "options": [
+      {
+        "ru": "В приложении",
+        "kk": "Қосымшада",
+        "en": "In the appendix"
+      },
+      {
+        "ru": "В сноске",
+        "kk": "Сілтемеде",
+        "en": "In a footnote"
+      },
+      {
+        "ru": "В заголовке",
+        "kk": "Тақырыпта",
+        "en": "In the heading"
+      },
+      {
+        "ru": "В указателе имён",
+        "kk": "Есімдер көрсеткішінде",
+        "en": "In the name index"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В конце текста дано место полного списка.",
+      "kk": "Толық тізімнің орны мәтін соңында көрсетілген.",
+      "en": "The final paragraph identifies the appendix."
+    },
+    "context": {
+      "title": {
+        "ru": "Радиостудия",
+        "kk": "Радиостудия",
+        "en": "Radio studio"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Изменение условий».\nПроблема — Во время записи ведущие иногда начинали говорить одновременно.\nПервое решение — порядок имён на бумаге\nВторое решение — световой сигнал\nИзменение условий — В новых выпусках было меньше ведущих.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Жағдайдың өзгеруі» берілетін.\nМәселе — Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын.\nАлғашқы шешім — қағаздағы есімдер реті\nЕкінші шешім — жарық белгісі\nЖағдайдың өзгеруі — Жаңа шығарылымдарда жүргізуші саны азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “Change in conditions” came first.\nProblem — Presenters sometimes started speaking at the same time during recording.\nFirst solution — a printed speaking order\nSecond solution — a light signal\nChange in conditions — The new episodes featured fewer presenters.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

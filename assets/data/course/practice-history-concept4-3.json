@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept4-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Палеолит\n2. Неолит",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Палеолит\n2. Неолит",
+      "en": "Which descriptions match these entries in order?\n1. Palaeolithic\n2. Neolithic"
+    },
+    "options": [
+      {
+        "ru": "древний каменный век / новый каменный век",
+        "kk": "ежелгі тас ғасыры / жаңа тас ғасыры",
+        "en": "Old Stone Age / New Stone Age"
+      },
+      {
+        "ru": "средний каменный век / новый каменный век",
+        "kk": "орта тас ғасыры / жаңа тас ғасыры",
+        "en": "Middle Stone Age / New Stone Age"
+      },
+      {
+        "ru": "новый каменный век / древний каменный век",
+        "kk": "жаңа тас ғасыры / ежелгі тас ғасыры",
+        "en": "New Stone Age / Old Stone Age"
+      },
+      {
+        "ru": "древний каменный век / эпоха после энеолита до железного века",
+        "kk": "ежелгі тас ғасыры / энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "Old Stone Age / period between the Copper Stone Age and Iron Age"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Палеолит — древний каменный век\nНеолит — новый каменный век",
+      "kk": "Палеолит — ежелгі тас ғасыры\nНеолит — жаңа тас ғасыры",
+      "en": "Palaeolithic — Old Stone Age\nNeolithic — New Stone Age"
+    }
+  },
+  {
+    "id": "practice-history-concept4-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Мезолит\n2. Энеолит",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Мезолит\n2. Энеолит",
+      "en": "Which descriptions match these entries in order?\n1. Mesolithic\n2. Eneolithic"
+    },
+    "options": [
+      {
+        "ru": "средний каменный век / медно-каменный век",
+        "kk": "орта тас ғасыры / мыс-тас ғасыры",
+        "en": "Middle Stone Age / Copper Stone Age"
+      },
+      {
+        "ru": "медно-каменный век / средний каменный век",
+        "kk": "мыс-тас ғасыры / орта тас ғасыры",
+        "en": "Copper Stone Age / Middle Stone Age"
+      },
+      {
+        "ru": "новый каменный век / медно-каменный век",
+        "kk": "жаңа тас ғасыры / мыс-тас ғасыры",
+        "en": "New Stone Age / Copper Stone Age"
+      },
+      {
+        "ru": "средний каменный век / древний каменный век",
+        "kk": "орта тас ғасыры / ежелгі тас ғасыры",
+        "en": "Middle Stone Age / Old Stone Age"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Мезолит — средний каменный век\nЭнеолит — медно-каменный век",
+      "kk": "Мезолит — орта тас ғасыры\nЭнеолит — мыс-тас ғасыры",
+      "en": "Mesolithic — Middle Stone Age\nEneolithic — Copper Stone Age"
+    }
+  },
+  {
+    "id": "practice-history-concept4-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Неолит\n2. Бронзовый век",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Неолит\n2. Қола дәуірі",
+      "en": "Which descriptions match these entries in order?\n1. Neolithic\n2. Bronze Age"
+    },
+    "options": [
+      {
+        "ru": "новый каменный век / средний каменный век",
+        "kk": "жаңа тас ғасыры / орта тас ғасыры",
+        "en": "New Stone Age / Middle Stone Age"
+      },
+      {
+        "ru": "эпоха после энеолита до железного века / новый каменный век",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең / жаңа тас ғасыры",
+        "en": "period between the Copper Stone Age and Iron Age / New Stone Age"
+      },
+      {
+        "ru": "медно-каменный век / эпоха после энеолита до железного века",
+        "kk": "мыс-тас ғасыры / энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "Copper Stone Age / period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "новый каменный век / эпоха после энеолита до железного века",
+        "kk": "жаңа тас ғасыры / энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "New Stone Age / period between the Copper Stone Age and Iron Age"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Неолит — новый каменный век\nБронзовый век — эпоха после энеолита до железного века",
+      "kk": "Неолит — жаңа тас ғасыры\nҚола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+      "en": "Neolithic — New Stone Age\nBronze Age — period between the Copper Stone Age and Iron Age"
+    }
+  },
+  {
+    "id": "practice-history-concept4-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Энеолит\n2. Палеолит",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Энеолит\n2. Палеолит",
+      "en": "Which descriptions match these entries in order?\n1. Eneolithic\n2. Palaeolithic"
+    },
+    "options": [
+      {
+        "ru": "медно-каменный век / новый каменный век",
+        "kk": "мыс-тас ғасыры / жаңа тас ғасыры",
+        "en": "Copper Stone Age / New Stone Age"
+      },
+      {
+        "ru": "древний каменный век / медно-каменный век",
+        "kk": "ежелгі тас ғасыры / мыс-тас ғасыры",
+        "en": "Old Stone Age / Copper Stone Age"
+      },
+      {
+        "ru": "эпоха после энеолита до железного века / древний каменный век",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең / ежелгі тас ғасыры",
+        "en": "period between the Copper Stone Age and Iron Age / Old Stone Age"
+      },
+      {
+        "ru": "медно-каменный век / древний каменный век",
+        "kk": "мыс-тас ғасыры / ежелгі тас ғасыры",
+        "en": "Copper Stone Age / Old Stone Age"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Энеолит — медно-каменный век\nПалеолит — древний каменный век",
+      "kk": "Энеолит — мыс-тас ғасыры\nПалеолит — ежелгі тас ғасыры",
+      "en": "Eneolithic — Copper Stone Age\nPalaeolithic — Old Stone Age"
+    }
+  },
+  {
+    "id": "practice-history-concept4-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Бронзовый век\n2. Мезолит",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Қола дәуірі\n2. Мезолит",
+      "en": "Which descriptions match these entries in order?\n1. Bronze Age\n2. Mesolithic"
+    },
+    "options": [
+      {
+        "ru": "средний каменный век / эпоха после энеолита до железного века",
+        "kk": "орта тас ғасыры / энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "Middle Stone Age / period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "древний каменный век / средний каменный век",
+        "kk": "ежелгі тас ғасыры / орта тас ғасыры",
+        "en": "Old Stone Age / Middle Stone Age"
+      },
+      {
+        "ru": "эпоха после энеолита до железного века / медно-каменный век",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең / мыс-тас ғасыры",
+        "en": "period between the Copper Stone Age and Iron Age / Copper Stone Age"
+      },
+      {
+        "ru": "эпоха после энеолита до железного века / средний каменный век",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең / орта тас ғасыры",
+        "en": "period between the Copper Stone Age and Iron Age / Middle Stone Age"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Бронзовый век — эпоха после энеолита до железного века\nМезолит — средний каменный век",
+      "kk": "Қола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең\nМезолит — орта тас ғасыры",
+      "en": "Bronze Age — period between the Copper Stone Age and Iron Age\nMesolithic — Middle Stone Age"
+    }
+  }
+]

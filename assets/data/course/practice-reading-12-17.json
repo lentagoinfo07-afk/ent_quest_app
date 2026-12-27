@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-12-17-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Маршрут у реки · балкон». Кто покажет изменения?",
+      "kk": "«Хабарландыру · Өзен бойындағы бағыт · балкон». Өзгерістерді кім көрсетеді?",
+      "en": "«Notice · Riverside trail · balcony». Who will present the changes?"
+    },
+    "options": [
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "После вступления изменения покажет Али.",
+      "kk": "Кіріспеден кейін өзгерістерді Әли көрсетеді.",
+      "en": "Ali presents the changes after the opening."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Маршрут у реки · балкон",
+        "kk": "Хабарландыру · Өзен бойындағы бағыт · балкон",
+        "en": "Notice · Riverside trail · balcony"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Маршрут у реки». В старой программе остались две строки: «мастерская» и «15:00». Пожалуйста, зачеркните их. Теперь место встречи — медиатека. Двери откроются в 14:00, а обсуждение начнётся в 16:00. Сначала выступит Айша. Затем Али покажет, как изменился проект. Аслан запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Өзен бойындағы бағыт» жобасының ашық кездесуі өтеді. Ескі бағдарламада «шеберхана» және «15:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — медиатека. Есіктің ашылу уақыты — 14:00, ал талқылаудың басталуы — 16:00. Алдымен Айша сөз сөйлейді. Содан кейін Әли жобаның қалай өзгергенін көрсетеді. Аслан залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “Riverside trail” takes place on Saturday. The old programme still says “workshop” and “15:00”. Please cross out both lines. The new meeting place is the media library. Doors open at 14:00 and discussion starts at 16:00. First Aisha will speak. Then Ali will show how the project changed. Aslan will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-17-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Маршрут у реки · балкон». Когда начнётся обсуждение?",
+      "kk": "«Хабарландыру · Өзен бойындағы бағыт · балкон». Талқылау қашан басталады?",
+      "en": "«Notice · Riverside trail · balcony». When does the discussion start?"
+    },
+    "options": [
+      {
+        "ru": "16:00",
+        "kk": "16:00",
+        "en": "16:00"
+      },
+      {
+        "ru": "14:00",
+        "kk": "14:00",
+        "en": "14:00"
+      },
+      {
+        "ru": "15:00",
+        "kk": "15:00",
+        "en": "15:00"
+      },
+      {
+        "ru": "17:00",
+        "kk": "17:00",
+        "en": "17:00"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Двери откроются раньше, обсуждение начнётся в 16:00.",
+      "kk": "Есік ерте ашылады. Талқылау уақыты — 16:00.",
+      "en": "Doors open earlier. Discussion begins at 16:00."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Маршрут у реки · балкон",
+        "kk": "Хабарландыру · Өзен бойындағы бағыт · балкон",
+        "en": "Notice · Riverside trail · balcony"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Маршрут у реки». В старой программе остались две строки: «мастерская» и «15:00». Пожалуйста, зачеркните их. Теперь место встречи — медиатека. Двери откроются в 14:00, а обсуждение начнётся в 16:00. Сначала выступит Айша. Затем Али покажет, как изменился проект. Аслан запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Өзен бойындағы бағыт» жобасының ашық кездесуі өтеді. Ескі бағдарламада «шеберхана» және «15:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — медиатека. Есіктің ашылу уақыты — 14:00, ал талқылаудың басталуы — 16:00. Алдымен Айша сөз сөйлейді. Содан кейін Әли жобаның қалай өзгергенін көрсетеді. Аслан залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “Riverside trail” takes place on Saturday. The old programme still says “workshop” and “15:00”. Please cross out both lines. The new meeting place is the media library. Doors open at 14:00 and discussion starts at 16:00. First Aisha will speak. Then Ali will show how the project changed. Aslan will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-17-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». Что теперь вынесено на обложку?",
+      "kk": "«Өзен бойындағы бағыт». Мұқабада қазір қай жазба бар?",
+      "en": "«Riverside trail». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первоначальный выбор «Первое решение» заменили на «Второе решение».",
+      "kk": "Алғашқы «Алғашқы шешім» жазбасын «Екінші шешім» алмастырды.",
+      "en": "The initial choice “First solution” was replaced by “Second solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки",
+        "kk": "Өзен бойындағы бағыт",
+        "en": "Riverside trail"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Первое решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Второе решение».\nПроблема — На развилке гости часто сворачивали к старому мосту по ошибке.\nПервое решение — карта у старта\nВторое решение — стрелки на развилке\nИзменение условий — В выходные на развилке появился экскурсовод.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Алғашқы шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Екінші шешім» деп жазылған.\nМәселе — Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын.\nАлғашқы шешім — бастапқы нүктедегі карта\nЕкінші шешім — жол айрығындағы бағыттауыштар\nЖағдайдың өзгеруі — Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “First solution”, but after discussion it moved inside. The cover now reads “Second solution”.\nProblem — Visitors often took the wrong turn towards the old bridge.\nFirst solution — a map at the start\nSecond solution — arrows at the fork\nChange in conditions — A guide started helping visitors at the fork on weekends.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-17-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». Какой фрагмент относится к записи «Проблема»?",
+      "kk": "«Өзен бойындағы бағыт». «Мәселе» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Riverside trail». Which detail belongs to “Problem”?"
+    },
+    "options": [
+      {
+        "ru": "На развилке гости часто сворачивали к старому мосту по ошибке.",
+        "kk": "Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын.",
+        "en": "Visitors often took the wrong turn towards the old bridge."
+      },
+      {
+        "ru": "карта у старта",
+        "kk": "бастапқы нүктедегі карта",
+        "en": "a map at the start"
+      },
+      {
+        "ru": "стрелки на развилке",
+        "kk": "жол айрығындағы бағыттауыштар",
+        "en": "arrows at the fork"
+      },
+      {
+        "ru": "В выходные на развилке появился экскурсовод.",
+        "kk": "Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.",
+        "en": "A guide started helping visitors at the fork on weekends."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Проблема — На развилке гости часто сворачивали к старому мосту по ошибке.",
+      "kk": "Мәселе — Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын.",
+      "en": "Problem — Visitors often took the wrong turn towards the old bridge."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки",
+        "kk": "Өзен бойындағы бағыт",
+        "en": "Riverside trail"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Первое решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Второе решение».\nПроблема — На развилке гости часто сворачивали к старому мосту по ошибке.\nПервое решение — карта у старта\nВторое решение — стрелки на развилке\nИзменение условий — В выходные на развилке появился экскурсовод.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Алғашқы шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Екінші шешім» деп жазылған.\nМәселе — Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын.\nАлғашқы шешім — бастапқы нүктедегі карта\nЕкінші шешім — жол айрығындағы бағыттауыштар\nЖағдайдың өзгеруі — Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “First solution”, but after discussion it moved inside. The cover now reads “Second solution”.\nProblem — Visitors often took the wrong turn towards the old bridge.\nFirst solution — a map at the start\nSecond solution — arrows at the fork\nChange in conditions — A guide started helping visitors at the fork on weekends.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-17-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки». Как обозначена запись со словами «В выходные на развилке появился экскурсовод.»?",
+      "kk": "«Өзен бойындағы бағыт». «Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.» деген сөздер қай жазбада берілген?",
+      "en": "«Riverside trail». Which label accompanies “A guide started helping visitors at the fork on weekends.”?"
+    },
+    "options": [
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Изменение условий — В выходные на развилке появился экскурсовод.",
+      "kk": "Жағдайдың өзгеруі — Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.",
+      "en": "Change in conditions — A guide started helping visitors at the fork on weekends."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки",
+        "kk": "Өзен бойындағы бағыт",
+        "en": "Riverside trail"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Первое решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Второе решение».\nПроблема — На развилке гости часто сворачивали к старому мосту по ошибке.\nПервое решение — карта у старта\nВторое решение — стрелки на развилке\nИзменение условий — В выходные на развилке появился экскурсовод.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Алғашқы шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Екінші шешім» деп жазылған.\nМәселе — Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын.\nАлғашқы шешім — бастапқы нүктедегі карта\nЕкінші шешім — жол айрығындағы бағыттауыштар\nЖағдайдың өзгеруі — Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “First solution”, but after discussion it moved inside. The cover now reads “Second solution”.\nProblem — Visitors often took the wrong turn towards the old bridge.\nFirst solution — a map at the start\nSecond solution — arrows at the fork\nChange in conditions — A guide started helping visitors at the fork on weekends.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

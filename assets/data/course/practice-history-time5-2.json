@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time5-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nТрадиционная дата рождения аль-Фараби",
+      "kk": "Оқиға қай ғасырға жатады?\nӘл-Фарабидің дәстүрлі туған жылы",
+      "en": "Which century does the event belong to?\nTraditional birth date of al-Farabi"
+    },
+    "options": [
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      },
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "10",
+        "kk": "10",
+        "en": "10"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби\n801–900 → 9",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы\n801–900 → 9",
+      "en": "870 — Traditional birth date of al-Farabi\n801–900 → 9"
+    }
+  },
+  {
+    "id": "practice-history-time5-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nНачало государства Караханидов по школьной периодизации",
+      "kk": "Оқиға қай ғасырға жатады?\nМектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы",
+      "en": "Which century does the event belong to?\nStart of the Karakhanid state in the school timeline"
+    },
+    "options": [
+      {
+        "ru": "10",
+        "kk": "10",
+        "en": "10"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      },
+      {
+        "ru": "11",
+        "kk": "11",
+        "en": "11"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "942 — Начало государства Караханидов по школьной периодизации\n901–1000 → 10",
+      "kk": "942 — Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n901–1000 → 10",
+      "en": "942 — Start of the Karakhanid state in the school timeline\n901–1000 → 10"
+    }
+  },
+  {
+    "id": "practice-history-time5-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nПринятие ислама как государственной религии Караханидами",
+      "kk": "Оқиға қай ғасырға жатады?\nҚарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+      "en": "Which century does the event belong to?\nAdoption of Islam as the Karakhanid state religion"
+    },
+    "options": [
+      {
+        "ru": "10",
+        "kk": "10",
+        "en": "10"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      },
+      {
+        "ru": "11",
+        "kk": "11",
+        "en": "11"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "960 — Принятие ислама как государственной религии Караханидами\n901–1000 → 10",
+      "kk": "960 — Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n901–1000 → 10",
+      "en": "960 — Adoption of Islam as the Karakhanid state religion\n901–1000 → 10"
+    }
+  },
+  {
+    "id": "practice-history-time5-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nНачало правления Узбек-хана в Золотой Орде",
+      "kk": "Оқиға қай ғасырға жатады?\nАлтын Ордада Өзбек хан билігінің басталуы",
+      "en": "Which century does the event belong to?\nStart of Uzbek Khan’s reign in the Golden Horde"
+    },
+    "options": [
+      {
+        "ru": "12",
+        "kk": "12",
+        "en": "12"
+      },
+      {
+        "ru": "14",
+        "kk": "14",
+        "en": "14"
+      },
+      {
+        "ru": "15",
+        "kk": "15",
+        "en": "15"
+      },
+      {
+        "ru": "13",
+        "kk": "13",
+        "en": "13"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1312 — Начало правления Узбек-хана в Золотой Орде\n1301–1400 → 14",
+      "kk": "1312 — Алтын Ордада Өзбек хан билігінің басталуы\n1301–1400 → 14",
+      "en": "1312 — Start of Uzbek Khan’s reign in the Golden Horde\n1301–1400 → 14"
+    }
+  },
+  {
+    "id": "practice-history-time5-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nПоход Тохтамыша с захватом Москвы",
+      "kk": "Оқиға қай ғасырға жатады?\nТоқтамыстың Мәскеуді басып алған жорығы",
+      "en": "Which century does the event belong to?\nTokhtamysh’s capture of Moscow"
+    },
+    "options": [
+      {
+        "ru": "12",
+        "kk": "12",
+        "en": "12"
+      },
+      {
+        "ru": "14",
+        "kk": "14",
+        "en": "14"
+      },
+      {
+        "ru": "15",
+        "kk": "15",
+        "en": "15"
+      },
+      {
+        "ru": "13",
+        "kk": "13",
+        "en": "13"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1382 — Поход Тохтамыша с захватом Москвы\n1301–1400 → 14",
+      "kk": "1382 — Тоқтамыстың Мәскеуді басып алған жорығы\n1301–1400 → 14",
+      "en": "1382 — Tokhtamysh’s capture of Moscow\n1301–1400 → 14"
+    }
+  }
+]

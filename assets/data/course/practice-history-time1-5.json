@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time1-5-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nРождение исследователя Шокана Уалиханова\nПеренос республиканской столицы из Оренбурга в Кызылорду",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nЗерттеуші Шоқан Уәлихановтың дүниеге келуі\nРеспублика астанасының Орынбордан Қызылордаға көшуі",
+      "en": "Find the difference between the calendar years.\nBirth of the scholar Shokan Ualikhanov\nTransfer of the capital from Orenburg to Kyzylorda"
+    },
+    "options": [
+      {
+        "ru": "89",
+        "kk": "89",
+        "en": "89"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "90",
+        "kk": "90",
+        "en": "90"
+      },
+      {
+        "ru": "91",
+        "kk": "91",
+        "en": "91"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1835 — Рождение исследователя Шокана Уалиханова\n1925 — Перенос республиканской столицы из Оренбурга в Кызылорду\n1925 − 1835 = 90",
+      "kk": "1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n1925 — Республика астанасының Орынбордан Қызылордаға көшуі\n1925 − 1835 = 90",
+      "en": "1835 — Birth of the scholar Shokan Ualikhanov\n1925 — Transfer of the capital from Orenburg to Kyzylorda\n1925 − 1835 = 90"
+    }
+  },
+  {
+    "id": "practice-history-time1-5-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nНачало восстания под руководством Кенесары\nОткрытие казахского национального театра в Кызылорде",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nКенесары бастаған көтерілістің басталуы\nҚызылордада қазақ ұлттық театрының ашылуы",
+      "en": "Find the difference between the calendar years.\nStart of the revolt led by Kenesary\nOpening of the Kazakh national theatre in Kyzylorda"
+    },
+    "options": [
+      {
+        "ru": "88",
+        "kk": "88",
+        "en": "88"
+      },
+      {
+        "ru": "99",
+        "kk": "99",
+        "en": "99"
+      },
+      {
+        "ru": "89",
+        "kk": "89",
+        "en": "89"
+      },
+      {
+        "ru": "90",
+        "kk": "90",
+        "en": "90"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1837 — Начало восстания под руководством Кенесары\n1926 — Открытие казахского национального театра в Кызылорде\n1926 − 1837 = 89",
+      "kk": "1837 — Кенесары бастаған көтерілістің басталуы\n1926 — Қызылордада қазақ ұлттық театрының ашылуы\n1926 − 1837 = 89",
+      "en": "1837 — Start of the revolt led by Kenesary\n1926 — Opening of the Kazakh national theatre in Kyzylorda\n1926 − 1837 = 89"
+    }
+  },
+  {
+    "id": "practice-history-time1-5-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nРождение педагога Ибрая Алтынсарина\nОткрытие первого высшего учебного заведения в Алма-Ате",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nАғартушы Ыбырай Алтынсариннің дүниеге келуі\nАлматыда алғашқы жоғары оқу орнының ашылуы",
+      "en": "Find the difference between the calendar years.\nBirth of the educator Ybyrai Altynsarin\nOpening of the first higher education institution in Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "86",
+        "kk": "86",
+        "en": "86"
+      },
+      {
+        "ru": "97",
+        "kk": "97",
+        "en": "97"
+      },
+      {
+        "ru": "87",
+        "kk": "87",
+        "en": "87"
+      },
+      {
+        "ru": "88",
+        "kk": "88",
+        "en": "88"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1841 — Рождение педагога Ибрая Алтынсарина\n1928 — Открытие первого высшего учебного заведения в Алма-Ате\n1928 − 1841 = 87",
+      "kk": "1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n1928 — Алматыда алғашқы жоғары оқу орнының ашылуы\n1928 − 1841 = 87",
+      "en": "1841 — Birth of the educator Ybyrai Altynsarin\n1928 — Opening of the first higher education institution in Alma-Ata\n1928 − 1841 = 87"
+    }
+  },
+  {
+    "id": "practice-history-time1-5-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nРождение поэта Шакарима Кудайбердыулы\nПеренос столицы из Кызылорды в Алма-Ату",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nАқын Шәкәрім Құдайбердіұлының дүниеге келуі\nАстананың Қызылордадан Алматыға көшуі",
+      "en": "Find the difference between the calendar years.\nBirth of the poet Shakarim Kudaiberdiuly\nTransfer of the capital from Kyzylorda to Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "71",
+        "kk": "71",
+        "en": "71"
+      },
+      {
+        "ru": "81",
+        "kk": "81",
+        "en": "81"
+      },
+      {
+        "ru": "70",
+        "kk": "70",
+        "en": "70"
+      },
+      {
+        "ru": "72",
+        "kk": "72",
+        "en": "72"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1858 — Рождение поэта Шакарима Кудайбердыулы\n1929 — Перенос столицы из Кызылорды в Алма-Ату\n1929 − 1858 = 71",
+      "kk": "1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n1929 — Астананың Қызылордадан Алматыға көшуі\n1929 − 1858 = 71",
+      "en": "1858 — Birth of the poet Shakarim Kudaiberdiuly\n1929 — Transfer of the capital from Kyzylorda to Alma-Ata\n1929 − 1858 = 71"
+    }
+  },
+  {
+    "id": "practice-history-time1-5-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nРождение будущего лидера Алаш Алихана Букейхана\nПолучение Казахстаном статуса союзной республики",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nБолашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\nҚазақстанның одақтас республика мәртебесін алуы",
+      "en": "Find the difference between the calendar years.\nBirth of future Alash leader Alikhan Bokeikhan\nKazakhstan gaining Union republic status"
+    },
+    "options": [
+      {
+        "ru": "80",
+        "kk": "80",
+        "en": "80"
+      },
+      {
+        "ru": "70",
+        "kk": "70",
+        "en": "70"
+      },
+      {
+        "ru": "69",
+        "kk": "69",
+        "en": "69"
+      },
+      {
+        "ru": "71",
+        "kk": "71",
+        "en": "71"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1866 — Рождение будущего лидера Алаш Алихана Букейхана\n1936 — Получение Казахстаном статуса союзной республики\n1936 − 1866 = 70",
+      "kk": "1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n1936 — Қазақстанның одақтас республика мәртебесін алуы\n1936 − 1866 = 70",
+      "en": "1866 — Birth of future Alash leader Alikhan Bokeikhan\n1936 — Kazakhstan gaining Union republic status\n1936 − 1866 = 70"
+    }
+  }
+]

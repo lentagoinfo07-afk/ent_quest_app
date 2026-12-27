@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time5-9-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nВыступления рабочих в Темиртау",
+      "kk": "Оқиға қай ғасырға жатады?\nТеміртаудағы жұмысшылар толқуы",
+      "en": "Which century does the event belong to?\nWorkers’ unrest in Temirtau"
+    },
+    "options": [
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1959 — Выступления рабочих в Темиртау\n1901–2000 → 20",
+      "kk": "1959 — Теміртаудағы жұмысшылар толқуы\n1901–2000 → 20",
+      "en": "1959 — Workers’ unrest in Temirtau\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-9-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nПринятие последней Конституции Казахской ССР",
+      "kk": "Оқиға қай ғасырға жатады?\nҚазақ КСР-інің соңғы Конституциясының қабылдануы",
+      "en": "Which century does the event belong to?\nAdoption of the final constitution of the Kazakh SSR"
+    },
+    "options": [
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1978 — Принятие последней Конституции Казахской ССР\n1901–2000 → 20",
+      "kk": "1978 — Қазақ КСР-інің соңғы Конституциясының қабылдануы\n1901–2000 → 20",
+      "en": "1978 — Adoption of the final constitution of the Kazakh SSR\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-9-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nВыступления в Целинограде против проекта немецкой автономии",
+      "kk": "Оқиға қай ғасырға жатады?\nЦелиноградтағы неміс автономиясы жобасына қарсылық",
+      "en": "Which century does the event belong to?\nProtests in Tselinograd against proposed German autonomy"
+    },
+    "options": [
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1979 — Выступления в Целинограде против проекта немецкой автономии\n1901–2000 → 20",
+      "kk": "1979 — Целиноградтағы неміс автономиясы жобасына қарсылық\n1901–2000 → 20",
+      "en": "1979 — Protests in Tselinograd against proposed German autonomy\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-9-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nДекабрьские выступления молодёжи в Алма-Ате",
+      "kk": "Оқиға қай ғасырға жатады?\nАлматыдағы жастардың Желтоқсан көтерілісі",
+      "en": "Which century does the event belong to?\nDecember youth protests in Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1986 — Декабрьские выступления молодёжи в Алма-Ате\n1901–2000 → 20",
+      "kk": "1986 — Алматыдағы жастардың Желтоқсан көтерілісі\n1901–2000 → 20",
+      "en": "1986 — December youth protests in Alma-Ata\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-9-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nПризнание казахского языка государственным по закону о языках Казахской ССР",
+      "kk": "Оқиға қай ғасырға жатады?\nҚазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+      "en": "Which century does the event belong to?\nRecognition of Kazakh as the state language under the Kazakh SSR language law"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1989 — Признание казахского языка государственным по закону о языках Казахской ССР\n1901–2000 → 20",
+      "kk": "1989 — Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі\n1901–2000 → 20",
+      "en": "1989 — Recognition of Kazakh as the state language under the Kazakh SSR language law\n1901–2000 → 20"
+    }
+  }
+]

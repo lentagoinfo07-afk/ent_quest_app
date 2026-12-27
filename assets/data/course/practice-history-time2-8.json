@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time2-8-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nСражение Жангира с джунгарами у Орбулака\nПроведение седьмых зимних Азиатских игр",
+      "kk": "Осы екі оқиғаның арасында не болды?\nЖәңгірдің Орбұлақта жоңғарлармен шайқасы\nЖетінші қысқы Азия ойындарының өтуі",
+      "en": "Which event took place between these two?\nZhangir’s battle against the Dzungars at Orbulak\nHosting the seventh Asian Winter Games"
+    },
+    "options": [
+      {
+        "ru": "Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке",
+        "kk": "Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы",
+        "en": "Start of Abulkhair’s rule in eastern Dasht-i Qipchaq"
+      },
+      {
+        "ru": "Международная выставка ЭКСПО в Астане",
+        "kk": "Астанадағы халықаралық ЭКСПО көрмесі",
+        "en": "International EXPO in Astana"
+      },
+      {
+        "ru": "Получение Казахстаном статуса союзной республики",
+        "kk": "Қазақстанның одақтас республика мәртебесін алуы",
+        "en": "Kazakhstan gaining Union republic status"
+      },
+      {
+        "ru": "Начало власти карлуков в Жетысу",
+        "kk": "Жетісуда қарлұқтар билігінің басталуы",
+        "en": "Beginning of Karluk rule in Zhetysu"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1643 — Сражение Жангира с джунгарами у Орбулака\n1936 — Получение Казахстаном статуса союзной республики\n2011 — Проведение седьмых зимних Азиатских игр",
+      "kk": "1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n1936 — Қазақстанның одақтас республика мәртебесін алуы\n2011 — Жетінші қысқы Азия ойындарының өтуі",
+      "en": "1643 — Zhangir’s battle against the Dzungars at Orbulak\n1936 — Kazakhstan gaining Union republic status\n2011 — Hosting the seventh Asian Winter Games"
+    }
+  },
+  {
+    "id": "practice-history-time2-8-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nВступление Тауке на ханский престол\nМеждународная выставка ЭКСПО в Астане",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТәукенің хан тағына отыруы\nАстанадағы халықаралық ЭКСПО көрмесі",
+      "en": "Which event took place between these two?\nAccession of Tauke Khan\nInternational EXPO in Astana"
+    },
+    "options": [
+      {
+        "ru": "Начало Тюргешского каганата",
+        "kk": "Түргеш қағанатының құрылуы",
+        "en": "Rise of the Turgesh Khaganate"
+      },
+      {
+        "ru": "Начало государства Караханидов по школьной периодизации",
+        "kk": "Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы",
+        "en": "Start of the Karakhanid state in the school timeline"
+      },
+      {
+        "ru": "Первая Конституция Казахстана в статусе союзной республики",
+        "kk": "Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+        "en": "First constitution of Kazakhstan as a Union republic"
+      },
+      {
+        "ru": "Традиционная дата рождения аль-Фараби",
+        "kk": "Әл-Фарабидің дәстүрлі туған жылы",
+        "en": "Traditional birth date of al-Farabi"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1680 — Вступление Тауке на ханский престол\n1937 — Первая Конституция Казахстана в статусе союзной республики\n2017 — Международная выставка ЭКСПО в Астане",
+      "kk": "1680 — Тәукенің хан тағына отыруы\n1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n2017 — Астанадағы халықаралық ЭКСПО көрмесі",
+      "en": "1680 — Accession of Tauke Khan\n1937 — First constitution of Kazakhstan as a Union republic\n2017 — International EXPO in Astana"
+    }
+  },
+  {
+    "id": "practice-history-time2-8-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nВозникновение Тюркского каганата\nСоздание республиканской Академии наук",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТүрік қағанатының құрылуы\nРеспубликалық Ғылым академиясының құрылуы",
+      "en": "Which event took place between these two?\nFormation of the Turkic Khaganate\nFounding of the republic’s Academy of Sciences"
+    },
+    "options": [
+      {
+        "ru": "Начало массового освоения целины",
+        "kk": "Тың игерудің жаппай басталуы",
+        "en": "Start of the mass Virgin Lands campaign"
+      },
+      {
+        "ru": "Начало бедствия «Ақтабан шұбырынды»",
+        "kk": "«Ақтабан шұбырынды» апатының басталуы",
+        "en": "Onset of the Great Disaster"
+      },
+      {
+        "ru": "Признание казахского языка государственным по закону о языках Казахской ССР",
+        "kk": "Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+        "en": "Recognition of Kazakh as the state language under the Kazakh SSR language law"
+      },
+      {
+        "ru": "Проведение седьмых зимних Азиатских игр",
+        "kk": "Жетінші қысқы Азия ойындарының өтуі",
+        "en": "Hosting the seventh Asian Winter Games"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "552 — Возникновение Тюркского каганата\n1723 — Начало бедствия «Ақтабан шұбырынды»\n1946 — Создание республиканской Академии наук",
+      "kk": "552 — Түрік қағанатының құрылуы\n1723 — «Ақтабан шұбырынды» апатының басталуы\n1946 — Республикалық Ғылым академиясының құрылуы",
+      "en": "552 — Formation of the Turkic Khaganate\n1723 — Onset of the Great Disaster\n1946 — Founding of the republic’s Academy of Sciences"
+    }
+  },
+  {
+    "id": "practice-history-time2-8-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nРазделение Тюркского каганата на западную и восточную части\nПервое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТүрік қағанатының батыс және шығыс бөліктерге бөлінуі\nСемей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "Which event took place between these two?\nDivision into the Western and Eastern Turkic khaganates\nFirst atomic bomb test at Semipalatinsk"
+    },
+    "options": [
+      {
+        "ru": "Акмола становится столицей вместо Алматы",
+        "kk": "Алматының орнына Ақмоланың астана болуы",
+        "en": "Akmola replacing Almaty as capital"
+      },
+      {
+        "ru": "Собрание представителей жузов в Ордабасы",
+        "kk": "Ордабасыда жүз өкілдерінің бас қосуы",
+        "en": "Assembly of representatives of the zhuzes at Ordabasy"
+      },
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      },
+      {
+        "ru": "Принятие последней Конституции Казахской ССР",
+        "kk": "Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+        "en": "Adoption of the final constitution of the Kazakh SSR"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "603 — Разделение Тюркского каганата на западную и восточную части\n1726 — Собрание представителей жузов в Ордабасы\n1949 — Первое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "603 — Түрік қағанатының батыс және шығыс бөліктерге бөлінуі\n1726 — Ордабасыда жүз өкілдерінің бас қосуы\n1949 — Семей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "603 — Division into the Western and Eastern Turkic khaganates\n1726 — Assembly of representatives of the zhuzes at Ordabasy\n1949 — First atomic bomb test at Semipalatinsk"
+    }
+  },
+  {
+    "id": "practice-history-time2-8-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало Тюргешского каганата\nНачало массового освоения целины",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТүргеш қағанатының құрылуы\nТың игерудің жаппай басталуы",
+      "en": "Which event took place between these two?\nRise of the Turgesh Khaganate\nStart of the mass Virgin Lands campaign"
+    },
+    "options": [
+      {
+        "ru": "Принятие последней Конституции Казахской ССР",
+        "kk": "Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+        "en": "Adoption of the final constitution of the Kazakh SSR"
+      },
+      {
+        "ru": "Избрание Абылая ханом в Туркестане",
+        "kk": "Түркістанда Абылайдың хан сайлануы",
+        "en": "Election of Abylai as khan in Turkestan"
+      },
+      {
+        "ru": "Разделение Тюркского каганата на западную и восточную части",
+        "kk": "Түрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+        "en": "Division into the Western and Eastern Turkic khaganates"
+      },
+      {
+        "ru": "Акмола становится столицей вместо Алматы",
+        "kk": "Алматының орнына Ақмоланың астана болуы",
+        "en": "Akmola replacing Almaty as capital"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "704 — Начало Тюргешского каганата\n1771 — Избрание Абылая ханом в Туркестане\n1954 — Начало массового освоения целины",
+      "kk": "704 — Түргеш қағанатының құрылуы\n1771 — Түркістанда Абылайдың хан сайлануы\n1954 — Тың игерудің жаппай басталуы",
+      "en": "704 — Rise of the Turgesh Khaganate\n1771 — Election of Abylai as khan in Turkestan\n1954 — Start of the mass Virgin Lands campaign"
+    }
+  }
+]

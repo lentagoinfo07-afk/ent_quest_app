@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-7-12-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян / Школьный музей». О чём участники опроса ещё не знали?",
+      "kk": "«Тұқым жәрмеңкесі / Мектеп музейі». Сауалнамаға қатысқандар нені әлі білмеді?",
+      "en": "«Seed fair / School museum». Which proposal was unknown to respondents?"
+    },
+    "options": [
+      {
+        "ru": "бумажная анкета",
+        "kk": "қағаз сауалнама",
+        "en": "a paper questionnaire"
+      },
+      {
+        "ru": "штамп на каждом конверте",
+        "kk": "әр қалтадағы мөр",
+        "en": "a stamp on each envelope"
+      },
+      {
+        "ru": "карточка с примером заполнения",
+        "kk": "толтыру үлгісі бар карточка",
+        "en": "a sample record card"
+      },
+      {
+        "ru": "общая тетрадь",
+        "kk": "ортақ дәптер",
+        "en": "a shared notebook"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Отзывы касались первого предложения «бумажная анкета». Позднее добавили «карточка с примером заполнения».",
+      "kk": "Пікірлер алғашқы «қағаз сауалнама» ұсынысына қатысты. Кейін «толтыру үлгісі бар карточка» қосылды.",
+      "en": "Comments concerned “a paper questionnaire”. Later the team added “a sample record card”."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян / Школьный музей",
+        "kk": "Тұқым жәрмеңкесі / Мектеп музейі",
+        "en": "Seed fair / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Ярмарка семян». При обмене семенами терялись сведения о годе сбора. В графе «Было» значится «общая тетрадь», а в графе «Стало» — «штамп на каждом конверте». Команда вела учёт по показателю «конверты без года сбора». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. На ярмарку пришло меньше новых участников.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 5. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Тұқым жәрмеңкесі». Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. «Бұрын» деген бағанда «ортақ дәптер», ал «Қазір» деген бағанда «әр қалтадағы мөр» деп жазылған. Топ «жылы жазылмаған қалталар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жәрмеңкеге жаңадан келгендер азайды.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 5 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Seed fair”. During seed swaps the harvest year was often lost. The original approach was “a shared notebook”. Its replacement was “a stamp on each envelope”. The team tracked the indicator “envelopes without harvest years”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. Fewer first-time participants attended the fair.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 5 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-12-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян / Школьный музей». Сколько случаев зарегистрировали сначала?",
+      "kk": "«Тұқым жәрмеңкесі / Мектеп музейі». Алғашқы аптада қанша жағдай тіркелді?",
+      "en": "«Seed fair / School museum». How many cases were recorded initially?"
+    },
+    "options": [
+      {
+        "ru": "24",
+        "kk": "24",
+        "en": "24"
+      },
+      {
+        "ru": "5",
+        "kk": "5",
+        "en": "5"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 18 / 6 / 5",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 18 / 6 / 5",
+      "en": "First week / second week / comments — 18 / 6 / 5"
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян / Школьный музей",
+        "kk": "Тұқым жәрмеңкесі / Мектеп музейі",
+        "en": "Seed fair / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Ярмарка семян». При обмене семенами терялись сведения о годе сбора. В графе «Было» значится «общая тетрадь», а в графе «Стало» — «штамп на каждом конверте». Команда вела учёт по показателю «конверты без года сбора». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. На ярмарку пришло меньше новых участников.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 5. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Тұқым жәрмеңкесі». Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. «Бұрын» деген бағанда «ортақ дәптер», ал «Қазір» деген бағанда «әр қалтадағы мөр» деп жазылған. Топ «жылы жазылмаған қалталар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жәрмеңкеге жаңадан келгендер азайды.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 5 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Seed fair”. During seed swaps the harvest year was often lost. The original approach was “a shared notebook”. Its replacement was “a stamp on each envelope”. The team tracked the indicator “envelopes without harvest years”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. Fewer first-time participants attended the fair.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 5 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-12-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян / Школьный музей». Что считали каждую неделю?",
+      "kk": "«Тұқым жәрмеңкесі / Мектеп музейі». Апта сайын нені есептеген?",
+      "en": "«Seed fair / School museum». What did the team count each week?"
+    },
+    "options": [
+      {
+        "ru": "находки мусора у воды",
+        "kk": "су маңынан табылған қоқыс",
+        "en": "pieces of litter near water"
+      },
+      {
+        "ru": "конверты без года сбора",
+        "kk": "жылы жазылмаған қалталар",
+        "en": "envelopes without harvest years"
+      },
+      {
+        "ru": "поиски дольше десяти минут",
+        "kk": "он минуттан асқан іздеу",
+        "en": "searches over ten minutes"
+      },
+      {
+        "ru": "записи без имени дарителя",
+        "kk": "сыйлаушының аты жоқ жазбалар",
+        "en": "records without donor names"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В первом отчёте указан показатель «конверты без года сбора».",
+      "kk": "Алғашқы есепте «жылы жазылмаған қалталар» көрсеткіші берілген.",
+      "en": "The first report specifies “envelopes without harvest years”."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян / Школьный музей",
+        "kk": "Тұқым жәрмеңкесі / Мектеп музейі",
+        "en": "Seed fair / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Ярмарка семян». При обмене семенами терялись сведения о годе сбора. В графе «Было» значится «общая тетрадь», а в графе «Стало» — «штамп на каждом конверте». Команда вела учёт по показателю «конверты без года сбора». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. На ярмарку пришло меньше новых участников.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 5. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Тұқым жәрмеңкесі». Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. «Бұрын» деген бағанда «ортақ дәптер», ал «Қазір» деген бағанда «әр қалтадағы мөр» деп жазылған. Топ «жылы жазылмаған қалталар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жәрмеңкеге жаңадан келгендер азайды.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 5 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Seed fair”. During seed swaps the harvest year was often lost. The original approach was “a shared notebook”. Its replacement was “a stamp on each envelope”. The team tracked the indicator “envelopes without harvest years”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. Fewer first-time participants attended the fair.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 5 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-12-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян / Школьный музей». Зачем автор оставляет место рядом с итогами?",
+      "kk": "«Тұқым жәрмеңкесі / Мектеп музейі». Автор қорытындының қасына неге бос орын қалдырады?",
+      "en": "«Seed fair / School museum». Why leave space beside the results?"
+    },
+    "options": [
+      {
+        "ru": "Для подписи фотографа",
+        "kk": "Фотографтың қолы үшін",
+        "en": "For a photographer’s signature"
+      },
+      {
+        "ru": "Для продолжения проверки",
+        "kk": "Тексеруді жалғастыру үшін",
+        "en": "To continue the investigation"
+      },
+      {
+        "ru": "Для списка участников",
+        "kk": "Қатысушылар тізімі үшін",
+        "en": "To list participants"
+      },
+      {
+        "ru": "Для рейтинга команд",
+        "kk": "Топтар рейтингі үшін",
+        "en": "To rank the teams"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Обе строки содержат предложения по проверке.",
+      "kk": "Екі жолда да тексеру ұсыныстары бар.",
+      "en": "Both lines suggest further tests."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян / Школьный музей",
+        "kk": "Тұқым жәрмеңкесі / Мектеп музейі",
+        "en": "Seed fair / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Ярмарка семян». При обмене семенами терялись сведения о годе сбора. В графе «Было» значится «общая тетрадь», а в графе «Стало» — «штамп на каждом конверте». Команда вела учёт по показателю «конверты без года сбора». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. На ярмарку пришло меньше новых участников.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 5. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Тұқым жәрмеңкесі». Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. «Бұрын» деген бағанда «ортақ дәптер», ал «Қазір» деген бағанда «әр қалтадағы мөр» деп жазылған. Топ «жылы жазылмаған қалталар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жәрмеңкеге жаңадан келгендер азайды.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 5 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Seed fair”. During seed swaps the harvest year was often lost. The original approach was “a shared notebook”. Its replacement was “a stamp on each envelope”. The team tracked the indicator “envelopes without harvest years”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. Fewer first-time participants attended the fair.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 5 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-12-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Ярмарка семян / Школьный музей». Что побудило вернуться к записям?",
+      "kk": "«Тұқым жәрмеңкесі / Мектеп музейі». Жазбаларды қайта қарауға не түрткі болды?",
+      "en": "«Seed fair / School museum». What prompted a review of the notes?"
+    },
+    "options": [
+      {
+        "ru": "Потеря фотографий",
+        "kk": "Суреттердің жоғалуы",
+        "en": "Missing photographs"
+      },
+      {
+        "ru": "Сомнение собеседника",
+        "kk": "Қоңырау шалған адамның күмәні",
+        "en": "A caller’s doubt"
+      },
+      {
+        "ru": "Ошибка в имени",
+        "kk": "Есімдегі қате",
+        "en": "A misspelled name"
+      },
+      {
+        "ru": "Перенос срока печати",
+        "kk": "Басу мерзімінің өзгеруі",
+        "en": "A change of printing date"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Звонок заставил проверить заголовок.",
+      "kk": "Қоңырау тақырыпты тексеруге түрткі болды.",
+      "en": "The call prompted a check of the headline."
+    },
+    "context": {
+      "title": {
+        "ru": "Ярмарка семян / Школьный музей",
+        "kk": "Тұқым жәрмеңкесі / Мектеп музейі",
+        "en": "Seed fair / School museum"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Ярмарка семян». При обмене семенами терялись сведения о годе сбора. В графе «Было» значится «общая тетрадь», а в графе «Стало» — «штамп на каждом конверте». Команда вела учёт по показателю «конверты без года сбора». Число случаев за первую неделю — 18, за вторую — 6. На полях есть ещё одна пометка. На ярмарку пришло меньше новых участников.\n\n«Школьный музей». В каталоге экспонатов часто забывали указывать дарителя. Здесь предложили сразу два решения. Первое — бумажная анкета. Второе — карточка с примером заполнения. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 5. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Тұқым жәрмеңкесі». Тұқым алмасқанда жиналған жыл туралы мәлімет жоғалатын. «Бұрын» деген бағанда «ортақ дәптер», ал «Қазір» деген бағанда «әр қалтадағы мөр» деп жазылған. Топ «жылы жазылмаған қалталар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Жәрмеңкеге жаңадан келгендер азайды.\n\n«Мектеп музейі». Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Мұнда бірден екі шешім ұсынылған. Біріншісі — қағаз сауалнама. Екіншісі — толтыру үлгісі бар карточка. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 5 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Seed fair”. During seed swaps the harvest year was often lost. The original approach was “a shared notebook”. Its replacement was “a stamp on each envelope”. The team tracked the indicator “envelopes without harvest years”. They counted 18 cases in the first week and 6 in the next. One further note appears in the margin. Fewer first-time participants attended the fair.\n\n“School museum”. The catalogue often omitted the donor of an exhibit. Two solutions were proposed. The first was a paper questionnaire. The second was a sample record card. Both are still under discussion. The file contains 5 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

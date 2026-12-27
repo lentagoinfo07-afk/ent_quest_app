@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time2-5-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nРождение исследователя Шокана Уалиханова\nПредседательство Казахстана в ОБСЕ",
+      "kk": "Осы екі оқиғаның арасында не болды?\nЗерттеуші Шоқан Уәлихановтың дүниеге келуі\nҚазақстанның ЕҚЫҰ-ға төрағалығы",
+      "en": "Which event took place between these two?\nBirth of the scholar Shokan Ualikhanov\nKazakhstan chairing the OSCE"
+    },
+    "options": [
+      {
+        "ru": "Вступление Тауке на ханский престол",
+        "kk": "Тәукенің хан тағына отыруы",
+        "en": "Accession of Tauke Khan"
+      },
+      {
+        "ru": "Открытие первого высшего учебного заведения в Алма-Ате",
+        "kk": "Алматыда алғашқы жоғары оқу орнының ашылуы",
+        "en": "Opening of the first higher education institution in Alma-Ata"
+      },
+      {
+        "ru": "Проведение седьмых зимних Азиатских игр",
+        "kk": "Жетінші қысқы Азия ойындарының өтуі",
+        "en": "Hosting the seventh Asian Winter Games"
+      },
+      {
+        "ru": "Избрание Абылая ханом в Туркестане",
+        "kk": "Түркістанда Абылайдың хан сайлануы",
+        "en": "Election of Abylai as khan in Turkestan"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1835 — Рождение исследователя Шокана Уалиханова\n1928 — Открытие первого высшего учебного заведения в Алма-Ате\n2010 — Председательство Казахстана в ОБСЕ",
+      "kk": "1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n1928 — Алматыда алғашқы жоғары оқу орнының ашылуы\n2010 — Қазақстанның ЕҚЫҰ-ға төрағалығы",
+      "en": "1835 — Birth of the scholar Shokan Ualikhanov\n1928 — Opening of the first higher education institution in Alma-Ata\n2010 — Kazakhstan chairing the OSCE"
+    }
+  },
+  {
+    "id": "practice-history-time2-5-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало восстания под руководством Кенесары\nПроведение седьмых зимних Азиатских игр",
+      "kk": "Осы екі оқиғаның арасында не болды?\nКенесары бастаған көтерілістің басталуы\nЖетінші қысқы Азия ойындарының өтуі",
+      "en": "Which event took place between these two?\nStart of the revolt led by Kenesary\nHosting the seventh Asian Winter Games"
+    },
+    "options": [
+      {
+        "ru": "Начало Тюргешского каганата",
+        "kk": "Түргеш қағанатының құрылуы",
+        "en": "Rise of the Turgesh Khaganate"
+      },
+      {
+        "ru": "Перенос столицы из Кызылорды в Алма-Ату",
+        "kk": "Астананың Қызылордадан Алматыға көшуі",
+        "en": "Transfer of the capital from Kyzylorda to Alma-Ata"
+      },
+      {
+        "ru": "Начало власти карлуков в Жетысу",
+        "kk": "Жетісуда қарлұқтар билігінің басталуы",
+        "en": "Beginning of Karluk rule in Zhetysu"
+      },
+      {
+        "ru": "Рождение исследователя Шокана Уалиханова",
+        "kk": "Зерттеуші Шоқан Уәлихановтың дүниеге келуі",
+        "en": "Birth of the scholar Shokan Ualikhanov"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1837 — Начало восстания под руководством Кенесары\n1929 — Перенос столицы из Кызылорды в Алма-Ату\n2011 — Проведение седьмых зимних Азиатских игр",
+      "kk": "1837 — Кенесары бастаған көтерілістің басталуы\n1929 — Астананың Қызылордадан Алматыға көшуі\n2011 — Жетінші қысқы Азия ойындарының өтуі",
+      "en": "1837 — Start of the revolt led by Kenesary\n1929 — Transfer of the capital from Kyzylorda to Alma-Ata\n2011 — Hosting the seventh Asian Winter Games"
+    }
+  },
+  {
+    "id": "practice-history-time2-5-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nРождение педагога Ибрая Алтынсарина\nМеждународная выставка ЭКСПО в Астане",
+      "kk": "Осы екі оқиғаның арасында не болды?\nАғартушы Ыбырай Алтынсариннің дүниеге келуі\nАстанадағы халықаралық ЭКСПО көрмесі",
+      "en": "Which event took place between these two?\nBirth of the educator Ybyrai Altynsarin\nInternational EXPO in Astana"
+    },
+    "options": [
+      {
+        "ru": "Начало движения Сырыма Датулы",
+        "kk": "Сырым Датұлы қозғалысының басталуы",
+        "en": "Outbreak of Syrym Datuly’s uprising"
+      },
+      {
+        "ru": "Получение Казахстаном статуса союзной республики",
+        "kk": "Қазақстанның одақтас республика мәртебесін алуы",
+        "en": "Kazakhstan gaining Union republic status"
+      },
+      {
+        "ru": "Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке",
+        "kk": "Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы",
+        "en": "Start of Abulkhair’s rule in eastern Dasht-i Qipchaq"
+      },
+      {
+        "ru": "Начало власти карлуков в Жетысу",
+        "kk": "Жетісуда қарлұқтар билігінің басталуы",
+        "en": "Beginning of Karluk rule in Zhetysu"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1841 — Рождение педагога Ибрая Алтынсарина\n1936 — Получение Казахстаном статуса союзной республики\n2017 — Международная выставка ЭКСПО в Астане",
+      "kk": "1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n1936 — Қазақстанның одақтас республика мәртебесін алуы\n2017 — Астанадағы халықаралық ЭКСПО көрмесі",
+      "en": "1841 — Birth of the educator Ybyrai Altynsarin\n1936 — Kazakhstan gaining Union republic status\n2017 — International EXPO in Astana"
+    }
+  },
+  {
+    "id": "practice-history-time2-5-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nВозникновение Тюркского каганата\nПервая Конституция Казахстана в статусе союзной республики",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТүрік қағанатының құрылуы\nҚазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+      "en": "Which event took place between these two?\nFormation of the Turkic Khaganate\nFirst constitution of Kazakhstan as a Union republic"
+    },
+    "options": [
+      {
+        "ru": "Декабрьские выступления молодёжи в Алма-Ате",
+        "kk": "Алматыдағы жастардың Желтоқсан көтерілісі",
+        "en": "December youth protests in Alma-Ata"
+      },
+      {
+        "ru": "Признание казахского языка государственным по закону о языках Казахской ССР",
+        "kk": "Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+        "en": "Recognition of Kazakh as the state language under the Kazakh SSR language law"
+      },
+      {
+        "ru": "Рождение поэта Шакарима Кудайбердыулы",
+        "kk": "Ақын Шәкәрім Құдайбердіұлының дүниеге келуі",
+        "en": "Birth of the poet Shakarim Kudaiberdiuly"
+      },
+      {
+        "ru": "Председательство Казахстана в ОБСЕ",
+        "kk": "Қазақстанның ЕҚЫҰ-ға төрағалығы",
+        "en": "Kazakhstan chairing the OSCE"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "552 — Возникновение Тюркского каганата\n1858 — Рождение поэта Шакарима Кудайбердыулы\n1937 — Первая Конституция Казахстана в статусе союзной республики",
+      "kk": "552 — Түрік қағанатының құрылуы\n1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+      "en": "552 — Formation of the Turkic Khaganate\n1858 — Birth of the poet Shakarim Kudaiberdiuly\n1937 — First constitution of Kazakhstan as a Union republic"
+    }
+  },
+  {
+    "id": "practice-history-time2-5-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nРазделение Тюркского каганата на западную и восточную части\nСоздание республиканской Академии наук",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТүрік қағанатының батыс және шығыс бөліктерге бөлінуі\nРеспубликалық Ғылым академиясының құрылуы",
+      "en": "Which event took place between these two?\nDivision into the Western and Eastern Turkic khaganates\nFounding of the republic’s Academy of Sciences"
+    },
+    "options": [
+      {
+        "ru": "Признание казахского языка государственным по закону о языках Казахской ССР",
+        "kk": "Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+        "en": "Recognition of Kazakh as the state language under the Kazakh SSR language law"
+      },
+      {
+        "ru": "Декабрьские выступления молодёжи в Алма-Ате",
+        "kk": "Алматыдағы жастардың Желтоқсан көтерілісі",
+        "en": "December youth protests in Alma-Ata"
+      },
+      {
+        "ru": "Рождение будущего лидера Алаш Алихана Букейхана",
+        "kk": "Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+        "en": "Birth of future Alash leader Alikhan Bokeikhan"
+      },
+      {
+        "ru": "Председательство Казахстана в ОБСЕ",
+        "kk": "Қазақстанның ЕҚЫҰ-ға төрағалығы",
+        "en": "Kazakhstan chairing the OSCE"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "603 — Разделение Тюркского каганата на западную и восточную части\n1866 — Рождение будущего лидера Алаш Алихана Букейхана\n1946 — Создание республиканской Академии наук",
+      "kk": "603 — Түрік қағанатының батыс және шығыс бөліктерге бөлінуі\n1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n1946 — Республикалық Ғылым академиясының құрылуы",
+      "en": "603 — Division into the Western and Eastern Turkic khaganates\n1866 — Birth of future Alash leader Alikhan Bokeikhan\n1946 — Founding of the republic’s Academy of Sciences"
+    }
+  }
+]

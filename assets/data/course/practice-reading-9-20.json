@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-9-20-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок / Тихая библиотека». О чём участники опроса ещё не знали?",
+      "kk": "«Табылған заттар бөлімі / Тыныш кітапхана». Сауалнамаға қатысқандар нені әлі білмеді?",
+      "en": "«Lost property desk / Quiet library». Which proposal was unknown to respondents?"
+    },
+    "options": [
+      {
+        "ru": "цветные метки на столах",
+        "kk": "үстелдегі түрлі түсті белгілер",
+        "en": "colour markers on tables"
+      },
+      {
+        "ru": "хранение по дате",
+        "kk": "күн бойынша сақтау",
+        "en": "storage by date"
+      },
+      {
+        "ru": "план зала у входа",
+        "kk": "кіреберістегі зал сызбасы",
+        "en": "a floor plan at the entrance"
+      },
+      {
+        "ru": "распределение по типу вещи",
+        "kk": "зат түріне қарай бөлу",
+        "en": "grouping by item type"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Отзывы касались первого предложения «план зала у входа». Позднее добавили «цветные метки на столах».",
+      "kk": "Пікірлер алғашқы «кіреберістегі зал сызбасы» ұсынысына қатысты. Кейін «үстелдегі түрлі түсті белгілер» қосылды.",
+      "en": "Comments concerned “a floor plan at the entrance”. Later the team added “colour markers on tables”."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок / Тихая библиотека",
+        "kk": "Табылған заттар бөлімі / Тыныш кітапхана",
+        "en": "Lost property desk / Quiet library"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Бюро находок». Посетители долго ждали, пока отыщется их вещь. В графе «Было» значится «хранение по дате», а в графе «Стало» — «распределение по типу вещи». Команда вела учёт по показателю «поиски дольше десяти минут». Число случаев за первую неделю — 15, за вторую — 6. На полях есть ещё одна пометка. Второй сотрудник стал помогать в часы пик.\n\n«Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Здесь предложили сразу два решения. Первое — план зала у входа. Второе — цветные метки на столах. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Табылған заттар бөлімі». Адамдар өз заты табылғанша ұзақ күтетін. «Бұрын» деген бағанда «күн бойынша сақтау», ал «Қазір» деген бағанда «зат түріне қарай бөлу» деп жазылған. Топ «он минуттан асқан іздеу» деген көрсеткішті есепке алған. Алғашқы аптада 15 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Қарбалас уақытта екінші қызметкер көмектесе бастады.\n\n«Тыныш кітапхана». Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Мұнда бірден екі шешім ұсынылған. Біріншісі — кіреберістегі зал сызбасы. Екіншісі — үстелдегі түрлі түсті белгілер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Lost property desk”. Visitors waited a long time for staff to locate their belongings. The original approach was “storage by date”. Its replacement was “grouping by item type”. The team tracked the indicator “searches over ten minutes”. They counted 15 cases in the first week and 6 in the next. One further note appears in the margin. Another employee began helping at peak times.\n\n“Quiet library”. Readers spent a long time looking for quiet seats before exams. Two solutions were proposed. The first was a floor plan at the entrance. The second was colour markers on tables. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-20-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок / Тихая библиотека». Сколько случаев зарегистрировали сначала?",
+      "kk": "«Табылған заттар бөлімі / Тыныш кітапхана». Алғашқы аптада қанша жағдай тіркелді?",
+      "en": "«Lost property desk / Quiet library». How many cases were recorded initially?"
+    },
+    "options": [
+      {
+        "ru": "15",
+        "kk": "15",
+        "en": "15"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 15 / 6 / 8",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 15 / 6 / 8",
+      "en": "First week / second week / comments — 15 / 6 / 8"
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок / Тихая библиотека",
+        "kk": "Табылған заттар бөлімі / Тыныш кітапхана",
+        "en": "Lost property desk / Quiet library"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Бюро находок». Посетители долго ждали, пока отыщется их вещь. В графе «Было» значится «хранение по дате», а в графе «Стало» — «распределение по типу вещи». Команда вела учёт по показателю «поиски дольше десяти минут». Число случаев за первую неделю — 15, за вторую — 6. На полях есть ещё одна пометка. Второй сотрудник стал помогать в часы пик.\n\n«Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Здесь предложили сразу два решения. Первое — план зала у входа. Второе — цветные метки на столах. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Табылған заттар бөлімі». Адамдар өз заты табылғанша ұзақ күтетін. «Бұрын» деген бағанда «күн бойынша сақтау», ал «Қазір» деген бағанда «зат түріне қарай бөлу» деп жазылған. Топ «он минуттан асқан іздеу» деген көрсеткішті есепке алған. Алғашқы аптада 15 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Қарбалас уақытта екінші қызметкер көмектесе бастады.\n\n«Тыныш кітапхана». Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Мұнда бірден екі шешім ұсынылған. Біріншісі — кіреберістегі зал сызбасы. Екіншісі — үстелдегі түрлі түсті белгілер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Lost property desk”. Visitors waited a long time for staff to locate their belongings. The original approach was “storage by date”. Its replacement was “grouping by item type”. The team tracked the indicator “searches over ten minutes”. They counted 15 cases in the first week and 6 in the next. One further note appears in the margin. Another employee began helping at peak times.\n\n“Quiet library”. Readers spent a long time looking for quiet seats before exams. Two solutions were proposed. The first was a floor plan at the entrance. The second was colour markers on tables. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-20-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок / Тихая библиотека». Что считали каждую неделю?",
+      "kk": "«Табылған заттар бөлімі / Тыныш кітапхана». Апта сайын нені есептеген?",
+      "en": "«Lost property desk / Quiet library». What did the team count each week?"
+    },
+    "options": [
+      {
+        "ru": "поиски дольше десяти минут",
+        "kk": "он минуттан асқан іздеу",
+        "en": "searches over ten minutes"
+      },
+      {
+        "ru": "расхождения в терминах",
+        "kk": "терминдердегі алшақтық",
+        "en": "terminology inconsistencies"
+      },
+      {
+        "ru": "поиски дольше пяти минут",
+        "kk": "бес минуттан ұзақ іздеу",
+        "en": "searches lasting over five minutes"
+      },
+      {
+        "ru": "ошибки рассадки",
+        "kk": "орынға қате отыру",
+        "en": "seating errors"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В первом отчёте указан показатель «поиски дольше десяти минут».",
+      "kk": "Алғашқы есепте «он минуттан асқан іздеу» көрсеткіші берілген.",
+      "en": "The first report specifies “searches over ten minutes”."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок / Тихая библиотека",
+        "kk": "Табылған заттар бөлімі / Тыныш кітапхана",
+        "en": "Lost property desk / Quiet library"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Бюро находок». Посетители долго ждали, пока отыщется их вещь. В графе «Было» значится «хранение по дате», а в графе «Стало» — «распределение по типу вещи». Команда вела учёт по показателю «поиски дольше десяти минут». Число случаев за первую неделю — 15, за вторую — 6. На полях есть ещё одна пометка. Второй сотрудник стал помогать в часы пик.\n\n«Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Здесь предложили сразу два решения. Первое — план зала у входа. Второе — цветные метки на столах. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Табылған заттар бөлімі». Адамдар өз заты табылғанша ұзақ күтетін. «Бұрын» деген бағанда «күн бойынша сақтау», ал «Қазір» деген бағанда «зат түріне қарай бөлу» деп жазылған. Топ «он минуттан асқан іздеу» деген көрсеткішті есепке алған. Алғашқы аптада 15 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Қарбалас уақытта екінші қызметкер көмектесе бастады.\n\n«Тыныш кітапхана». Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Мұнда бірден екі шешім ұсынылған. Біріншісі — кіреберістегі зал сызбасы. Екіншісі — үстелдегі түрлі түсті белгілер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Lost property desk”. Visitors waited a long time for staff to locate their belongings. The original approach was “storage by date”. Its replacement was “grouping by item type”. The team tracked the indicator “searches over ten minutes”. They counted 15 cases in the first week and 6 in the next. One further note appears in the margin. Another employee began helping at peak times.\n\n“Quiet library”. Readers spent a long time looking for quiet seats before exams. Two solutions were proposed. The first was a floor plan at the entrance. The second was colour markers on tables. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-20-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок / Тихая библиотека». Зачем автор оставляет место рядом с итогами?",
+      "kk": "«Табылған заттар бөлімі / Тыныш кітапхана». Автор қорытындының қасына неге бос орын қалдырады?",
+      "en": "«Lost property desk / Quiet library». Why leave space beside the results?"
+    },
+    "options": [
+      {
+        "ru": "Для продолжения проверки",
+        "kk": "Тексеруді жалғастыру үшін",
+        "en": "To continue the investigation"
+      },
+      {
+        "ru": "Для списка участников",
+        "kk": "Қатысушылар тізімі үшін",
+        "en": "To list participants"
+      },
+      {
+        "ru": "Для подписи фотографа",
+        "kk": "Фотографтың қолы үшін",
+        "en": "For a photographer’s signature"
+      },
+      {
+        "ru": "Для рейтинга команд",
+        "kk": "Топтар рейтингі үшін",
+        "en": "To rank the teams"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Обе строки содержат предложения по проверке.",
+      "kk": "Екі жолда да тексеру ұсыныстары бар.",
+      "en": "Both lines suggest further tests."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок / Тихая библиотека",
+        "kk": "Табылған заттар бөлімі / Тыныш кітапхана",
+        "en": "Lost property desk / Quiet library"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Бюро находок». Посетители долго ждали, пока отыщется их вещь. В графе «Было» значится «хранение по дате», а в графе «Стало» — «распределение по типу вещи». Команда вела учёт по показателю «поиски дольше десяти минут». Число случаев за первую неделю — 15, за вторую — 6. На полях есть ещё одна пометка. Второй сотрудник стал помогать в часы пик.\n\n«Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Здесь предложили сразу два решения. Первое — план зала у входа. Второе — цветные метки на столах. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Табылған заттар бөлімі». Адамдар өз заты табылғанша ұзақ күтетін. «Бұрын» деген бағанда «күн бойынша сақтау», ал «Қазір» деген бағанда «зат түріне қарай бөлу» деп жазылған. Топ «он минуттан асқан іздеу» деген көрсеткішті есепке алған. Алғашқы аптада 15 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Қарбалас уақытта екінші қызметкер көмектесе бастады.\n\n«Тыныш кітапхана». Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Мұнда бірден екі шешім ұсынылған. Біріншісі — кіреберістегі зал сызбасы. Екіншісі — үстелдегі түрлі түсті белгілер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Lost property desk”. Visitors waited a long time for staff to locate their belongings. The original approach was “storage by date”. Its replacement was “grouping by item type”. The team tracked the indicator “searches over ten minutes”. They counted 15 cases in the first week and 6 in the next. One further note appears in the margin. Another employee began helping at peak times.\n\n“Quiet library”. Readers spent a long time looking for quiet seats before exams. Two solutions were proposed. The first was a floor plan at the entrance. The second was colour markers on tables. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-20-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок / Тихая библиотека». Что побудило вернуться к записям?",
+      "kk": "«Табылған заттар бөлімі / Тыныш кітапхана». Жазбаларды қайта қарауға не түрткі болды?",
+      "en": "«Lost property desk / Quiet library». What prompted a review of the notes?"
+    },
+    "options": [
+      {
+        "ru": "Перенос срока печати",
+        "kk": "Басу мерзімінің өзгеруі",
+        "en": "A change of printing date"
+      },
+      {
+        "ru": "Потеря фотографий",
+        "kk": "Суреттердің жоғалуы",
+        "en": "Missing photographs"
+      },
+      {
+        "ru": "Сомнение собеседника",
+        "kk": "Қоңырау шалған адамның күмәні",
+        "en": "A caller’s doubt"
+      },
+      {
+        "ru": "Ошибка в имени",
+        "kk": "Есімдегі қате",
+        "en": "A misspelled name"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Звонок заставил проверить заголовок.",
+      "kk": "Қоңырау тақырыпты тексеруге түрткі болды.",
+      "en": "The call prompted a check of the headline."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок / Тихая библиотека",
+        "kk": "Табылған заттар бөлімі / Тыныш кітапхана",
+        "en": "Lost property desk / Quiet library"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Бюро находок». Посетители долго ждали, пока отыщется их вещь. В графе «Было» значится «хранение по дате», а в графе «Стало» — «распределение по типу вещи». Команда вела учёт по показателю «поиски дольше десяти минут». Число случаев за первую неделю — 15, за вторую — 6. На полях есть ещё одна пометка. Второй сотрудник стал помогать в часы пик.\n\n«Тихая библиотека». Читатели долго искали тихие места перед экзаменом. Здесь предложили сразу два решения. Первое — план зала у входа. Второе — цветные метки на столах. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Табылған заттар бөлімі». Адамдар өз заты табылғанша ұзақ күтетін. «Бұрын» деген бағанда «күн бойынша сақтау», ал «Қазір» деген бағанда «зат түріне қарай бөлу» деп жазылған. Топ «он минуттан асқан іздеу» деген көрсеткішті есепке алған. Алғашқы аптада 15 жағдай, келесі аптада 6 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Қарбалас уақытта екінші қызметкер көмектесе бастады.\n\n«Тыныш кітапхана». Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді. Мұнда бірден екі шешім ұсынылған. Біріншісі — кіреберістегі зал сызбасы. Екіншісі — үстелдегі түрлі түсті белгілер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Lost property desk”. Visitors waited a long time for staff to locate their belongings. The original approach was “storage by date”. Its replacement was “grouping by item type”. The team tracked the indicator “searches over ten minutes”. They counted 15 cases in the first week and 6 in the next. One further note appears in the margin. Another employee began helping at peak times.\n\n“Quiet library”. Readers spent a long time looking for quiet seats before exams. Two solutions were proposed. The first was a floor plan at the entrance. The second was colour markers on tables. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

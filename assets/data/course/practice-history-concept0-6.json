@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept0-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Усуни\n2. Кангюи\n3. Хунну\nA. держава во главе с шаньюем Модэ\nB. государство на среднем течении Сырдарьи\nC. объединение в Жетысу в долине Или",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Үйсіндер\n2. Қаңлылар\n3. Ғұндар\nA. Мөде шаньюй басқарған держава\nB. Сырдарияның орта ағысындағы мемлекет\nC. Жетісудағы Іле аңғарындағы бірлестік",
+      "en": "Match the two lists.\n1. Wusun\n2. Kangju\n3. Xiongnu\nA. empire ruled by Modu Chanyu\nB. state on the middle Syr Darya\nC. union in the Ili valley of Zhetysu"
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Усуни — объединение в Жетысу в долине Или\nКангюи — государство на среднем течении Сырдарьи\nХунну — держава во главе с шаньюем Модэ",
+      "kk": "Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік\nҚаңлылар — Сырдарияның орта ағысындағы мемлекет\nҒұндар — Мөде шаньюй басқарған держава",
+      "en": "Wusun — union in the Ili valley of Zhetysu\nKangju — state on the middle Syr Darya\nXiongnu — empire ruled by Modu Chanyu"
+    }
+  },
+  {
+    "id": "practice-history-concept0-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Кангюи\n2. Сарматы\n3. Тиграхауда\nA. государство на среднем течении Сырдарьи\nB. племена западного Казахстана, известные античным авторам\nC. группа саков в остроконечных головных уборах",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Қаңлылар\n2. Сарматтар\n3. Тиграхауда\nA. Сырдарияның орта ағысындағы мемлекет\nB. антикалық авторлар жазған Батыс Қазақстан тайпалары\nC. шошақ бөрік киген сақтар тобы",
+      "en": "Match the two lists.\n1. Kangju\n2. Sarmatians\n3. Tigraxauda\nA. state on the middle Syr Darya\nB. tribes of western Kazakhstan described by classical authors\nC. Saka group known for pointed caps"
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Кангюи — государство на среднем течении Сырдарьи\nСарматы — племена западного Казахстана, известные античным авторам\nТиграхауда — группа саков в остроконечных головных уборах",
+      "kk": "Қаңлылар — Сырдарияның орта ағысындағы мемлекет\nСарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары\nТиграхауда — шошақ бөрік киген сақтар тобы",
+      "en": "Kangju — state on the middle Syr Darya\nSarmatians — tribes of western Kazakhstan described by classical authors\nTigraxauda — Saka group known for pointed caps"
+    }
+  },
+  {
+    "id": "practice-history-concept0-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Сарматы\n2. Хунну\n3. Усуни\nA. объединение в Жетысу в долине Или\nB. держава во главе с шаньюем Модэ\nC. племена западного Казахстана, известные античным авторам",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Сарматтар\n2. Ғұндар\n3. Үйсіндер\nA. Жетісудағы Іле аңғарындағы бірлестік\nB. Мөде шаньюй басқарған держава\nC. антикалық авторлар жазған Батыс Қазақстан тайпалары",
+      "en": "Match the two lists.\n1. Sarmatians\n2. Xiongnu\n3. Wusun\nA. union in the Ili valley of Zhetysu\nB. empire ruled by Modu Chanyu\nC. tribes of western Kazakhstan described by classical authors"
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Сарматы — племена западного Казахстана, известные античным авторам\nХунну — держава во главе с шаньюем Модэ\nУсуни — объединение в Жетысу в долине Или",
+      "kk": "Сарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары\nҒұндар — Мөде шаньюй басқарған держава\nҮйсіндер — Жетісудағы Іле аңғарындағы бірлестік",
+      "en": "Sarmatians — tribes of western Kazakhstan described by classical authors\nXiongnu — empire ruled by Modu Chanyu\nWusun — union in the Ili valley of Zhetysu"
+    }
+  },
+  {
+    "id": "practice-history-concept0-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Хунну\n2. Тиграхауда\n3. Кангюи\nA. держава во главе с шаньюем Модэ\nB. государство на среднем течении Сырдарьи\nC. группа саков в остроконечных головных уборах",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Ғұндар\n2. Тиграхауда\n3. Қаңлылар\nA. Мөде шаньюй басқарған держава\nB. Сырдарияның орта ағысындағы мемлекет\nC. шошақ бөрік киген сақтар тобы",
+      "en": "Match the two lists.\n1. Xiongnu\n2. Tigraxauda\n3. Kangju\nA. empire ruled by Modu Chanyu\nB. state on the middle Syr Darya\nC. Saka group known for pointed caps"
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Хунну — держава во главе с шаньюем Модэ\nТиграхауда — группа саков в остроконечных головных уборах\nКангюи — государство на среднем течении Сырдарьи",
+      "kk": "Ғұндар — Мөде шаньюй басқарған держава\nТиграхауда — шошақ бөрік киген сақтар тобы\nҚаңлылар — Сырдарияның орта ағысындағы мемлекет",
+      "en": "Xiongnu — empire ruled by Modu Chanyu\nTigraxauda — Saka group known for pointed caps\nKangju — state on the middle Syr Darya"
+    }
+  },
+  {
+    "id": "practice-history-concept0-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Тиграхауда\n2. Усуни\n3. Сарматы\nA. группа саков в остроконечных головных уборах\nB. объединение в Жетысу в долине Или\nC. племена западного Казахстана, известные античным авторам",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Тиграхауда\n2. Үйсіндер\n3. Сарматтар\nA. шошақ бөрік киген сақтар тобы\nB. Жетісудағы Іле аңғарындағы бірлестік\nC. антикалық авторлар жазған Батыс Қазақстан тайпалары",
+      "en": "Match the two lists.\n1. Tigraxauda\n2. Wusun\n3. Sarmatians\nA. Saka group known for pointed caps\nB. union in the Ili valley of Zhetysu\nC. tribes of western Kazakhstan described by classical authors"
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Тиграхауда — группа саков в остроконечных головных уборах\nУсуни — объединение в Жетысу в долине Или\nСарматы — племена западного Казахстана, известные античным авторам",
+      "kk": "Тиграхауда — шошақ бөрік киген сақтар тобы\nҮйсіндер — Жетісудағы Іле аңғарындағы бірлестік\nСарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары",
+      "en": "Tigraxauda — Saka group known for pointed caps\nWusun — union in the Ili valley of Zhetysu\nSarmatians — tribes of western Kazakhstan described by classical authors"
+    }
+  }
+]

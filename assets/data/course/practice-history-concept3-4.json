@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept3-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. защищённое место зимовки\n2. сбор дикорастущих плодов\n3. группа путников с вьючными животными",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. қыста паналайтын ықтасын мекен\n2. жабайы жемістерді жинау\n3. жүк артқан көліктері бар жолаушылар тобы",
+      "en": "Which entry has no definition in this list?\n1. sheltered winter quarters\n2. collecting wild fruit\n3. group of travellers with pack animals"
+    },
+    "options": [
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Qystau"
+      },
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Jailau"
+      },
+      {
+        "ru": "Собирательство",
+        "kk": "Терімшілік",
+        "en": "Gathering"
+      },
+      {
+        "ru": "Караван",
+        "kk": "Керуен",
+        "en": "Caravan"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Жайлау — летнее пастбище скотоводов\nКыстау — защищённое место зимовки\nСобирательство — сбор дикорастущих плодов\nКараван — группа путников с вьючными животными",
+      "kk": "Жайлау — малшылардың жазғы жайылымы\nҚыстау — қыста паналайтын ықтасын мекен\nТерімшілік — жабайы жемістерді жинау\nКеруен — жүк артқан көліктері бар жолаушылар тобы",
+      "en": "Jailau — summer pasture\nQystau — sheltered winter quarters\nGathering — collecting wild fruit\nCaravan — group of travellers with pack animals"
+    }
+  },
+  {
+    "id": "practice-history-concept3-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. сбор дикорастущих плодов\n2. подведение воды к полям по каналам\n3. летнее пастбище скотоводов",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. жабайы жемістерді жинау\n2. егістікке арнамен су жеткізу\n3. малшылардың жазғы жайылымы",
+      "en": "Which entry has no definition in this list?\n1. collecting wild fruit\n2. supplying fields with water through channels\n3. summer pasture"
+    },
+    "options": [
+      {
+        "ru": "Собирательство",
+        "kk": "Терімшілік",
+        "en": "Gathering"
+      },
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Qystau"
+      },
+      {
+        "ru": "Орошение",
+        "kk": "Суару",
+        "en": "Irrigation"
+      },
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Jailau"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Кыстау — защищённое место зимовки\nСобирательство — сбор дикорастущих плодов\nОрошение — подведение воды к полям по каналам\nЖайлау — летнее пастбище скотоводов",
+      "kk": "Қыстау — қыста паналайтын ықтасын мекен\nТерімшілік — жабайы жемістерді жинау\nСуару — егістікке арнамен су жеткізу\nЖайлау — малшылардың жазғы жайылымы",
+      "en": "Qystau — sheltered winter quarters\nGathering — collecting wild fruit\nIrrigation — supplying fields with water through channels\nJailau — summer pasture"
+    }
+  },
+  {
+    "id": "practice-history-concept3-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. подведение воды к полям по каналам\n2. группа путников с вьючными животными\n3. защищённое место зимовки",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. егістікке арнамен су жеткізу\n2. жүк артқан көліктері бар жолаушылар тобы\n3. қыста паналайтын ықтасын мекен",
+      "en": "Which entry has no definition in this list?\n1. supplying fields with water through channels\n2. group of travellers with pack animals\n3. sheltered winter quarters"
+    },
+    "options": [
+      {
+        "ru": "Караван",
+        "kk": "Керуен",
+        "en": "Caravan"
+      },
+      {
+        "ru": "Собирательство",
+        "kk": "Терімшілік",
+        "en": "Gathering"
+      },
+      {
+        "ru": "Орошение",
+        "kk": "Суару",
+        "en": "Irrigation"
+      },
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Qystau"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Собирательство — сбор дикорастущих плодов\nОрошение — подведение воды к полям по каналам\nКараван — группа путников с вьючными животными\nКыстау — защищённое место зимовки",
+      "kk": "Терімшілік — жабайы жемістерді жинау\nСуару — егістікке арнамен су жеткізу\nКеруен — жүк артқан көліктері бар жолаушылар тобы\nҚыстау — қыста паналайтын ықтасын мекен",
+      "en": "Gathering — collecting wild fruit\nIrrigation — supplying fields with water through channels\nCaravan — group of travellers with pack animals\nQystau — sheltered winter quarters"
+    }
+  },
+  {
+    "id": "practice-history-concept3-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. группа путников с вьючными животными\n2. летнее пастбище скотоводов\n3. сбор дикорастущих плодов",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. жүк артқан көліктері бар жолаушылар тобы\n2. малшылардың жазғы жайылымы\n3. жабайы жемістерді жинау",
+      "en": "Which entry has no definition in this list?\n1. group of travellers with pack animals\n2. summer pasture\n3. collecting wild fruit"
+    },
+    "options": [
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Jailau"
+      },
+      {
+        "ru": "Орошение",
+        "kk": "Суару",
+        "en": "Irrigation"
+      },
+      {
+        "ru": "Караван",
+        "kk": "Керуен",
+        "en": "Caravan"
+      },
+      {
+        "ru": "Собирательство",
+        "kk": "Терімшілік",
+        "en": "Gathering"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Орошение — подведение воды к полям по каналам\nКараван — группа путников с вьючными животными\nЖайлау — летнее пастбище скотоводов\nСобирательство — сбор дикорастущих плодов",
+      "kk": "Суару — егістікке арнамен су жеткізу\nКеруен — жүк артқан көліктері бар жолаушылар тобы\nЖайлау — малшылардың жазғы жайылымы\nТерімшілік — жабайы жемістерді жинау",
+      "en": "Irrigation — supplying fields with water through channels\nCaravan — group of travellers with pack animals\nJailau — summer pasture\nGathering — collecting wild fruit"
+    }
+  },
+  {
+    "id": "practice-history-concept3-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. летнее пастбище скотоводов\n2. защищённое место зимовки\n3. подведение воды к полям по каналам",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. малшылардың жазғы жайылымы\n2. қыста паналайтын ықтасын мекен\n3. егістікке арнамен су жеткізу",
+      "en": "Which entry has no definition in this list?\n1. summer pasture\n2. sheltered winter quarters\n3. supplying fields with water through channels"
+    },
+    "options": [
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Qystau"
+      },
+      {
+        "ru": "Караван",
+        "kk": "Керуен",
+        "en": "Caravan"
+      },
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Jailau"
+      },
+      {
+        "ru": "Орошение",
+        "kk": "Суару",
+        "en": "Irrigation"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Караван — группа путников с вьючными животными\nЖайлау — летнее пастбище скотоводов\nКыстау — защищённое место зимовки\nОрошение — подведение воды к полям по каналам",
+      "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы\nЖайлау — малшылардың жазғы жайылымы\nҚыстау — қыста паналайтын ықтасын мекен\nСуару — егістікке арнамен су жеткізу",
+      "en": "Caravan — group of travellers with pack animals\nJailau — summer pasture\nQystau — sheltered winter quarters\nIrrigation — supplying fields with water through channels"
+    }
+  }
+]

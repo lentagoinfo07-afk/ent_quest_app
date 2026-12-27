@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source12-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Конфликт в рассказе Геродота\nК какой позиции относится описание?\nВозглавила сопротивление своего народа.",
+      "kk": "Геродот баяндаған қақтығыс\nСипаттама қай атауға сәйкес келеді?\nӨз халқының қарсылығын басқарды.",
+      "en": "Conflict in Herodotus\nWhich entry fits the description?\nLed her people’s resistance."
+    },
+    "options": [
+      {
+        "ru": "Томирис",
+        "kk": "Томирис",
+        "en": "Tomyris"
+      },
+      {
+        "ru": "Кир",
+        "kk": "Кир",
+        "en": "Cyrus"
+      },
+      {
+        "ru": "Массагеты",
+        "kk": "Массагеттер",
+        "en": "Massagetae"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Томирис — Возглавила сопротивление своего народа.",
+      "kk": "Томирис — Өз халқының қарсылығын басқарды.",
+      "en": "Tomyris — Led her people’s resistance."
+    }
+  },
+  {
+    "id": "practice-history-source12-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Конфликт в рассказе Геродота\nК какой позиции относится описание?\nПовёл в поход персидское войско.",
+      "kk": "Геродот баяндаған қақтығыс\nСипаттама қай атауға сәйкес келеді?\nПарсы әскерін жорыққа бастады.",
+      "en": "Conflict in Herodotus\nWhich entry fits the description?\nLed the Persian army."
+    },
+    "options": [
+      {
+        "ru": "Кир",
+        "kk": "Кир",
+        "en": "Cyrus"
+      },
+      {
+        "ru": "Массагеты",
+        "kk": "Массагеттер",
+        "en": "Massagetae"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      },
+      {
+        "ru": "Томирис",
+        "kk": "Томирис",
+        "en": "Tomyris"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Кир — Повёл в поход персидское войско.",
+      "kk": "Кир — Парсы әскерін жорыққа бастады.",
+      "en": "Cyrus — Led the Persian army."
+    }
+  },
+  {
+    "id": "practice-history-source12-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Конфликт в рассказе Геродота\nК какой позиции относится описание?\nВыступили под началом своей царицы.",
+      "kk": "Геродот баяндаған қақтығыс\nСипаттама қай атауға сәйкес келеді?\nПатшайымының бастауымен соғысты.",
+      "en": "Conflict in Herodotus\nWhich entry fits the description?\nFought under their queen."
+    },
+    "options": [
+      {
+        "ru": "Массагеты",
+        "kk": "Массагеттер",
+        "en": "Massagetae"
+      },
+      {
+        "ru": "Томирис",
+        "kk": "Томирис",
+        "en": "Tomyris"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      },
+      {
+        "ru": "Кир",
+        "kk": "Кир",
+        "en": "Cyrus"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Массагеты — Выступили под началом своей царицы.",
+      "kk": "Массагеттер — Патшайымының бастауымен соғысты.",
+      "en": "Massagetae — Fought under their queen."
+    }
+  },
+  {
+    "id": "practice-history-source12-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Конфликт в рассказе Геродота\nК какой позиции относится описание?\nАнтичный автор, записавший рассказ.",
+      "kk": "Геродот баяндаған қақтығыс\nСипаттама қай атауға сәйкес келеді?\nОқиғаны жазып қалдырған антикалық автор.",
+      "en": "Conflict in Herodotus\nWhich entry fits the description?\nClassical author recording the account."
+    },
+    "options": [
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      },
+      {
+        "ru": "Кир",
+        "kk": "Кир",
+        "en": "Cyrus"
+      },
+      {
+        "ru": "Томирис",
+        "kk": "Томирис",
+        "en": "Tomyris"
+      },
+      {
+        "ru": "Массагеты",
+        "kk": "Массагеттер",
+        "en": "Massagetae"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Геродот — Античный автор, записавший рассказ.",
+      "kk": "Геродот — Оқиғаны жазып қалдырған антикалық автор.",
+      "en": "Herodotus — Classical author recording the account."
+    }
+  },
+  {
+    "id": "practice-history-source12-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Конфликт в рассказе Геродота\nУстановите соответствие.\n1. Томирис\n2. Массагеты\n3. Кир\nA. Выступили под началом своей царицы.\nB. Возглавила сопротивление своего народа.\nC. Повёл в поход персидское войско.",
+      "kk": "Геродот баяндаған қақтығыс\nСәйкестікті анықтаңыз.\n1. Томирис\n2. Массагеттер\n3. Кир\nA. Патшайымының бастауымен соғысты.\nB. Өз халқының қарсылығын басқарды.\nC. Парсы әскерін жорыққа бастады.",
+      "en": "Conflict in Herodotus\nMatch the two lists.\n1. Tomyris\n2. Massagetae\n3. Cyrus\nA. Fought under their queen.\nB. Led her people’s resistance.\nC. Led the Persian army."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Томирис — Возглавила сопротивление своего народа.\nКир — Повёл в поход персидское войско.\nМассагеты — Выступили под началом своей царицы.",
+      "kk": "Томирис — Өз халқының қарсылығын басқарды.\nКир — Парсы әскерін жорыққа бастады.\nМассагеттер — Патшайымының бастауымен соғысты.",
+      "en": "Tomyris — Led her people’s resistance.\nCyrus — Led the Persian army.\nMassagetae — Fought under their queen."
+    }
+  },
+  {
+    "id": "practice-history-source12-7-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Конфликт в рассказе Геродота\nУстановите соответствие.\n1. Кир\n2. Геродот\n3. Массагеты\nA. Повёл в поход персидское войско.\nB. Выступили под началом своей царицы.\nC. Античный автор, записавший рассказ.",
+      "kk": "Геродот баяндаған қақтығыс\nСәйкестікті анықтаңыз.\n1. Кир\n2. Геродот\n3. Массагеттер\nA. Парсы әскерін жорыққа бастады.\nB. Патшайымының бастауымен соғысты.\nC. Оқиғаны жазып қалдырған антикалық автор.",
+      "en": "Conflict in Herodotus\nMatch the two lists.\n1. Cyrus\n2. Herodotus\n3. Massagetae\nA. Led the Persian army.\nB. Fought under their queen.\nC. Classical author recording the account."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Кир — Повёл в поход персидское войско.\nМассагеты — Выступили под началом своей царицы.\nГеродот — Античный автор, записавший рассказ.",
+      "kk": "Кир — Парсы әскерін жорыққа бастады.\nМассагеттер — Патшайымының бастауымен соғысты.\nГеродот — Оқиғаны жазып қалдырған антикалық автор.",
+      "en": "Cyrus — Led the Persian army.\nMassagetae — Fought under their queen.\nHerodotus — Classical author recording the account."
+    }
+  },
+  {
+    "id": "practice-history-source12-7-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Конфликт в рассказе Геродота\nУстановите соответствие.\n1. Массагеты\n2. Томирис\n3. Геродот\nA. Возглавила сопротивление своего народа.\nB. Выступили под началом своей царицы.\nC. Античный автор, записавший рассказ.",
+      "kk": "Геродот баяндаған қақтығыс\nСәйкестікті анықтаңыз.\n1. Массагеттер\n2. Томирис\n3. Геродот\nA. Өз халқының қарсылығын басқарды.\nB. Патшайымының бастауымен соғысты.\nC. Оқиғаны жазып қалдырған антикалық автор.",
+      "en": "Conflict in Herodotus\nMatch the two lists.\n1. Massagetae\n2. Tomyris\n3. Herodotus\nA. Led her people’s resistance.\nB. Fought under their queen.\nC. Classical author recording the account."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Массагеты — Выступили под началом своей царицы.\nГеродот — Античный автор, записавший рассказ.\nТомирис — Возглавила сопротивление своего народа.",
+      "kk": "Массагеттер — Патшайымының бастауымен соғысты.\nГеродот — Оқиғаны жазып қалдырған антикалық автор.\nТомирис — Өз халқының қарсылығын басқарды.",
+      "en": "Massagetae — Fought under their queen.\nHerodotus — Classical author recording the account.\nTomyris — Led her people’s resistance."
+    }
+  },
+  {
+    "id": "practice-history-source12-7-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Конфликт в рассказе Геродота\nУстановите соответствие.\n1. Геродот\n2. Кир\n3. Томирис\nA. Возглавила сопротивление своего народа.\nB. Античный автор, записавший рассказ.\nC. Повёл в поход персидское войско.",
+      "kk": "Геродот баяндаған қақтығыс\nСәйкестікті анықтаңыз.\n1. Геродот\n2. Кир\n3. Томирис\nA. Өз халқының қарсылығын басқарды.\nB. Оқиғаны жазып қалдырған антикалық автор.\nC. Парсы әскерін жорыққа бастады.",
+      "en": "Conflict in Herodotus\nMatch the two lists.\n1. Herodotus\n2. Cyrus\n3. Tomyris\nA. Led her people’s resistance.\nB. Classical author recording the account.\nC. Led the Persian army."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Геродот — Античный автор, записавший рассказ.\nТомирис — Возглавила сопротивление своего народа.\nКир — Повёл в поход персидское войско.",
+      "kk": "Геродот — Оқиғаны жазып қалдырған антикалық автор.\nТомирис — Өз халқының қарсылығын басқарды.\nКир — Парсы әскерін жорыққа бастады.",
+      "en": "Herodotus — Classical author recording the account.\nTomyris — Led her people’s resistance.\nCyrus — Led the Persian army."
+    }
+  },
+  {
+    "id": "practice-history-source12-7-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Конфликт в рассказе Геродота\nВ какой строке нарушено соответствие?\n1. Геродот — Античный автор, записавший рассказ.\n2. Томирис — Выступили под началом своей царицы.\n3. Кир — Повёл в поход персидское войско.\n4. Массагеты — Выступили под началом своей царицы.",
+      "kk": "Геродот баяндаған қақтығыс\nҚай жолдағы сәйкестік қате?\n1. Геродот — Оқиғаны жазып қалдырған антикалық автор.\n2. Томирис — Патшайымының бастауымен соғысты.\n3. Кир — Парсы әскерін жорыққа бастады.\n4. Массагеттер — Патшайымының бастауымен соғысты.",
+      "en": "Conflict in Herodotus\nWhich entry is mismatched?\n1. Herodotus — Classical author recording the account.\n2. Tomyris — Fought under their queen.\n3. Cyrus — Led the Persian army.\n4. Massagetae — Fought under their queen."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Томирис — Возглавила сопротивление своего народа.\nМассагеты — Выступили под началом своей царицы.",
+      "kk": "Томирис — Өз халқының қарсылығын басқарды.\nМассагеттер — Патшайымының бастауымен соғысты.",
+      "en": "Tomyris — Led her people’s resistance.\nMassagetae — Fought under their queen."
+    }
+  },
+  {
+    "id": "practice-history-source12-7-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Конфликт в рассказе Геродота\nВ какой строке нарушено соответствие?\n1. Томирис — Возглавила сопротивление своего народа.\n2. Массагеты — Выступили под началом своей царицы.\n3. Геродот — Античный автор, записавший рассказ.\n4. Кир — Античный автор, записавший рассказ.",
+      "kk": "Геродот баяндаған қақтығыс\nҚай жолдағы сәйкестік қате?\n1. Томирис — Өз халқының қарсылығын басқарды.\n2. Массагеттер — Патшайымының бастауымен соғысты.\n3. Геродот — Оқиғаны жазып қалдырған антикалық автор.\n4. Кир — Оқиғаны жазып қалдырған антикалық автор.",
+      "en": "Conflict in Herodotus\nWhich entry is mismatched?\n1. Tomyris — Led her people’s resistance.\n2. Massagetae — Fought under their queen.\n3. Herodotus — Classical author recording the account.\n4. Cyrus — Classical author recording the account."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Кир — Повёл в поход персидское войско.\nГеродот — Античный автор, записавший рассказ.",
+      "kk": "Кир — Парсы әскерін жорыққа бастады.\nГеродот — Оқиғаны жазып қалдырған антикалық автор.",
+      "en": "Cyrus — Led the Persian army.\nHerodotus — Classical author recording the account."
+    }
+  },
+  {
+    "id": "practice-history-source12-7-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Конфликт в рассказе Геродота\nВ какой строке нарушено соответствие?\n1. Томирис — Возглавила сопротивление своего народа.\n2. Массагеты — Возглавила сопротивление своего народа.\n3. Геродот — Античный автор, записавший рассказ.\n4. Кир — Повёл в поход персидское войско.",
+      "kk": "Геродот баяндаған қақтығыс\nҚай жолдағы сәйкестік қате?\n1. Томирис — Өз халқының қарсылығын басқарды.\n2. Массагеттер — Өз халқының қарсылығын басқарды.\n3. Геродот — Оқиғаны жазып қалдырған антикалық автор.\n4. Кир — Парсы әскерін жорыққа бастады.",
+      "en": "Conflict in Herodotus\nWhich entry is mismatched?\n1. Tomyris — Led her people’s resistance.\n2. Massagetae — Led her people’s resistance.\n3. Herodotus — Classical author recording the account.\n4. Cyrus — Led the Persian army."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Массагеты — Выступили под началом своей царицы.\nТомирис — Возглавила сопротивление своего народа.",
+      "kk": "Массагеттер — Патшайымының бастауымен соғысты.\nТомирис — Өз халқының қарсылығын басқарды.",
+      "en": "Massagetae — Fought under their queen.\nTomyris — Led her people’s resistance."
+    }
+  },
+  {
+    "id": "practice-history-source12-7-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Конфликт в рассказе Геродота\nВ какой строке нарушено соответствие?\n1. Кир — Повёл в поход персидское войско.\n2. Томирис — Возглавила сопротивление своего народа.\n3. Массагеты — Выступили под началом своей царицы.\n4. Геродот — Повёл в поход персидское войско.",
+      "kk": "Геродот баяндаған қақтығыс\nҚай жолдағы сәйкестік қате?\n1. Кир — Парсы әскерін жорыққа бастады.\n2. Томирис — Өз халқының қарсылығын басқарды.\n3. Массагеттер — Патшайымының бастауымен соғысты.\n4. Геродот — Парсы әскерін жорыққа бастады.",
+      "en": "Conflict in Herodotus\nWhich entry is mismatched?\n1. Cyrus — Led the Persian army.\n2. Tomyris — Led her people’s resistance.\n3. Massagetae — Fought under their queen.\n4. Herodotus — Led the Persian army."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Геродот — Античный автор, записавший рассказ.\nКир — Повёл в поход персидское войско.",
+      "kk": "Геродот — Оқиғаны жазып қалдырған антикалық автор.\nКир — Парсы әскерін жорыққа бастады.",
+      "en": "Herodotus — Classical author recording the account.\nCyrus — Led the Persian army."
+    }
+  }
+]

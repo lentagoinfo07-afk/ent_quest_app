@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-7-8-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Рождение педагога Ибрая Алтынсарина\n2. Получение Казахстаном статуса союзной республики\n3. Избрание Абылая ханом в Туркестане\n4. Решение Второго Всеказахского съезда об Алаш-Орде",
+      "kk": "Қай оқиға ең кейін болды?\n1. Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n2. Қазақстанның одақтас республика мәртебесін алуы\n3. Түркістанда Абылайдың хан сайлануы\n4. Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+      "en": "Which event came last?\n1. Birth of the educator Ybyrai Altynsarin\n2. Kazakhstan gaining Union republic status\n3. Election of Abylai as khan in Turkestan\n4. Decision on Alash Orda by the Second All-Kazakh Congress"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1771 — Избрание Абылая ханом в Туркестане. 1841 — Рождение педагога Ибрая Алтынсарина. 1917 — Решение Второго Всеказахского съезда об Алаш-Орде. 1936 — Получение Казахстаном статуса союзной республики.",
+      "kk": "1771 — Түркістанда Абылайдың хан сайлануы. 1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі. 1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі. 1936 — Қазақстанның одақтас республика мәртебесін алуы.",
+      "en": "1771 — Election of Abylai as khan in Turkestan. 1841 — Birth of the educator Ybyrai Altynsarin. 1917 — Decision on Alash Orda by the Second All-Kazakh Congress. 1936 — Kazakhstan gaining Union republic status."
+    }
+  },
+  {
+    "id": "practice-history-7-8-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Учреждение Казревкома\n2. Первая Конституция Казахстана в статусе союзной республики\n3. Начало движения Сырыма Датулы\n4. Рождение поэта Шакарима Кудайбердыулы",
+      "kk": "Қай оқиға ең кейін болды?\n1. Қазревкомның құрылуы\n2. Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n3. Сырым Датұлы қозғалысының басталуы\n4. Ақын Шәкәрім Құдайбердіұлының дүниеге келуі",
+      "en": "Which event came last?\n1. Establishment of Kazrevkom\n2. First constitution of Kazakhstan as a Union republic\n3. Outbreak of Syrym Datuly’s uprising\n4. Birth of the poet Shakarim Kudaiberdiuly"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1783 — Начало движения Сырыма Датулы. 1858 — Рождение поэта Шакарима Кудайбердыулы. 1919 — Учреждение Казревкома. 1937 — Первая Конституция Казахстана в статусе союзной республики.",
+      "kk": "1783 — Сырым Датұлы қозғалысының басталуы. 1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі. 1919 — Қазревкомның құрылуы. 1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы.",
+      "en": "1783 — Outbreak of Syrym Datuly’s uprising. 1858 — Birth of the poet Shakarim Kudaiberdiuly. 1919 — Establishment of Kazrevkom. 1937 — First constitution of Kazakhstan as a Union republic."
+    }
+  },
+  {
+    "id": "practice-history-7-8-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Создание республиканской Академии наук\n2. Рождение будущего лидера Алаш Алихана Букейхана\n3. Декрет об образовании автономии со столицей в Оренбурге\n4. Устав о сибирских киргизах и реформа в Среднем жузе",
+      "kk": "Қай оқиға ең кейін болды?\n1. Республикалық Ғылым академиясының құрылуы\n2. Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n3. Астанасы Орынбор болған автономияны құру туралы декрет\n4. Сібір қырғыздары туралы жарғы және Орта жүздегі реформа",
+      "en": "Which event came last?\n1. Founding of the republic’s Academy of Sciences\n2. Birth of future Alash leader Alikhan Bokeikhan\n3. Decree establishing the autonomous republic centred in Orenburg\n4. Siberian Kirghiz charter and reform in the Middle Zhuz"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1822 — Устав о сибирских киргизах и реформа в Среднем жузе. 1866 — Рождение будущего лидера Алаш Алихана Букейхана. 1920 — Декрет об образовании автономии со столицей в Оренбурге. 1946 — Создание республиканской Академии наук.",
+      "kk": "1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа. 1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі. 1920 — Астанасы Орынбор болған автономияны құру туралы декрет. 1946 — Республикалық Ғылым академиясының құрылуы.",
+      "en": "1822 — Siberian Kirghiz charter and reform in the Middle Zhuz. 1866 — Birth of future Alash leader Alikhan Bokeikhan. 1920 — Decree establishing the autonomous republic centred in Orenburg. 1946 — Founding of the republic’s Academy of Sciences."
+    }
+  },
+  {
+    "id": "practice-history-7-8-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Оренбургский устав и реформа в Младшем жузе\n2. Перенос республиканской столицы из Оренбурга в Кызылорду\n3. Расшифровка древнетюркского письма Вильгельмом Томсеном\n4. Первое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "Қай оқиға ең кейін болды?\n1. Орынбор жарғысы және Кіші жүздегі реформа\n2. Республика астанасының Орынбордан Қызылордаға көшуі\n3. Вильгельм Томсеннің көне түркі жазуын оқуы\n4. Семей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "Which event came last?\n1. Orenburg charter and reform in the Junior Zhuz\n2. Transfer of the capital from Orenburg to Kyzylorda\n3. Vilhelm Thomsen’s decipherment of the Old Turkic script\n4. First atomic bomb test at Semipalatinsk"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1824 — Оренбургский устав и реформа в Младшем жузе. 1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном. 1925 — Перенос республиканской столицы из Оренбурга в Кызылорду. 1949 — Первое испытание атомной бомбы на Семипалатинском полигоне.",
+      "kk": "1824 — Орынбор жарғысы және Кіші жүздегі реформа. 1893 — Вильгельм Томсеннің көне түркі жазуын оқуы. 1925 — Республика астанасының Орынбордан Қызылордаға көшуі. 1949 — Семей полигонындағы алғашқы атом бомбасының сынағы.",
+      "en": "1824 — Orenburg charter and reform in the Junior Zhuz. 1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script. 1925 — Transfer of the capital from Orenburg to Kyzylorda. 1949 — First atomic bomb test at Semipalatinsk."
+    }
+  },
+  {
+    "id": "practice-history-7-8-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Рождение исследователя Шокана Уалиханова\n2. Выход первого номера газеты «Қазақ»\n3. Начало массового освоения целины\n4. Открытие казахского национального театра в Кызылорде",
+      "kk": "Қай оқиға ең кейін болды?\n1. Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n2. «Қазақ» газетінің алғашқы санының шығуы\n3. Тың игерудің жаппай басталуы\n4. Қызылордада қазақ ұлттық театрының ашылуы",
+      "en": "Which event came last?\n1. Birth of the scholar Shokan Ualikhanov\n2. First issue of the newspaper Qazaq\n3. Start of the mass Virgin Lands campaign\n4. Opening of the Kazakh national theatre in Kyzylorda"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1835 — Рождение исследователя Шокана Уалиханова. 1913 — Выход первого номера газеты «Қазақ». 1926 — Открытие казахского национального театра в Кызылорде. 1954 — Начало массового освоения целины.",
+      "kk": "1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі. 1913 — «Қазақ» газетінің алғашқы санының шығуы. 1926 — Қызылордада қазақ ұлттық театрының ашылуы. 1954 — Тың игерудің жаппай басталуы.",
+      "en": "1835 — Birth of the scholar Shokan Ualikhanov. 1913 — First issue of the newspaper Qazaq. 1926 — Opening of the Kazakh national theatre in Kyzylorda. 1954 — Start of the mass Virgin Lands campaign."
+    }
+  }
+]

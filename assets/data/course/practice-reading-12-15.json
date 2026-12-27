@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-12-15-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Школьная теплица · малый зал». Кто покажет изменения?",
+      "kk": "«Хабарландыру · Мектеп жылыжайы · кіші зал». Өзгерістерді кім көрсетеді?",
+      "en": "«Notice · School greenhouse · small hall». Who will present the changes?"
+    },
+    "options": [
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Олжас",
+        "kk": "Олжас",
+        "en": "Olzhas"
+      },
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "После вступления изменения покажет Олжас.",
+      "kk": "Кіріспеден кейін өзгерістерді Олжас көрсетеді.",
+      "en": "Olzhas presents the changes after the opening."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Школьная теплица · малый зал",
+        "kk": "Хабарландыру · Мектеп жылыжайы · кіші зал",
+        "en": "Notice · School greenhouse · small hall"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Школьная теплица». В старой программе остались две строки: «внутренний двор» и «14:00». Пожалуйста, зачеркните их. Теперь место встречи — галерея. Двери откроются в 13:00, а обсуждение начнётся в 15:00. Сначала выступит Аслан. Затем Олжас покажет, как изменился проект. Лаура запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Мектеп жылыжайы» жобасының ашық кездесуі өтеді. Ескі бағдарламада «ішкі аула» және «14:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — галерея. Есіктің ашылу уақыты — 13:00, ал талқылаудың басталуы — 15:00. Алдымен Аслан сөз сөйлейді. Содан кейін Олжас жобаның қалай өзгергенін көрсетеді. Лаура залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “School greenhouse” takes place on Saturday. The old programme still says “courtyard” and “14:00”. Please cross out both lines. The new meeting place is the gallery. Doors open at 13:00 and discussion starts at 15:00. First Aslan will speak. Then Olzhas will show how the project changed. Laura will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-15-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Школьная теплица · малый зал». Где состоится встреча?",
+      "kk": "«Хабарландыру · Мектеп жылыжайы · кіші зал». Кездесу қайда өтеді?",
+      "en": "«Notice · School greenhouse · small hall». Where will the meeting take place?"
+    },
+    "options": [
+      {
+        "ru": "внутренний двор",
+        "kk": "ішкі аула",
+        "en": "courtyard"
+      },
+      {
+        "ru": "галерея",
+        "kk": "галерея",
+        "en": "gallery"
+      },
+      {
+        "ru": "малый зал",
+        "kk": "кіші зал",
+        "en": "small hall"
+      },
+      {
+        "ru": "фойе",
+        "kk": "кіреберіс зал",
+        "en": "lobby"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В исправленной программе указано новое место — галерея.",
+      "kk": "Түзетілген бағдарламадағы орын — галерея.",
+      "en": "The revised venue is the gallery."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Школьная теплица · малый зал",
+        "kk": "Хабарландыру · Мектеп жылыжайы · кіші зал",
+        "en": "Notice · School greenhouse · small hall"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Школьная теплица». В старой программе остались две строки: «внутренний двор» и «14:00». Пожалуйста, зачеркните их. Теперь место встречи — галерея. Двери откроются в 13:00, а обсуждение начнётся в 15:00. Сначала выступит Аслан. Затем Олжас покажет, как изменился проект. Лаура запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Мектеп жылыжайы» жобасының ашық кездесуі өтеді. Ескі бағдарламада «ішкі аула» және «14:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — галерея. Есіктің ашылу уақыты — 13:00, ал талқылаудың басталуы — 15:00. Алдымен Аслан сөз сөйлейді. Содан кейін Олжас жобаның қалай өзгергенін көрсетеді. Лаура залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “School greenhouse” takes place on Saturday. The old programme still says “courtyard” and “14:00”. Please cross out both lines. The new meeting place is the gallery. Doors open at 13:00 and discussion starts at 15:00. First Aslan will speak. Then Olzhas will show how the project changed. Laura will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-15-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица». Какой фрагмент теперь звучит первым?",
+      "kk": "«Мектеп жылыжайы». Енді қай үзінді бірінші естіледі?",
+      "en": "«School greenhouse». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первоначальный выбор «Первое решение» заменили на «Второе решение».",
+      "kk": "Алғашқы «Алғашқы шешім» жазбасын «Екінші шешім» алмастырды.",
+      "en": "The initial choice “First solution” was replaced by “Second solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица",
+        "kk": "Мектеп жылыжайы",
+        "en": "School greenhouse"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Первое решение».\nПроблема — Дежурные иногда поливали одни и те же грядки дважды.\nПервое решение — журнал у двери\nВторое решение — поворотные таблички у грядок\nИзменение условий — Два класса уехали на практику, смен стало меньше.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Алғашқы шешім» берілетін.\nМәселе — Кезекшілер кейде бір жүйекті екі рет суаратын.\nАлғашқы шешім — есік жанындағы журнал\nЕкінші шешім — жүйек жанындағы бұрылмалы тақтайшалар\nЖағдайдың өзгеруі — Екі сынып тәжірибеге кетіп, ауысым азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “First solution” came first.\nProblem — Monitors sometimes watered the same beds twice.\nFirst solution — a log by the door\nSecond solution — rotating signs beside the beds\nChange in conditions — Two classes left for fieldwork, reducing the number of shifts.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-15-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица». Какой фрагмент относится к записи «Изменение условий»?",
+      "kk": "«Мектеп жылыжайы». «Жағдайдың өзгеруі» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«School greenhouse». Which detail belongs to “Change in conditions”?"
+    },
+    "options": [
+      {
+        "ru": "журнал у двери",
+        "kk": "есік жанындағы журнал",
+        "en": "a log by the door"
+      },
+      {
+        "ru": "Два класса уехали на практику, смен стало меньше.",
+        "kk": "Екі сынып тәжірибеге кетіп, ауысым азайды.",
+        "en": "Two classes left for fieldwork, reducing the number of shifts."
+      },
+      {
+        "ru": "поворотные таблички у грядок",
+        "kk": "жүйек жанындағы бұрылмалы тақтайшалар",
+        "en": "rotating signs beside the beds"
+      },
+      {
+        "ru": "Дежурные иногда поливали одни и те же грядки дважды.",
+        "kk": "Кезекшілер кейде бір жүйекті екі рет суаратын.",
+        "en": "Monitors sometimes watered the same beds twice."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Изменение условий — Два класса уехали на практику, смен стало меньше.",
+      "kk": "Жағдайдың өзгеруі — Екі сынып тәжірибеге кетіп, ауысым азайды.",
+      "en": "Change in conditions — Two classes left for fieldwork, reducing the number of shifts."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица",
+        "kk": "Мектеп жылыжайы",
+        "en": "School greenhouse"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Первое решение».\nПроблема — Дежурные иногда поливали одни и те же грядки дважды.\nПервое решение — журнал у двери\nВторое решение — поворотные таблички у грядок\nИзменение условий — Два класса уехали на практику, смен стало меньше.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Алғашқы шешім» берілетін.\nМәселе — Кезекшілер кейде бір жүйекті екі рет суаратын.\nАлғашқы шешім — есік жанындағы журнал\nЕкінші шешім — жүйек жанындағы бұрылмалы тақтайшалар\nЖағдайдың өзгеруі — Екі сынып тәжірибеге кетіп, ауысым азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “First solution” came first.\nProblem — Monitors sometimes watered the same beds twice.\nFirst solution — a log by the door\nSecond solution — rotating signs beside the beds\nChange in conditions — Two classes left for fieldwork, reducing the number of shifts.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-15-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьная теплица». Где можно найти все записи вместе?",
+      "kk": "«Мектеп жылыжайы». Барлық жазбаны бірге қайдан табуға болады?",
+      "en": "«School greenhouse». Where can all the entries be found together?"
+    },
+    "options": [
+      {
+        "ru": "В сноске",
+        "kk": "Сілтемеде",
+        "en": "In a footnote"
+      },
+      {
+        "ru": "В приложении",
+        "kk": "Қосымшада",
+        "en": "In the appendix"
+      },
+      {
+        "ru": "В заголовке",
+        "kk": "Тақырыпта",
+        "en": "In the heading"
+      },
+      {
+        "ru": "В указателе имён",
+        "kk": "Есімдер көрсеткішінде",
+        "en": "In the name index"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В конце текста дано место полного списка.",
+      "kk": "Толық тізімнің орны мәтін соңында көрсетілген.",
+      "en": "The final paragraph identifies the appendix."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьная теплица",
+        "kk": "Мектеп жылыжайы",
+        "en": "School greenhouse"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Первое решение».\nПроблема — Дежурные иногда поливали одни и те же грядки дважды.\nПервое решение — журнал у двери\nВторое решение — поворотные таблички у грядок\nИзменение условий — Два класса уехали на практику, смен стало меньше.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Алғашқы шешім» берілетін.\nМәселе — Кезекшілер кейде бір жүйекті екі рет суаратын.\nАлғашқы шешім — есік жанындағы журнал\nЕкінші шешім — жүйек жанындағы бұрылмалы тақтайшалар\nЖағдайдың өзгеруі — Екі сынып тәжірибеге кетіп, ауысым азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “First solution” came first.\nProblem — Monitors sometimes watered the same beds twice.\nFirst solution — a log by the door\nSecond solution — rotating signs beside the beds\nChange in conditions — Two classes left for fieldwork, reducing the number of shifts.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

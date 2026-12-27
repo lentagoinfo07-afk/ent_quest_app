@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time5-8-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nПолучение Казахстаном статуса союзной республики",
+      "kk": "Оқиға қай ғасырға жатады?\nҚазақстанның одақтас республика мәртебесін алуы",
+      "en": "Which century does the event belong to?\nKazakhstan gaining Union republic status"
+    },
+    "options": [
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1936 — Получение Казахстаном статуса союзной республики\n1901–2000 → 20",
+      "kk": "1936 — Қазақстанның одақтас республика мәртебесін алуы\n1901–2000 → 20",
+      "en": "1936 — Kazakhstan gaining Union republic status\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-8-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nПервая Конституция Казахстана в статусе союзной республики",
+      "kk": "Оқиға қай ғасырға жатады?\nҚазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+      "en": "Which century does the event belong to?\nFirst constitution of Kazakhstan as a Union republic"
+    },
+    "options": [
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1937 — Первая Конституция Казахстана в статусе союзной республики\n1901–2000 → 20",
+      "kk": "1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n1901–2000 → 20",
+      "en": "1937 — First constitution of Kazakhstan as a Union republic\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-8-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nСоздание республиканской Академии наук",
+      "kk": "Оқиға қай ғасырға жатады?\nРеспубликалық Ғылым академиясының құрылуы",
+      "en": "Which century does the event belong to?\nFounding of the republic’s Academy of Sciences"
+    },
+    "options": [
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1946 — Создание республиканской Академии наук\n1901–2000 → 20",
+      "kk": "1946 — Республикалық Ғылым академиясының құрылуы\n1901–2000 → 20",
+      "en": "1946 — Founding of the republic’s Academy of Sciences\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-8-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nПервое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "Оқиға қай ғасырға жатады?\nСемей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "Which century does the event belong to?\nFirst atomic bomb test at Semipalatinsk"
+    },
+    "options": [
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1949 — Первое испытание атомной бомбы на Семипалатинском полигоне\n1901–2000 → 20",
+      "kk": "1949 — Семей полигонындағы алғашқы атом бомбасының сынағы\n1901–2000 → 20",
+      "en": "1949 — First atomic bomb test at Semipalatinsk\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-8-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nНачало массового освоения целины",
+      "kk": "Оқиға қай ғасырға жатады?\nТың игерудің жаппай басталуы",
+      "en": "Which century does the event belong to?\nStart of the mass Virgin Lands campaign"
+    },
+    "options": [
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1954 — Начало массового освоения целины\n1901–2000 → 20",
+      "kk": "1954 — Тың игерудің жаппай басталуы\n1901–2000 → 20",
+      "en": "1954 — Start of the mass Virgin Lands campaign\n1901–2000 → 20"
+    }
+  }
+]

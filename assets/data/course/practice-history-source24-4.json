@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source24-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nК какой позиции относится описание?\nВ женском погребении найдено оружие.",
+      "kk": "Сармат қоғамы туралы төрт пайым\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nСипаттама қай атауға сәйкес келеді?\nӘйел қабірінен қару табылды.",
+      "en": "Four claims about Sarmatians\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nWhich entry fits the description?\nA weapon was found in a woman’s grave."
+    },
+    "options": [
+      {
+        "ru": "IV",
+        "kk": "IV",
+        "en": "IV"
+      },
+      {
+        "ru": "II",
+        "kk": "II",
+        "en": "II"
+      },
+      {
+        "ru": "III",
+        "kk": "III",
+        "en": "III"
+      },
+      {
+        "ru": "I",
+        "kk": "I",
+        "en": "I"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "I — В женском погребении найдено оружие.",
+      "kk": "I — Әйел қабірінен қару табылды.",
+      "en": "I — A weapon was found in a woman’s grave."
+    }
+  },
+  {
+    "id": "practice-history-source24-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nК какой позиции относится описание?\nНа кости виден след зажившей травмы.",
+      "kk": "Сармат қоғамы туралы төрт пайым\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nСипаттама қай атауға сәйкес келеді?\nСүйекте жазылған жарақат ізі байқалды.",
+      "en": "Four claims about Sarmatians\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nWhich entry fits the description?\nA bone shows a healed injury."
+    },
+    "options": [
+      {
+        "ru": "I",
+        "kk": "I",
+        "en": "I"
+      },
+      {
+        "ru": "IV",
+        "kk": "IV",
+        "en": "IV"
+      },
+      {
+        "ru": "III",
+        "kk": "III",
+        "en": "III"
+      },
+      {
+        "ru": "II",
+        "kk": "II",
+        "en": "II"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "II — На кости виден след зажившей травмы.",
+      "kk": "II — Сүйекте жазылған жарақат ізі байқалды.",
+      "en": "II — A bone shows a healed injury."
+    }
+  },
+  {
+    "id": "practice-history-source24-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nК какой позиции относится описание?\nНекоторые женщины могли участвовать в военном деле.",
+      "kk": "Сармат қоғамы туралы төрт пайым\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nСипаттама қай атауға сәйкес келеді?\nКей әйелдер әскери іске қатысқан болуы мүмкін.",
+      "en": "Four claims about Sarmatians\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nWhich entry fits the description?\nSome women may have taken military roles."
+    },
+    "options": [
+      {
+        "ru": "I",
+        "kk": "I",
+        "en": "I"
+      },
+      {
+        "ru": "II",
+        "kk": "II",
+        "en": "II"
+      },
+      {
+        "ru": "IV",
+        "kk": "IV",
+        "en": "IV"
+      },
+      {
+        "ru": "III",
+        "kk": "III",
+        "en": "III"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "III — Некоторые женщины могли участвовать в военном деле.",
+      "kk": "III — Кей әйелдер әскери іске қатысқан болуы мүмкін.",
+      "en": "III — Some women may have taken military roles."
+    }
+  },
+  {
+    "id": "practice-history-source24-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nК какой позиции относится описание?\nВсе женщины обязательно были воинами.",
+      "kk": "Сармат қоғамы туралы төрт пайым\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nСипаттама қай атауға сәйкес келеді?\nБарлық әйел міндетті түрде жауынгер болған.",
+      "en": "Four claims about Sarmatians\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nWhich entry fits the description?\nAll women must have been warriors."
+    },
+    "options": [
+      {
+        "ru": "II",
+        "kk": "II",
+        "en": "II"
+      },
+      {
+        "ru": "III",
+        "kk": "III",
+        "en": "III"
+      },
+      {
+        "ru": "I",
+        "kk": "I",
+        "en": "I"
+      },
+      {
+        "ru": "IV",
+        "kk": "IV",
+        "en": "IV"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "IV — Все женщины обязательно были воинами.",
+      "kk": "IV — Барлық әйел міндетті түрде жауынгер болған.",
+      "en": "IV — All women must have been warriors."
+    }
+  },
+  {
+    "id": "practice-history-source24-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nУстановите соответствие.\n1. I\n2. III\n3. II\nA. Некоторые женщины могли участвовать в военном деле.\nB. В женском погребении найдено оружие.\nC. На кости виден след зажившей травмы.",
+      "kk": "Сармат қоғамы туралы төрт пайым\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nСәйкестікті анықтаңыз.\n1. I\n2. III\n3. II\nA. Кей әйелдер әскери іске қатысқан болуы мүмкін.\nB. Әйел қабірінен қару табылды.\nC. Сүйекте жазылған жарақат ізі байқалды.",
+      "en": "Four claims about Sarmatians\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nMatch the two lists.\n1. I\n2. III\n3. II\nA. Some women may have taken military roles.\nB. A weapon was found in a woman’s grave.\nC. A bone shows a healed injury."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "I — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.",
+      "kk": "I — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.",
+      "en": "I — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles."
+    }
+  },
+  {
+    "id": "practice-history-source24-4-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nУстановите соответствие.\n1. II\n2. IV\n3. III\nA. Некоторые женщины могли участвовать в военном деле.\nB. Все женщины обязательно были воинами.\nC. На кости виден след зажившей травмы.",
+      "kk": "Сармат қоғамы туралы төрт пайым\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nСәйкестікті анықтаңыз.\n1. II\n2. IV\n3. III\nA. Кей әйелдер әскери іске қатысқан болуы мүмкін.\nB. Барлық әйел міндетті түрде жауынгер болған.\nC. Сүйекте жазылған жарақат ізі байқалды.",
+      "en": "Four claims about Sarmatians\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nMatch the two lists.\n1. II\n2. IV\n3. III\nA. Some women may have taken military roles.\nB. All women must have been warriors.\nC. A bone shows a healed injury."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "II — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.",
+      "kk": "II — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.",
+      "en": "II — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors."
+    }
+  },
+  {
+    "id": "practice-history-source24-4-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nУстановите соответствие.\n1. III\n2. I\n3. IV\nA. Некоторые женщины могли участвовать в военном деле.\nB. В женском погребении найдено оружие.\nC. Все женщины обязательно были воинами.",
+      "kk": "Сармат қоғамы туралы төрт пайым\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nСәйкестікті анықтаңыз.\n1. III\n2. I\n3. IV\nA. Кей әйелдер әскери іске қатысқан болуы мүмкін.\nB. Әйел қабірінен қару табылды.\nC. Барлық әйел міндетті түрде жауынгер болған.",
+      "en": "Four claims about Sarmatians\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nMatch the two lists.\n1. III\n2. I\n3. IV\nA. Some women may have taken military roles.\nB. A weapon was found in a woman’s grave.\nC. All women must have been warriors."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "III — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nI — В женском погребении найдено оружие.",
+      "kk": "III — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nI — Әйел қабірінен қару табылды.",
+      "en": "III — Some women may have taken military roles.\nIV — All women must have been warriors.\nI — A weapon was found in a woman’s grave."
+    }
+  },
+  {
+    "id": "practice-history-source24-4-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nУстановите соответствие.\n1. IV\n2. II\n3. I\nA. В женском погребении найдено оружие.\nB. Все женщины обязательно были воинами.\nC. На кости виден след зажившей травмы.",
+      "kk": "Сармат қоғамы туралы төрт пайым\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nСәйкестікті анықтаңыз.\n1. IV\n2. II\n3. I\nA. Әйел қабірінен қару табылды.\nB. Барлық әйел міндетті түрде жауынгер болған.\nC. Сүйекте жазылған жарақат ізі байқалды.",
+      "en": "Four claims about Sarmatians\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nMatch the two lists.\n1. IV\n2. II\n3. I\nA. A weapon was found in a woman’s grave.\nB. All women must have been warriors.\nC. A bone shows a healed injury."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "IV — Все женщины обязательно были воинами.\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.",
+      "kk": "IV — Барлық әйел міндетті түрде жауынгер болған.\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.",
+      "en": "IV — All women must have been warriors.\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury."
+    }
+  },
+  {
+    "id": "practice-history-source24-4-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nВ какой строке нарушено соответствие?\n1. IV — Все женщины обязательно были воинами.\n2. I — Некоторые женщины могли участвовать в военном деле.\n3. II — На кости виден след зажившей травмы.\n4. III — Некоторые женщины могли участвовать в военном деле.",
+      "kk": "Сармат қоғамы туралы төрт пайым\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nҚай жолдағы сәйкестік қате?\n1. IV — Барлық әйел міндетті түрде жауынгер болған.\n2. I — Кей әйелдер әскери іске қатысқан болуы мүмкін.\n3. II — Сүйекте жазылған жарақат ізі байқалды.\n4. III — Кей әйелдер әскери іске қатысқан болуы мүмкін.",
+      "en": "Four claims about Sarmatians\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nWhich entry is mismatched?\n1. IV — All women must have been warriors.\n2. I — Some women may have taken military roles.\n3. II — A bone shows a healed injury.\n4. III — Some women may have taken military roles."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "I — В женском погребении найдено оружие.\nIII — Некоторые женщины могли участвовать в военном деле.",
+      "kk": "I — Әйел қабірінен қару табылды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.",
+      "en": "I — A weapon was found in a woman’s grave.\nIII — Some women may have taken military roles."
+    }
+  },
+  {
+    "id": "practice-history-source24-4-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nВ какой строке нарушено соответствие?\n1. I — В женском погребении найдено оружие.\n2. IV — Все женщины обязательно были воинами.\n3. II — Все женщины обязательно были воинами.\n4. III — Некоторые женщины могли участвовать в военном деле.",
+      "kk": "Сармат қоғамы туралы төрт пайым\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nҚай жолдағы сәйкестік қате?\n1. I — Әйел қабірінен қару табылды.\n2. IV — Барлық әйел міндетті түрде жауынгер болған.\n3. II — Барлық әйел міндетті түрде жауынгер болған.\n4. III — Кей әйелдер әскери іске қатысқан болуы мүмкін.",
+      "en": "Four claims about Sarmatians\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nWhich entry is mismatched?\n1. I — A weapon was found in a woman’s grave.\n2. IV — All women must have been warriors.\n3. II — All women must have been warriors.\n4. III — Some women may have taken military roles."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "II — На кости виден след зажившей травмы.\nIV — Все женщины обязательно были воинами.",
+      "kk": "II — Сүйекте жазылған жарақат ізі байқалды.\nIV — Барлық әйел міндетті түрде жауынгер болған.",
+      "en": "II — A bone shows a healed injury.\nIV — All women must have been warriors."
+    }
+  },
+  {
+    "id": "practice-history-source24-4-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nВ какой строке нарушено соответствие?\n1. III — В женском погребении найдено оружие.\n2. I — В женском погребении найдено оружие.\n3. IV — Все женщины обязательно были воинами.\n4. II — На кости виден след зажившей травмы.",
+      "kk": "Сармат қоғамы туралы төрт пайым\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nҚай жолдағы сәйкестік қате?\n1. III — Әйел қабірінен қару табылды.\n2. I — Әйел қабірінен қару табылды.\n3. IV — Барлық әйел міндетті түрде жауынгер болған.\n4. II — Сүйекте жазылған жарақат ізі байқалды.",
+      "en": "Four claims about Sarmatians\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nWhich entry is mismatched?\n1. III — A weapon was found in a woman’s grave.\n2. I — A weapon was found in a woman’s grave.\n3. IV — All women must have been warriors.\n4. II — A bone shows a healed injury."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "III — Некоторые женщины могли участвовать в военном деле.\nI — В женском погребении найдено оружие.",
+      "kk": "III — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nI — Әйел қабірінен қару табылды.",
+      "en": "III — Some women may have taken military roles.\nI — A weapon was found in a woman’s grave."
+    }
+  },
+  {
+    "id": "practice-history-source24-4-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Четыре суждения о сарматском обществе\nI — В женском погребении найдено оружие.\nII — На кости виден след зажившей травмы.\nIII — Некоторые женщины могли участвовать в военном деле.\nIV — Все женщины обязательно были воинами.\nВ какой строке нарушено соответствие?\n1. I — В женском погребении найдено оружие.\n2. II — На кости виден след зажившей травмы.\n3. III — Некоторые женщины могли участвовать в военном деле.\n4. IV — На кости виден след зажившей травмы.",
+      "kk": "Сармат қоғамы туралы төрт пайым\nI — Әйел қабірінен қару табылды.\nII — Сүйекте жазылған жарақат ізі байқалды.\nIII — Кей әйелдер әскери іске қатысқан болуы мүмкін.\nIV — Барлық әйел міндетті түрде жауынгер болған.\nҚай жолдағы сәйкестік қате?\n1. I — Әйел қабірінен қару табылды.\n2. II — Сүйекте жазылған жарақат ізі байқалды.\n3. III — Кей әйелдер әскери іске қатысқан болуы мүмкін.\n4. IV — Сүйекте жазылған жарақат ізі байқалды.",
+      "en": "Four claims about Sarmatians\nI — A weapon was found in a woman’s grave.\nII — A bone shows a healed injury.\nIII — Some women may have taken military roles.\nIV — All women must have been warriors.\nWhich entry is mismatched?\n1. I — A weapon was found in a woman’s grave.\n2. II — A bone shows a healed injury.\n3. III — Some women may have taken military roles.\n4. IV — A bone shows a healed injury."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "IV — Все женщины обязательно были воинами.\nII — На кости виден след зажившей травмы.",
+      "kk": "IV — Барлық әйел міндетті түрде жауынгер болған.\nII — Сүйекте жазылған жарақат ізі байқалды.",
+      "en": "IV — All women must have been warriors.\nII — A bone shows a healed injury."
+    }
+  }
+]

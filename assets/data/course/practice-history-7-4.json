@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-7-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло раньше остальных событий?\n1. Открытие первого высшего учебного заведения в Алма-Ате\n2. Начало восстания под руководством Кенесары\n3. Собрание представителей жузов в Ордабасы\n4. Восстание после июньского указа о тыловых работах",
+      "kk": "Қай оқиға басқаларынан бұрын болды?\n1. Алматыда алғашқы жоғары оқу орнының ашылуы\n2. Кенесары бастаған көтерілістің басталуы\n3. Ордабасыда жүз өкілдерінің бас қосуы\n4. Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+      "en": "Which event came first?\n1. Opening of the first higher education institution in Alma-Ata\n2. Start of the revolt led by Kenesary\n3. Assembly of representatives of the zhuzes at Ordabasy\n4. Revolt after the June decree on rear labour"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1726 — Собрание представителей жузов в Ордабасы. 1837 — Начало восстания под руководством Кенесары. 1916 — Восстание после июньского указа о тыловых работах. 1928 — Открытие первого высшего учебного заведения в Алма-Ате.",
+      "kk": "1726 — Ордабасыда жүз өкілдерінің бас қосуы. 1837 — Кенесары бастаған көтерілістің басталуы. 1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс. 1928 — Алматыда алғашқы жоғары оқу орнының ашылуы.",
+      "en": "1726 — Assembly of representatives of the zhuzes at Ordabasy. 1837 — Start of the revolt led by Kenesary. 1916 — Revolt after the June decree on rear labour. 1928 — Opening of the first higher education institution in Alma-Ata."
+    }
+  },
+  {
+    "id": "practice-history-7-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло раньше остальных событий?\n1. Избрание Абылая ханом в Туркестане\n2. Решение Второго Всеказахского съезда об Алаш-Орде\n3. Рождение педагога Ибрая Алтынсарина\n4. Перенос столицы из Кызылорды в Алма-Ату",
+      "kk": "Қай оқиға басқаларынан бұрын болды?\n1. Түркістанда Абылайдың хан сайлануы\n2. Екінші жалпықазақ съезінің Алашорда туралы шешімі\n3. Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n4. Астананың Қызылордадан Алматыға көшуі",
+      "en": "Which event came first?\n1. Election of Abylai as khan in Turkestan\n2. Decision on Alash Orda by the Second All-Kazakh Congress\n3. Birth of the educator Ybyrai Altynsarin\n4. Transfer of the capital from Kyzylorda to Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1771 — Избрание Абылая ханом в Туркестане. 1841 — Рождение педагога Ибрая Алтынсарина. 1917 — Решение Второго Всеказахского съезда об Алаш-Орде. 1929 — Перенос столицы из Кызылорды в Алма-Ату.",
+      "kk": "1771 — Түркістанда Абылайдың хан сайлануы. 1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі. 1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі. 1929 — Астананың Қызылордадан Алматыға көшуі.",
+      "en": "1771 — Election of Abylai as khan in Turkestan. 1841 — Birth of the educator Ybyrai Altynsarin. 1917 — Decision on Alash Orda by the Second All-Kazakh Congress. 1929 — Transfer of the capital from Kyzylorda to Alma-Ata."
+    }
+  },
+  {
+    "id": "practice-history-7-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло раньше остальных событий?\n1. Получение Казахстаном статуса союзной республики\n2. Учреждение Казревкома\n3. Начало движения Сырыма Датулы\n4. Рождение поэта Шакарима Кудайбердыулы",
+      "kk": "Қай оқиға басқаларынан бұрын болды?\n1. Қазақстанның одақтас республика мәртебесін алуы\n2. Қазревкомның құрылуы\n3. Сырым Датұлы қозғалысының басталуы\n4. Ақын Шәкәрім Құдайбердіұлының дүниеге келуі",
+      "en": "Which event came first?\n1. Kazakhstan gaining Union republic status\n2. Establishment of Kazrevkom\n3. Outbreak of Syrym Datuly’s uprising\n4. Birth of the poet Shakarim Kudaiberdiuly"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1783 — Начало движения Сырыма Датулы. 1858 — Рождение поэта Шакарима Кудайбердыулы. 1919 — Учреждение Казревкома. 1936 — Получение Казахстаном статуса союзной республики.",
+      "kk": "1783 — Сырым Датұлы қозғалысының басталуы. 1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі. 1919 — Қазревкомның құрылуы. 1936 — Қазақстанның одақтас республика мәртебесін алуы.",
+      "en": "1783 — Outbreak of Syrym Datuly’s uprising. 1858 — Birth of the poet Shakarim Kudaiberdiuly. 1919 — Establishment of Kazrevkom. 1936 — Kazakhstan gaining Union republic status."
+    }
+  },
+  {
+    "id": "practice-history-7-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло раньше остальных событий?\n1. Первая Конституция Казахстана в статусе союзной республики\n2. Устав о сибирских киргизах и реформа в Среднем жузе\n3. Рождение будущего лидера Алаш Алихана Букейхана\n4. Декрет об образовании автономии со столицей в Оренбурге",
+      "kk": "Қай оқиға басқаларынан бұрын болды?\n1. Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n2. Сібір қырғыздары туралы жарғы және Орта жүздегі реформа\n3. Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n4. Астанасы Орынбор болған автономияны құру туралы декрет",
+      "en": "Which event came first?\n1. First constitution of Kazakhstan as a Union republic\n2. Siberian Kirghiz charter and reform in the Middle Zhuz\n3. Birth of future Alash leader Alikhan Bokeikhan\n4. Decree establishing the autonomous republic centred in Orenburg"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1822 — Устав о сибирских киргизах и реформа в Среднем жузе. 1866 — Рождение будущего лидера Алаш Алихана Букейхана. 1920 — Декрет об образовании автономии со столицей в Оренбурге. 1937 — Первая Конституция Казахстана в статусе союзной республики.",
+      "kk": "1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа. 1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі. 1920 — Астанасы Орынбор болған автономияны құру туралы декрет. 1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы.",
+      "en": "1822 — Siberian Kirghiz charter and reform in the Middle Zhuz. 1866 — Birth of future Alash leader Alikhan Bokeikhan. 1920 — Decree establishing the autonomous republic centred in Orenburg. 1937 — First constitution of Kazakhstan as a Union republic."
+    }
+  },
+  {
+    "id": "practice-history-7-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло раньше остальных событий?\n1. Оренбургский устав и реформа в Младшем жузе\n2. Расшифровка древнетюркского письма Вильгельмом Томсеном\n3. Перенос республиканской столицы из Оренбурга в Кызылорду\n4. Создание республиканской Академии наук",
+      "kk": "Қай оқиға басқаларынан бұрын болды?\n1. Орынбор жарғысы және Кіші жүздегі реформа\n2. Вильгельм Томсеннің көне түркі жазуын оқуы\n3. Республика астанасының Орынбордан Қызылордаға көшуі\n4. Республикалық Ғылым академиясының құрылуы",
+      "en": "Which event came first?\n1. Orenburg charter and reform in the Junior Zhuz\n2. Vilhelm Thomsen’s decipherment of the Old Turkic script\n3. Transfer of the capital from Orenburg to Kyzylorda\n4. Founding of the republic’s Academy of Sciences"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1824 — Оренбургский устав и реформа в Младшем жузе. 1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном. 1925 — Перенос республиканской столицы из Оренбурга в Кызылорду. 1946 — Создание республиканской Академии наук.",
+      "kk": "1824 — Орынбор жарғысы және Кіші жүздегі реформа. 1893 — Вильгельм Томсеннің көне түркі жазуын оқуы. 1925 — Республика астанасының Орынбордан Қызылордаға көшуі. 1946 — Республикалық Ғылым академиясының құрылуы.",
+      "en": "1824 — Orenburg charter and reform in the Junior Zhuz. 1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script. 1925 — Transfer of the capital from Orenburg to Kyzylorda. 1946 — Founding of the republic’s Academy of Sciences."
+    }
+  }
+]

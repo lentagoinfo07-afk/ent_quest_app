@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-11-13-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Архив воспоминаний · балкон». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Естеліктер мұрағаты · балкон». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Memory archive · balcony». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В письме назван гость — Мира.",
+      "kk": "Хатта қонақтың есімі аталған — Мира.",
+      "en": "The letter credits guest Mira."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Архив воспоминаний · балкон",
+        "kk": "Хат · Естеліктер мұрағаты · балкон",
+        "en": "Letter · Memory archive · balcony"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Архив воспоминаний». В подписи к снимку перепутаны роли. Автор фотографии — Дана. На переднем плане стоит Айша, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Мира. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Естеліктер мұрағаты» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Дана. Алдыңғы қатарда Айша тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Мира есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Memory archive”. The caption mixes up several roles. The photographer is Dana. The person in the foreground is Aisha, with a timetable on the board behind them. The words below the photograph are those of our guest Mira. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-13-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Архив воспоминаний · балкон». Кого указать как фотографа?",
+      "kk": "«Хат · Естеліктер мұрағаты · балкон». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Memory archive · balcony». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Автор кадра — Дана.",
+      "kk": "Сурет авторы — Дана.",
+      "en": "The picture was taken by Dana."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Архив воспоминаний · балкон",
+        "kk": "Хат · Естеліктер мұрағаты · балкон",
+        "en": "Letter · Memory archive · balcony"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Архив воспоминаний». В подписи к снимку перепутаны роли. Автор фотографии — Дана. На переднем плане стоит Айша, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Мира. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Естеліктер мұрағаты» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Дана. Алдыңғы қатарда Айша тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Мира есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Memory archive”. The caption mixes up several roles. The photographer is Dana. The person in the foreground is Aisha, with a timetable on the board behind them. The words below the photograph are those of our guest Mira. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-13-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». Что теперь вынесено на обложку?",
+      "kk": "«Естеліктер мұрағаты». Мұқабада қазір қай жазба бар?",
+      "en": "«Memory archive». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Первоначальный выбор «Изменение условий» заменили на «Второе решение».",
+      "kk": "Алғашқы «Жағдайдың өзгеруі» жазбасын «Екінші шешім» алмастырды.",
+      "en": "The initial choice “Change in conditions” was replaced by “Second solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний",
+        "kk": "Естеліктер мұрағаты",
+        "en": "Memory archive"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Изменение условий» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Второе решение».\nПроблема — В аудиозаписях интервью часто отсутствовало название села.\nПервое решение — памятка в блокноте\nВторое решение — обязательное поле в форме\nИзменение условий — Новые интервью записывали только опытные сотрудники.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Жағдайдың өзгеруі» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Екінші шешім» деп жазылған.\nМәселе — Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын.\nАлғашқы шешім — дәптердегі еске салу\nЕкінші шешім — нысандағы міндетті жол\nЖағдайдың өзгеруі — Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Change in conditions”, but after discussion it moved inside. The cover now reads “Second solution”.\nProblem — Interviews often lacked the village name.\nFirst solution — a notebook reminder\nSecond solution — a mandatory form field\nChange in conditions — Only experienced staff recorded the new interviews.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-13-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». Какой фрагмент относится к записи «Первое решение»?",
+      "kk": "«Естеліктер мұрағаты». «Алғашқы шешім» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Memory archive». Which detail belongs to “First solution”?"
+    },
+    "options": [
+      {
+        "ru": "обязательное поле в форме",
+        "kk": "нысандағы міндетті жол",
+        "en": "a mandatory form field"
+      },
+      {
+        "ru": "В аудиозаписях интервью часто отсутствовало название села.",
+        "kk": "Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын.",
+        "en": "Interviews often lacked the village name."
+      },
+      {
+        "ru": "памятка в блокноте",
+        "kk": "дәптердегі еске салу",
+        "en": "a notebook reminder"
+      },
+      {
+        "ru": "Новые интервью записывали только опытные сотрудники.",
+        "kk": "Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды.",
+        "en": "Only experienced staff recorded the new interviews."
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Первое решение — памятка в блокноте",
+      "kk": "Алғашқы шешім — дәптердегі еске салу",
+      "en": "First solution — a notebook reminder"
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний",
+        "kk": "Естеліктер мұрағаты",
+        "en": "Memory archive"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Изменение условий» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Второе решение».\nПроблема — В аудиозаписях интервью часто отсутствовало название села.\nПервое решение — памятка в блокноте\nВторое решение — обязательное поле в форме\nИзменение условий — Новые интервью записывали только опытные сотрудники.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Жағдайдың өзгеруі» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Екінші шешім» деп жазылған.\nМәселе — Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын.\nАлғашқы шешім — дәптердегі еске салу\nЕкінші шешім — нысандағы міндетті жол\nЖағдайдың өзгеруі — Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Change in conditions”, but after discussion it moved inside. The cover now reads “Second solution”.\nProblem — Interviews often lacked the village name.\nFirst solution — a notebook reminder\nSecond solution — a mandatory form field\nChange in conditions — Only experienced staff recorded the new interviews.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-13-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Архив воспоминаний». Как обозначена запись со словами «В аудиозаписях интервью часто отсутствовало название села.»?",
+      "kk": "«Естеліктер мұрағаты». «Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын.» деген сөздер қай жазбада берілген?",
+      "en": "«Memory archive». Which label accompanies “Interviews often lacked the village name.”?"
+    },
+    "options": [
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Проблема — В аудиозаписях интервью часто отсутствовало название села.",
+      "kk": "Мәселе — Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын.",
+      "en": "Problem — Interviews often lacked the village name."
+    },
+    "context": {
+      "title": {
+        "ru": "Архив воспоминаний",
+        "kk": "Естеліктер мұрағаты",
+        "en": "Memory archive"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Изменение условий» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Второе решение».\nПроблема — В аудиозаписях интервью часто отсутствовало название села.\nПервое решение — памятка в блокноте\nВторое решение — обязательное поле в форме\nИзменение условий — Новые интервью записывали только опытные сотрудники.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Жағдайдың өзгеруі» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Екінші шешім» деп жазылған.\nМәселе — Сұхбат жазбаларында ауыл атауы жиі айтылмай қалатын.\nАлғашқы шешім — дәптердегі еске салу\nЕкінші шешім — нысандағы міндетті жол\nЖағдайдың өзгеруі — Жаңа сұхбаттарды тек тәжірибелі қызметкерлер жазды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Change in conditions”, but after discussion it moved inside. The cover now reads “Second solution”.\nProblem — Interviews often lacked the village name.\nFirst solution — a notebook reminder\nSecond solution — a mandatory form field\nChange in conditions — Only experienced staff recorded the new interviews.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

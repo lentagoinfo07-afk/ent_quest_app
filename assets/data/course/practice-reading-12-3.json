@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-12-3-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Бюро находок · балкон». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Табылған заттар бөлімі · балкон». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Lost property desk · balcony». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В письме назван гость — Али.",
+      "kk": "Хатта қонақтың есімі аталған — Әли.",
+      "en": "The letter credits guest Ali."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Бюро находок · балкон",
+        "kk": "Хат · Табылған заттар бөлімі · балкон",
+        "en": "Letter · Lost property desk · balcony"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Бюро находок». В подписи к снимку перепутаны роли. Автор фотографии — Лаура. На переднем плане стоит Тимур, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Али. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Табылған заттар бөлімі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Лаура. Алдыңғы қатарда Тимур тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Әли есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Lost property desk”. The caption mixes up several roles. The photographer is Laura. The person in the foreground is Timur, with a timetable on the board behind them. The words below the photograph are those of our guest Ali. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-3-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Бюро находок · балкон». Кого указать как фотографа?",
+      "kk": "«Хат · Табылған заттар бөлімі · балкон». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Lost property desk · balcony». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Автор кадра — Лаура.",
+      "kk": "Сурет авторы — Лаура.",
+      "en": "The picture was taken by Laura."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Бюро находок · балкон",
+        "kk": "Хат · Табылған заттар бөлімі · балкон",
+        "en": "Letter · Lost property desk · balcony"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Бюро находок». В подписи к снимку перепутаны роли. Автор фотографии — Лаура. На переднем плане стоит Тимур, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Али. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Табылған заттар бөлімі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Лаура. Алдыңғы қатарда Тимур тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Әли есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Lost property desk”. The caption mixes up several roles. The photographer is Laura. The person in the foreground is Timur, with a timetable on the board behind them. The words below the photograph are those of our guest Ali. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-3-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». Какой фрагмент теперь звучит первым?",
+      "kk": "«Табылған заттар бөлімі». Енді қай үзінді бірінші естіледі?",
+      "en": "«Lost property desk». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первоначальный выбор «Первое решение» заменили на «Второе решение».",
+      "kk": "Алғашқы «Алғашқы шешім» жазбасын «Екінші шешім» алмастырды.",
+      "en": "The initial choice “First solution” was replaced by “Second solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок",
+        "kk": "Табылған заттар бөлімі",
+        "en": "Lost property desk"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Первое решение».\nПроблема — Посетители долго ждали, пока отыщется их вещь.\nПервое решение — хранение по дате\nВторое решение — распределение по типу вещи\nИзменение условий — Второй сотрудник стал помогать в часы пик.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Алғашқы шешім» берілетін.\nМәселе — Адамдар өз заты табылғанша ұзақ күтетін.\nАлғашқы шешім — күн бойынша сақтау\nЕкінші шешім — зат түріне қарай бөлу\nЖағдайдың өзгеруі — Қарбалас уақытта екінші қызметкер көмектесе бастады.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “First solution” came first.\nProblem — Visitors waited a long time for staff to locate their belongings.\nFirst solution — storage by date\nSecond solution — grouping by item type\nChange in conditions — Another employee began helping at peak times.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-3-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». Какой фрагмент относится к записи «Проблема»?",
+      "kk": "«Табылған заттар бөлімі». «Мәселе» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Lost property desk». Which detail belongs to “Problem”?"
+    },
+    "options": [
+      {
+        "ru": "Второй сотрудник стал помогать в часы пик.",
+        "kk": "Қарбалас уақытта екінші қызметкер көмектесе бастады.",
+        "en": "Another employee began helping at peak times."
+      },
+      {
+        "ru": "распределение по типу вещи",
+        "kk": "зат түріне қарай бөлу",
+        "en": "grouping by item type"
+      },
+      {
+        "ru": "Посетители долго ждали, пока отыщется их вещь.",
+        "kk": "Адамдар өз заты табылғанша ұзақ күтетін.",
+        "en": "Visitors waited a long time for staff to locate their belongings."
+      },
+      {
+        "ru": "хранение по дате",
+        "kk": "күн бойынша сақтау",
+        "en": "storage by date"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Проблема — Посетители долго ждали, пока отыщется их вещь.",
+      "kk": "Мәселе — Адамдар өз заты табылғанша ұзақ күтетін.",
+      "en": "Problem — Visitors waited a long time for staff to locate their belongings."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок",
+        "kk": "Табылған заттар бөлімі",
+        "en": "Lost property desk"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Первое решение».\nПроблема — Посетители долго ждали, пока отыщется их вещь.\nПервое решение — хранение по дате\nВторое решение — распределение по типу вещи\nИзменение условий — Второй сотрудник стал помогать в часы пик.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Алғашқы шешім» берілетін.\nМәселе — Адамдар өз заты табылғанша ұзақ күтетін.\nАлғашқы шешім — күн бойынша сақтау\nЕкінші шешім — зат түріне қарай бөлу\nЖағдайдың өзгеруі — Қарбалас уақытта екінші қызметкер көмектесе бастады.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “First solution” came first.\nProblem — Visitors waited a long time for staff to locate their belongings.\nFirst solution — storage by date\nSecond solution — grouping by item type\nChange in conditions — Another employee began helping at peak times.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-3-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Бюро находок». Где можно найти все записи вместе?",
+      "kk": "«Табылған заттар бөлімі». Барлық жазбаны бірге қайдан табуға болады?",
+      "en": "«Lost property desk». Where can all the entries be found together?"
+    },
+    "options": [
+      {
+        "ru": "В указателе имён",
+        "kk": "Есімдер көрсеткішінде",
+        "en": "In the name index"
+      },
+      {
+        "ru": "В сноске",
+        "kk": "Сілтемеде",
+        "en": "In a footnote"
+      },
+      {
+        "ru": "В приложении",
+        "kk": "Қосымшада",
+        "en": "In the appendix"
+      },
+      {
+        "ru": "В заголовке",
+        "kk": "Тақырыпта",
+        "en": "In the heading"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В конце текста дано место полного списка.",
+      "kk": "Толық тізімнің орны мәтін соңында көрсетілген.",
+      "en": "The final paragraph identifies the appendix."
+    },
+    "context": {
+      "title": {
+        "ru": "Бюро находок",
+        "kk": "Табылған заттар бөлімі",
+        "en": "Lost property desk"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Первое решение».\nПроблема — Посетители долго ждали, пока отыщется их вещь.\nПервое решение — хранение по дате\nВторое решение — распределение по типу вещи\nИзменение условий — Второй сотрудник стал помогать в часы пик.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Алғашқы шешім» берілетін.\nМәселе — Адамдар өз заты табылғанша ұзақ күтетін.\nАлғашқы шешім — күн бойынша сақтау\nЕкінші шешім — зат түріне қарай бөлу\nЖағдайдың өзгеруі — Қарбалас уақытта екінші қызметкер көмектесе бастады.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “First solution” came first.\nProblem — Visitors waited a long time for staff to locate their belongings.\nFirst solution — storage by date\nSecond solution — grouping by item type\nChange in conditions — Another employee began helping at peak times.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-11-8-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки / Экомаршрут». Что пришло на смену прежнему способу в первой группе?",
+      "kk": "«Қайта өңдеу орны / Экобағыт». Бірінші топта бұрынғы тәсілді не алмастырды?",
+      "en": "«Recycling station / Nature walk». What replaced the original method in the first group?"
+    },
+    "options": [
+      {
+        "ru": "фотографии подходящих отходов",
+        "kk": "жарамды қалдық суреттері",
+        "en": "pictures of accepted items"
+      },
+      {
+        "ru": "выдача многоразовых мешков",
+        "kk": "көп рет қолданылатын қаптарды тарату",
+        "en": "distribution of reusable bags"
+      },
+      {
+        "ru": "перечень материалов",
+        "kk": "материалдар тізімі",
+        "en": "a list of materials"
+      },
+      {
+        "ru": "плакат на старте",
+        "kk": "бастапқы жердегі плакат",
+        "en": "a poster at the start"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Раньше — перечень материалов. Теперь — фотографии подходящих отходов.",
+      "kk": "Бұрын — материалдар тізімі. Қазір — жарамды қалдық суреттері.",
+      "en": "Before — a list of materials. Now — pictures of accepted items."
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки / Экомаршрут",
+        "kk": "Қайта өңдеу орны / Экобағыт",
+        "en": "Recycling station / Nature walk"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. В графе «Было» значится «перечень материалов», а в графе «Стало» — «фотографии подходящих отходов». Команда вела учёт по показателю «примеси пластика». Число случаев за первую неделю — 20, за вторую — 8. На полях есть ещё одна пометка. Столовая одновременно заменила упаковку на бумажную.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. Здесь предложили сразу два решения. Первое — плакат на старте. Второе — выдача многоразовых мешков. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Қайта өңдеу орны». Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. «Бұрын» деген бағанда «материалдар тізімі», ал «Қазір» деген бағанда «жарамды қалдық суреттері» деп жазылған. Топ «пластик қоспалары» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Асхана сол кезде қағаз қаптамаға көшті.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы жердегі плакат. Екіншісі — көп рет қолданылатын қаптарды тарату. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Recycling station”. People put plastic-lined packaging in the paper bin. The original approach was “a list of materials”. Its replacement was “pictures of accepted items”. The team tracked the indicator “plastic contaminants”. They counted 20 cases in the first week and 8 in the next. One further note appears in the margin. The canteen switched to paper packaging at the same time.\n\n“Nature walk”. Walkers left litter near the spring. Two solutions were proposed. The first was a poster at the start. The second was distribution of reusable bags. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-8-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки / Экомаршрут». Сколько отзывов лежало в папке?",
+      "kk": "«Қайта өңдеу орны / Экобағыт». Бумада қанша пікір болды?",
+      "en": "«Recycling station / Nature walk». How many comments were in the file?"
+    },
+    "options": [
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "28",
+        "kk": "28",
+        "en": "28"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "22",
+        "kk": "22",
+        "en": "22"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 20 / 8 / 8",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 20 / 8 / 8",
+      "en": "First week / second week / comments — 20 / 8 / 8"
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки / Экомаршрут",
+        "kk": "Қайта өңдеу орны / Экобағыт",
+        "en": "Recycling station / Nature walk"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. В графе «Было» значится «перечень материалов», а в графе «Стало» — «фотографии подходящих отходов». Команда вела учёт по показателю «примеси пластика». Число случаев за первую неделю — 20, за вторую — 8. На полях есть ещё одна пометка. Столовая одновременно заменила упаковку на бумажную.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. Здесь предложили сразу два решения. Первое — плакат на старте. Второе — выдача многоразовых мешков. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Қайта өңдеу орны». Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. «Бұрын» деген бағанда «материалдар тізімі», ал «Қазір» деген бағанда «жарамды қалдық суреттері» деп жазылған. Топ «пластик қоспалары» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Асхана сол кезде қағаз қаптамаға көшті.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы жердегі плакат. Екіншісі — көп рет қолданылатын қаптарды тарату. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Recycling station”. People put plastic-lined packaging in the paper bin. The original approach was “a list of materials”. Its replacement was “pictures of accepted items”. The team tracked the indicator “plastic contaminants”. They counted 20 cases in the first week and 8 in the next. One further note appears in the margin. The canteen switched to paper packaging at the same time.\n\n“Nature walk”. Walkers left litter near the spring. Two solutions were proposed. The first was a poster at the start. The second was distribution of reusable bags. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-8-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки / Экомаршрут». Что считали каждую неделю?",
+      "kk": "«Қайта өңдеу орны / Экобағыт». Апта сайын нені есептеген?",
+      "en": "«Recycling station / Nature walk». What did the team count each week?"
+    },
+    "options": [
+      {
+        "ru": "примеси пластика",
+        "kk": "пластик қоспалары",
+        "en": "plastic contaminants"
+      },
+      {
+        "ru": "трещины при сушке",
+        "kk": "кептіру кезіндегі жарықтар",
+        "en": "drying cracks"
+      },
+      {
+        "ru": "находки мусора у воды",
+        "kk": "су маңынан табылған қоқыс",
+        "en": "pieces of litter near water"
+      },
+      {
+        "ru": "пропуски названия села",
+        "kk": "ауыл атауының болмауы",
+        "en": "missing village names"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В первом отчёте указан показатель «примеси пластика».",
+      "kk": "Алғашқы есепте «пластик қоспалары» көрсеткіші берілген.",
+      "en": "The first report specifies “plastic contaminants”."
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки / Экомаршрут",
+        "kk": "Қайта өңдеу орны / Экобағыт",
+        "en": "Recycling station / Nature walk"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. В графе «Было» значится «перечень материалов», а в графе «Стало» — «фотографии подходящих отходов». Команда вела учёт по показателю «примеси пластика». Число случаев за первую неделю — 20, за вторую — 8. На полях есть ещё одна пометка. Столовая одновременно заменила упаковку на бумажную.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. Здесь предложили сразу два решения. Первое — плакат на старте. Второе — выдача многоразовых мешков. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Қайта өңдеу орны». Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. «Бұрын» деген бағанда «материалдар тізімі», ал «Қазір» деген бағанда «жарамды қалдық суреттері» деп жазылған. Топ «пластик қоспалары» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Асхана сол кезде қағаз қаптамаға көшті.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы жердегі плакат. Екіншісі — көп рет қолданылатын қаптарды тарату. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Recycling station”. People put plastic-lined packaging in the paper bin. The original approach was “a list of materials”. Its replacement was “pictures of accepted items”. The team tracked the indicator “plastic contaminants”. They counted 20 cases in the first week and 8 in the next. One further note appears in the margin. The canteen switched to paper packaging at the same time.\n\n“Nature walk”. Walkers left litter near the spring. Two solutions were proposed. The first was a poster at the start. The second was distribution of reusable bags. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-8-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки / Экомаршрут». Зачем автор оставляет место рядом с итогами?",
+      "kk": "«Қайта өңдеу орны / Экобағыт». Автор қорытындының қасына неге бос орын қалдырады?",
+      "en": "«Recycling station / Nature walk». Why leave space beside the results?"
+    },
+    "options": [
+      {
+        "ru": "Для продолжения проверки",
+        "kk": "Тексеруді жалғастыру үшін",
+        "en": "To continue the investigation"
+      },
+      {
+        "ru": "Для рейтинга команд",
+        "kk": "Топтар рейтингі үшін",
+        "en": "To rank the teams"
+      },
+      {
+        "ru": "Для подписи фотографа",
+        "kk": "Фотографтың қолы үшін",
+        "en": "For a photographer’s signature"
+      },
+      {
+        "ru": "Для списка участников",
+        "kk": "Қатысушылар тізімі үшін",
+        "en": "To list participants"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Обе строки содержат предложения по проверке.",
+      "kk": "Екі жолда да тексеру ұсыныстары бар.",
+      "en": "Both lines suggest further tests."
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки / Экомаршрут",
+        "kk": "Қайта өңдеу орны / Экобағыт",
+        "en": "Recycling station / Nature walk"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. В графе «Было» значится «перечень материалов», а в графе «Стало» — «фотографии подходящих отходов». Команда вела учёт по показателю «примеси пластика». Число случаев за первую неделю — 20, за вторую — 8. На полях есть ещё одна пометка. Столовая одновременно заменила упаковку на бумажную.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. Здесь предложили сразу два решения. Первое — плакат на старте. Второе — выдача многоразовых мешков. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Қайта өңдеу орны». Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. «Бұрын» деген бағанда «материалдар тізімі», ал «Қазір» деген бағанда «жарамды қалдық суреттері» деп жазылған. Топ «пластик қоспалары» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Асхана сол кезде қағаз қаптамаға көшті.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы жердегі плакат. Екіншісі — көп рет қолданылатын қаптарды тарату. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Recycling station”. People put plastic-lined packaging in the paper bin. The original approach was “a list of materials”. Its replacement was “pictures of accepted items”. The team tracked the indicator “plastic contaminants”. They counted 20 cases in the first week and 8 in the next. One further note appears in the margin. The canteen switched to paper packaging at the same time.\n\n“Nature walk”. Walkers left litter near the spring. Two solutions were proposed. The first was a poster at the start. The second was distribution of reusable bags. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-8-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Пункт переработки / Экомаршрут». Зачем учитель предложил обменяться папками?",
+      "kk": "«Қайта өңдеу орны / Экобағыт». Мұғалім бумаларды алмастыруды не үшін ұсынды?",
+      "en": "«Recycling station / Nature walk». Why did the teacher suggest exchanging folders?"
+    },
+    "options": [
+      {
+        "ru": "Для исправления даты",
+        "kk": "Күнді түзету үшін",
+        "en": "To correct a date"
+      },
+      {
+        "ru": "Для выбора победителя",
+        "kk": "Жеңімпазды таңдау үшін",
+        "en": "To select a winner"
+      },
+      {
+        "ru": "Чтобы проверить общую оценку по двум отчётам",
+        "kk": "Жалпы бағаны екі есеппен тексеру үшін",
+        "en": "To test the claim against both reports"
+      },
+      {
+        "ru": "Для подсчёта гостей",
+        "kk": "Қонақтарды санау үшін",
+        "en": "To count visitors"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Нужно было оценить фразу об успехе.",
+      "kk": "Табыс туралы сөйлемді бағалау қажет болды.",
+      "en": "The class had to evaluate a claim of success."
+    },
+    "context": {
+      "title": {
+        "ru": "Пункт переработки / Экомаршрут",
+        "kk": "Қайта өңдеу орны / Экобағыт",
+        "en": "Recycling station / Nature walk"
+      },
+      "body": {
+        "ru": "В начале занятия учитель вывел на экран одну фразу: «Всё получилось». Мы должны были решить, можно ли оставить её в отчёте. Половина класса сразу подняла руки. Другие попросили назвать цель работы. Вместо ответа учитель раздал две папки и предложил обменяться ими через десять минут. Вот что я выписал из каждой.\n\n«Пункт переработки». В контейнер для бумаги часто бросали упаковку с пластиком. В графе «Было» значится «перечень материалов», а в графе «Стало» — «фотографии подходящих отходов». Команда вела учёт по показателю «примеси пластика». Число случаев за первую неделю — 20, за вторую — 8. На полях есть ещё одна пометка. Столовая одновременно заменила упаковку на бумажную.\n\n«Экомаршрут». Участники прогулок оставляли мусор у родника. Здесь предложили сразу два решения. Первое — плакат на старте. Второе — выдача многоразовых мешков. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 8. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Сабақ басында мұғалім экранға «Бәрі сәтті болды» деген жалғыз сөйлем шығарды. Оны есепте қалдыруға бола ма деген сұраққа жауап беруіміз керек еді. Сыныптың жартысы бірден қол көтерді. Басқалары жұмыстың мақсатын сұрады. Мұғалім жауап орнына екі бума таратып, он минуттан кейін оларды алмастыруды ұсынды. Әр бумадан мына мәліметтерді жазып алдым.\n\n«Қайта өңдеу орны». Қағаз жәшігіне пластигі бар қаптаманы жиі тастайтын. «Бұрын» деген бағанда «материалдар тізімі», ал «Қазір» деген бағанда «жарамды қалдық суреттері» деп жазылған. Топ «пластик қоспалары» деген көрсеткішті есепке алған. Алғашқы аптада 20 жағдай, келесі аптада 8 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Асхана сол кезде қағаз қаптамаға көшті.\n\n«Экобағыт». Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Мұнда бірден екі шешім ұсынылған. Біріншісі — бастапқы жердегі плакат. Екіншісі — көп рет қолданылатын қаптарды тарату. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 8 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the start of class the teacher displayed just one sentence. “Everything worked.” We had to decide whether it belonged in a report. Half the class immediately raised their hands. Others asked about the aim of the work. Instead of answering, our teacher handed out two folders and asked us to exchange them after ten minutes. Here are my notes.\n\n“Recycling station”. People put plastic-lined packaging in the paper bin. The original approach was “a list of materials”. Its replacement was “pictures of accepted items”. The team tracked the indicator “plastic contaminants”. They counted 20 cases in the first week and 8 in the next. One further note appears in the margin. The canteen switched to paper packaging at the same time.\n\n“Nature walk”. Walkers left litter near the spring. Two solutions were proposed. The first was a poster at the start. The second was distribution of reusable bags. Both are still under discussion. The file contains 8 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time0-8-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "1997 — Акмола становится столицей вместо Алматы\nЛет до события: 61. Какое событие пропущено?",
+      "kk": "1997 — Алматының орнына Ақмоланың астана болуы\nОқиғаға дейінгі жыл саны: 61. Қай оқиға түсіп қалған?",
+      "en": "1997 — Akmola replacing Almaty as capital\nYears before the event: 61. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Первое испытание атомной бомбы на Семипалатинском полигоне",
+        "kk": "Семей полигонындағы алғашқы атом бомбасының сынағы",
+        "en": "First atomic bomb test at Semipalatinsk"
+      },
+      {
+        "ru": "Получение Казахстаном статуса союзной республики",
+        "kk": "Қазақстанның одақтас республика мәртебесін алуы",
+        "en": "Kazakhstan gaining Union republic status"
+      },
+      {
+        "ru": "Первая Конституция Казахстана в статусе союзной республики",
+        "kk": "Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+        "en": "First constitution of Kazakhstan as a Union republic"
+      },
+      {
+        "ru": "Создание республиканской Академии наук",
+        "kk": "Республикалық Ғылым академиясының құрылуы",
+        "en": "Founding of the republic’s Academy of Sciences"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1936 — Получение Казахстаном статуса союзной республики\n1997 — Акмола становится столицей вместо Алматы",
+      "kk": "1936 — Қазақстанның одақтас республика мәртебесін алуы\n1997 — Алматының орнына Ақмоланың астана болуы",
+      "en": "1936 — Kazakhstan gaining Union republic status\n1997 — Akmola replacing Almaty as capital"
+    }
+  },
+  {
+    "id": "practice-history-time0-8-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "2010 — Председательство Казахстана в ОБСЕ\nЛет до события: 73. Какое событие пропущено?",
+      "kk": "2010 — Қазақстанның ЕҚЫҰ-ға төрағалығы\nОқиғаға дейінгі жыл саны: 73. Қай оқиға түсіп қалған?",
+      "en": "2010 — Kazakhstan chairing the OSCE\nYears before the event: 73. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало массового освоения целины",
+        "kk": "Тың игерудің жаппай басталуы",
+        "en": "Start of the mass Virgin Lands campaign"
+      },
+      {
+        "ru": "Первая Конституция Казахстана в статусе союзной республики",
+        "kk": "Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+        "en": "First constitution of Kazakhstan as a Union republic"
+      },
+      {
+        "ru": "Создание республиканской Академии наук",
+        "kk": "Республикалық Ғылым академиясының құрылуы",
+        "en": "Founding of the republic’s Academy of Sciences"
+      },
+      {
+        "ru": "Первое испытание атомной бомбы на Семипалатинском полигоне",
+        "kk": "Семей полигонындағы алғашқы атом бомбасының сынағы",
+        "en": "First atomic bomb test at Semipalatinsk"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1937 — Первая Конституция Казахстана в статусе союзной республики\n2010 — Председательство Казахстана в ОБСЕ",
+      "kk": "1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n2010 — Қазақстанның ЕҚЫҰ-ға төрағалығы",
+      "en": "1937 — First constitution of Kazakhstan as a Union republic\n2010 — Kazakhstan chairing the OSCE"
+    }
+  },
+  {
+    "id": "practice-history-time0-8-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "2011 — Проведение седьмых зимних Азиатских игр\nЛет до события: 65. Какое событие пропущено?",
+      "kk": "2011 — Жетінші қысқы Азия ойындарының өтуі\nОқиғаға дейінгі жыл саны: 65. Қай оқиға түсіп қалған?",
+      "en": "2011 — Hosting the seventh Asian Winter Games\nYears before the event: 65. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Первое испытание атомной бомбы на Семипалатинском полигоне",
+        "kk": "Семей полигонындағы алғашқы атом бомбасының сынағы",
+        "en": "First atomic bomb test at Semipalatinsk"
+      },
+      {
+        "ru": "Получение Казахстаном статуса союзной республики",
+        "kk": "Қазақстанның одақтас республика мәртебесін алуы",
+        "en": "Kazakhstan gaining Union republic status"
+      },
+      {
+        "ru": "Создание республиканской Академии наук",
+        "kk": "Республикалық Ғылым академиясының құрылуы",
+        "en": "Founding of the republic’s Academy of Sciences"
+      },
+      {
+        "ru": "Начало массового освоения целины",
+        "kk": "Тың игерудің жаппай басталуы",
+        "en": "Start of the mass Virgin Lands campaign"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1946 — Создание республиканской Академии наук\n2011 — Проведение седьмых зимних Азиатских игр",
+      "kk": "1946 — Республикалық Ғылым академиясының құрылуы\n2011 — Жетінші қысқы Азия ойындарының өтуі",
+      "en": "1946 — Founding of the republic’s Academy of Sciences\n2011 — Hosting the seventh Asian Winter Games"
+    }
+  },
+  {
+    "id": "practice-history-time0-8-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "2017 — Международная выставка ЭКСПО в Астане\nЛет до события: 68. Какое событие пропущено?",
+      "kk": "2017 — Астанадағы халықаралық ЭКСПО көрмесі\nОқиғаға дейінгі жыл саны: 68. Қай оқиға түсіп қалған?",
+      "en": "2017 — International EXPO in Astana\nYears before the event: 68. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало массового освоения целины",
+        "kk": "Тың игерудің жаппай басталуы",
+        "en": "Start of the mass Virgin Lands campaign"
+      },
+      {
+        "ru": "Первая Конституция Казахстана в статусе союзной республики",
+        "kk": "Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+        "en": "First constitution of Kazakhstan as a Union republic"
+      },
+      {
+        "ru": "Первое испытание атомной бомбы на Семипалатинском полигоне",
+        "kk": "Семей полигонындағы алғашқы атом бомбасының сынағы",
+        "en": "First atomic bomb test at Semipalatinsk"
+      },
+      {
+        "ru": "Получение Казахстаном статуса союзной республики",
+        "kk": "Қазақстанның одақтас республика мәртебесін алуы",
+        "en": "Kazakhstan gaining Union republic status"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1949 — Первое испытание атомной бомбы на Семипалатинском полигоне\n2017 — Международная выставка ЭКСПО в Астане",
+      "kk": "1949 — Семей полигонындағы алғашқы атом бомбасының сынағы\n2017 — Астанадағы халықаралық ЭКСПО көрмесі",
+      "en": "1949 — First atomic bomb test at Semipalatinsk\n2017 — International EXPO in Astana"
+    }
+  },
+  {
+    "id": "practice-history-time0-8-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "552 — Возникновение Тюркского каганата\nЛет после события: 1402. Какое событие пропущено?",
+      "kk": "552 — Түрік қағанатының құрылуы\nОқиғадан кейінгі жыл саны: 1402. Қай оқиға түсіп қалған?",
+      "en": "552 — Formation of the Turkic Khaganate\nYears after the event: 1402. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Получение Казахстаном статуса союзной республики",
+        "kk": "Қазақстанның одақтас республика мәртебесін алуы",
+        "en": "Kazakhstan gaining Union republic status"
+      },
+      {
+        "ru": "Создание республиканской Академии наук",
+        "kk": "Республикалық Ғылым академиясының құрылуы",
+        "en": "Founding of the republic’s Academy of Sciences"
+      },
+      {
+        "ru": "Начало массового освоения целины",
+        "kk": "Тың игерудің жаппай басталуы",
+        "en": "Start of the mass Virgin Lands campaign"
+      },
+      {
+        "ru": "Первая Конституция Казахстана в статусе союзной республики",
+        "kk": "Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+        "en": "First constitution of Kazakhstan as a Union republic"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "552 — Возникновение Тюркского каганата\n1954 — Начало массового освоения целины",
+      "kk": "552 — Түрік қағанатының құрылуы\n1954 — Тың игерудің жаппай басталуы",
+      "en": "552 — Formation of the Turkic Khaganate\n1954 — Start of the mass Virgin Lands campaign"
+    }
+  }
+]

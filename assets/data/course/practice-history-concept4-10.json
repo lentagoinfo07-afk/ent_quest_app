@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept4-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Абай Кунанбаев\n2. Алихан Букейханов",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Абай Құнанбайұлы\n2. Әлихан Бөкейхан",
+      "en": "Which descriptions match these entries in order?\n1. Abai Kunanbaiuly\n2. Alikhan Bokeikhan"
+    },
+    "options": [
+      {
+        "ru": "автор «Слов назидания» / шаньюй, объединивший племена хунну",
+        "kk": "«Қара сөздердің» авторы / ғұн тайпаларын біріктірген шаньюй",
+        "en": "author of the Book of Words / chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "автор «Слов назидания» / председатель совета Алаш-Орда",
+        "kk": "«Қара сөздердің» авторы / Алашорда кеңесінің төрағасы",
+        "en": "author of the Book of Words / chairman of the Alash Orda council"
+      },
+      {
+        "ru": "просветитель, открывший школу в Тургае в 1864 году / председатель совета Алаш-Орда",
+        "kk": "1864 жылы Торғайда мектеп ашқан ағартушы / Алашорда кеңесінің төрағасы",
+        "en": "educator who opened a school in Turgai in 1864 / chairman of the Alash Orda council"
+      },
+      {
+        "ru": "председатель совета Алаш-Орда / автор «Слов назидания»",
+        "kk": "Алашорда кеңесінің төрағасы / «Қара сөздердің» авторы",
+        "en": "chairman of the Alash Orda council / author of the Book of Words"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Абай Кунанбаев — автор «Слов назидания»\nАлихан Букейханов — председатель совета Алаш-Орда",
+      "kk": "Абай Құнанбайұлы — «Қара сөздердің» авторы\nӘлихан Бөкейхан — Алашорда кеңесінің төрағасы",
+      "en": "Abai Kunanbaiuly — author of the Book of Words\nAlikhan Bokeikhan — chairman of the Alash Orda council"
+    }
+  },
+  {
+    "id": "practice-history-concept4-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Ибрай Алтынсарин\n2. Юрий Гагарин",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Ыбырай Алтынсарин\n2. Юрий Гагарин",
+      "en": "Which descriptions match these entries in order?\n1. Ybyrai Altynsarin\n2. Yuri Gagarin"
+    },
+    "options": [
+      {
+        "ru": "председатель совета Алаш-Орда / первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "Алашорда кеңесінің төрағасы / «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "chairman of the Alash Orda council / first human in space aboard Vostok 1"
+      },
+      {
+        "ru": "первый космонавт, стартовавший на «Востоке-1» / просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "«Восток-1» кемесімен ұшқан тұңғыш ғарышкер / 1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "first human in space aboard Vostok 1 / educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "просветитель, открывший школу в Тургае в 1864 году / первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "1864 жылы Торғайда мектеп ашқан ағартушы / «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "educator who opened a school in Turgai in 1864 / first human in space aboard Vostok 1"
+      },
+      {
+        "ru": "просветитель, открывший школу в Тургае в 1864 году / автор «Слов назидания»",
+        "kk": "1864 жылы Торғайда мектеп ашқан ағартушы / «Қара сөздердің» авторы",
+        "en": "educator who opened a school in Turgai in 1864 / author of the Book of Words"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году\nЮрий Гагарин — первый космонавт, стартовавший на «Востоке-1»",
+      "kk": "Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы\nЮрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+      "en": "Ybyrai Altynsarin — educator who opened a school in Turgai in 1864\nYuri Gagarin — first human in space aboard Vostok 1"
+    }
+  },
+  {
+    "id": "practice-history-concept4-10-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Алихан Букейханов\n2. Модэ",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Әлихан Бөкейхан\n2. Мөде",
+      "en": "Which descriptions match these entries in order?\n1. Alikhan Bokeikhan\n2. Modu"
+    },
+    "options": [
+      {
+        "ru": "первый космонавт, стартовавший на «Востоке-1» / шаньюй, объединивший племена хунну",
+        "kk": "«Восток-1» кемесімен ұшқан тұңғыш ғарышкер / ғұн тайпаларын біріктірген шаньюй",
+        "en": "first human in space aboard Vostok 1 / chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "шаньюй, объединивший племена хунну / председатель совета Алаш-Орда",
+        "kk": "ғұн тайпаларын біріктірген шаньюй / Алашорда кеңесінің төрағасы",
+        "en": "chanyu who united Xiongnu tribes / chairman of the Alash Orda council"
+      },
+      {
+        "ru": "председатель совета Алаш-Орда / шаньюй, объединивший племена хунну",
+        "kk": "Алашорда кеңесінің төрағасы / ғұн тайпаларын біріктірген шаньюй",
+        "en": "chairman of the Alash Orda council / chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "председатель совета Алаш-Орда / просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "Алашорда кеңесінің төрағасы / 1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "chairman of the Alash Orda council / educator who opened a school in Turgai in 1864"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Алихан Букейханов — председатель совета Алаш-Орда\nМодэ — шаньюй, объединивший племена хунну",
+      "kk": "Әлихан Бөкейхан — Алашорда кеңесінің төрағасы\nМөде — ғұн тайпаларын біріктірген шаньюй",
+      "en": "Alikhan Bokeikhan — chairman of the Alash Orda council\nModu — chanyu who united Xiongnu tribes"
+    }
+  },
+  {
+    "id": "practice-history-concept4-10-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Юрий Гагарин\n2. Абай Кунанбаев",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Юрий Гагарин\n2. Абай Құнанбайұлы",
+      "en": "Which descriptions match these entries in order?\n1. Yuri Gagarin\n2. Abai Kunanbaiuly"
+    },
+    "options": [
+      {
+        "ru": "автор «Слов назидания» / первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "«Қара сөздердің» авторы / «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "author of the Book of Words / first human in space aboard Vostok 1"
+      },
+      {
+        "ru": "шаньюй, объединивший племена хунну / автор «Слов назидания»",
+        "kk": "ғұн тайпаларын біріктірген шаньюй / «Қара сөздердің» авторы",
+        "en": "chanyu who united Xiongnu tribes / author of the Book of Words"
+      },
+      {
+        "ru": "первый космонавт, стартовавший на «Востоке-1» / автор «Слов назидания»",
+        "kk": "«Восток-1» кемесімен ұшқан тұңғыш ғарышкер / «Қара сөздердің» авторы",
+        "en": "first human in space aboard Vostok 1 / author of the Book of Words"
+      },
+      {
+        "ru": "первый космонавт, стартовавший на «Востоке-1» / председатель совета Алаш-Орда",
+        "kk": "«Восток-1» кемесімен ұшқан тұңғыш ғарышкер / Алашорда кеңесінің төрағасы",
+        "en": "first human in space aboard Vostok 1 / chairman of the Alash Orda council"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1»\nАбай Кунанбаев — автор «Слов назидания»",
+      "kk": "Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер\nАбай Құнанбайұлы — «Қара сөздердің» авторы",
+      "en": "Yuri Gagarin — first human in space aboard Vostok 1\nAbai Kunanbaiuly — author of the Book of Words"
+    }
+  },
+  {
+    "id": "practice-history-concept4-10-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Модэ\n2. Ибрай Алтынсарин",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Мөде\n2. Ыбырай Алтынсарин",
+      "en": "Which descriptions match these entries in order?\n1. Modu\n2. Ybyrai Altynsarin"
+    },
+    "options": [
+      {
+        "ru": "просветитель, открывший школу в Тургае в 1864 году / шаньюй, объединивший племена хунну",
+        "kk": "1864 жылы Торғайда мектеп ашқан ағартушы / ғұн тайпаларын біріктірген шаньюй",
+        "en": "educator who opened a school in Turgai in 1864 / chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "автор «Слов назидания» / просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "«Қара сөздердің» авторы / 1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "author of the Book of Words / educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "шаньюй, объединивший племена хунну / просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "ғұн тайпаларын біріктірген шаньюй / 1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "chanyu who united Xiongnu tribes / educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "шаньюй, объединивший племена хунну / первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "ғұн тайпаларын біріктірген шаньюй / «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "chanyu who united Xiongnu tribes / first human in space aboard Vostok 1"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Модэ — шаньюй, объединивший племена хунну\nИбрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году",
+      "kk": "Мөде — ғұн тайпаларын біріктірген шаньюй\nЫбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы",
+      "en": "Modu — chanyu who united Xiongnu tribes\nYbyrai Altynsarin — educator who opened a school in Turgai in 1864"
+    }
+  }
+]

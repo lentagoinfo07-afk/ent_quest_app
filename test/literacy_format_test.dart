@@ -49,9 +49,9 @@ void main() {
     expect(levels.join(), 'AAAAABBBCC');
   }
 
-  test('Math uses all 720 items before recycling a completed question', () {
+  test('Math uses all 1000 items before recycling a completed question', () {
     final seen = <String>{};
-    for (var attempt = 0; attempt < 72; attempt++) {
+    for (var attempt = 0; attempt < 100; attempt++) {
       final ids = course.mock(seen, {'math'});
       expect(ids.toSet(), hasLength(10));
       checkDifficulty(ids);
@@ -68,45 +68,39 @@ void main() {
     expect(seen, course.subjectIds('math').toSet());
   });
 
-  test(
-    'Twenty complete reading exams cover 60 texts in each language',
-    () async {
-      final seen = <String>{};
-      final texts = <String>{};
-      for (var attempt = 0; attempt < 20; attempt++) {
-        final ids = course.mock(seen, {'reading'});
-        checkDifficulty(ids);
-        expect(ids.where(seen.contains), isEmpty);
-        seen.addAll(ids);
-        final qs = await course.questions(ids);
-        expect(qs.length, 10);
-        for (final (start, count, min, max) in [
-          (0, 2, 60, 100),
-          (2, 3, 100, 150),
-          (5, 5, 150, 350),
-        ]) {
-          for (final lang in ['kk', 'ru', 'en']) {
-            final group = qs.sublist(start, start + count);
-            final body = group
-                .map((q) => q.context!.body.of(lang))
-                .toSet()
-                .single;
-            expect(texts.add(body), isTrue);
-            expect(
-              body.trim().split(RegExp(r'\s+')).length,
-              inInclusiveRange(min, max),
-            );
-            expect(
-              group.map((q) => q.prompt.of(lang)).toSet(),
-              hasLength(count),
-            );
-          }
+  test('96 complete reading exams cover 288 texts in each language', () async {
+    final seen = <String>{};
+    final texts = <String>{};
+    for (var attempt = 0; attempt < 96; attempt++) {
+      final ids = course.mock(seen, {'reading'});
+      checkDifficulty(ids);
+      expect(ids.where(seen.contains), isEmpty);
+      seen.addAll(ids);
+      final qs = await course.questions(ids);
+      expect(qs.length, 10);
+      for (final (start, count, min, max) in [
+        (0, 2, 60, 100),
+        (2, 3, 100, 150),
+        (5, 5, 150, 350),
+      ]) {
+        for (final lang in ['kk', 'ru', 'en']) {
+          final group = qs.sublist(start, start + count);
+          final body = group
+              .map((q) => q.context!.body.of(lang))
+              .toSet()
+              .single;
+          expect(texts.add(body), isTrue);
+          expect(
+            body.trim().split(RegExp(r'\s+')).length,
+            inInclusiveRange(min, max),
+          );
+          expect(group.map((q) => q.prompt.of(lang)).toSet(), hasLength(count));
         }
       }
-      expect(texts, hasLength(180));
-      expect(seen, hasLength(200));
-    },
-  );
+    }
+    expect(texts, hasLength(864));
+    expect(seen, hasLength(960));
+  });
 
   test('New math answer keys agree with independent calculations', () async {
     final keys = <num>[

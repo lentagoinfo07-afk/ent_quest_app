@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-5-1-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». Что будут проверять в субботу?",
+      "kk": "«Мектеп музейі». Сенбіде нені сынайды?",
+      "en": "«School museum». What will be tested on Saturday?"
+    },
+    "options": [
+      {
+        "ru": "список в коридоре",
+        "kk": "дәліздегі тізім",
+        "en": "a list in the corridor"
+      },
+      {
+        "ru": "бумажная анкета",
+        "kk": "қағаз сауалнама",
+        "en": "a paper questionnaire"
+      },
+      {
+        "ru": "карточка с примером заполнения",
+        "kk": "толтыру үлгісі бар карточка",
+        "en": "a sample record card"
+      },
+      {
+        "ru": "персональные талоны с номером",
+        "kk": "нөмірі бар жеке талондар",
+        "en": "individual numbered slips"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Проблема описана в начале. В каталоге экспонатов часто забывали указывать дарителя. Прежний способ — бумажная анкета. На смену ему предложен новый — карточка с примером заполнения.",
+      "kk": "Мәселе басында айтылған. Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Бұрынғы амал — қағаз сауалнама. Жаңа ұсыныс — толтыру үлгісі бар карточка.",
+      "en": "The notice starts with the issue. The catalogue often omitted the donor of an exhibit. The previous approach was a paper questionnaire. Its proposed replacement is a sample record card."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей · Объявление",
+        "kk": "Мектеп музейі · Хабарландыру",
+        "en": "School museum · Notice"
+      },
+      "body": {
+        "ru": "В каталоге экспонатов часто забывали указывать дарителя. Поэтому команда «Школьный музей» приглашает помощников. В субботу в 9:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (бумажная анкета). Теперь проверяется новая идея — карточка с примером заполнения. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Сол себепті «Мектеп музейі» тобы көмекшілерді шақырады. Сенбі күні сағат 9:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (қағаз сауалнама). Енді жаңа ұсыныс сыналады. Ол — толтыру үлгісі бар карточка. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "The catalogue often omitted the donor of an exhibit. That is why the team behind “School museum” is inviting volunteers. On Saturday at 9:00 the coordinator will demonstrate the new approach. Last season the team used a paper questionnaire. The new proposal is a sample record card. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-1-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». Кому разрешено заполнять лист?",
+      "kk": "«Мектеп музейі». Парақты кім толтыра алады?",
+      "en": "«School museum». Who may fill in a sheet?"
+    },
+    "options": [
+      {
+        "ru": "Только фотографам",
+        "kk": "Тек фотографтар",
+        "en": "Only photographers"
+      },
+      {
+        "ru": "Всем зрителям",
+        "kk": "Барлық көрермен",
+        "en": "All spectators"
+      },
+      {
+        "ru": "Прошедшим инструктаж",
+        "kk": "Кіріспе сабақтан өткендер",
+        "en": "People who completed the briefing"
+      },
+      {
+        "ru": "Только авторам отзывов",
+        "kk": "Тек пікір жазғандар",
+        "en": "Only feedback writers"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей · Объявление",
+        "kk": "Мектеп музейі · Хабарландыру",
+        "en": "School museum · Notice"
+      },
+      "body": {
+        "ru": "В каталоге экспонатов часто забывали указывать дарителя. Поэтому команда «Школьный музей» приглашает помощников. В субботу в 9:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (бумажная анкета). Теперь проверяется новая идея — карточка с примером заполнения. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Сол себепті «Мектеп музейі» тобы көмекшілерді шақырады. Сенбі күні сағат 9:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (қағаз сауалнама). Енді жаңа ұсыныс сыналады. Ол — толтыру үлгісі бар карточка. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "The catalogue often omitted the donor of an exhibit. That is why the team behind “School museum” is inviting volunteers. On Saturday at 9:00 the coordinator will demonstrate the new approach. Last season the team used a paper questionnaire. The new proposal is a sample record card. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-1-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». Что именно отмечали в журнале?",
+      "kk": "«Мектеп музейі». Журналда нақты нені белгіледі?",
+      "en": "«School museum». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "расхождения в терминах",
+        "kk": "терминдердегі алшақтық",
+        "en": "terminology inconsistencies"
+      },
+      {
+        "ru": "поиски дольше десяти минут",
+        "kk": "он минуттан асқан іздеу",
+        "en": "searches over ten minutes"
+      },
+      {
+        "ru": "записи без имени дарителя",
+        "kk": "сыйлаушының аты жоқ жазбалар",
+        "en": "records without donor names"
+      },
+      {
+        "ru": "ошибки сортировки",
+        "kk": "сұрыптау қателері",
+        "en": "sorting mistakes"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Для этого выделили строку «записи без имени дарителя».",
+      "kk": "Оған «сыйлаушының аты жоқ жазбалар» деген жол бөлінді.",
+      "en": "The dedicated line was for “records without donor names”."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей · Записи группы",
+        "kk": "Мектеп музейі · Топ жазбалары",
+        "en": "School museum · Team log"
+      },
+      "body": {
+        "ru": "Группа «Школьный музей» решила проверить впечатления с помощью журнала. В каталоге экспонатов часто забывали указывать дарителя. В журнале была отдельная строка «записи без имени дарителя». Сначала действовал прежний способ (бумажная анкета). В ста наблюдениях отметку в этой строке поставили 38 раз. Затем появился новый вариант (карточка с примером заполнения). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Часть новых экспонатов поступила вместе с готовыми описаниями. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Мектеп музейі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Журналда «сыйлаушының аты жоқ жазбалар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (қағаз сауалнама). Алғашқы жүз бақылаудың ішінде осы жолға 38 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (толтыру үлгісі бар карточка). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “School museum” team checked its impressions against a log. The catalogue often omitted the donor of an exhibit. The log had a separate line for “records without donor names”. The first method was a paper questionnaire. In a hundred observations that line was marked 38 times. The team then introduced a sample record card. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Some new exhibits arrived with completed descriptions. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-1-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». Сколько отметок было после изменения?",
+      "kk": "«Мектеп музейі». Өзгерістен кейін неше белгі болды?",
+      "en": "«School museum». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "38",
+        "kk": "38",
+        "en": "38"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "45",
+        "kk": "45",
+        "en": "45"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Вторая сотня дала 7 отметок, первая — 38.",
+      "kk": "Екінші жүздікте 7, алғашқы жүздікте 38 белгі болды.",
+      "en": "The second hundred yielded 7 marks compared with 38 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей · Записи группы",
+        "kk": "Мектеп музейі · Топ жазбалары",
+        "en": "School museum · Team log"
+      },
+      "body": {
+        "ru": "Группа «Школьный музей» решила проверить впечатления с помощью журнала. В каталоге экспонатов часто забывали указывать дарителя. В журнале была отдельная строка «записи без имени дарителя». Сначала действовал прежний способ (бумажная анкета). В ста наблюдениях отметку в этой строке поставили 38 раз. Затем появился новый вариант (карточка с примером заполнения). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Часть новых экспонатов поступила вместе с готовыми описаниями. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Мектеп музейі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Журналда «сыйлаушының аты жоқ жазбалар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (қағаз сауалнама). Алғашқы жүз бақылаудың ішінде осы жолға 38 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (толтыру үлгісі бар карточка). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “School museum” team checked its impressions against a log. The catalogue often omitted the donor of an exhibit. The log had a separate line for “records without donor names”. The first method was a paper questionnaire. In a hundred observations that line was marked 38 times. The team then introduced a sample record card. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Some new exhibits arrived with completed descriptions. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-1-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». Почему первый день оставили?",
+      "kk": "«Мектеп музейі». Бірінші күнді неге қалдырды?",
+      "en": "«School museum». Why was the first day retained?"
+    },
+    "options": [
+      {
+        "ru": "Исключение не согласовали заранее",
+        "kk": "Алып тастау алдын ала келісілмеді",
+        "en": "No exclusion was agreed in advance"
+      },
+      {
+        "ru": "Журнал потеряли",
+        "kk": "Журнал жоғалды",
+        "en": "The log was lost"
+      },
+      {
+        "ru": "Все результаты равны",
+        "kk": "Нәтиже бірдей",
+        "en": "All results matched"
+      },
+      {
+        "ru": "Других дней не было",
+        "kk": "Басқа күн болмады",
+        "en": "It was the only day"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Редактор отверг изменение правил после сбора данных.",
+      "kk": "Редактор дерек жиналған соң ережені өзгертуді қолдамады.",
+      "en": "The editor opposed changing the rules after collection."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей · Записи группы",
+        "kk": "Мектеп музейі · Топ жазбалары",
+        "en": "School museum · Team log"
+      },
+      "body": {
+        "ru": "Группа «Школьный музей» решила проверить впечатления с помощью журнала. В каталоге экспонатов часто забывали указывать дарителя. В журнале была отдельная строка «записи без имени дарителя». Сначала действовал прежний способ (бумажная анкета). В ста наблюдениях отметку в этой строке поставили 38 раз. Затем появился новый вариант (карточка с примером заполнения). На следующую сотню наблюдений пришлось 7 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. Часть новых экспонатов поступила вместе с готовыми описаниями. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Мектеп музейі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін. Журналда «сыйлаушының аты жоқ жазбалар» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (қағаз сауалнама). Алғашқы жүз бақылаудың ішінде осы жолға 38 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (толтыру үлгісі бар карточка). Келесі жүз бақылауда 7 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “School museum” team checked its impressions against a log. The catalogue often omitted the donor of an exhibit. The log had a separate line for “records without donor names”. The first method was a paper questionnaire. In a hundred observations that line was marked 38 times. The team then introduced a sample record card. In the next hundred observations there were 7 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. Some new exhibits arrived with completed descriptions. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

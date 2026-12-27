@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-11-17-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Карта звёзд · внутренний двор». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Жұлдыз картасы · ішкі аула». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Star chart · courtyard». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В письме назван гость — Аслан.",
+      "kk": "Хатта қонақтың есімі аталған — Аслан.",
+      "en": "The letter credits guest Aslan."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Карта звёзд · внутренний двор",
+        "kk": "Хат · Жұлдыз картасы · ішкі аула",
+        "en": "Letter · Star chart · courtyard"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Карта звёзд». В подписи к снимку перепутаны роли. Автор фотографии — Али. На переднем плане стоит Тимур, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Аслан. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Жұлдыз картасы» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Әли. Алдыңғы қатарда Тимур тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Аслан есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Star chart”. The caption mixes up several roles. The photographer is Ali. The person in the foreground is Timur, with a timetable on the board behind them. The words below the photograph are those of our guest Aslan. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-17-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Карта звёзд · внутренний двор». Кого указать как фотографа?",
+      "kk": "«Хат · Жұлдыз картасы · ішкі аула». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Star chart · courtyard». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Автор кадра — Али.",
+      "kk": "Сурет авторы — Әли.",
+      "en": "The picture was taken by Ali."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Карта звёзд · внутренний двор",
+        "kk": "Хат · Жұлдыз картасы · ішкі аула",
+        "en": "Letter · Star chart · courtyard"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Карта звёзд». В подписи к снимку перепутаны роли. Автор фотографии — Али. На переднем плане стоит Тимур, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Аслан. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Жұлдыз картасы» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Әли. Алдыңғы қатарда Тимур тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Аслан есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Star chart”. The caption mixes up several roles. The photographer is Ali. The person in the foreground is Timur, with a timetable on the board behind them. The words below the photograph are those of our guest Aslan. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-17-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». Что теперь вынесено на обложку?",
+      "kk": "«Жұлдыз картасы». Мұқабада қазір қай жазба бар?",
+      "en": "«Star chart». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Первоначальный выбор «Изменение условий» заменили на «Первое решение».",
+      "kk": "Алғашқы «Жағдайдың өзгеруі» жазбасын «Алғашқы шешім» алмастырды.",
+      "en": "The initial choice “Change in conditions” was replaced by “First solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд",
+        "kk": "Жұлдыз картасы",
+        "en": "Star chart"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Изменение условий» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Первое решение».\nПроблема — На вечерних занятиях участники неверно ориентировали карту неба.\nПервое решение — памятка на обороте\nВторое решение — светящаяся отметка севера\nИзменение условий — Вторую серию наблюдений перенесли за город, где было темнее.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Жағдайдың өзгеруі» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Алғашқы шешім» деп жазылған.\nМәселе — Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді.\nАлғашқы шешім — артқы беттегі түсіндірме\nЕкінші шешім — солтүстікті көрсететін жарық белгі\nЖағдайдың өзгеруі — Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Change in conditions”, but after discussion it moved inside. The cover now reads “First solution”.\nProblem — Participants held their star charts the wrong way round at night.\nFirst solution — instructions on the back\nSecond solution — a luminous north marker\nChange in conditions — The second series took place at a darker site outside town.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-17-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». Какой фрагмент относится к записи «Второе решение»?",
+      "kk": "«Жұлдыз картасы». «Екінші шешім» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Star chart». Which detail belongs to “Second solution”?"
+    },
+    "options": [
+      {
+        "ru": "памятка на обороте",
+        "kk": "артқы беттегі түсіндірме",
+        "en": "instructions on the back"
+      },
+      {
+        "ru": "Вторую серию наблюдений перенесли за город, где было темнее.",
+        "kk": "Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.",
+        "en": "The second series took place at a darker site outside town."
+      },
+      {
+        "ru": "светящаяся отметка севера",
+        "kk": "солтүстікті көрсететін жарық белгі",
+        "en": "a luminous north marker"
+      },
+      {
+        "ru": "На вечерних занятиях участники неверно ориентировали карту неба.",
+        "kk": "Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді.",
+        "en": "Participants held their star charts the wrong way round at night."
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Второе решение — светящаяся отметка севера",
+      "kk": "Екінші шешім — солтүстікті көрсететін жарық белгі",
+      "en": "Second solution — a luminous north marker"
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд",
+        "kk": "Жұлдыз картасы",
+        "en": "Star chart"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Изменение условий» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Первое решение».\nПроблема — На вечерних занятиях участники неверно ориентировали карту неба.\nПервое решение — памятка на обороте\nВторое решение — светящаяся отметка севера\nИзменение условий — Вторую серию наблюдений перенесли за город, где было темнее.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Жағдайдың өзгеруі» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Алғашқы шешім» деп жазылған.\nМәселе — Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді.\nАлғашқы шешім — артқы беттегі түсіндірме\nЕкінші шешім — солтүстікті көрсететін жарық белгі\nЖағдайдың өзгеруі — Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Change in conditions”, but after discussion it moved inside. The cover now reads “First solution”.\nProblem — Participants held their star charts the wrong way round at night.\nFirst solution — instructions on the back\nSecond solution — a luminous north marker\nChange in conditions — The second series took place at a darker site outside town.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-17-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Карта звёзд». Где можно найти все записи вместе?",
+      "kk": "«Жұлдыз картасы». Барлық жазбаны бірге қайдан табуға болады?",
+      "en": "«Star chart». Where can all the entries be found together?"
+    },
+    "options": [
+      {
+        "ru": "В сноске",
+        "kk": "Сілтемеде",
+        "en": "In a footnote"
+      },
+      {
+        "ru": "В заголовке",
+        "kk": "Тақырыпта",
+        "en": "In the heading"
+      },
+      {
+        "ru": "В приложении",
+        "kk": "Қосымшада",
+        "en": "In the appendix"
+      },
+      {
+        "ru": "В указателе имён",
+        "kk": "Есімдер көрсеткішінде",
+        "en": "In the name index"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В конце текста дано место полного списка.",
+      "kk": "Толық тізімнің орны мәтін соңында көрсетілген.",
+      "en": "The final paragraph identifies the appendix."
+    },
+    "context": {
+      "title": {
+        "ru": "Карта звёзд",
+        "kk": "Жұлдыз картасы",
+        "en": "Star chart"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Изменение условий» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Первое решение».\nПроблема — На вечерних занятиях участники неверно ориентировали карту неба.\nПервое решение — памятка на обороте\nВторое решение — светящаяся отметка севера\nИзменение условий — Вторую серию наблюдений перенесли за город, где было темнее.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Жағдайдың өзгеруі» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Алғашқы шешім» деп жазылған.\nМәселе — Кешкі сабақта қатысушылар аспан картасын қате бағыттап жүрді.\nАлғашқы шешім — артқы беттегі түсіндірме\nЕкінші шешім — солтүстікті көрсететін жарық белгі\nЖағдайдың өзгеруі — Екінші бақылау қала сыртындағы қараңғы жерге ауыстырылды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Change in conditions”, but after discussion it moved inside. The cover now reads “First solution”.\nProblem — Participants held their star charts the wrong way round at night.\nFirst solution — instructions on the back\nSecond solution — a luminous north marker\nChange in conditions — The second series took place at a darker site outside town.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

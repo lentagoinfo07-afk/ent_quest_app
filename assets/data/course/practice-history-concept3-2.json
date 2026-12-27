@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept3-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. изделия из обожжённой глины\n2. сплав меди с оловом\n3. получение отверстия вращением инструмента",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. күйдірілген саздан жасалған бұйымдар\n2. мыс пен қалайы қорытпасы\n3. құралды айналдырып тесік жасау",
+      "en": "Which entry has no definition in this list?\n1. objects made of fired clay\n2. alloy of copper and tin\n3. making a hole by rotating a tool"
+    },
+    "options": [
+      {
+        "ru": "Микролит",
+        "kk": "Микролит",
+        "en": "Microlith"
+      },
+      {
+        "ru": "Керамика",
+        "kk": "Керамика",
+        "en": "Ceramics"
+      },
+      {
+        "ru": "Сверление",
+        "kk": "Бұрғылау",
+        "en": "Drilling"
+      },
+      {
+        "ru": "Бронза",
+        "kk": "Қола",
+        "en": "Bronze"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Микролит — миниатюрная каменная вставка в составное орудие\nКерамика — изделия из обожжённой глины\nБронза — сплав меди с оловом\nСверление — получение отверстия вращением инструмента",
+      "kk": "Микролит — құрама құралға салынатын ұсақ тас\nКерамика — күйдірілген саздан жасалған бұйымдар\nҚола — мыс пен қалайы қорытпасы\nБұрғылау — құралды айналдырып тесік жасау",
+      "en": "Microlith — small stone insert in a composite tool\nCeramics — objects made of fired clay\nBronze — alloy of copper and tin\nDrilling — making a hole by rotating a tool"
+    }
+  },
+  {
+    "id": "practice-history-concept3-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. сплав меди с оловом\n2. приспособление для придания расплаву очертаний предмета\n3. миниатюрная каменная вставка в составное орудие",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. мыс пен қалайы қорытпасы\n2. балқымаға бұйымның пішінін беретін жабдық\n3. құрама құралға салынатын ұсақ тас",
+      "en": "Which entry has no definition in this list?\n1. alloy of copper and tin\n2. device that shapes molten metal\n3. small stone insert in a composite tool"
+    },
+    "options": [
+      {
+        "ru": "Керамика",
+        "kk": "Керамика",
+        "en": "Ceramics"
+      },
+      {
+        "ru": "Бронза",
+        "kk": "Қола",
+        "en": "Bronze"
+      },
+      {
+        "ru": "Микролит",
+        "kk": "Микролит",
+        "en": "Microlith"
+      },
+      {
+        "ru": "Литейная форма",
+        "kk": "Құю қалыбы",
+        "en": "Casting mould"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Керамика — изделия из обожжённой глины\nБронза — сплав меди с оловом\nЛитейная форма — приспособление для придания расплаву очертаний предмета\nМикролит — миниатюрная каменная вставка в составное орудие",
+      "kk": "Керамика — күйдірілген саздан жасалған бұйымдар\nҚола — мыс пен қалайы қорытпасы\nҚұю қалыбы — балқымаға бұйымның пішінін беретін жабдық\nМикролит — құрама құралға салынатын ұсақ тас",
+      "en": "Ceramics — objects made of fired clay\nBronze — alloy of copper and tin\nCasting mould — device that shapes molten metal\nMicrolith — small stone insert in a composite tool"
+    }
+  },
+  {
+    "id": "practice-history-concept3-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. приспособление для придания расплаву очертаний предмета\n2. получение отверстия вращением инструмента\n3. изделия из обожжённой глины",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. балқымаға бұйымның пішінін беретін жабдық\n2. құралды айналдырып тесік жасау\n3. күйдірілген саздан жасалған бұйымдар",
+      "en": "Which entry has no definition in this list?\n1. device that shapes molten metal\n2. making a hole by rotating a tool\n3. objects made of fired clay"
+    },
+    "options": [
+      {
+        "ru": "Бронза",
+        "kk": "Қола",
+        "en": "Bronze"
+      },
+      {
+        "ru": "Керамика",
+        "kk": "Керамика",
+        "en": "Ceramics"
+      },
+      {
+        "ru": "Литейная форма",
+        "kk": "Құю қалыбы",
+        "en": "Casting mould"
+      },
+      {
+        "ru": "Сверление",
+        "kk": "Бұрғылау",
+        "en": "Drilling"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Бронза — сплав меди с оловом\nЛитейная форма — приспособление для придания расплаву очертаний предмета\nСверление — получение отверстия вращением инструмента\nКерамика — изделия из обожжённой глины",
+      "kk": "Қола — мыс пен қалайы қорытпасы\nҚұю қалыбы — балқымаға бұйымның пішінін беретін жабдық\nБұрғылау — құралды айналдырып тесік жасау\nКерамика — күйдірілген саздан жасалған бұйымдар",
+      "en": "Bronze — alloy of copper and tin\nCasting mould — device that shapes molten metal\nDrilling — making a hole by rotating a tool\nCeramics — objects made of fired clay"
+    }
+  },
+  {
+    "id": "practice-history-concept3-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. получение отверстия вращением инструмента\n2. миниатюрная каменная вставка в составное орудие\n3. сплав меди с оловом",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. құралды айналдырып тесік жасау\n2. құрама құралға салынатын ұсақ тас\n3. мыс пен қалайы қорытпасы",
+      "en": "Which entry has no definition in this list?\n1. making a hole by rotating a tool\n2. small stone insert in a composite tool\n3. alloy of copper and tin"
+    },
+    "options": [
+      {
+        "ru": "Литейная форма",
+        "kk": "Құю қалыбы",
+        "en": "Casting mould"
+      },
+      {
+        "ru": "Бронза",
+        "kk": "Қола",
+        "en": "Bronze"
+      },
+      {
+        "ru": "Сверление",
+        "kk": "Бұрғылау",
+        "en": "Drilling"
+      },
+      {
+        "ru": "Микролит",
+        "kk": "Микролит",
+        "en": "Microlith"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Литейная форма — приспособление для придания расплаву очертаний предмета\nСверление — получение отверстия вращением инструмента\nМикролит — миниатюрная каменная вставка в составное орудие\nБронза — сплав меди с оловом",
+      "kk": "Құю қалыбы — балқымаға бұйымның пішінін беретін жабдық\nБұрғылау — құралды айналдырып тесік жасау\nМикролит — құрама құралға салынатын ұсақ тас\nҚола — мыс пен қалайы қорытпасы",
+      "en": "Casting mould — device that shapes molten metal\nDrilling — making a hole by rotating a tool\nMicrolith — small stone insert in a composite tool\nBronze — alloy of copper and tin"
+    }
+  },
+  {
+    "id": "practice-history-concept3-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. миниатюрная каменная вставка в составное орудие\n2. изделия из обожжённой глины\n3. приспособление для придания расплаву очертаний предмета",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. құрама құралға салынатын ұсақ тас\n2. күйдірілген саздан жасалған бұйымдар\n3. балқымаға бұйымның пішінін беретін жабдық",
+      "en": "Which entry has no definition in this list?\n1. small stone insert in a composite tool\n2. objects made of fired clay\n3. device that shapes molten metal"
+    },
+    "options": [
+      {
+        "ru": "Сверление",
+        "kk": "Бұрғылау",
+        "en": "Drilling"
+      },
+      {
+        "ru": "Литейная форма",
+        "kk": "Құю қалыбы",
+        "en": "Casting mould"
+      },
+      {
+        "ru": "Микролит",
+        "kk": "Микролит",
+        "en": "Microlith"
+      },
+      {
+        "ru": "Керамика",
+        "kk": "Керамика",
+        "en": "Ceramics"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сверление — получение отверстия вращением инструмента\nМикролит — миниатюрная каменная вставка в составное орудие\nКерамика — изделия из обожжённой глины\nЛитейная форма — приспособление для придания расплаву очертаний предмета",
+      "kk": "Бұрғылау — құралды айналдырып тесік жасау\nМикролит — құрама құралға салынатын ұсақ тас\nКерамика — күйдірілген саздан жасалған бұйымдар\nҚұю қалыбы — балқымаға бұйымның пішінін беретін жабдық",
+      "en": "Drilling — making a hole by rotating a tool\nMicrolith — small stone insert in a composite tool\nCeramics — objects made of fired clay\nCasting mould — device that shapes molten metal"
+    }
+  }
+]

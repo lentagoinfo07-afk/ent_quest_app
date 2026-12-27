@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-9-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака. Выберите две позиции в порядке описаний.\n1. Надета на голову коня.\n2. Верх заострён.",
+      "kk": "Сақ бейнесін талдау. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. Аттың басына кигізілген.\n2. Төбесі сүйір.",
+      "en": "Studying a Saka image. Select the two labels in the order described.\n1. Fitted on a horse.\n2. Pointed top."
+    },
+    "options": [
+      {
+        "ru": "Застёжка / Головной убор",
+        "kk": "Қапсырма / Бас киім",
+        "en": "Clasp / Headgear"
+      },
+      {
+        "ru": "Узда / Головной убор",
+        "kk": "Жүген / Бас киім",
+        "en": "Bridle / Headgear"
+      },
+      {
+        "ru": "Узда / Колчан",
+        "kk": "Жүген / Қорамсақ",
+        "en": "Bridle / Quiver"
+      },
+      {
+        "ru": "Головной убор / Узда",
+        "kk": "Бас киім / Жүген",
+        "en": "Headgear / Bridle"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Узда — Надета на голову коня.\nГоловной убор — Верх заострён.",
+      "kk": "Жүген — Аттың басына кигізілген.\nБас киім — Төбесі сүйір.",
+      "en": "Bridle — Fitted on a horse.\nHeadgear — Pointed top."
+    },
+    "context": {
+      "title": {
+        "kk": "Сақ бейнесін талдау",
+        "ru": "Анализ изображения сака",
+        "en": "Studying a Saka image"
+      },
+      "body": {
+        "kk": "Бас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.",
+        "ru": "Головной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.",
+        "en": "Headgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer."
+      }
+    }
+  },
+  {
+    "id": "practice-history-9-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ изображения сака. Выберите описания в порядке указанных позиций.\n1. Колчан\n2. Застёжка",
+      "kk": "Сақ бейнесін талдау. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. Қорамсақ\n2. Қапсырма",
+      "en": "Studying a Saka image. Match the descriptions in the given order.\n1. Quiver\n2. Clasp"
+    },
+    "options": [
+      {
+        "ru": "Верх заострён. / Скрепляет одежду, украшена оленем.",
+        "kk": "Төбесі сүйір. / Киімді бекітеді, бетінде бұғы бар.",
+        "en": "Pointed top. / Fastens clothes and depicts a deer."
+      },
+      {
+        "ru": "Содержит стрелы. / Скрепляет одежду, украшена оленем.",
+        "kk": "Жебелер салынған. / Киімді бекітеді, бетінде бұғы бар.",
+        "en": "Contains arrows. / Fastens clothes and depicts a deer."
+      },
+      {
+        "ru": "Содержит стрелы. / Надета на голову коня.",
+        "kk": "Жебелер салынған. / Аттың басына кигізілген.",
+        "en": "Contains arrows. / Fitted on a horse."
+      },
+      {
+        "ru": "Скрепляет одежду, украшена оленем. / Содержит стрелы.",
+        "kk": "Киімді бекітеді, бетінде бұғы бар. / Жебелер салынған.",
+        "en": "Fastens clothes and depicts a deer. / Contains arrows."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Колчан — Содержит стрелы.\nЗастёжка — Скрепляет одежду, украшена оленем.",
+      "kk": "Қорамсақ — Жебелер салынған.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.",
+      "en": "Quiver — Contains arrows.\nClasp — Fastens clothes and depicts a deer."
+    },
+    "context": {
+      "title": {
+        "kk": "Сақ бейнесін талдау",
+        "ru": "Анализ изображения сака",
+        "en": "Studying a Saka image"
+      },
+      "body": {
+        "kk": "Бас киім — Төбесі сүйір.\nҚорамсақ — Жебелер салынған.\nЖүген — Аттың басына кигізілген.\nҚапсырма — Киімді бекітеді, бетінде бұғы бар.",
+        "ru": "Головной убор — Верх заострён.\nКолчан — Содержит стрелы.\nУзда — Надета на голову коня.\nЗастёжка — Скрепляет одежду, украшена оленем.",
+        "en": "Headgear — Pointed top.\nQuiver — Contains arrows.\nBridle — Fitted on a horse.\nClasp — Fastens clothes and depicts a deer."
+      }
+    }
+  }
+]

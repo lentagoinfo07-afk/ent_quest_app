@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-9-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена. Выберите две позиции в порядке описаний.\n1. Смочил шерсть и свалял войлок.\n2. Изготовил глиняную ёмкость для зерна.",
+      "kk": "Айырбас жолы. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. Жүнді сулап, басып, киіз жасады.\n2. Астық сақтайтын саз ыдыс жасады.",
+      "en": "Exchange chain. Select the two labels in the order described.\n1. Pressed wet wool into felt.\n2. Made a clay storage jar."
+    },
+    "options": [
+      {
+        "ru": "Валяльщик / Гончар",
+        "kk": "Киізші / Құмырашы",
+        "en": "Felt maker / Potter"
+      },
+      {
+        "ru": "Гончар / Валяльщик",
+        "kk": "Құмырашы / Киізші",
+        "en": "Potter / Felt maker"
+      },
+      {
+        "ru": "Земледелец / Гончар",
+        "kk": "Егінші / Құмырашы",
+        "en": "Farmer / Potter"
+      },
+      {
+        "ru": "Валяльщик / Скотовод",
+        "kk": "Киізші / Малшы",
+        "en": "Felt maker / Herder"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Валяльщик — Смочил шерсть и свалял войлок.\nГончар — Изготовил глиняную ёмкость для зерна.",
+      "kk": "Киізші — Жүнді сулап, басып, киіз жасады.\nҚұмырашы — Астық сақтайтын саз ыдыс жасады.",
+      "en": "Felt maker — Pressed wet wool into felt.\nPotter — Made a clay storage jar."
+    },
+    "context": {
+      "title": {
+        "kk": "Айырбас жолы",
+        "ru": "Цепочка обмена",
+        "en": "Exchange chain"
+      },
+      "body": {
+        "kk": "Малшы — Қой қырқып, жүнін шеберге берді.\nКиізші — Жүнді сулап, басып, киіз жасады.\nЕгінші — Киізге астық берді.\nҚұмырашы — Астық сақтайтын саз ыдыс жасады.",
+        "ru": "Скотовод — Остриг овец и передал шерсть мастеру.\nВаляльщик — Смочил шерсть и свалял войлок.\nЗемледелец — Отдал зерно за войлок.\nГончар — Изготовил глиняную ёмкость для зерна.",
+        "en": "Herder — Sheared sheep and supplied wool.\nFelt maker — Pressed wet wool into felt.\nFarmer — Traded grain for felt.\nPotter — Made a clay storage jar."
+      }
+    }
+  },
+  {
+    "id": "practice-history-9-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Цепочка обмена. Выберите описания в порядке указанных позиций.\n1. Скотовод\n2. Земледелец",
+      "kk": "Айырбас жолы. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. Малшы\n2. Егінші",
+      "en": "Exchange chain. Match the descriptions in the given order.\n1. Herder\n2. Farmer"
+    },
+    "options": [
+      {
+        "ru": "Остриг овец и передал шерсть мастеру. / Отдал зерно за войлок.",
+        "kk": "Қой қырқып, жүнін шеберге берді. / Киізге астық берді.",
+        "en": "Sheared sheep and supplied wool. / Traded grain for felt."
+      },
+      {
+        "ru": "Отдал зерно за войлок. / Остриг овец и передал шерсть мастеру.",
+        "kk": "Киізге астық берді. / Қой қырқып, жүнін шеберге берді.",
+        "en": "Traded grain for felt. / Sheared sheep and supplied wool."
+      },
+      {
+        "ru": "Изготовил глиняную ёмкость для зерна. / Отдал зерно за войлок.",
+        "kk": "Астық сақтайтын саз ыдыс жасады. / Киізге астық берді.",
+        "en": "Made a clay storage jar. / Traded grain for felt."
+      },
+      {
+        "ru": "Остриг овец и передал шерсть мастеру. / Смочил шерсть и свалял войлок.",
+        "kk": "Қой қырқып, жүнін шеберге берді. / Жүнді сулап, басып, киіз жасады.",
+        "en": "Sheared sheep and supplied wool. / Pressed wet wool into felt."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Скотовод — Остриг овец и передал шерсть мастеру.\nЗемледелец — Отдал зерно за войлок.",
+      "kk": "Малшы — Қой қырқып, жүнін шеберге берді.\nЕгінші — Киізге астық берді.",
+      "en": "Herder — Sheared sheep and supplied wool.\nFarmer — Traded grain for felt."
+    },
+    "context": {
+      "title": {
+        "kk": "Айырбас жолы",
+        "ru": "Цепочка обмена",
+        "en": "Exchange chain"
+      },
+      "body": {
+        "kk": "Малшы — Қой қырқып, жүнін шеберге берді.\nКиізші — Жүнді сулап, басып, киіз жасады.\nЕгінші — Киізге астық берді.\nҚұмырашы — Астық сақтайтын саз ыдыс жасады.",
+        "ru": "Скотовод — Остриг овец и передал шерсть мастеру.\nВаляльщик — Смочил шерсть и свалял войлок.\nЗемледелец — Отдал зерно за войлок.\nГончар — Изготовил глиняную ёмкость для зерна.",
+        "en": "Herder — Sheared sheep and supplied wool.\nFelt maker — Pressed wet wool into felt.\nFarmer — Traded grain for felt.\nPotter — Made a clay storage jar."
+      }
+    }
+  }
+]

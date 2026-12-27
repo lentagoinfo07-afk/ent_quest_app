@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time2-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало правления Абулхаира в Восточном Дешт-и-Кыпчаке\nСоздание республиканской Академии наук",
+      "kk": "Осы екі оқиғаның арасында не болды?\nШығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\nРеспубликалық Ғылым академиясының құрылуы",
+      "en": "Which event took place between these two?\nStart of Abulkhair’s rule in eastern Dasht-i Qipchaq\nFounding of the republic’s Academy of Sciences"
+    },
+    "options": [
+      {
+        "ru": "Рождение поэта Шакарима Кудайбердыулы",
+        "kk": "Ақын Шәкәрім Құдайбердіұлының дүниеге келуі",
+        "en": "Birth of the poet Shakarim Kudaiberdiuly"
+      },
+      {
+        "ru": "Признание казахского языка государственным по закону о языках Казахской ССР",
+        "kk": "Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+        "en": "Recognition of Kazakh as the state language under the Kazakh SSR language law"
+      },
+      {
+        "ru": "Традиционная дата рождения аль-Фараби",
+        "kk": "Әл-Фарабидің дәстүрлі туған жылы",
+        "en": "Traditional birth date of al-Farabi"
+      },
+      {
+        "ru": "Разделение Тюркского каганата на западную и восточную части",
+        "kk": "Түрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+        "en": "Division into the Western and Eastern Turkic khaganates"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1428 — Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n1858 — Рождение поэта Шакарима Кудайбердыулы\n1946 — Создание республиканской Академии наук",
+      "kk": "1428 — Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n1946 — Республикалық Ғылым академиясының құрылуы",
+      "en": "1428 — Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n1858 — Birth of the poet Shakarim Kudaiberdiuly\n1946 — Founding of the republic’s Academy of Sciences"
+    }
+  },
+  {
+    "id": "practice-history-time2-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало ханствования Хакназара\nПервое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "Осы екі оқиғаның арасында не болды?\nХақназар хан билігінің басталуы\nСемей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "Which event took place between these two?\nBeginning of Haqnazar Khan’s rule\nFirst atomic bomb test at Semipalatinsk"
+    },
+    "options": [
+      {
+        "ru": "Рождение будущего лидера Алаш Алихана Букейхана",
+        "kk": "Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+        "en": "Birth of future Alash leader Alikhan Bokeikhan"
+      },
+      {
+        "ru": "Декабрьские выступления молодёжи в Алма-Ате",
+        "kk": "Алматыдағы жастардың Желтоқсан көтерілісі",
+        "en": "December youth protests in Alma-Ata"
+      },
+      {
+        "ru": "Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке",
+        "kk": "Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы",
+        "en": "Start of Abulkhair’s rule in eastern Dasht-i Qipchaq"
+      },
+      {
+        "ru": "Начало правления Узбек-хана в Золотой Орде",
+        "kk": "Алтын Ордада Өзбек хан билігінің басталуы",
+        "en": "Start of Uzbek Khan’s reign in the Golden Horde"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1538 — Начало ханствования Хакназара\n1866 — Рождение будущего лидера Алаш Алихана Букейхана\n1949 — Первое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "1538 — Хақназар хан билігінің басталуы\n1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n1949 — Семей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "1538 — Beginning of Haqnazar Khan’s rule\n1866 — Birth of future Alash leader Alikhan Bokeikhan\n1949 — First atomic bomb test at Semipalatinsk"
+    }
+  },
+  {
+    "id": "practice-history-time2-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nСражение Жангира с джунгарами у Орбулака\nНачало массового освоения целины",
+      "kk": "Осы екі оқиғаның арасында не болды?\nЖәңгірдің Орбұлақта жоңғарлармен шайқасы\nТың игерудің жаппай басталуы",
+      "en": "Which event took place between these two?\nZhangir’s battle against the Dzungars at Orbulak\nStart of the mass Virgin Lands campaign"
+    },
+    "options": [
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      },
+      {
+        "ru": "Начало ханствования Хакназара",
+        "kk": "Хақназар хан билігінің басталуы",
+        "en": "Beginning of Haqnazar Khan’s rule"
+      },
+      {
+        "ru": "Расшифровка древнетюркского письма Вильгельмом Томсеном",
+        "kk": "Вильгельм Томсеннің көне түркі жазуын оқуы",
+        "en": "Vilhelm Thomsen’s decipherment of the Old Turkic script"
+      },
+      {
+        "ru": "Начало Тюргешского каганата",
+        "kk": "Түргеш қағанатының құрылуы",
+        "en": "Rise of the Turgesh Khaganate"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1643 — Сражение Жангира с джунгарами у Орбулака\n1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном\n1954 — Начало массового освоения целины",
+      "kk": "1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n1893 — Вильгельм Томсеннің көне түркі жазуын оқуы\n1954 — Тың игерудің жаппай басталуы",
+      "en": "1643 — Zhangir’s battle against the Dzungars at Orbulak\n1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script\n1954 — Start of the mass Virgin Lands campaign"
+    }
+  },
+  {
+    "id": "practice-history-time2-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nВступление Тауке на ханский престол\nВыступления рабочих в Темиртау",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТәукенің хан тағына отыруы\nТеміртаудағы жұмысшылар толқуы",
+      "en": "Which event took place between these two?\nAccession of Tauke Khan\nWorkers’ unrest in Temirtau"
+    },
+    "options": [
+      {
+        "ru": "Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке",
+        "kk": "Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы",
+        "en": "Start of Abulkhair’s rule in eastern Dasht-i Qipchaq"
+      },
+      {
+        "ru": "Акмола становится столицей вместо Алматы",
+        "kk": "Алматының орнына Ақмоланың астана болуы",
+        "en": "Akmola replacing Almaty as capital"
+      },
+      {
+        "ru": "Выход первого номера газеты «Қазақ»",
+        "kk": "«Қазақ» газетінің алғашқы санының шығуы",
+        "en": "First issue of the newspaper Qazaq"
+      },
+      {
+        "ru": "Начало власти карлуков в Жетысу",
+        "kk": "Жетісуда қарлұқтар билігінің басталуы",
+        "en": "Beginning of Karluk rule in Zhetysu"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1680 — Вступление Тауке на ханский престол\n1913 — Выход первого номера газеты «Қазақ»\n1959 — Выступления рабочих в Темиртау",
+      "kk": "1680 — Тәукенің хан тағына отыруы\n1913 — «Қазақ» газетінің алғашқы санының шығуы\n1959 — Теміртаудағы жұмысшылар толқуы",
+      "en": "1680 — Accession of Tauke Khan\n1913 — First issue of the newspaper Qazaq\n1959 — Workers’ unrest in Temirtau"
+    }
+  },
+  {
+    "id": "practice-history-time2-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало бедствия «Ақтабан шұбырынды»\nПринятие последней Конституции Казахской ССР",
+      "kk": "Осы екі оқиғаның арасында не болды?\n«Ақтабан шұбырынды» апатының басталуы\nҚазақ КСР-інің соңғы Конституциясының қабылдануы",
+      "en": "Which event took place between these two?\nOnset of the Great Disaster\nAdoption of the final constitution of the Kazakh SSR"
+    },
+    "options": [
+      {
+        "ru": "Битва у Атлаха на Таласе",
+        "kk": "Талас бойындағы Атлах шайқасы",
+        "en": "Battle of Atlakh on the Talas"
+      },
+      {
+        "ru": "Председательство Казахстана в ОБСЕ",
+        "kk": "Қазақстанның ЕҚЫҰ-ға төрағалығы",
+        "en": "Kazakhstan chairing the OSCE"
+      },
+      {
+        "ru": "Восстание после июньского указа о тыловых работах",
+        "kk": "Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+        "en": "Revolt after the June decree on rear labour"
+      },
+      {
+        "ru": "Международная выставка ЭКСПО в Астане",
+        "kk": "Астанадағы халықаралық ЭКСПО көрмесі",
+        "en": "International EXPO in Astana"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1723 — Начало бедствия «Ақтабан шұбырынды»\n1916 — Восстание после июньского указа о тыловых работах\n1978 — Принятие последней Конституции Казахской ССР",
+      "kk": "1723 — «Ақтабан шұбырынды» апатының басталуы\n1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n1978 — Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+      "en": "1723 — Onset of the Great Disaster\n1916 — Revolt after the June decree on rear labour\n1978 — Adoption of the final constitution of the Kazakh SSR"
+    }
+  }
+]

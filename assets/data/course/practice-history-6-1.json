@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-6-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Расположите от позднего события к раннему.\n1. Битва у Атлаха на Таласе\n2. Возникновение Тюркского каганата\n3. Разделение Тюркского каганата на западную и восточную части",
+      "kk": "Кейінгі оқиғадан ертерегіне қарай реттеңіз.\n1. Талас бойындағы Атлах шайқасы\n2. Түрік қағанатының құрылуы\n3. Түрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+      "en": "Order the events from latest to earliest.\n1. Battle of Atlakh on the Talas\n2. Formation of the Turkic Khaganate\n3. Division into the Western and Eastern Turkic khaganates"
+    },
+    "options": [
+      {
+        "ru": "1 → 2 → 3",
+        "kk": "1 → 2 → 3",
+        "en": "1 → 2 → 3"
+      },
+      {
+        "ru": "2 → 3 → 1",
+        "kk": "2 → 3 → 1",
+        "en": "2 → 3 → 1"
+      },
+      {
+        "ru": "1 → 3 → 2",
+        "kk": "1 → 3 → 2",
+        "en": "1 → 3 → 2"
+      },
+      {
+        "ru": "3 → 1 → 2",
+        "kk": "3 → 1 → 2",
+        "en": "3 → 1 → 2"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "552 — Возникновение Тюркского каганата. 603 — Разделение Тюркского каганата на западную и восточную части. 751 — Битва у Атлаха на Таласе.",
+      "kk": "552 — Түрік қағанатының құрылуы. 603 — Түрік қағанатының батыс және шығыс бөліктерге бөлінуі. 751 — Талас бойындағы Атлах шайқасы.",
+      "en": "552 — Formation of the Turkic Khaganate. 603 — Division into the Western and Eastern Turkic khaganates. 751 — Battle of Atlakh on the Talas."
+    }
+  },
+  {
+    "id": "practice-history-6-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Восстановите порядок от раннего события к позднему.\n1. Разделение Тюркского каганата на западную и восточную части\n2. Начало Тюргешского каганата\n3. Начало власти карлуков в Жетысу",
+      "kk": "Ең ерте оқиғадан бастап реттеңіз.\n1. Түрік қағанатының батыс және шығыс бөліктерге бөлінуі\n2. Түргеш қағанатының құрылуы\n3. Жетісуда қарлұқтар билігінің басталуы",
+      "en": "Order the events from earliest to latest.\n1. Division into the Western and Eastern Turkic khaganates\n2. Rise of the Turgesh Khaganate\n3. Beginning of Karluk rule in Zhetysu"
+    },
+    "options": [
+      {
+        "ru": "1 → 2 → 3",
+        "kk": "1 → 2 → 3",
+        "en": "1 → 2 → 3"
+      },
+      {
+        "ru": "3 → 2 → 1",
+        "kk": "3 → 2 → 1",
+        "en": "3 → 2 → 1"
+      },
+      {
+        "ru": "1 → 3 → 2",
+        "kk": "1 → 3 → 2",
+        "en": "1 → 3 → 2"
+      },
+      {
+        "ru": "2 → 1 → 3",
+        "kk": "2 → 1 → 3",
+        "en": "2 → 1 → 3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "603 — Разделение Тюркского каганата на западную и восточную части. 704 — Начало Тюргешского каганата. 756 — Начало власти карлуков в Жетысу.",
+      "kk": "603 — Түрік қағанатының батыс және шығыс бөліктерге бөлінуі. 704 — Түргеш қағанатының құрылуы. 756 — Жетісуда қарлұқтар билігінің басталуы.",
+      "en": "603 — Division into the Western and Eastern Turkic khaganates. 704 — Rise of the Turgesh Khaganate. 756 — Beginning of Karluk rule in Zhetysu."
+    }
+  },
+  {
+    "id": "practice-history-6-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Расположите от позднего события к раннему.\n1. Начало Тюргешского каганата\n2. Битва у Атлаха на Таласе\n3. Возникновение Тюркского каганата",
+      "kk": "Кейінгі оқиғадан ертерегіне қарай реттеңіз.\n1. Түргеш қағанатының құрылуы\n2. Талас бойындағы Атлах шайқасы\n3. Түрік қағанатының құрылуы",
+      "en": "Order the events from latest to earliest.\n1. Rise of the Turgesh Khaganate\n2. Battle of Atlakh on the Talas\n3. Formation of the Turkic Khaganate"
+    },
+    "options": [
+      {
+        "ru": "2 → 1 → 3",
+        "kk": "2 → 1 → 3",
+        "en": "2 → 1 → 3"
+      },
+      {
+        "ru": "3 → 1 → 2",
+        "kk": "3 → 1 → 2",
+        "en": "3 → 1 → 2"
+      },
+      {
+        "ru": "2 → 3 → 1",
+        "kk": "2 → 3 → 1",
+        "en": "2 → 3 → 1"
+      },
+      {
+        "ru": "1 → 2 → 3",
+        "kk": "1 → 2 → 3",
+        "en": "1 → 2 → 3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "552 — Возникновение Тюркского каганата. 704 — Начало Тюргешского каганата. 751 — Битва у Атлаха на Таласе.",
+      "kk": "552 — Түрік қағанатының құрылуы. 704 — Түргеш қағанатының құрылуы. 751 — Талас бойындағы Атлах шайқасы.",
+      "en": "552 — Formation of the Turkic Khaganate. 704 — Rise of the Turgesh Khaganate. 751 — Battle of Atlakh on the Talas."
+    }
+  },
+  {
+    "id": "practice-history-6-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Восстановите порядок от раннего события к позднему.\n1. Начало власти карлуков в Жетысу\n2. Разделение Тюркского каганата на западную и восточную части\n3. Битва у Атлаха на Таласе",
+      "kk": "Ең ерте оқиғадан бастап реттеңіз.\n1. Жетісуда қарлұқтар билігінің басталуы\n2. Түрік қағанатының батыс және шығыс бөліктерге бөлінуі\n3. Талас бойындағы Атлах шайқасы",
+      "en": "Order the events from earliest to latest.\n1. Beginning of Karluk rule in Zhetysu\n2. Division into the Western and Eastern Turkic khaganates\n3. Battle of Atlakh on the Talas"
+    },
+    "options": [
+      {
+        "ru": "1 → 3 → 2",
+        "kk": "1 → 3 → 2",
+        "en": "1 → 3 → 2"
+      },
+      {
+        "ru": "2 → 3 → 1",
+        "kk": "2 → 3 → 1",
+        "en": "2 → 3 → 1"
+      },
+      {
+        "ru": "2 → 1 → 3",
+        "kk": "2 → 1 → 3",
+        "en": "2 → 1 → 3"
+      },
+      {
+        "ru": "3 → 2 → 1",
+        "kk": "3 → 2 → 1",
+        "en": "3 → 2 → 1"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "603 — Разделение Тюркского каганата на западную и восточную части. 751 — Битва у Атлаха на Таласе. 756 — Начало власти карлуков в Жетысу.",
+      "kk": "603 — Түрік қағанатының батыс және шығыс бөліктерге бөлінуі. 751 — Талас бойындағы Атлах шайқасы. 756 — Жетісуда қарлұқтар билігінің басталуы.",
+      "en": "603 — Division into the Western and Eastern Turkic khaganates. 751 — Battle of Atlakh on the Talas. 756 — Beginning of Karluk rule in Zhetysu."
+    }
+  },
+  {
+    "id": "practice-history-6-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Расположите от позднего события к раннему.\n1. Возникновение Тюркского каганата\n2. Начало власти карлуков в Жетысу\n3. Начало Тюргешского каганата",
+      "kk": "Кейінгі оқиғадан ертерегіне қарай реттеңіз.\n1. Түрік қағанатының құрылуы\n2. Жетісуда қарлұқтар билігінің басталуы\n3. Түргеш қағанатының құрылуы",
+      "en": "Order the events from latest to earliest.\n1. Formation of the Turkic Khaganate\n2. Beginning of Karluk rule in Zhetysu\n3. Rise of the Turgesh Khaganate"
+    },
+    "options": [
+      {
+        "ru": "1 → 3 → 2",
+        "kk": "1 → 3 → 2",
+        "en": "1 → 3 → 2"
+      },
+      {
+        "ru": "2 → 3 → 1",
+        "kk": "2 → 3 → 1",
+        "en": "2 → 3 → 1"
+      },
+      {
+        "ru": "2 → 1 → 3",
+        "kk": "2 → 1 → 3",
+        "en": "2 → 1 → 3"
+      },
+      {
+        "ru": "3 → 2 → 1",
+        "kk": "3 → 2 → 1",
+        "en": "3 → 2 → 1"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "552 — Возникновение Тюркского каганата. 704 — Начало Тюргешского каганата. 756 — Начало власти карлуков в Жетысу.",
+      "kk": "552 — Түрік қағанатының құрылуы. 704 — Түргеш қағанатының құрылуы. 756 — Жетісуда қарлұқтар билігінің басталуы.",
+      "en": "552 — Formation of the Turkic Khaganate. 704 — Rise of the Turgesh Khaganate. 756 — Beginning of Karluk rule in Zhetysu."
+    }
+  }
+]

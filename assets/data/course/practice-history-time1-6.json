@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time1-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nРасшифровка древнетюркского письма Вильгельмом Томсеном\nПервая Конституция Казахстана в статусе союзной республики",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nВильгельм Томсеннің көне түркі жазуын оқуы\nҚазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+      "en": "Find the difference between the calendar years.\nVilhelm Thomsen’s decipherment of the Old Turkic script\nFirst constitution of Kazakhstan as a Union republic"
+    },
+    "options": [
+      {
+        "ru": "45",
+        "kk": "45",
+        "en": "45"
+      },
+      {
+        "ru": "44",
+        "kk": "44",
+        "en": "44"
+      },
+      {
+        "ru": "54",
+        "kk": "54",
+        "en": "54"
+      },
+      {
+        "ru": "43",
+        "kk": "43",
+        "en": "43"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном\n1937 — Первая Конституция Казахстана в статусе союзной республики\n1937 − 1893 = 44",
+      "kk": "1893 — Вильгельм Томсеннің көне түркі жазуын оқуы\n1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n1937 − 1893 = 44",
+      "en": "1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script\n1937 — First constitution of Kazakhstan as a Union republic\n1937 − 1893 = 44"
+    }
+  },
+  {
+    "id": "practice-history-time1-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nВыход первого номера газеты «Қазақ»\nСоздание республиканской Академии наук",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\n«Қазақ» газетінің алғашқы санының шығуы\nРеспубликалық Ғылым академиясының құрылуы",
+      "en": "Find the difference between the calendar years.\nFirst issue of the newspaper Qazaq\nFounding of the republic’s Academy of Sciences"
+    },
+    "options": [
+      {
+        "ru": "43",
+        "kk": "43",
+        "en": "43"
+      },
+      {
+        "ru": "33",
+        "kk": "33",
+        "en": "33"
+      },
+      {
+        "ru": "34",
+        "kk": "34",
+        "en": "34"
+      },
+      {
+        "ru": "32",
+        "kk": "32",
+        "en": "32"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1913 — Выход первого номера газеты «Қазақ»\n1946 — Создание республиканской Академии наук\n1946 − 1913 = 33",
+      "kk": "1913 — «Қазақ» газетінің алғашқы санының шығуы\n1946 — Республикалық Ғылым академиясының құрылуы\n1946 − 1913 = 33",
+      "en": "1913 — First issue of the newspaper Qazaq\n1946 — Founding of the republic’s Academy of Sciences\n1946 − 1913 = 33"
+    }
+  },
+  {
+    "id": "practice-history-time1-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nВосстание после июньского указа о тыловых работах\nПервое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nМаусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\nСемей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "Find the difference between the calendar years.\nRevolt after the June decree on rear labour\nFirst atomic bomb test at Semipalatinsk"
+    },
+    "options": [
+      {
+        "ru": "43",
+        "kk": "43",
+        "en": "43"
+      },
+      {
+        "ru": "33",
+        "kk": "33",
+        "en": "33"
+      },
+      {
+        "ru": "34",
+        "kk": "34",
+        "en": "34"
+      },
+      {
+        "ru": "32",
+        "kk": "32",
+        "en": "32"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1916 — Восстание после июньского указа о тыловых работах\n1949 — Первое испытание атомной бомбы на Семипалатинском полигоне\n1949 − 1916 = 33",
+      "kk": "1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n1949 — Семей полигонындағы алғашқы атом бомбасының сынағы\n1949 − 1916 = 33",
+      "en": "1916 — Revolt after the June decree on rear labour\n1949 — First atomic bomb test at Semipalatinsk\n1949 − 1916 = 33"
+    }
+  },
+  {
+    "id": "practice-history-time1-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nРешение Второго Всеказахского съезда об Алаш-Орде\nНачало массового освоения целины",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nЕкінші жалпықазақ съезінің Алашорда туралы шешімі\nТың игерудің жаппай басталуы",
+      "en": "Find the difference between the calendar years.\nDecision on Alash Orda by the Second All-Kazakh Congress\nStart of the mass Virgin Lands campaign"
+    },
+    "options": [
+      {
+        "ru": "47",
+        "kk": "47",
+        "en": "47"
+      },
+      {
+        "ru": "37",
+        "kk": "37",
+        "en": "37"
+      },
+      {
+        "ru": "38",
+        "kk": "38",
+        "en": "38"
+      },
+      {
+        "ru": "36",
+        "kk": "36",
+        "en": "36"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1917 — Решение Второго Всеказахского съезда об Алаш-Орде\n1954 — Начало массового освоения целины\n1954 − 1917 = 37",
+      "kk": "1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі\n1954 — Тың игерудің жаппай басталуы\n1954 − 1917 = 37",
+      "en": "1917 — Decision on Alash Orda by the Second All-Kazakh Congress\n1954 — Start of the mass Virgin Lands campaign\n1954 − 1917 = 37"
+    }
+  },
+  {
+    "id": "practice-history-time1-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nУчреждение Казревкома\nВыступления рабочих в Темиртау",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nҚазревкомның құрылуы\nТеміртаудағы жұмысшылар толқуы",
+      "en": "Find the difference between the calendar years.\nEstablishment of Kazrevkom\nWorkers’ unrest in Temirtau"
+    },
+    "options": [
+      {
+        "ru": "50",
+        "kk": "50",
+        "en": "50"
+      },
+      {
+        "ru": "40",
+        "kk": "40",
+        "en": "40"
+      },
+      {
+        "ru": "41",
+        "kk": "41",
+        "en": "41"
+      },
+      {
+        "ru": "39",
+        "kk": "39",
+        "en": "39"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1919 — Учреждение Казревкома\n1959 — Выступления рабочих в Темиртау\n1959 − 1919 = 40",
+      "kk": "1919 — Қазревкомның құрылуы\n1959 — Теміртаудағы жұмысшылар толқуы\n1959 − 1919 = 40",
+      "en": "1919 — Establishment of Kazrevkom\n1959 — Workers’ unrest in Temirtau\n1959 − 1919 = 40"
+    }
+  }
+]

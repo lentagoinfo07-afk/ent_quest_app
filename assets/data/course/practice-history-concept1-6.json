@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept1-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nКангюи — объединение в Жетысу в долине Или",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nҚаңлылар — Жетісудағы Іле аңғарындағы бірлестік",
+      "en": "Which replacement heading corrects this entry?\nKangju — union in the Ili valley of Zhetysu"
+    },
+    "options": [
+      {
+        "ru": "Хунну",
+        "kk": "Ғұндар",
+        "en": "Xiongnu"
+      },
+      {
+        "ru": "Тиграхауда",
+        "kk": "Тиграхауда",
+        "en": "Tigraxauda"
+      },
+      {
+        "ru": "Усуни",
+        "kk": "Үйсіндер",
+        "en": "Wusun"
+      },
+      {
+        "ru": "Сарматы",
+        "kk": "Сарматтар",
+        "en": "Sarmatians"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Усуни — объединение в Жетысу в долине Или\nКангюи — государство на среднем течении Сырдарьи",
+      "kk": "Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік\nҚаңлылар — Сырдарияның орта ағысындағы мемлекет",
+      "en": "Wusun — union in the Ili valley of Zhetysu\nKangju — state on the middle Syr Darya"
+    }
+  },
+  {
+    "id": "practice-history-concept1-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nСарматы — государство на среднем течении Сырдарьи",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nСарматтар — Сырдарияның орта ағысындағы мемлекет",
+      "en": "Which replacement heading corrects this entry?\nSarmatians — state on the middle Syr Darya"
+    },
+    "options": [
+      {
+        "ru": "Тиграхауда",
+        "kk": "Тиграхауда",
+        "en": "Tigraxauda"
+      },
+      {
+        "ru": "Усуни",
+        "kk": "Үйсіндер",
+        "en": "Wusun"
+      },
+      {
+        "ru": "Кангюи",
+        "kk": "Қаңлылар",
+        "en": "Kangju"
+      },
+      {
+        "ru": "Хунну",
+        "kk": "Ғұндар",
+        "en": "Xiongnu"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Кангюи — государство на среднем течении Сырдарьи\nСарматы — племена западного Казахстана, известные античным авторам",
+      "kk": "Қаңлылар — Сырдарияның орта ағысындағы мемлекет\nСарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары",
+      "en": "Kangju — state on the middle Syr Darya\nSarmatians — tribes of western Kazakhstan described by classical authors"
+    }
+  },
+  {
+    "id": "practice-history-concept1-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nХунну — племена западного Казахстана, известные античным авторам",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nҒұндар — антикалық авторлар жазған Батыс Қазақстан тайпалары",
+      "en": "Which replacement heading corrects this entry?\nXiongnu — tribes of western Kazakhstan described by classical authors"
+    },
+    "options": [
+      {
+        "ru": "Сарматы",
+        "kk": "Сарматтар",
+        "en": "Sarmatians"
+      },
+      {
+        "ru": "Кангюи",
+        "kk": "Қаңлылар",
+        "en": "Kangju"
+      },
+      {
+        "ru": "Усуни",
+        "kk": "Үйсіндер",
+        "en": "Wusun"
+      },
+      {
+        "ru": "Тиграхауда",
+        "kk": "Тиграхауда",
+        "en": "Tigraxauda"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сарматы — племена западного Казахстана, известные античным авторам\nХунну — держава во главе с шаньюем Модэ",
+      "kk": "Сарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары\nҒұндар — Мөде шаньюй басқарған держава",
+      "en": "Sarmatians — tribes of western Kazakhstan described by classical authors\nXiongnu — empire ruled by Modu Chanyu"
+    }
+  },
+  {
+    "id": "practice-history-concept1-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nТиграхауда — держава во главе с шаньюем Модэ",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nТиграхауда — Мөде шаньюй басқарған держава",
+      "en": "Which replacement heading corrects this entry?\nTigraxauda — empire ruled by Modu Chanyu"
+    },
+    "options": [
+      {
+        "ru": "Хунну",
+        "kk": "Ғұндар",
+        "en": "Xiongnu"
+      },
+      {
+        "ru": "Сарматы",
+        "kk": "Сарматтар",
+        "en": "Sarmatians"
+      },
+      {
+        "ru": "Кангюи",
+        "kk": "Қаңлылар",
+        "en": "Kangju"
+      },
+      {
+        "ru": "Усуни",
+        "kk": "Үйсіндер",
+        "en": "Wusun"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Хунну — держава во главе с шаньюем Модэ\nТиграхауда — группа саков в остроконечных головных уборах",
+      "kk": "Ғұндар — Мөде шаньюй басқарған держава\nТиграхауда — шошақ бөрік киген сақтар тобы",
+      "en": "Xiongnu — empire ruled by Modu Chanyu\nTigraxauda — Saka group known for pointed caps"
+    }
+  },
+  {
+    "id": "practice-history-concept1-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nУсуни — группа саков в остроконечных головных уборах",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nҮйсіндер — шошақ бөрік киген сақтар тобы",
+      "en": "Which replacement heading corrects this entry?\nWusun — Saka group known for pointed caps"
+    },
+    "options": [
+      {
+        "ru": "Тиграхауда",
+        "kk": "Тиграхауда",
+        "en": "Tigraxauda"
+      },
+      {
+        "ru": "Хунну",
+        "kk": "Ғұндар",
+        "en": "Xiongnu"
+      },
+      {
+        "ru": "Сарматы",
+        "kk": "Сарматтар",
+        "en": "Sarmatians"
+      },
+      {
+        "ru": "Кангюи",
+        "kk": "Қаңлылар",
+        "en": "Kangju"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Тиграхауда — группа саков в остроконечных головных уборах\nУсуни — объединение в Жетысу в долине Или",
+      "kk": "Тиграхауда — шошақ бөрік киген сақтар тобы\nҮйсіндер — Жетісудағы Іле аңғарындағы бірлестік",
+      "en": "Tigraxauda — Saka group known for pointed caps\nWusun — union in the Ili valley of Zhetysu"
+    }
+  }
+]

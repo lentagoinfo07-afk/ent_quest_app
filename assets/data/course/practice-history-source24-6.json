@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source24-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Понятия о власти у хунну\nК какой позиции относится описание?\nТитул верховного правителя.",
+      "kk": "Ғұндардағы билікті сипаттайтын ұғымдар\nСипаттама қай атауға сәйкес келеді?\nЖоғарғы билеушінің атағы.",
+      "en": "Xiongnu government\nWhich entry fits the description?\nTitle of the supreme ruler."
+    },
+    "options": [
+      {
+        "ru": "Союз племён",
+        "kk": "Тайпалық бірлестік",
+        "en": "Tribal union"
+      },
+      {
+        "ru": "Шаньюй",
+        "kk": "Шаньюй",
+        "en": "Chanyu"
+      },
+      {
+        "ru": "Модэ",
+        "kk": "Мөде",
+        "en": "Modu"
+      },
+      {
+        "ru": "Племя",
+        "kk": "Тайпа",
+        "en": "Tribe"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Шаньюй — Титул верховного правителя.",
+      "kk": "Шаньюй — Жоғарғы билеушінің атағы.",
+      "en": "Chanyu — Title of the supreme ruler."
+    }
+  },
+  {
+    "id": "practice-history-source24-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Понятия о власти у хунну\nК какой позиции относится описание?\nПравитель, объединивший племена.",
+      "kk": "Ғұндардағы билікті сипаттайтын ұғымдар\nСипаттама қай атауға сәйкес келеді?\nБірнеше тайпаны біріктірген тұлға.",
+      "en": "Xiongnu government\nWhich entry fits the description?\nA ruler who united tribes."
+    },
+    "options": [
+      {
+        "ru": "Шаньюй",
+        "kk": "Шаньюй",
+        "en": "Chanyu"
+      },
+      {
+        "ru": "Модэ",
+        "kk": "Мөде",
+        "en": "Modu"
+      },
+      {
+        "ru": "Племя",
+        "kk": "Тайпа",
+        "en": "Tribe"
+      },
+      {
+        "ru": "Союз племён",
+        "kk": "Тайпалық бірлестік",
+        "en": "Tribal union"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Модэ — Правитель, объединивший племена.",
+      "kk": "Мөде — Бірнеше тайпаны біріктірген тұлға.",
+      "en": "Modu — A ruler who united tribes."
+    }
+  },
+  {
+    "id": "practice-history-source24-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Понятия о власти у хунну\nК какой позиции относится описание?\nОтдельная общность в составе объединения.",
+      "kk": "Ғұндардағы билікті сипаттайтын ұғымдар\nСипаттама қай атауға сәйкес келеді?\nБірлестікке кірген жеке қауым.",
+      "en": "Xiongnu government\nWhich entry fits the description?\nA community in the union."
+    },
+    "options": [
+      {
+        "ru": "Союз племён",
+        "kk": "Тайпалық бірлестік",
+        "en": "Tribal union"
+      },
+      {
+        "ru": "Модэ",
+        "kk": "Мөде",
+        "en": "Modu"
+      },
+      {
+        "ru": "Племя",
+        "kk": "Тайпа",
+        "en": "Tribe"
+      },
+      {
+        "ru": "Шаньюй",
+        "kk": "Шаньюй",
+        "en": "Chanyu"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Племя — Отдельная общность в составе объединения.",
+      "kk": "Тайпа — Бірлестікке кірген жеке қауым.",
+      "en": "Tribe — A community in the union."
+    }
+  },
+  {
+    "id": "practice-history-source24-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Понятия о власти у хунну\nК какой позиции относится описание?\nНесколько общностей под общей властью.",
+      "kk": "Ғұндардағы билікті сипаттайтын ұғымдар\nСипаттама қай атауға сәйкес келеді?\nБірнеше қауым ортақ билікке бағынады.",
+      "en": "Xiongnu government\nWhich entry fits the description?\nSeveral groups under shared rule."
+    },
+    "options": [
+      {
+        "ru": "Шаньюй",
+        "kk": "Шаньюй",
+        "en": "Chanyu"
+      },
+      {
+        "ru": "Племя",
+        "kk": "Тайпа",
+        "en": "Tribe"
+      },
+      {
+        "ru": "Союз племён",
+        "kk": "Тайпалық бірлестік",
+        "en": "Tribal union"
+      },
+      {
+        "ru": "Модэ",
+        "kk": "Мөде",
+        "en": "Modu"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Союз племён — Несколько общностей под общей властью.",
+      "kk": "Тайпалық бірлестік — Бірнеше қауым ортақ билікке бағынады.",
+      "en": "Tribal union — Several groups under shared rule."
+    }
+  },
+  {
+    "id": "practice-history-source24-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Понятия о власти у хунну\nУстановите соответствие.\n1. Шаньюй\n2. Племя\n3. Модэ\nA. Правитель, объединивший племена.\nB. Титул верховного правителя.\nC. Отдельная общность в составе объединения.",
+      "kk": "Ғұндардағы билікті сипаттайтын ұғымдар\nСәйкестікті анықтаңыз.\n1. Шаньюй\n2. Тайпа\n3. Мөде\nA. Бірнеше тайпаны біріктірген тұлға.\nB. Жоғарғы билеушінің атағы.\nC. Бірлестікке кірген жеке қауым.",
+      "en": "Xiongnu government\nMatch the two lists.\n1. Chanyu\n2. Tribe\n3. Modu\nA. A ruler who united tribes.\nB. Title of the supreme ruler.\nC. A community in the union."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Шаньюй — Титул верховного правителя.\nМодэ — Правитель, объединивший племена.\nПлемя — Отдельная общность в составе объединения.",
+      "kk": "Шаньюй — Жоғарғы билеушінің атағы.\nМөде — Бірнеше тайпаны біріктірген тұлға.\nТайпа — Бірлестікке кірген жеке қауым.",
+      "en": "Chanyu — Title of the supreme ruler.\nModu — A ruler who united tribes.\nTribe — A community in the union."
+    }
+  },
+  {
+    "id": "practice-history-source24-6-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Понятия о власти у хунну\nУстановите соответствие.\n1. Модэ\n2. Союз племён\n3. Племя\nA. Правитель, объединивший племена.\nB. Несколько общностей под общей властью.\nC. Отдельная общность в составе объединения.",
+      "kk": "Ғұндардағы билікті сипаттайтын ұғымдар\nСәйкестікті анықтаңыз.\n1. Мөде\n2. Тайпалық бірлестік\n3. Тайпа\nA. Бірнеше тайпаны біріктірген тұлға.\nB. Бірнеше қауым ортақ билікке бағынады.\nC. Бірлестікке кірген жеке қауым.",
+      "en": "Xiongnu government\nMatch the two lists.\n1. Modu\n2. Tribal union\n3. Tribe\nA. A ruler who united tribes.\nB. Several groups under shared rule.\nC. A community in the union."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Модэ — Правитель, объединивший племена.\nПлемя — Отдельная общность в составе объединения.\nСоюз племён — Несколько общностей под общей властью.",
+      "kk": "Мөде — Бірнеше тайпаны біріктірген тұлға.\nТайпа — Бірлестікке кірген жеке қауым.\nТайпалық бірлестік — Бірнеше қауым ортақ билікке бағынады.",
+      "en": "Modu — A ruler who united tribes.\nTribe — A community in the union.\nTribal union — Several groups under shared rule."
+    }
+  },
+  {
+    "id": "practice-history-source24-6-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Понятия о власти у хунну\nУстановите соответствие.\n1. Племя\n2. Шаньюй\n3. Союз племён\nA. Отдельная общность в составе объединения.\nB. Несколько общностей под общей властью.\nC. Титул верховного правителя.",
+      "kk": "Ғұндардағы билікті сипаттайтын ұғымдар\nСәйкестікті анықтаңыз.\n1. Тайпа\n2. Шаньюй\n3. Тайпалық бірлестік\nA. Бірлестікке кірген жеке қауым.\nB. Бірнеше қауым ортақ билікке бағынады.\nC. Жоғарғы билеушінің атағы.",
+      "en": "Xiongnu government\nMatch the two lists.\n1. Tribe\n2. Chanyu\n3. Tribal union\nA. A community in the union.\nB. Several groups under shared rule.\nC. Title of the supreme ruler."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Племя — Отдельная общность в составе объединения.\nСоюз племён — Несколько общностей под общей властью.\nШаньюй — Титул верховного правителя.",
+      "kk": "Тайпа — Бірлестікке кірген жеке қауым.\nТайпалық бірлестік — Бірнеше қауым ортақ билікке бағынады.\nШаньюй — Жоғарғы билеушінің атағы.",
+      "en": "Tribe — A community in the union.\nTribal union — Several groups under shared rule.\nChanyu — Title of the supreme ruler."
+    }
+  },
+  {
+    "id": "practice-history-source24-6-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Понятия о власти у хунну\nУстановите соответствие.\n1. Союз племён\n2. Модэ\n3. Шаньюй\nA. Правитель, объединивший племена.\nB. Титул верховного правителя.\nC. Несколько общностей под общей властью.",
+      "kk": "Ғұндардағы билікті сипаттайтын ұғымдар\nСәйкестікті анықтаңыз.\n1. Тайпалық бірлестік\n2. Мөде\n3. Шаньюй\nA. Бірнеше тайпаны біріктірген тұлға.\nB. Жоғарғы билеушінің атағы.\nC. Бірнеше қауым ортақ билікке бағынады.",
+      "en": "Xiongnu government\nMatch the two lists.\n1. Tribal union\n2. Modu\n3. Chanyu\nA. A ruler who united tribes.\nB. Title of the supreme ruler.\nC. Several groups under shared rule."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Союз племён — Несколько общностей под общей властью.\nШаньюй — Титул верховного правителя.\nМодэ — Правитель, объединивший племена.",
+      "kk": "Тайпалық бірлестік — Бірнеше қауым ортақ билікке бағынады.\nШаньюй — Жоғарғы билеушінің атағы.\nМөде — Бірнеше тайпаны біріктірген тұлға.",
+      "en": "Tribal union — Several groups under shared rule.\nChanyu — Title of the supreme ruler.\nModu — A ruler who united tribes."
+    }
+  },
+  {
+    "id": "practice-history-source24-6-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Понятия о власти у хунну\nВ какой строке нарушено соответствие?\n1. Племя — Отдельная общность в составе объединения.\n2. Шаньюй — Отдельная общность в составе объединения.\n3. Союз племён — Несколько общностей под общей властью.\n4. Модэ — Правитель, объединивший племена.",
+      "kk": "Ғұндардағы билікті сипаттайтын ұғымдар\nҚай жолдағы сәйкестік қате?\n1. Тайпа — Бірлестікке кірген жеке қауым.\n2. Шаньюй — Бірлестікке кірген жеке қауым.\n3. Тайпалық бірлестік — Бірнеше қауым ортақ билікке бағынады.\n4. Мөде — Бірнеше тайпаны біріктірген тұлға.",
+      "en": "Xiongnu government\nWhich entry is mismatched?\n1. Tribe — A community in the union.\n2. Chanyu — A community in the union.\n3. Tribal union — Several groups under shared rule.\n4. Modu — A ruler who united tribes."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Шаньюй — Титул верховного правителя.\nПлемя — Отдельная общность в составе объединения.",
+      "kk": "Шаньюй — Жоғарғы билеушінің атағы.\nТайпа — Бірлестікке кірген жеке қауым.",
+      "en": "Chanyu — Title of the supreme ruler.\nTribe — A community in the union."
+    }
+  },
+  {
+    "id": "practice-history-source24-6-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Понятия о власти у хунну\nВ какой строке нарушено соответствие?\n1. Шаньюй — Титул верховного правителя.\n2. Модэ — Несколько общностей под общей властью.\n3. Племя — Отдельная общность в составе объединения.\n4. Союз племён — Несколько общностей под общей властью.",
+      "kk": "Ғұндардағы билікті сипаттайтын ұғымдар\nҚай жолдағы сәйкестік қате?\n1. Шаньюй — Жоғарғы билеушінің атағы.\n2. Мөде — Бірнеше қауым ортақ билікке бағынады.\n3. Тайпа — Бірлестікке кірген жеке қауым.\n4. Тайпалық бірлестік — Бірнеше қауым ортақ билікке бағынады.",
+      "en": "Xiongnu government\nWhich entry is mismatched?\n1. Chanyu — Title of the supreme ruler.\n2. Modu — Several groups under shared rule.\n3. Tribe — A community in the union.\n4. Tribal union — Several groups under shared rule."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Модэ — Правитель, объединивший племена.\nСоюз племён — Несколько общностей под общей властью.",
+      "kk": "Мөде — Бірнеше тайпаны біріктірген тұлға.\nТайпалық бірлестік — Бірнеше қауым ортақ билікке бағынады.",
+      "en": "Modu — A ruler who united tribes.\nTribal union — Several groups under shared rule."
+    }
+  },
+  {
+    "id": "practice-history-source24-6-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Понятия о власти у хунну\nВ какой строке нарушено соответствие?\n1. Племя — Титул верховного правителя.\n2. Шаньюй — Титул верховного правителя.\n3. Модэ — Правитель, объединивший племена.\n4. Союз племён — Несколько общностей под общей властью.",
+      "kk": "Ғұндардағы билікті сипаттайтын ұғымдар\nҚай жолдағы сәйкестік қате?\n1. Тайпа — Жоғарғы билеушінің атағы.\n2. Шаньюй — Жоғарғы билеушінің атағы.\n3. Мөде — Бірнеше тайпаны біріктірген тұлға.\n4. Тайпалық бірлестік — Бірнеше қауым ортақ билікке бағынады.",
+      "en": "Xiongnu government\nWhich entry is mismatched?\n1. Tribe — Title of the supreme ruler.\n2. Chanyu — Title of the supreme ruler.\n3. Modu — A ruler who united tribes.\n4. Tribal union — Several groups under shared rule."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Племя — Отдельная общность в составе объединения.\nШаньюй — Титул верховного правителя.",
+      "kk": "Тайпа — Бірлестікке кірген жеке қауым.\nШаньюй — Жоғарғы билеушінің атағы.",
+      "en": "Tribe — A community in the union.\nChanyu — Title of the supreme ruler."
+    }
+  },
+  {
+    "id": "practice-history-source24-6-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Понятия о власти у хунну\nВ какой строке нарушено соответствие?\n1. Шаньюй — Титул верховного правителя.\n2. Племя — Отдельная общность в составе объединения.\n3. Союз племён — Правитель, объединивший племена.\n4. Модэ — Правитель, объединивший племена.",
+      "kk": "Ғұндардағы билікті сипаттайтын ұғымдар\nҚай жолдағы сәйкестік қате?\n1. Шаньюй — Жоғарғы билеушінің атағы.\n2. Тайпа — Бірлестікке кірген жеке қауым.\n3. Тайпалық бірлестік — Бірнеше тайпаны біріктірген тұлға.\n4. Мөде — Бірнеше тайпаны біріктірген тұлға.",
+      "en": "Xiongnu government\nWhich entry is mismatched?\n1. Chanyu — Title of the supreme ruler.\n2. Tribe — A community in the union.\n3. Tribal union — A ruler who united tribes.\n4. Modu — A ruler who united tribes."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Союз племён — Несколько общностей под общей властью.\nМодэ — Правитель, объединивший племена.",
+      "kk": "Тайпалық бірлестік — Бірнеше қауым ортақ билікке бағынады.\nМөде — Бірнеше тайпаны біріктірген тұлға.",
+      "en": "Tribal union — Several groups under shared rule.\nModu — A ruler who united tribes."
+    }
+  }
+]

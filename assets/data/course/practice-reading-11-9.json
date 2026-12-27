@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-11-9-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Автобусный узел · фойе». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Автобус торабы · кіреберіс зал». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Bus interchange · lobby». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В письме назван гость — Дана.",
+      "kk": "Хатта қонақтың есімі аталған — Дана.",
+      "en": "The letter credits guest Dana."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Автобусный узел · фойе",
+        "kk": "Хат · Автобус торабы · кіреберіс зал",
+        "en": "Letter · Bus interchange · lobby"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Автобусный узел». В подписи к снимку перепутаны роли. Автор фотографии — Тимур. На переднем плане стоит Айша, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Дана. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Автобус торабы» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Тимур. Алдыңғы қатарда Айша тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Дана есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Bus interchange”. The caption mixes up several roles. The photographer is Timur. The person in the foreground is Aisha, with a timetable on the board behind them. The words below the photograph are those of our guest Dana. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-9-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Автобусный узел · фойе». Кого указать как фотографа?",
+      "kk": "«Хат · Автобус торабы · кіреберіс зал». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Bus interchange · lobby». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Автор кадра — Тимур.",
+      "kk": "Сурет авторы — Тимур.",
+      "en": "The picture was taken by Timur."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Автобусный узел · фойе",
+        "kk": "Хат · Автобус торабы · кіреберіс зал",
+        "en": "Letter · Bus interchange · lobby"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Автобусный узел». В подписи к снимку перепутаны роли. Автор фотографии — Тимур. На переднем плане стоит Айша, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Дана. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Автобус торабы» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Тимур. Алдыңғы қатарда Айша тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Дана есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Bus interchange”. The caption mixes up several roles. The photographer is Timur. The person in the foreground is Aisha, with a timetable on the board behind them. The words below the photograph are those of our guest Dana. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-9-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». Что теперь вынесено на обложку?",
+      "kk": "«Автобус торабы». Мұқабада қазір қай жазба бар?",
+      "en": "«Bus interchange». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первоначальный выбор «Первое решение» заменили на «Второе решение».",
+      "kk": "Алғашқы «Алғашқы шешім» жазбасын «Екінші шешім» алмастырды.",
+      "en": "The initial choice “First solution” was replaced by “Second solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел",
+        "kk": "Автобус торабы",
+        "en": "Bus interchange"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Первое решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Второе решение».\nПроблема — Пассажиры опаздывали на пересадку между двумя платформами.\nПервое решение — расписание на стене\nВторое решение — указатели времени в пути\nИзменение условий — Перевозчик увеличил время ожидания второго автобуса.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Алғашқы шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Екінші шешім» деп жазылған.\nМәселе — Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін.\nАлғашқы шешім — қабырғадағы кесте\nЕкінші шешім — жол уақытын көрсететін белгілер\nЖағдайдың өзгеруі — Тасымалдаушы екінші автобустың күту уақытын ұзартты.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “First solution”, but after discussion it moved inside. The cover now reads “Second solution”.\nProblem — Passengers missed connections between two platforms.\nFirst solution — a wall timetable\nSecond solution — walking time signs\nChange in conditions — The operator made the second bus wait longer.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-9-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». Какой фрагмент относится к записи «Проблема»?",
+      "kk": "«Автобус торабы». «Мәселе» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Bus interchange». Which detail belongs to “Problem”?"
+    },
+    "options": [
+      {
+        "ru": "Пассажиры опаздывали на пересадку между двумя платформами.",
+        "kk": "Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін.",
+        "en": "Passengers missed connections between two platforms."
+      },
+      {
+        "ru": "расписание на стене",
+        "kk": "қабырғадағы кесте",
+        "en": "a wall timetable"
+      },
+      {
+        "ru": "указатели времени в пути",
+        "kk": "жол уақытын көрсететін белгілер",
+        "en": "walking time signs"
+      },
+      {
+        "ru": "Перевозчик увеличил время ожидания второго автобуса.",
+        "kk": "Тасымалдаушы екінші автобустың күту уақытын ұзартты.",
+        "en": "The operator made the second bus wait longer."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Проблема — Пассажиры опаздывали на пересадку между двумя платформами.",
+      "kk": "Мәселе — Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін.",
+      "en": "Problem — Passengers missed connections between two platforms."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел",
+        "kk": "Автобус торабы",
+        "en": "Bus interchange"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Первое решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Второе решение».\nПроблема — Пассажиры опаздывали на пересадку между двумя платформами.\nПервое решение — расписание на стене\nВторое решение — указатели времени в пути\nИзменение условий — Перевозчик увеличил время ожидания второго автобуса.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Алғашқы шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Екінші шешім» деп жазылған.\nМәселе — Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін.\nАлғашқы шешім — қабырғадағы кесте\nЕкінші шешім — жол уақытын көрсететін белгілер\nЖағдайдың өзгеруі — Тасымалдаушы екінші автобустың күту уақытын ұзартты.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “First solution”, but after discussion it moved inside. The cover now reads “Second solution”.\nProblem — Passengers missed connections between two platforms.\nFirst solution — a wall timetable\nSecond solution — walking time signs\nChange in conditions — The operator made the second bus wait longer.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-9-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел». Для чего в тексте использован цвет?",
+      "kk": "«Автобус торабы». Мәтінде түс не үшін қолданылған?",
+      "en": "«Bus interchange». What does colour indicate in this edition?"
+    },
+    "options": [
+      {
+        "ru": "Читатели попросили разъяснить слова",
+        "kk": "Оқырмандар сөздерді түсіндіруді сұрады",
+        "en": "Readers asked for clarification"
+      },
+      {
+        "ru": "Хронологию событий",
+        "kk": "Оқиғалар ретін",
+        "en": "Chronology"
+      },
+      {
+        "ru": "Важность записи",
+        "kk": "Жазба маңызын",
+        "en": "Importance"
+      },
+      {
+        "ru": "Сомнение в точности",
+        "kk": "Дәлдігіне күмәнді",
+        "en": "Doubt about accuracy"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Редактор выделил слова по просьбе аудитории.",
+      "kk": "Редактор оқырман өтініші бойынша сөздерді белгіледі.",
+      "en": "Readers wanted the marked words explained."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел",
+        "kk": "Автобус торабы",
+        "en": "Bus interchange"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Первое решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Второе решение».\nПроблема — Пассажиры опаздывали на пересадку между двумя платформами.\nПервое решение — расписание на стене\nВторое решение — указатели времени в пути\nИзменение условий — Перевозчик увеличил время ожидания второго автобуса.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Алғашқы шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Екінші шешім» деп жазылған.\nМәселе — Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін.\nАлғашқы шешім — қабырғадағы кесте\nЕкінші шешім — жол уақытын көрсететін белгілер\nЖағдайдың өзгеруі — Тасымалдаушы екінші автобустың күту уақытын ұзартты.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “First solution”, but after discussion it moved inside. The cover now reads “Second solution”.\nProblem — Passengers missed connections between two platforms.\nFirst solution — a wall timetable\nSecond solution — walking time signs\nChange in conditions — The operator made the second bus wait longer.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

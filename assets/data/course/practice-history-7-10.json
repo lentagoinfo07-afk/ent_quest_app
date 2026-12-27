@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-7-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Открытие казахского национального театра в Кызылорде\n2. Выход первого номера газеты «Қазақ»\n3. Первое испытание атомной бомбы на Семипалатинском полигоне\n4. Первый Всемирный курултай казахов в Алматы",
+      "kk": "Қай оқиға ең кейін болды?\n1. Қызылордада қазақ ұлттық театрының ашылуы\n2. «Қазақ» газетінің алғашқы санының шығуы\n3. Семей полигонындағы алғашқы атом бомбасының сынағы\n4. Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+      "en": "Which event came last?\n1. Opening of the Kazakh national theatre in Kyzylorda\n2. First issue of the newspaper Qazaq\n3. First atomic bomb test at Semipalatinsk\n4. First World Congress of Kazakhs in Almaty"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1913 — Выход первого номера газеты «Қазақ». 1926 — Открытие казахского национального театра в Кызылорде. 1949 — Первое испытание атомной бомбы на Семипалатинском полигоне. 1992 — Первый Всемирный курултай казахов в Алматы.",
+      "kk": "1913 — «Қазақ» газетінің алғашқы санының шығуы. 1926 — Қызылордада қазақ ұлттық театрының ашылуы. 1949 — Семей полигонындағы алғашқы атом бомбасының сынағы. 1992 — Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі.",
+      "en": "1913 — First issue of the newspaper Qazaq. 1926 — Opening of the Kazakh national theatre in Kyzylorda. 1949 — First atomic bomb test at Semipalatinsk. 1992 — First World Congress of Kazakhs in Almaty."
+    }
+  },
+  {
+    "id": "practice-history-7-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Открытие первого высшего учебного заведения в Алма-Ате\n2. Восстание после июньского указа о тыловых работах\n3. Акмола становится столицей вместо Алматы\n4. Начало массового освоения целины",
+      "kk": "Қай оқиға ең кейін болды?\n1. Алматыда алғашқы жоғары оқу орнының ашылуы\n2. Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n3. Алматының орнына Ақмоланың астана болуы\n4. Тың игерудің жаппай басталуы",
+      "en": "Which event came last?\n1. Opening of the first higher education institution in Alma-Ata\n2. Revolt after the June decree on rear labour\n3. Akmola replacing Almaty as capital\n4. Start of the mass Virgin Lands campaign"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1916 — Восстание после июньского указа о тыловых работах. 1928 — Открытие первого высшего учебного заведения в Алма-Ате. 1954 — Начало массового освоения целины. 1997 — Акмола становится столицей вместо Алматы.",
+      "kk": "1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс. 1928 — Алматыда алғашқы жоғары оқу орнының ашылуы. 1954 — Тың игерудің жаппай басталуы. 1997 — Алматының орнына Ақмоланың астана болуы.",
+      "en": "1916 — Revolt after the June decree on rear labour. 1928 — Opening of the first higher education institution in Alma-Ata. 1954 — Start of the mass Virgin Lands campaign. 1997 — Akmola replacing Almaty as capital."
+    }
+  },
+  {
+    "id": "practice-history-7-10-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Председательство Казахстана в ОБСЕ\n2. Решение Второго Всеказахского съезда об Алаш-Орде\n3. Выступления рабочих в Темиртау\n4. Перенос столицы из Кызылорды в Алма-Ату",
+      "kk": "Қай оқиға ең кейін болды?\n1. Қазақстанның ЕҚЫҰ-ға төрағалығы\n2. Екінші жалпықазақ съезінің Алашорда туралы шешімі\n3. Теміртаудағы жұмысшылар толқуы\n4. Астананың Қызылордадан Алматыға көшуі",
+      "en": "Which event came last?\n1. Kazakhstan chairing the OSCE\n2. Decision on Alash Orda by the Second All-Kazakh Congress\n3. Workers’ unrest in Temirtau\n4. Transfer of the capital from Kyzylorda to Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1917 — Решение Второго Всеказахского съезда об Алаш-Орде. 1929 — Перенос столицы из Кызылорды в Алма-Ату. 1959 — Выступления рабочих в Темиртау. 2010 — Председательство Казахстана в ОБСЕ.",
+      "kk": "1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі. 1929 — Астананың Қызылордадан Алматыға көшуі. 1959 — Теміртаудағы жұмысшылар толқуы. 2010 — Қазақстанның ЕҚЫҰ-ға төрағалығы.",
+      "en": "1917 — Decision on Alash Orda by the Second All-Kazakh Congress. 1929 — Transfer of the capital from Kyzylorda to Alma-Ata. 1959 — Workers’ unrest in Temirtau. 2010 — Kazakhstan chairing the OSCE."
+    }
+  },
+  {
+    "id": "practice-history-7-10-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Принятие последней Конституции Казахской ССР\n2. Проведение седьмых зимних Азиатских игр\n3. Получение Казахстаном статуса союзной республики\n4. Учреждение Казревкома",
+      "kk": "Қай оқиға ең кейін болды?\n1. Қазақ КСР-інің соңғы Конституциясының қабылдануы\n2. Жетінші қысқы Азия ойындарының өтуі\n3. Қазақстанның одақтас республика мәртебесін алуы\n4. Қазревкомның құрылуы",
+      "en": "Which event came last?\n1. Adoption of the final constitution of the Kazakh SSR\n2. Hosting the seventh Asian Winter Games\n3. Kazakhstan gaining Union republic status\n4. Establishment of Kazrevkom"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1919 — Учреждение Казревкома. 1936 — Получение Казахстаном статуса союзной республики. 1978 — Принятие последней Конституции Казахской ССР. 2011 — Проведение седьмых зимних Азиатских игр.",
+      "kk": "1919 — Қазревкомның құрылуы. 1936 — Қазақстанның одақтас республика мәртебесін алуы. 1978 — Қазақ КСР-інің соңғы Конституциясының қабылдануы. 2011 — Жетінші қысқы Азия ойындарының өтуі.",
+      "en": "1919 — Establishment of Kazrevkom. 1936 — Kazakhstan gaining Union republic status. 1978 — Adoption of the final constitution of the Kazakh SSR. 2011 — Hosting the seventh Asian Winter Games."
+    }
+  },
+  {
+    "id": "practice-history-7-10-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Выступления в Целинограде против проекта немецкой автономии\n2. Первая Конституция Казахстана в статусе союзной республики\n3. Декрет об образовании автономии со столицей в Оренбурге\n4. Международная выставка ЭКСПО в Астане",
+      "kk": "Қай оқиға ең кейін болды?\n1. Целиноградтағы неміс автономиясы жобасына қарсылық\n2. Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n3. Астанасы Орынбор болған автономияны құру туралы декрет\n4. Астанадағы халықаралық ЭКСПО көрмесі",
+      "en": "Which event came last?\n1. Protests in Tselinograd against proposed German autonomy\n2. First constitution of Kazakhstan as a Union republic\n3. Decree establishing the autonomous republic centred in Orenburg\n4. International EXPO in Astana"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1920 — Декрет об образовании автономии со столицей в Оренбурге. 1937 — Первая Конституция Казахстана в статусе союзной республики. 1979 — Выступления в Целинограде против проекта немецкой автономии. 2017 — Международная выставка ЭКСПО в Астане.",
+      "kk": "1920 — Астанасы Орынбор болған автономияны құру туралы декрет. 1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы. 1979 — Целиноградтағы неміс автономиясы жобасына қарсылық. 2017 — Астанадағы халықаралық ЭКСПО көрмесі.",
+      "en": "1920 — Decree establishing the autonomous republic centred in Orenburg. 1937 — First constitution of Kazakhstan as a Union republic. 1979 — Protests in Tselinograd against proposed German autonomy. 2017 — International EXPO in Astana."
+    }
+  }
+]

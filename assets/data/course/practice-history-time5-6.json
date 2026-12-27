@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time5-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nРасшифровка древнетюркского письма Вильгельмом Томсеном",
+      "kk": "Оқиға қай ғасырға жатады?\nВильгельм Томсеннің көне түркі жазуын оқуы",
+      "en": "Which century does the event belong to?\nVilhelm Thomsen’s decipherment of the Old Turkic script"
+    },
+    "options": [
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном\n1801–1900 → 19",
+      "kk": "1893 — Вильгельм Томсеннің көне түркі жазуын оқуы\n1801–1900 → 19",
+      "en": "1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script\n1801–1900 → 19"
+    }
+  },
+  {
+    "id": "practice-history-time5-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nВыход первого номера газеты «Қазақ»",
+      "kk": "Оқиға қай ғасырға жатады?\n«Қазақ» газетінің алғашқы санының шығуы",
+      "en": "Which century does the event belong to?\nFirst issue of the newspaper Qazaq"
+    },
+    "options": [
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1913 — Выход первого номера газеты «Қазақ»\n1901–2000 → 20",
+      "kk": "1913 — «Қазақ» газетінің алғашқы санының шығуы\n1901–2000 → 20",
+      "en": "1913 — First issue of the newspaper Qazaq\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nВосстание после июньского указа о тыловых работах",
+      "kk": "Оқиға қай ғасырға жатады?\nМаусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+      "en": "Which century does the event belong to?\nRevolt after the June decree on rear labour"
+    },
+    "options": [
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1916 — Восстание после июньского указа о тыловых работах\n1901–2000 → 20",
+      "kk": "1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n1901–2000 → 20",
+      "en": "1916 — Revolt after the June decree on rear labour\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nРешение Второго Всеказахского съезда об Алаш-Орде",
+      "kk": "Оқиға қай ғасырға жатады?\nЕкінші жалпықазақ съезінің Алашорда туралы шешімі",
+      "en": "Which century does the event belong to?\nDecision on Alash Orda by the Second All-Kazakh Congress"
+    },
+    "options": [
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1917 — Решение Второго Всеказахского съезда об Алаш-Орде\n1901–2000 → 20",
+      "kk": "1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі\n1901–2000 → 20",
+      "en": "1917 — Decision on Alash Orda by the Second All-Kazakh Congress\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nУчреждение Казревкома",
+      "kk": "Оқиға қай ғасырға жатады?\nҚазревкомның құрылуы",
+      "en": "Which century does the event belong to?\nEstablishment of Kazrevkom"
+    },
+    "options": [
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1919 — Учреждение Казревкома\n1901–2000 → 20",
+      "kk": "1919 — Қазревкомның құрылуы\n1901–2000 → 20",
+      "en": "1919 — Establishment of Kazrevkom\n1901–2000 → 20"
+    }
+  }
+]

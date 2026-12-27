@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-12-1-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Школьный музей · балкон». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Мектеп музейі · балкон». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · School museum · balcony». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "В письме назван гость — Мира.",
+      "kk": "Хатта қонақтың есімі аталған — Мира.",
+      "en": "The letter credits guest Mira."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Школьный музей · балкон",
+        "kk": "Хат · Мектеп музейі · балкон",
+        "en": "Letter · School museum · balcony"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Школьный музей». В подписи к снимку перепутаны роли. Автор фотографии — Аслан. На переднем плане стоит Айша, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Мира. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Мектеп музейі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Аслан. Алдыңғы қатарда Айша тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Мира есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “School museum”. The caption mixes up several roles. The photographer is Aslan. The person in the foreground is Aisha, with a timetable on the board behind them. The words below the photograph are those of our guest Mira. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-1-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Школьный музей · балкон». Кого указать как фотографа?",
+      "kk": "«Хат · Мектеп музейі · балкон». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · School museum · balcony». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Автор кадра — Аслан.",
+      "kk": "Сурет авторы — Аслан.",
+      "en": "The picture was taken by Aslan."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Школьный музей · балкон",
+        "kk": "Хат · Мектеп музейі · балкон",
+        "en": "Letter · School museum · balcony"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Школьный музей». В подписи к снимку перепутаны роли. Автор фотографии — Аслан. На переднем плане стоит Айша, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Мира. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Мектеп музейі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Аслан. Алдыңғы қатарда Айша тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Мира есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “School museum”. The caption mixes up several roles. The photographer is Aslan. The person in the foreground is Aisha, with a timetable on the board behind them. The words below the photograph are those of our guest Mira. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-1-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». Что теперь вынесено на обложку?",
+      "kk": "«Мектеп музейі». Мұқабада қазір қай жазба бар?",
+      "en": "«School museum». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первоначальный выбор «Изменение условий» заменили на «Второе решение».",
+      "kk": "Алғашқы «Жағдайдың өзгеруі» жазбасын «Екінші шешім» алмастырды.",
+      "en": "The initial choice “Change in conditions” was replaced by “Second solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей",
+        "kk": "Мектеп музейі",
+        "en": "School museum"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Изменение условий» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Второе решение».\nПроблема — В каталоге экспонатов часто забывали указывать дарителя.\nПервое решение — бумажная анкета\nВторое решение — карточка с примером заполнения\nИзменение условий — Часть новых экспонатов поступила вместе с готовыми описаниями.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Жағдайдың өзгеруі» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Екінші шешім» деп жазылған.\nМәселе — Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін.\nАлғашқы шешім — қағаз сауалнама\nЕкінші шешім — толтыру үлгісі бар карточка\nЖағдайдың өзгеруі — Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Change in conditions”, but after discussion it moved inside. The cover now reads “Second solution”.\nProblem — The catalogue often omitted the donor of an exhibit.\nFirst solution — a paper questionnaire\nSecond solution — a sample record card\nChange in conditions — Some new exhibits arrived with completed descriptions.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-1-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». Какой фрагмент относится к записи «Проблема»?",
+      "kk": "«Мектеп музейі». «Мәселе» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«School museum». Which detail belongs to “Problem”?"
+    },
+    "options": [
+      {
+        "ru": "карточка с примером заполнения",
+        "kk": "толтыру үлгісі бар карточка",
+        "en": "a sample record card"
+      },
+      {
+        "ru": "Часть новых экспонатов поступила вместе с готовыми описаниями.",
+        "kk": "Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді.",
+        "en": "Some new exhibits arrived with completed descriptions."
+      },
+      {
+        "ru": "бумажная анкета",
+        "kk": "қағаз сауалнама",
+        "en": "a paper questionnaire"
+      },
+      {
+        "ru": "В каталоге экспонатов часто забывали указывать дарителя.",
+        "kk": "Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін.",
+        "en": "The catalogue often omitted the donor of an exhibit."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Проблема — В каталоге экспонатов часто забывали указывать дарителя.",
+      "kk": "Мәселе — Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін.",
+      "en": "Problem — The catalogue often omitted the donor of an exhibit."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей",
+        "kk": "Мектеп музейі",
+        "en": "School museum"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Изменение условий» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Второе решение».\nПроблема — В каталоге экспонатов часто забывали указывать дарителя.\nПервое решение — бумажная анкета\nВторое решение — карточка с примером заполнения\nИзменение условий — Часть новых экспонатов поступила вместе с готовыми описаниями.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Жағдайдың өзгеруі» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Екінші шешім» деп жазылған.\nМәселе — Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін.\nАлғашқы шешім — қағаз сауалнама\nЕкінші шешім — толтыру үлгісі бар карточка\nЖағдайдың өзгеруі — Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Change in conditions”, but after discussion it moved inside. The cover now reads “Second solution”.\nProblem — The catalogue often omitted the donor of an exhibit.\nFirst solution — a paper questionnaire\nSecond solution — a sample record card\nChange in conditions — Some new exhibits arrived with completed descriptions.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-1-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Школьный музей». Для чего в тексте использован цвет?",
+      "kk": "«Мектеп музейі». Мәтінде түс не үшін қолданылған?",
+      "en": "«School museum». What does colour indicate in this edition?"
+    },
+    "options": [
+      {
+        "ru": "Важность записи",
+        "kk": "Жазба маңызын",
+        "en": "Importance"
+      },
+      {
+        "ru": "Хронологию событий",
+        "kk": "Оқиғалар ретін",
+        "en": "Chronology"
+      },
+      {
+        "ru": "Сомнение в точности",
+        "kk": "Дәлдігіне күмәнді",
+        "en": "Doubt about accuracy"
+      },
+      {
+        "ru": "Читатели попросили разъяснить слова",
+        "kk": "Оқырмандар сөздерді түсіндіруді сұрады",
+        "en": "Readers asked for clarification"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Редактор выделил слова по просьбе аудитории.",
+      "kk": "Редактор оқырман өтініші бойынша сөздерді белгіледі.",
+      "en": "Readers wanted the marked words explained."
+    },
+    "context": {
+      "title": {
+        "ru": "Школьный музей",
+        "kk": "Мектеп музейі",
+        "en": "School museum"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Изменение условий» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Второе решение».\nПроблема — В каталоге экспонатов часто забывали указывать дарителя.\nПервое решение — бумажная анкета\nВторое решение — карточка с примером заполнения\nИзменение условий — Часть новых экспонатов поступила вместе с готовыми описаниями.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Жағдайдың өзгеруі» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Екінші шешім» деп жазылған.\nМәселе — Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін.\nАлғашқы шешім — қағаз сауалнама\nЕкінші шешім — толтыру үлгісі бар карточка\nЖағдайдың өзгеруі — Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Change in conditions”, but after discussion it moved inside. The cover now reads “Second solution”.\nProblem — The catalogue often omitted the donor of an exhibit.\nFirst solution — a paper questionnaire\nSecond solution — a sample record card\nChange in conditions — Some new exhibits arrived with completed descriptions.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

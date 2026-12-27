@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time1-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nДекрет об образовании автономии со столицей в Оренбурге\nПринятие последней Конституции Казахской ССР",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nАстанасы Орынбор болған автономияны құру туралы декрет\nҚазақ КСР-інің соңғы Конституциясының қабылдануы",
+      "en": "Find the difference between the calendar years.\nDecree establishing the autonomous republic centred in Orenburg\nAdoption of the final constitution of the Kazakh SSR"
+    },
+    "options": [
+      {
+        "ru": "59",
+        "kk": "59",
+        "en": "59"
+      },
+      {
+        "ru": "68",
+        "kk": "68",
+        "en": "68"
+      },
+      {
+        "ru": "58",
+        "kk": "58",
+        "en": "58"
+      },
+      {
+        "ru": "57",
+        "kk": "57",
+        "en": "57"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1920 — Декрет об образовании автономии со столицей в Оренбурге\n1978 — Принятие последней Конституции Казахской ССР\n1978 − 1920 = 58",
+      "kk": "1920 — Астанасы Орынбор болған автономияны құру туралы декрет\n1978 — Қазақ КСР-інің соңғы Конституциясының қабылдануы\n1978 − 1920 = 58",
+      "en": "1920 — Decree establishing the autonomous republic centred in Orenburg\n1978 — Adoption of the final constitution of the Kazakh SSR\n1978 − 1920 = 58"
+    }
+  },
+  {
+    "id": "practice-history-time1-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nПеренос республиканской столицы из Оренбурга в Кызылорду\nВыступления в Целинограде против проекта немецкой автономии",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nРеспублика астанасының Орынбордан Қызылордаға көшуі\nЦелиноградтағы неміс автономиясы жобасына қарсылық",
+      "en": "Find the difference between the calendar years.\nTransfer of the capital from Orenburg to Kyzylorda\nProtests in Tselinograd against proposed German autonomy"
+    },
+    "options": [
+      {
+        "ru": "55",
+        "kk": "55",
+        "en": "55"
+      },
+      {
+        "ru": "64",
+        "kk": "64",
+        "en": "64"
+      },
+      {
+        "ru": "54",
+        "kk": "54",
+        "en": "54"
+      },
+      {
+        "ru": "53",
+        "kk": "53",
+        "en": "53"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1925 — Перенос республиканской столицы из Оренбурга в Кызылорду\n1979 — Выступления в Целинограде против проекта немецкой автономии\n1979 − 1925 = 54",
+      "kk": "1925 — Республика астанасының Орынбордан Қызылордаға көшуі\n1979 — Целиноградтағы неміс автономиясы жобасына қарсылық\n1979 − 1925 = 54",
+      "en": "1925 — Transfer of the capital from Orenburg to Kyzylorda\n1979 — Protests in Tselinograd against proposed German autonomy\n1979 − 1925 = 54"
+    }
+  },
+  {
+    "id": "practice-history-time1-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nОткрытие казахского национального театра в Кызылорде\nДекабрьские выступления молодёжи в Алма-Ате",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nҚызылордада қазақ ұлттық театрының ашылуы\nАлматыдағы жастардың Желтоқсан көтерілісі",
+      "en": "Find the difference between the calendar years.\nOpening of the Kazakh national theatre in Kyzylorda\nDecember youth protests in Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "61",
+        "kk": "61",
+        "en": "61"
+      },
+      {
+        "ru": "70",
+        "kk": "70",
+        "en": "70"
+      },
+      {
+        "ru": "60",
+        "kk": "60",
+        "en": "60"
+      },
+      {
+        "ru": "59",
+        "kk": "59",
+        "en": "59"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1926 — Открытие казахского национального театра в Кызылорде\n1986 — Декабрьские выступления молодёжи в Алма-Ате\n1986 − 1926 = 60",
+      "kk": "1926 — Қызылордада қазақ ұлттық театрының ашылуы\n1986 — Алматыдағы жастардың Желтоқсан көтерілісі\n1986 − 1926 = 60",
+      "en": "1926 — Opening of the Kazakh national theatre in Kyzylorda\n1986 — December youth protests in Alma-Ata\n1986 − 1926 = 60"
+    }
+  },
+  {
+    "id": "practice-history-time1-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nОткрытие первого высшего учебного заведения в Алма-Ате\nПризнание казахского языка государственным по закону о языках Казахской ССР",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nАлматыда алғашқы жоғары оқу орнының ашылуы\nҚазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+      "en": "Find the difference between the calendar years.\nOpening of the first higher education institution in Alma-Ata\nRecognition of Kazakh as the state language under the Kazakh SSR language law"
+    },
+    "options": [
+      {
+        "ru": "62",
+        "kk": "62",
+        "en": "62"
+      },
+      {
+        "ru": "71",
+        "kk": "71",
+        "en": "71"
+      },
+      {
+        "ru": "61",
+        "kk": "61",
+        "en": "61"
+      },
+      {
+        "ru": "60",
+        "kk": "60",
+        "en": "60"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1928 — Открытие первого высшего учебного заведения в Алма-Ате\n1989 — Признание казахского языка государственным по закону о языках Казахской ССР\n1989 − 1928 = 61",
+      "kk": "1928 — Алматыда алғашқы жоғары оқу орнының ашылуы\n1989 — Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі\n1989 − 1928 = 61",
+      "en": "1928 — Opening of the first higher education institution in Alma-Ata\n1989 — Recognition of Kazakh as the state language under the Kazakh SSR language law\n1989 − 1928 = 61"
+    }
+  },
+  {
+    "id": "practice-history-time1-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nПеренос столицы из Кызылорды в Алма-Ату\nПервый Всемирный курултай казахов в Алматы",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nАстананың Қызылордадан Алматыға көшуі\nАлматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+      "en": "Find the difference between the calendar years.\nTransfer of the capital from Kyzylorda to Alma-Ata\nFirst World Congress of Kazakhs in Almaty"
+    },
+    "options": [
+      {
+        "ru": "63",
+        "kk": "63",
+        "en": "63"
+      },
+      {
+        "ru": "64",
+        "kk": "64",
+        "en": "64"
+      },
+      {
+        "ru": "73",
+        "kk": "73",
+        "en": "73"
+      },
+      {
+        "ru": "62",
+        "kk": "62",
+        "en": "62"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1929 — Перенос столицы из Кызылорды в Алма-Ату\n1992 — Первый Всемирный курултай казахов в Алматы\n1992 − 1929 = 63",
+      "kk": "1929 — Астананың Қызылордадан Алматыға көшуі\n1992 — Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі\n1992 − 1929 = 63",
+      "en": "1929 — Transfer of the capital from Kyzylorda to Alma-Ata\n1992 — First World Congress of Kazakhs in Almaty\n1992 − 1929 = 63"
+    }
+  }
+]

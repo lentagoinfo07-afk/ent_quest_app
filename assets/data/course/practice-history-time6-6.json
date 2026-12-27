@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time6-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Выход первого номера газеты «Қазақ»\n2. Решение Второго Всеказахского съезда об Алаш-Орде\n3. Расшифровка древнетюркского письма Вильгельмом Томсеном\n4. Восстание после июньского указа о тыловых работах",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. «Қазақ» газетінің алғашқы санының шығуы\n2. Екінші жалпықазақ съезінің Алашорда туралы шешімі\n3. Вильгельм Томсеннің көне түркі жазуын оқуы\n4. Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+      "en": "Which is second in chronological order?\n1. First issue of the newspaper Qazaq\n2. Decision on Alash Orda by the Second All-Kazakh Congress\n3. Vilhelm Thomsen’s decipherment of the Old Turkic script\n4. Revolt after the June decree on rear labour"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном\n1913 — Выход первого номера газеты «Қазақ»\n1916 — Восстание после июньского указа о тыловых работах\n1917 — Решение Второго Всеказахского съезда об Алаш-Орде",
+      "kk": "1893 — Вильгельм Томсеннің көне түркі жазуын оқуы\n1913 — «Қазақ» газетінің алғашқы санының шығуы\n1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+      "en": "1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script\n1913 — First issue of the newspaper Qazaq\n1916 — Revolt after the June decree on rear labour\n1917 — Decision on Alash Orda by the Second All-Kazakh Congress"
+    }
+  },
+  {
+    "id": "practice-history-time6-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие было предпоследним?\n1. Решение Второго Всеказахского съезда об Алаш-Орде\n2. Восстание после июньского указа о тыловых работах\n3. Выход первого номера газеты «Қазақ»\n4. Учреждение Казревкома",
+      "kk": "Соңғысының алдында қай оқиға болды?\n1. Екінші жалпықазақ съезінің Алашорда туралы шешімі\n2. Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n3. «Қазақ» газетінің алғашқы санының шығуы\n4. Қазревкомның құрылуы",
+      "en": "Which event was next to last?\n1. Decision on Alash Orda by the Second All-Kazakh Congress\n2. Revolt after the June decree on rear labour\n3. First issue of the newspaper Qazaq\n4. Establishment of Kazrevkom"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1913 — Выход первого номера газеты «Қазақ»\n1916 — Восстание после июньского указа о тыловых работах\n1917 — Решение Второго Всеказахского съезда об Алаш-Орде\n1919 — Учреждение Казревкома",
+      "kk": "1913 — «Қазақ» газетінің алғашқы санының шығуы\n1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі\n1919 — Қазревкомның құрылуы",
+      "en": "1913 — First issue of the newspaper Qazaq\n1916 — Revolt after the June decree on rear labour\n1917 — Decision on Alash Orda by the Second All-Kazakh Congress\n1919 — Establishment of Kazrevkom"
+    }
+  },
+  {
+    "id": "practice-history-time6-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Восстание после июньского указа о тыловых работах\n2. Решение Второго Всеказахского съезда об Алаш-Орде\n3. Учреждение Казревкома\n4. Расшифровка древнетюркского письма Вильгельмом Томсеном",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n2. Екінші жалпықазақ съезінің Алашорда туралы шешімі\n3. Қазревкомның құрылуы\n4. Вильгельм Томсеннің көне түркі жазуын оқуы",
+      "en": "Which is second in chronological order?\n1. Revolt after the June decree on rear labour\n2. Decision on Alash Orda by the Second All-Kazakh Congress\n3. Establishment of Kazrevkom\n4. Vilhelm Thomsen’s decipherment of the Old Turkic script"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном\n1916 — Восстание после июньского указа о тыловых работах\n1917 — Решение Второго Всеказахского съезда об Алаш-Орде\n1919 — Учреждение Казревкома",
+      "kk": "1893 — Вильгельм Томсеннің көне түркі жазуын оқуы\n1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі\n1919 — Қазревкомның құрылуы",
+      "en": "1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script\n1916 — Revolt after the June decree on rear labour\n1917 — Decision on Alash Orda by the Second All-Kazakh Congress\n1919 — Establishment of Kazrevkom"
+    }
+  },
+  {
+    "id": "practice-history-time6-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие было предпоследним?\n1. Решение Второго Всеказахского съезда об Алаш-Орде\n2. Учреждение Казревкома\n3. Расшифровка древнетюркского письма Вильгельмом Томсеном\n4. Выход первого номера газеты «Қазақ»",
+      "kk": "Соңғысының алдында қай оқиға болды?\n1. Екінші жалпықазақ съезінің Алашорда туралы шешімі\n2. Қазревкомның құрылуы\n3. Вильгельм Томсеннің көне түркі жазуын оқуы\n4. «Қазақ» газетінің алғашқы санының шығуы",
+      "en": "Which event was next to last?\n1. Decision on Alash Orda by the Second All-Kazakh Congress\n2. Establishment of Kazrevkom\n3. Vilhelm Thomsen’s decipherment of the Old Turkic script\n4. First issue of the newspaper Qazaq"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном\n1913 — Выход первого номера газеты «Қазақ»\n1917 — Решение Второго Всеказахского съезда об Алаш-Орде\n1919 — Учреждение Казревкома",
+      "kk": "1893 — Вильгельм Томсеннің көне түркі жазуын оқуы\n1913 — «Қазақ» газетінің алғашқы санының шығуы\n1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі\n1919 — Қазревкомның құрылуы",
+      "en": "1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script\n1913 — First issue of the newspaper Qazaq\n1917 — Decision on Alash Orda by the Second All-Kazakh Congress\n1919 — Establishment of Kazrevkom"
+    }
+  },
+  {
+    "id": "practice-history-time6-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Выход первого номера газеты «Қазақ»\n2. Учреждение Казревкома\n3. Расшифровка древнетюркского письма Вильгельмом Томсеном\n4. Восстание после июньского указа о тыловых работах",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. «Қазақ» газетінің алғашқы санының шығуы\n2. Қазревкомның құрылуы\n3. Вильгельм Томсеннің көне түркі жазуын оқуы\n4. Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+      "en": "Which is second in chronological order?\n1. First issue of the newspaper Qazaq\n2. Establishment of Kazrevkom\n3. Vilhelm Thomsen’s decipherment of the Old Turkic script\n4. Revolt after the June decree on rear labour"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном\n1913 — Выход первого номера газеты «Қазақ»\n1916 — Восстание после июньского указа о тыловых работах\n1919 — Учреждение Казревкома",
+      "kk": "1893 — Вильгельм Томсеннің көне түркі жазуын оқуы\n1913 — «Қазақ» газетінің алғашқы санының шығуы\n1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n1919 — Қазревкомның құрылуы",
+      "en": "1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script\n1913 — First issue of the newspaper Qazaq\n1916 — Revolt after the June decree on rear labour\n1919 — Establishment of Kazrevkom"
+    }
+  }
+]

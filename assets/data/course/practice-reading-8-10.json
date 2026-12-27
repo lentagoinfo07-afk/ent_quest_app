@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-8-10-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки / Выставка фотографий». Какой подход первым использовали в проекте «Маршрут у реки»?",
+      "kk": "«Өзен бойындағы бағыт / Фотокөрме». «Өзен бойындағы бағыт» жобасында бастапқыда қай тәсіл қолданылды?",
+      "en": "«Riverside trail / Photo exhibition». Which approach was originally used in “Riverside trail”?"
+    },
+    "options": [
+      {
+        "ru": "миниатюры на бюллетене",
+        "kk": "бюллетеньдегі шағын суреттер",
+        "en": "thumbnails on the ballot"
+      },
+      {
+        "ru": "карта у старта",
+        "kk": "бастапқы нүктедегі карта",
+        "en": "a map at the start"
+      },
+      {
+        "ru": "список у выхода",
+        "kk": "шығаберістегі тізім",
+        "en": "a list by the exit"
+      },
+      {
+        "ru": "стрелки на развилке",
+        "kk": "жол айрығындағы бағыттауыштар",
+        "en": "arrows at the fork"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Раньше — карта у старта. Теперь — стрелки на развилке.",
+      "kk": "Бұрын — бастапқы нүктедегі карта. Қазір — жол айрығындағы бағыттауыштар.",
+      "en": "Before — a map at the start. Now — arrows at the fork."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки / Выставка фотографий",
+        "kk": "Өзен бойындағы бағыт / Фотокөрме",
+        "en": "Riverside trail / Photo exhibition"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. В графе «Было» значится «карта у старта», а в графе «Стало» — «стрелки на развилке». Команда вела учёт по показателю «неверные повороты». Число случаев за первую неделю — 18, за вторую — 3. На полях есть ещё одна пометка. В выходные на развилке появился экскурсовод.\n\n«Выставка фотографий». При голосовании зрители путали номера соседних работ. Здесь предложили сразу два решения. Первое — список у выхода. Второе — миниатюры на бюллетене. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. «Бұрын» деген бағанда «бастапқы нүктедегі карта», ал «Қазір» деген бағанда «жол айрығындағы бағыттауыштар» деп жазылған. Топ «қате бұрылыстар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\n\n«Фотокөрме». Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Мұнда бірден екі шешім ұсынылған. Біріншісі — шығаберістегі тізім. Екіншісі — бюллетеньдегі шағын суреттер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. The original approach was “a map at the start”. Its replacement was “arrows at the fork”. The team tracked the indicator “wrong turns”. They counted 18 cases in the first week and 3 in the next. One further note appears in the margin. A guide started helping visitors at the fork on weekends.\n\n“Photo exhibition”. Voters confused the numbers of neighbouring photographs. Two solutions were proposed. The first was a list by the exit. The second was thumbnails on the ballot. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-10-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки / Выставка фотографий». Сколько случаев зарегистрировали сначала?",
+      "kk": "«Өзен бойындағы бағыт / Фотокөрме». Алғашқы аптада қанша жағдай тіркелді?",
+      "en": "«Riverside trail / Photo exhibition». How many cases were recorded initially?"
+    },
+    "options": [
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 18 / 3 / 7",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 18 / 3 / 7",
+      "en": "First week / second week / comments — 18 / 3 / 7"
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки / Выставка фотографий",
+        "kk": "Өзен бойындағы бағыт / Фотокөрме",
+        "en": "Riverside trail / Photo exhibition"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. В графе «Было» значится «карта у старта», а в графе «Стало» — «стрелки на развилке». Команда вела учёт по показателю «неверные повороты». Число случаев за первую неделю — 18, за вторую — 3. На полях есть ещё одна пометка. В выходные на развилке появился экскурсовод.\n\n«Выставка фотографий». При голосовании зрители путали номера соседних работ. Здесь предложили сразу два решения. Первое — список у выхода. Второе — миниатюры на бюллетене. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. «Бұрын» деген бағанда «бастапқы нүктедегі карта», ал «Қазір» деген бағанда «жол айрығындағы бағыттауыштар» деп жазылған. Топ «қате бұрылыстар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\n\n«Фотокөрме». Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Мұнда бірден екі шешім ұсынылған. Біріншісі — шығаберістегі тізім. Екіншісі — бюллетеньдегі шағын суреттер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. The original approach was “a map at the start”. Its replacement was “arrows at the fork”. The team tracked the indicator “wrong turns”. They counted 18 cases in the first week and 3 in the next. One further note appears in the margin. A guide started helping visitors at the fork on weekends.\n\n“Photo exhibition”. Voters confused the numbers of neighbouring photographs. Two solutions were proposed. The first was a list by the exit. The second was thumbnails on the ballot. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-10-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки / Выставка фотографий». Что ещё могло повлиять на результат первой команды?",
+      "kk": "«Өзен бойындағы бағыт / Фотокөрме». Бірінші топтың нәтижесіне тағы не әсер етуі мүмкін?",
+      "en": "«Riverside trail / Photo exhibition». What else might have affected the first result?"
+    },
+    "options": [
+      {
+        "ru": "присутствие экскурсовода",
+        "kk": "жетекшінің болуы",
+        "en": "presence of a guide"
+      },
+      {
+        "ru": "опыт посетителей",
+        "kk": "келушілер тәжірибесі",
+        "en": "visitor experience"
+      },
+      {
+        "ru": "число ведущих",
+        "kk": "жүргізушілер саны",
+        "en": "number of presenters"
+      },
+      {
+        "ru": "число снимков",
+        "kk": "суреттер саны",
+        "en": "number of photographs"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Пометка на полях даёт подсказку. В выходные на развилке появился экскурсовод.",
+      "kk": "Бет шетіндегі ескертпеге назар аударыңыз. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.",
+      "en": "Consider the marginal note. A guide started helping visitors at the fork on weekends."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки / Выставка фотографий",
+        "kk": "Өзен бойындағы бағыт / Фотокөрме",
+        "en": "Riverside trail / Photo exhibition"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. В графе «Было» значится «карта у старта», а в графе «Стало» — «стрелки на развилке». Команда вела учёт по показателю «неверные повороты». Число случаев за первую неделю — 18, за вторую — 3. На полях есть ещё одна пометка. В выходные на развилке появился экскурсовод.\n\n«Выставка фотографий». При голосовании зрители путали номера соседних работ. Здесь предложили сразу два решения. Первое — список у выхода. Второе — миниатюры на бюллетене. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. «Бұрын» деген бағанда «бастапқы нүктедегі карта», ал «Қазір» деген бағанда «жол айрығындағы бағыттауыштар» деп жазылған. Топ «қате бұрылыстар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\n\n«Фотокөрме». Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Мұнда бірден екі шешім ұсынылған. Біріншісі — шығаберістегі тізім. Екіншісі — бюллетеньдегі шағын суреттер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. The original approach was “a map at the start”. Its replacement was “arrows at the fork”. The team tracked the indicator “wrong turns”. They counted 18 cases in the first week and 3 in the next. One further note appears in the margin. A guide started helping visitors at the fork on weekends.\n\n“Photo exhibition”. Voters confused the numbers of neighbouring photographs. Two solutions were proposed. The first was a list by the exit. The second was thumbnails on the ballot. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-10-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки / Выставка фотографий». Почему нельзя сравнить отзывы о двух предложениях?",
+      "kk": "«Өзен бойындағы бағыт / Фотокөрме». Екі ұсыныс туралы пікірлерді неге салыстыруға болмайды?",
+      "en": "«Riverside trail / Photo exhibition». Why cannot the feedback on both proposals be compared?"
+    },
+    "options": [
+      {
+        "ru": "Вторую идею не показывали опрошенным",
+        "kk": "Екінші ойды қатысушыларға көрсетпеген",
+        "en": "Respondents never saw the second idea"
+      },
+      {
+        "ru": "Опрос был анонимным",
+        "kk": "Сауалнама жасырын өтті",
+        "en": "It was anonymous"
+      },
+      {
+        "ru": "Оба решения уже внедрили",
+        "kk": "Екі шешім де енгізілген",
+        "en": "Both were implemented"
+      },
+      {
+        "ru": "Часть ответов утеряна",
+        "kk": "Жауаптардың бір бөлігі жоғалған",
+        "en": "Some answers were lost"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Вторая идея возникла после опроса.",
+      "kk": "Екінші ұсыныс сауалнамадан кейін түскен.",
+      "en": "The second proposal came after the survey."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки / Выставка фотографий",
+        "kk": "Өзен бойындағы бағыт / Фотокөрме",
+        "en": "Riverside trail / Photo exhibition"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. В графе «Было» значится «карта у старта», а в графе «Стало» — «стрелки на развилке». Команда вела учёт по показателю «неверные повороты». Число случаев за первую неделю — 18, за вторую — 3. На полях есть ещё одна пометка. В выходные на развилке появился экскурсовод.\n\n«Выставка фотографий». При голосовании зрители путали номера соседних работ. Здесь предложили сразу два решения. Первое — список у выхода. Второе — миниатюры на бюллетене. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. «Бұрын» деген бағанда «бастапқы нүктедегі карта», ал «Қазір» деген бағанда «жол айрығындағы бағыттауыштар» деп жазылған. Топ «қате бұрылыстар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\n\n«Фотокөрме». Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Мұнда бірден екі шешім ұсынылған. Біріншісі — шығаберістегі тізім. Екіншісі — бюллетеньдегі шағын суреттер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. The original approach was “a map at the start”. Its replacement was “arrows at the fork”. The team tracked the indicator “wrong turns”. They counted 18 cases in the first week and 3 in the next. One further note appears in the margin. A guide started helping visitors at the fork on weekends.\n\n“Photo exhibition”. Voters confused the numbers of neighbouring photographs. Two solutions were proposed. The first was a list by the exit. The second was thumbnails on the ballot. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-10-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Маршрут у реки / Выставка фотографий». Что побудило вернуться к записям?",
+      "kk": "«Өзен бойындағы бағыт / Фотокөрме». Жазбаларды қайта қарауға не түрткі болды?",
+      "en": "«Riverside trail / Photo exhibition». What prompted a review of the notes?"
+    },
+    "options": [
+      {
+        "ru": "Сомнение собеседника",
+        "kk": "Қоңырау шалған адамның күмәні",
+        "en": "A caller’s doubt"
+      },
+      {
+        "ru": "Перенос срока печати",
+        "kk": "Басу мерзімінің өзгеруі",
+        "en": "A change of printing date"
+      },
+      {
+        "ru": "Ошибка в имени",
+        "kk": "Есімдегі қате",
+        "en": "A misspelled name"
+      },
+      {
+        "ru": "Потеря фотографий",
+        "kk": "Суреттердің жоғалуы",
+        "en": "Missing photographs"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Звонок заставил проверить заголовок.",
+      "kk": "Қоңырау тақырыпты тексеруге түрткі болды.",
+      "en": "The call prompted a check of the headline."
+    },
+    "context": {
+      "title": {
+        "ru": "Маршрут у реки / Выставка фотографий",
+        "kk": "Өзен бойындағы бағыт / Фотокөрме",
+        "en": "Riverside trail / Photo exhibition"
+      },
+      "body": {
+        "ru": "Первая страница журнала была уже готова, когда в редакции зазвонил телефон. «Вы уверены, что мы это доказали?» — спросил голос в трубке. На странице стоял крупный заголовок об успехе двух команд. Под ним были только две фотографии. До печати оставался день. Мы отложили макет и раскрыли рабочие тетради.\n\n«Маршрут у реки». На развилке гости часто сворачивали к старому мосту по ошибке. В графе «Было» значится «карта у старта», а в графе «Стало» — «стрелки на развилке». Команда вела учёт по показателю «неверные повороты». Число случаев за первую неделю — 18, за вторую — 3. На полях есть ещё одна пометка. В выходные на развилке появился экскурсовод.\n\n«Выставка фотографий». При голосовании зрители путали номера соседних работ. Здесь предложили сразу два решения. Первое — список у выхода. Второе — миниатюры на бюллетене. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Журналдың алғашқы беті дайын болғанда редакцияда телефон шырылдады. «Мұны дәлелдегенімізге сенімдісіз бе?» деген дауыс естілді. Бетте екі топтың табысы туралы ірі тақырып тұрды. Астында екі сурет қана бар еді. Баспаханаға жіберуге бір күн қалды. Біз әзір бетті шетке қойып, жұмыс дәптерлерін аштық.\n\n«Өзен бойындағы бағыт». Қонақтар жол айрығында ескі көпірге жиі қате бұрылатын. «Бұрын» деген бағанда «бастапқы нүктедегі карта», ал «Қазір» деген бағанда «жол айрығындағы бағыттауыштар» деп жазылған. Топ «қате бұрылыстар» деген көрсеткішті есепке алған. Алғашқы аптада 18 жағдай, келесі аптада 3 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Демалыс күндері жол айрығында экскурсия жетекшісі тұрды.\n\n«Фотокөрме». Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды. Мұнда бірден екі шешім ұсынылған. Біріншісі — шығаберістегі тізім. Екіншісі — бюллетеньдегі шағын суреттер. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "The first page was ready when the phone rang in the editorial office. “Are you sure we proved that?” asked a voice. A large headline announced the success of two teams. Beneath it were just two photographs. We had a day before printing. We put the layout aside and opened the field notebooks.\n\n“Riverside trail”. Visitors often took the wrong turn towards the old bridge. The original approach was “a map at the start”. Its replacement was “arrows at the fork”. The team tracked the indicator “wrong turns”. They counted 18 cases in the first week and 3 in the next. One further note appears in the margin. A guide started helping visitors at the fork on weekends.\n\n“Photo exhibition”. Voters confused the numbers of neighbouring photographs. Two solutions were proposed. The first was a list by the exit. The second was thumbnails on the ballot. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

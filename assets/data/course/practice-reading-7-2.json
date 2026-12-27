@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-7-2-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел / Кружок керамики». Какое предложение уже получило отзывы?",
+      "kk": "«Автобус торабы / Керамика үйірмесі». Қай ұсынысқа пікір берілді?",
+      "en": "«Bus interchange / Pottery club». Which proposal has received feedback?"
+    },
+    "options": [
+      {
+        "ru": "открытый стеллаж",
+        "kk": "ашық сөре",
+        "en": "an open rack"
+      },
+      {
+        "ru": "защитный экран от солнца",
+        "kk": "күннен қорғайтын қалқан",
+        "en": "a sun shield"
+      },
+      {
+        "ru": "указатели времени в пути",
+        "kk": "жол уақытын көрсететін белгілер",
+        "en": "walking time signs"
+      },
+      {
+        "ru": "расписание на стене",
+        "kk": "қабырғадағы кесте",
+        "en": "a wall timetable"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Отзывы касались первого предложения «открытый стеллаж». Позднее добавили «защитный экран от солнца».",
+      "kk": "Пікірлер алғашқы «ашық сөре» ұсынысына қатысты. Кейін «күннен қорғайтын қалқан» қосылды.",
+      "en": "Comments concerned “an open rack”. Later the team added “a sun shield”."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел / Кружок керамики",
+        "kk": "Автобус торабы / Керамика үйірмесі",
+        "en": "Bus interchange / Pottery club"
+      },
+      "body": {
+        "ru": "На выставке школьных проектов мне дали две наклейки. Зелёную просили приклеить рядом с самым убедительным доказательством, синюю — рядом с вопросом, который стоит изучить дальше. Я сразу потянулся к самой яркой диаграмме. Но соседка по очереди попросила прочитать мелкую подпись под ней. Я убрал наклейки в карман и пошёл искать авторов.\n\n«Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. В графе «Было» значится «расписание на стене», а в графе «Стало» — «указатели времени в пути». Команда вела учёт по показателю «пропущенные пересадки». Число случаев за первую неделю — 13, за вторую — 7. На полях есть ещё одна пометка. Перевозчик увеличил время ожидания второго автобуса.\n\n«Кружок керамики». Изделия трескались при сушке у окна. Здесь предложили сразу два решения. Первое — открытый стеллаж. Второе — защитный экран от солнца. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Мектеп жобаларының көрмесінде маған екі жапсырма берді. Жасылын ең нанымды дәлелдің қасына, көгін әрі қарай зерттеуге тұрарлық сұрақтың қасына жапсыру керек еді. Мен ең жарқын диаграммаға қол создым. Бірақ кезектегі көршім оның астындағы ұсақ жазуды оқуды өтінді. Жапсырмаларды қалтама салып, авторларды іздеп кеттім.\n\n«Автобус торабы». Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. «Бұрын» деген бағанда «қабырғадағы кесте», ал «Қазір» деген бағанда «жол уақытын көрсететін белгілер» деп жазылған. Топ «үлгермеген ауысулар» деген көрсеткішті есепке алған. Алғашқы аптада 13 жағдай, келесі аптада 7 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Тасымалдаушы екінші автобустың күту уақытын ұзартты.\n\n«Керамика үйірмесі». Терезе алдында кепкен бұйымдар жарылып кететін. Мұнда бірден екі шешім ұсынылған. Біріншісі — ашық сөре. Екіншісі — күннен қорғайтын қалқан. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the school exhibition I received two stickers. Green was for the strongest evidence and blue for a question worth exploring further. I reached for the brightest chart. Then someone in the queue asked me to read the small print underneath. I put the stickers in my pocket and went looking for the authors.\n\n“Bus interchange”. Passengers missed connections between two platforms. The original approach was “a wall timetable”. Its replacement was “walking time signs”. The team tracked the indicator “missed connections”. They counted 13 cases in the first week and 7 in the next. One further note appears in the margin. The operator made the second bus wait longer.\n\n“Pottery club”. Pieces cracked while drying by the window. Two solutions were proposed. The first was an open rack. The second was a sun shield. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-2-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел / Кружок керамики». Сколько случаев зафиксировали во вторую неделю?",
+      "kk": "«Автобус торабы / Керамика үйірмесі». Екінші аптада қанша жағдай тіркелді?",
+      "en": "«Bus interchange / Pottery club». How many cases were recorded in week two?"
+    },
+    "options": [
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "15",
+        "kk": "15",
+        "en": "15"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "13",
+        "kk": "13",
+        "en": "13"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первая неделя / вторая неделя / отзывы — 13 / 7 / 7",
+      "kk": "Бірінші апта / екінші апта / пікірлер — 13 / 7 / 7",
+      "en": "First week / second week / comments — 13 / 7 / 7"
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел / Кружок керамики",
+        "kk": "Автобус торабы / Керамика үйірмесі",
+        "en": "Bus interchange / Pottery club"
+      },
+      "body": {
+        "ru": "На выставке школьных проектов мне дали две наклейки. Зелёную просили приклеить рядом с самым убедительным доказательством, синюю — рядом с вопросом, который стоит изучить дальше. Я сразу потянулся к самой яркой диаграмме. Но соседка по очереди попросила прочитать мелкую подпись под ней. Я убрал наклейки в карман и пошёл искать авторов.\n\n«Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. В графе «Было» значится «расписание на стене», а в графе «Стало» — «указатели времени в пути». Команда вела учёт по показателю «пропущенные пересадки». Число случаев за первую неделю — 13, за вторую — 7. На полях есть ещё одна пометка. Перевозчик увеличил время ожидания второго автобуса.\n\n«Кружок керамики». Изделия трескались при сушке у окна. Здесь предложили сразу два решения. Первое — открытый стеллаж. Второе — защитный экран от солнца. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Мектеп жобаларының көрмесінде маған екі жапсырма берді. Жасылын ең нанымды дәлелдің қасына, көгін әрі қарай зерттеуге тұрарлық сұрақтың қасына жапсыру керек еді. Мен ең жарқын диаграммаға қол создым. Бірақ кезектегі көршім оның астындағы ұсақ жазуды оқуды өтінді. Жапсырмаларды қалтама салып, авторларды іздеп кеттім.\n\n«Автобус торабы». Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. «Бұрын» деген бағанда «қабырғадағы кесте», ал «Қазір» деген бағанда «жол уақытын көрсететін белгілер» деп жазылған. Топ «үлгермеген ауысулар» деген көрсеткішті есепке алған. Алғашқы аптада 13 жағдай, келесі аптада 7 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Тасымалдаушы екінші автобустың күту уақытын ұзартты.\n\n«Керамика үйірмесі». Терезе алдында кепкен бұйымдар жарылып кететін. Мұнда бірден екі шешім ұсынылған. Біріншісі — ашық сөре. Екіншісі — күннен қорғайтын қалқан. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the school exhibition I received two stickers. Green was for the strongest evidence and blue for a question worth exploring further. I reached for the brightest chart. Then someone in the queue asked me to read the small print underneath. I put the stickers in my pocket and went looking for the authors.\n\n“Bus interchange”. Passengers missed connections between two platforms. The original approach was “a wall timetable”. Its replacement was “walking time signs”. The team tracked the indicator “missed connections”. They counted 13 cases in the first week and 7 in the next. One further note appears in the margin. The operator made the second bus wait longer.\n\n“Pottery club”. Pieces cracked while drying by the window. Two solutions were proposed. The first was an open rack. The second was a sun shield. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-2-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел / Кружок керамики». Что ещё могло повлиять на результат первой команды?",
+      "kk": "«Автобус торабы / Керамика үйірмесі». Бірінші топтың нәтижесіне тағы не әсер етуі мүмкін?",
+      "en": "«Bus interchange / Pottery club». What else might have affected the first result?"
+    },
+    "options": [
+      {
+        "ru": "время ожидания автобуса",
+        "kk": "автобустың күту уақыты",
+        "en": "bus waiting time"
+      },
+      {
+        "ru": "стаж сотрудников",
+        "kk": "қызметкерлер өтілі",
+        "en": "staff experience"
+      },
+      {
+        "ru": "размер стоянки",
+        "kk": "тұрақ көлемі",
+        "en": "parking area size"
+      },
+      {
+        "ru": "влажность воздуха",
+        "kk": "ауа ылғалдылығы",
+        "en": "air humidity"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Пометка на полях даёт подсказку. Перевозчик увеличил время ожидания второго автобуса.",
+      "kk": "Бет шетіндегі ескертпеге назар аударыңыз. Тасымалдаушы екінші автобустың күту уақытын ұзартты.",
+      "en": "Consider the marginal note. The operator made the second bus wait longer."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел / Кружок керамики",
+        "kk": "Автобус торабы / Керамика үйірмесі",
+        "en": "Bus interchange / Pottery club"
+      },
+      "body": {
+        "ru": "На выставке школьных проектов мне дали две наклейки. Зелёную просили приклеить рядом с самым убедительным доказательством, синюю — рядом с вопросом, который стоит изучить дальше. Я сразу потянулся к самой яркой диаграмме. Но соседка по очереди попросила прочитать мелкую подпись под ней. Я убрал наклейки в карман и пошёл искать авторов.\n\n«Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. В графе «Было» значится «расписание на стене», а в графе «Стало» — «указатели времени в пути». Команда вела учёт по показателю «пропущенные пересадки». Число случаев за первую неделю — 13, за вторую — 7. На полях есть ещё одна пометка. Перевозчик увеличил время ожидания второго автобуса.\n\n«Кружок керамики». Изделия трескались при сушке у окна. Здесь предложили сразу два решения. Первое — открытый стеллаж. Второе — защитный экран от солнца. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Мектеп жобаларының көрмесінде маған екі жапсырма берді. Жасылын ең нанымды дәлелдің қасына, көгін әрі қарай зерттеуге тұрарлық сұрақтың қасына жапсыру керек еді. Мен ең жарқын диаграммаға қол создым. Бірақ кезектегі көршім оның астындағы ұсақ жазуды оқуды өтінді. Жапсырмаларды қалтама салып, авторларды іздеп кеттім.\n\n«Автобус торабы». Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. «Бұрын» деген бағанда «қабырғадағы кесте», ал «Қазір» деген бағанда «жол уақытын көрсететін белгілер» деп жазылған. Топ «үлгермеген ауысулар» деген көрсеткішті есепке алған. Алғашқы аптада 13 жағдай, келесі аптада 7 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Тасымалдаушы екінші автобустың күту уақытын ұзартты.\n\n«Керамика үйірмесі». Терезе алдында кепкен бұйымдар жарылып кететін. Мұнда бірден екі шешім ұсынылған. Біріншісі — ашық сөре. Екіншісі — күннен қорғайтын қалқан. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the school exhibition I received two stickers. Green was for the strongest evidence and blue for a question worth exploring further. I reached for the brightest chart. Then someone in the queue asked me to read the small print underneath. I put the stickers in my pocket and went looking for the authors.\n\n“Bus interchange”. Passengers missed connections between two platforms. The original approach was “a wall timetable”. Its replacement was “walking time signs”. The team tracked the indicator “missed connections”. They counted 13 cases in the first week and 7 in the next. One further note appears in the margin. The operator made the second bus wait longer.\n\n“Pottery club”. Pieces cracked while drying by the window. Two solutions were proposed. The first was an open rack. The second was a sun shield. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-2-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел / Кружок керамики». Почему нельзя сравнить отзывы о двух предложениях?",
+      "kk": "«Автобус торабы / Керамика үйірмесі». Екі ұсыныс туралы пікірлерді неге салыстыруға болмайды?",
+      "en": "«Bus interchange / Pottery club». Why cannot the feedback on both proposals be compared?"
+    },
+    "options": [
+      {
+        "ru": "Вторую идею не показывали опрошенным",
+        "kk": "Екінші ойды қатысушыларға көрсетпеген",
+        "en": "Respondents never saw the second idea"
+      },
+      {
+        "ru": "Опрос был анонимным",
+        "kk": "Сауалнама жасырын өтті",
+        "en": "It was anonymous"
+      },
+      {
+        "ru": "Оба решения уже внедрили",
+        "kk": "Екі шешім де енгізілген",
+        "en": "Both were implemented"
+      },
+      {
+        "ru": "Часть ответов утеряна",
+        "kk": "Жауаптардың бір бөлігі жоғалған",
+        "en": "Some answers were lost"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Вторая идея возникла после опроса.",
+      "kk": "Екінші ұсыныс сауалнамадан кейін түскен.",
+      "en": "The second proposal came after the survey."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел / Кружок керамики",
+        "kk": "Автобус торабы / Керамика үйірмесі",
+        "en": "Bus interchange / Pottery club"
+      },
+      "body": {
+        "ru": "На выставке школьных проектов мне дали две наклейки. Зелёную просили приклеить рядом с самым убедительным доказательством, синюю — рядом с вопросом, который стоит изучить дальше. Я сразу потянулся к самой яркой диаграмме. Но соседка по очереди попросила прочитать мелкую подпись под ней. Я убрал наклейки в карман и пошёл искать авторов.\n\n«Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. В графе «Было» значится «расписание на стене», а в графе «Стало» — «указатели времени в пути». Команда вела учёт по показателю «пропущенные пересадки». Число случаев за первую неделю — 13, за вторую — 7. На полях есть ещё одна пометка. Перевозчик увеличил время ожидания второго автобуса.\n\n«Кружок керамики». Изделия трескались при сушке у окна. Здесь предложили сразу два решения. Первое — открытый стеллаж. Второе — защитный экран от солнца. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Мектеп жобаларының көрмесінде маған екі жапсырма берді. Жасылын ең нанымды дәлелдің қасына, көгін әрі қарай зерттеуге тұрарлық сұрақтың қасына жапсыру керек еді. Мен ең жарқын диаграммаға қол создым. Бірақ кезектегі көршім оның астындағы ұсақ жазуды оқуды өтінді. Жапсырмаларды қалтама салып, авторларды іздеп кеттім.\n\n«Автобус торабы». Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. «Бұрын» деген бағанда «қабырғадағы кесте», ал «Қазір» деген бағанда «жол уақытын көрсететін белгілер» деп жазылған. Топ «үлгермеген ауысулар» деген көрсеткішті есепке алған. Алғашқы аптада 13 жағдай, келесі аптада 7 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Тасымалдаушы екінші автобустың күту уақытын ұзартты.\n\n«Керамика үйірмесі». Терезе алдында кепкен бұйымдар жарылып кететін. Мұнда бірден екі шешім ұсынылған. Біріншісі — ашық сөре. Екіншісі — күннен қорғайтын қалқан. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the school exhibition I received two stickers. Green was for the strongest evidence and blue for a question worth exploring further. I reached for the brightest chart. Then someone in the queue asked me to read the small print underneath. I put the stickers in my pocket and went looking for the authors.\n\n“Bus interchange”. Passengers missed connections between two platforms. The original approach was “a wall timetable”. Its replacement was “walking time signs”. The team tracked the indicator “missed connections”. They counted 13 cases in the first week and 7 in the next. One further note appears in the margin. The operator made the second bus wait longer.\n\n“Pottery club”. Pieces cracked while drying by the window. Two solutions were proposed. The first was an open rack. The second was a sun shield. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-7-2-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Автобусный узел / Кружок керамики». Для чего предназначалась синяя наклейка?",
+      "kk": "«Автобус торабы / Керамика үйірмесі». Көк жапсырма неге арналған?",
+      "en": "«Bus interchange / Pottery club». What was the blue sticker for?"
+    },
+    "options": [
+      {
+        "ru": "Для перспективного вопроса",
+        "kk": "Зерттеуге тұрарлық сұраққа",
+        "en": "A question worth investigating"
+      },
+      {
+        "ru": "Для исправления даты",
+        "kk": "Күнді түзету үшін",
+        "en": "To correct a date"
+      },
+      {
+        "ru": "Для подсчёта гостей",
+        "kk": "Қонақтарды санау үшін",
+        "en": "To count visitors"
+      },
+      {
+        "ru": "Для выбора победителя",
+        "kk": "Жеңімпазды таңдау үшін",
+        "en": "To select a winner"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Цвета различали доказательство и будущий вопрос.",
+      "kk": "Түстер дәлел мен келесі сұрақты ажыратты.",
+      "en": "The colours distinguish evidence from further inquiry."
+    },
+    "context": {
+      "title": {
+        "ru": "Автобусный узел / Кружок керамики",
+        "kk": "Автобус торабы / Керамика үйірмесі",
+        "en": "Bus interchange / Pottery club"
+      },
+      "body": {
+        "ru": "На выставке школьных проектов мне дали две наклейки. Зелёную просили приклеить рядом с самым убедительным доказательством, синюю — рядом с вопросом, который стоит изучить дальше. Я сразу потянулся к самой яркой диаграмме. Но соседка по очереди попросила прочитать мелкую подпись под ней. Я убрал наклейки в карман и пошёл искать авторов.\n\n«Автобусный узел». Пассажиры опаздывали на пересадку между двумя платформами. В графе «Было» значится «расписание на стене», а в графе «Стало» — «указатели времени в пути». Команда вела учёт по показателю «пропущенные пересадки». Число случаев за первую неделю — 13, за вторую — 7. На полях есть ещё одна пометка. Перевозчик увеличил время ожидания второго автобуса.\n\n«Кружок керамики». Изделия трескались при сушке у окна. Здесь предложили сразу два решения. Первое — открытый стеллаж. Второе — защитный экран от солнца. Оба пока обсуждаются. Число отзывов о первом предложении в папке — 7. Второе появилось вчера, поэтому его ещё не видели участники опроса.\n\nТеперь мне кажется, что короткая похвала скрывает самое интересное. В первом случае есть наблюдение, но несколько возможных объяснений. Во втором даже самый восторженный отзыв пока говорит лишь об ожиданиях. Я предложил поместить рядом с каждым итогом пустую строку для следующего вопроса. В первую строку я вписал просьбу повторить сравнение при одинаковых условиях. Во вторую — просьбу показать обе идеи одним и тем же людям, а затем испытать их на практике. Обе строки оставили открытыми для ответов.",
+        "kk": "Мектеп жобаларының көрмесінде маған екі жапсырма берді. Жасылын ең нанымды дәлелдің қасына, көгін әрі қарай зерттеуге тұрарлық сұрақтың қасына жапсыру керек еді. Мен ең жарқын диаграммаға қол создым. Бірақ кезектегі көршім оның астындағы ұсақ жазуды оқуды өтінді. Жапсырмаларды қалтама салып, авторларды іздеп кеттім.\n\n«Автобус торабы». Жолаушылар екі платформа арасында автобус ауыстыруға кешігетін. «Бұрын» деген бағанда «қабырғадағы кесте», ал «Қазір» деген бағанда «жол уақытын көрсететін белгілер» деп жазылған. Топ «үлгермеген ауысулар» деген көрсеткішті есепке алған. Алғашқы аптада 13 жағдай, келесі аптада 7 жағдай тіркелді. Беттің шетінде тағы бір ескертпе бар. Тасымалдаушы екінші автобустың күту уақытын ұзартты.\n\n«Керамика үйірмесі». Терезе алдында кепкен бұйымдар жарылып кететін. Мұнда бірден екі шешім ұсынылған. Біріншісі — ашық сөре. Екіншісі — күннен қорғайтын қалқан. Екеуі де әзірге талқыланып жатыр. Бумада бірінші ұсыныс туралы 7 пікір бар. Екінші ұсыныс кеше ғана түскендіктен, сауалнамаға қатысқандар оны әлі көрмеген.\n\nЕнді маған қысқа мақтау сөз ең қызықты тұсты жасырып тұрғандай көрінеді. Бірінші топта бақылау бар, бірақ оны бірнеше жолмен түсіндіруге болады. Екінші топтағы ең жылы пікірдің өзі әзірге тек үмітті білдіреді. Мен әр қорытындының қасына келесі сұраққа арналған бос жол қалдыруды ұсындым. Бірінші жолға бірдей жағдайда салыстыруды қайталау туралы өтініш жаздым. Екіншісіне екі ойды да бір топ адамға көрсетіп, содан кейін іс жүзінде сынап көруді сұрап жаздым. Екі жолды да жауап жазу үшін ашық қалдырдық.",
+        "en": "At the school exhibition I received two stickers. Green was for the strongest evidence and blue for a question worth exploring further. I reached for the brightest chart. Then someone in the queue asked me to read the small print underneath. I put the stickers in my pocket and went looking for the authors.\n\n“Bus interchange”. Passengers missed connections between two platforms. The original approach was “a wall timetable”. Its replacement was “walking time signs”. The team tracked the indicator “missed connections”. They counted 13 cases in the first week and 7 in the next. One further note appears in the margin. The operator made the second bus wait longer.\n\n“Pottery club”. Pieces cracked while drying by the window. Two solutions were proposed. The first was an open rack. The second was a sun shield. Both are still under discussion. The file contains 7 comments on the first proposal. The second arrived just yesterday so the people surveyed have not yet seen it.\n\nNow I feel that a short compliment hides the most interesting part. In the first case we have an observation with several possible explanations. In the second even a glowing review tells us only about expectations. I suggested leaving a blank line beside each result for a further question. On the first line I asked for another comparison under equal conditions. On the second I asked that the same people see both ideas before a practical trial. Both lines were left open for replies."
+      }
+    }
+  }
+]

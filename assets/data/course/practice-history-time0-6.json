@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time0-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "1937 — Первая Конституция Казахстана в статусе союзной республики\nЛет до события: 44. Какое событие пропущено?",
+      "kk": "1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\nОқиғаға дейінгі жыл саны: 44. Қай оқиға түсіп қалған?",
+      "en": "1937 — First constitution of Kazakhstan as a Union republic\nYears before the event: 44. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Расшифровка древнетюркского письма Вильгельмом Томсеном",
+        "kk": "Вильгельм Томсеннің көне түркі жазуын оқуы",
+        "en": "Vilhelm Thomsen’s decipherment of the Old Turkic script"
+      },
+      {
+        "ru": "Восстание после июньского указа о тыловых работах",
+        "kk": "Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+        "en": "Revolt after the June decree on rear labour"
+      },
+      {
+        "ru": "Решение Второго Всеказахского съезда об Алаш-Орде",
+        "kk": "Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+        "en": "Decision on Alash Orda by the Second All-Kazakh Congress"
+      },
+      {
+        "ru": "Выход первого номера газеты «Қазақ»",
+        "kk": "«Қазақ» газетінің алғашқы санының шығуы",
+        "en": "First issue of the newspaper Qazaq"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном\n1937 — Первая Конституция Казахстана в статусе союзной республики",
+      "kk": "1893 — Вильгельм Томсеннің көне түркі жазуын оқуы\n1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+      "en": "1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script\n1937 — First constitution of Kazakhstan as a Union republic"
+    }
+  },
+  {
+    "id": "practice-history-time0-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "1946 — Создание республиканской Академии наук\nЛет до события: 33. Какое событие пропущено?",
+      "kk": "1946 — Республикалық Ғылым академиясының құрылуы\nОқиғаға дейінгі жыл саны: 33. Қай оқиға түсіп қалған?",
+      "en": "1946 — Founding of the republic’s Academy of Sciences\nYears before the event: 33. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Решение Второго Всеказахского съезда об Алаш-Орде",
+        "kk": "Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+        "en": "Decision on Alash Orda by the Second All-Kazakh Congress"
+      },
+      {
+        "ru": "Учреждение Казревкома",
+        "kk": "Қазревкомның құрылуы",
+        "en": "Establishment of Kazrevkom"
+      },
+      {
+        "ru": "Выход первого номера газеты «Қазақ»",
+        "kk": "«Қазақ» газетінің алғашқы санының шығуы",
+        "en": "First issue of the newspaper Qazaq"
+      },
+      {
+        "ru": "Восстание после июньского указа о тыловых работах",
+        "kk": "Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+        "en": "Revolt after the June decree on rear labour"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1913 — Выход первого номера газеты «Қазақ»\n1946 — Создание республиканской Академии наук",
+      "kk": "1913 — «Қазақ» газетінің алғашқы санының шығуы\n1946 — Республикалық Ғылым академиясының құрылуы",
+      "en": "1913 — First issue of the newspaper Qazaq\n1946 — Founding of the republic’s Academy of Sciences"
+    }
+  },
+  {
+    "id": "practice-history-time0-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "1949 — Первое испытание атомной бомбы на Семипалатинском полигоне\nЛет до события: 33. Какое событие пропущено?",
+      "kk": "1949 — Семей полигонындағы алғашқы атом бомбасының сынағы\nОқиғаға дейінгі жыл саны: 33. Қай оқиға түсіп қалған?",
+      "en": "1949 — First atomic bomb test at Semipalatinsk\nYears before the event: 33. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Учреждение Казревкома",
+        "kk": "Қазревкомның құрылуы",
+        "en": "Establishment of Kazrevkom"
+      },
+      {
+        "ru": "Расшифровка древнетюркского письма Вильгельмом Томсеном",
+        "kk": "Вильгельм Томсеннің көне түркі жазуын оқуы",
+        "en": "Vilhelm Thomsen’s decipherment of the Old Turkic script"
+      },
+      {
+        "ru": "Восстание после июньского указа о тыловых работах",
+        "kk": "Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+        "en": "Revolt after the June decree on rear labour"
+      },
+      {
+        "ru": "Решение Второго Всеказахского съезда об Алаш-Орде",
+        "kk": "Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+        "en": "Decision on Alash Orda by the Second All-Kazakh Congress"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1916 — Восстание после июньского указа о тыловых работах\n1949 — Первое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n1949 — Семей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "1916 — Revolt after the June decree on rear labour\n1949 — First atomic bomb test at Semipalatinsk"
+    }
+  },
+  {
+    "id": "practice-history-time0-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "1954 — Начало массового освоения целины\nЛет до события: 37. Какое событие пропущено?",
+      "kk": "1954 — Тың игерудің жаппай басталуы\nОқиғаға дейінгі жыл саны: 37. Қай оқиға түсіп қалған?",
+      "en": "1954 — Start of the mass Virgin Lands campaign\nYears before the event: 37. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Расшифровка древнетюркского письма Вильгельмом Томсеном",
+        "kk": "Вильгельм Томсеннің көне түркі жазуын оқуы",
+        "en": "Vilhelm Thomsen’s decipherment of the Old Turkic script"
+      },
+      {
+        "ru": "Выход первого номера газеты «Қазақ»",
+        "kk": "«Қазақ» газетінің алғашқы санының шығуы",
+        "en": "First issue of the newspaper Qazaq"
+      },
+      {
+        "ru": "Решение Второго Всеказахского съезда об Алаш-Орде",
+        "kk": "Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+        "en": "Decision on Alash Orda by the Second All-Kazakh Congress"
+      },
+      {
+        "ru": "Учреждение Казревкома",
+        "kk": "Қазревкомның құрылуы",
+        "en": "Establishment of Kazrevkom"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1917 — Решение Второго Всеказахского съезда об Алаш-Орде\n1954 — Начало массового освоения целины",
+      "kk": "1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі\n1954 — Тың игерудің жаппай басталуы",
+      "en": "1917 — Decision on Alash Orda by the Second All-Kazakh Congress\n1954 — Start of the mass Virgin Lands campaign"
+    }
+  },
+  {
+    "id": "practice-history-time0-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "1959 — Выступления рабочих в Темиртау\nЛет до события: 40. Какое событие пропущено?",
+      "kk": "1959 — Теміртаудағы жұмысшылар толқуы\nОқиғаға дейінгі жыл саны: 40. Қай оқиға түсіп қалған?",
+      "en": "1959 — Workers’ unrest in Temirtau\nYears before the event: 40. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Восстание после июньского указа о тыловых работах",
+        "kk": "Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+        "en": "Revolt after the June decree on rear labour"
+      },
+      {
+        "ru": "Расшифровка древнетюркского письма Вильгельмом Томсеном",
+        "kk": "Вильгельм Томсеннің көне түркі жазуын оқуы",
+        "en": "Vilhelm Thomsen’s decipherment of the Old Turkic script"
+      },
+      {
+        "ru": "Учреждение Казревкома",
+        "kk": "Қазревкомның құрылуы",
+        "en": "Establishment of Kazrevkom"
+      },
+      {
+        "ru": "Выход первого номера газеты «Қазақ»",
+        "kk": "«Қазақ» газетінің алғашқы санының шығуы",
+        "en": "First issue of the newspaper Qazaq"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1919 — Учреждение Казревкома\n1959 — Выступления рабочих в Темиртау",
+      "kk": "1919 — Қазревкомның құрылуы\n1959 — Теміртаудағы жұмысшылар толқуы",
+      "en": "1919 — Establishment of Kazrevkom\n1959 — Workers’ unrest in Temirtau"
+    }
+  }
+]

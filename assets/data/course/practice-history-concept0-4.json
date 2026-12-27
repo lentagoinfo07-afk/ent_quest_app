@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept0-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Жайлау\n2. Кыстау\n3. Орошение\nA. летнее пастбище скотоводов\nB. подведение воды к полям по каналам\nC. защищённое место зимовки",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Жайлау\n2. Қыстау\n3. Суару\nA. малшылардың жазғы жайылымы\nB. егістікке арнамен су жеткізу\nC. қыста паналайтын ықтасын мекен",
+      "en": "Match the two lists.\n1. Jailau\n2. Qystau\n3. Irrigation\nA. summer pasture\nB. supplying fields with water through channels\nC. sheltered winter quarters"
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Жайлау — летнее пастбище скотоводов\nКыстау — защищённое место зимовки\nОрошение — подведение воды к полям по каналам",
+      "kk": "Жайлау — малшылардың жазғы жайылымы\nҚыстау — қыста паналайтын ықтасын мекен\nСуару — егістікке арнамен су жеткізу",
+      "en": "Jailau — summer pasture\nQystau — sheltered winter quarters\nIrrigation — supplying fields with water through channels"
+    }
+  },
+  {
+    "id": "practice-history-concept0-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Кыстау\n2. Собирательство\n3. Караван\nA. защищённое место зимовки\nB. сбор дикорастущих плодов\nC. группа путников с вьючными животными",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Қыстау\n2. Терімшілік\n3. Керуен\nA. қыста паналайтын ықтасын мекен\nB. жабайы жемістерді жинау\nC. жүк артқан көліктері бар жолаушылар тобы",
+      "en": "Match the two lists.\n1. Qystau\n2. Gathering\n3. Caravan\nA. sheltered winter quarters\nB. collecting wild fruit\nC. group of travellers with pack animals"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Кыстау — защищённое место зимовки\nСобирательство — сбор дикорастущих плодов\nКараван — группа путников с вьючными животными",
+      "kk": "Қыстау — қыста паналайтын ықтасын мекен\nТерімшілік — жабайы жемістерді жинау\nКеруен — жүк артқан көліктері бар жолаушылар тобы",
+      "en": "Qystau — sheltered winter quarters\nGathering — collecting wild fruit\nCaravan — group of travellers with pack animals"
+    }
+  },
+  {
+    "id": "practice-history-concept0-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Собирательство\n2. Орошение\n3. Жайлау\nA. летнее пастбище скотоводов\nB. подведение воды к полям по каналам\nC. сбор дикорастущих плодов",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Терімшілік\n2. Суару\n3. Жайлау\nA. малшылардың жазғы жайылымы\nB. егістікке арнамен су жеткізу\nC. жабайы жемістерді жинау",
+      "en": "Match the two lists.\n1. Gathering\n2. Irrigation\n3. Jailau\nA. summer pasture\nB. supplying fields with water through channels\nC. collecting wild fruit"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Собирательство — сбор дикорастущих плодов\nОрошение — подведение воды к полям по каналам\nЖайлау — летнее пастбище скотоводов",
+      "kk": "Терімшілік — жабайы жемістерді жинау\nСуару — егістікке арнамен су жеткізу\nЖайлау — малшылардың жазғы жайылымы",
+      "en": "Gathering — collecting wild fruit\nIrrigation — supplying fields with water through channels\nJailau — summer pasture"
+    }
+  },
+  {
+    "id": "practice-history-concept0-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Орошение\n2. Караван\n3. Кыстау\nA. подведение воды к полям по каналам\nB. защищённое место зимовки\nC. группа путников с вьючными животными",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Суару\n2. Керуен\n3. Қыстау\nA. егістікке арнамен су жеткізу\nB. қыста паналайтын ықтасын мекен\nC. жүк артқан көліктері бар жолаушылар тобы",
+      "en": "Match the two lists.\n1. Irrigation\n2. Caravan\n3. Qystau\nA. supplying fields with water through channels\nB. sheltered winter quarters\nC. group of travellers with pack animals"
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Орошение — подведение воды к полям по каналам\nКараван — группа путников с вьючными животными\nКыстау — защищённое место зимовки",
+      "kk": "Суару — егістікке арнамен су жеткізу\nКеруен — жүк артқан көліктері бар жолаушылар тобы\nҚыстау — қыста паналайтын ықтасын мекен",
+      "en": "Irrigation — supplying fields with water through channels\nCaravan — group of travellers with pack animals\nQystau — sheltered winter quarters"
+    }
+  },
+  {
+    "id": "practice-history-concept0-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Караван\n2. Жайлау\n3. Собирательство\nA. группа путников с вьючными животными\nB. летнее пастбище скотоводов\nC. сбор дикорастущих плодов",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Керуен\n2. Жайлау\n3. Терімшілік\nA. жүк артқан көліктері бар жолаушылар тобы\nB. малшылардың жазғы жайылымы\nC. жабайы жемістерді жинау",
+      "en": "Match the two lists.\n1. Caravan\n2. Jailau\n3. Gathering\nA. group of travellers with pack animals\nB. summer pasture\nC. collecting wild fruit"
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Караван — группа путников с вьючными животными\nЖайлау — летнее пастбище скотоводов\nСобирательство — сбор дикорастущих плодов",
+      "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы\nЖайлау — малшылардың жазғы жайылымы\nТерімшілік — жабайы жемістерді жинау",
+      "en": "Caravan — group of travellers with pack animals\nJailau — summer pasture\nGathering — collecting wild fruit"
+    }
+  }
+]

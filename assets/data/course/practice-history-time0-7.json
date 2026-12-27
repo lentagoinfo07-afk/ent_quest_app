@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time0-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "1978 — Принятие последней Конституции Казахской ССР\nЛет до события: 58. Какое событие пропущено?",
+      "kk": "1978 — Қазақ КСР-інің соңғы Конституциясының қабылдануы\nОқиғаға дейінгі жыл саны: 58. Қай оқиға түсіп қалған?",
+      "en": "1978 — Adoption of the final constitution of the Kazakh SSR\nYears before the event: 58. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Декрет об образовании автономии со столицей в Оренбурге",
+        "kk": "Астанасы Орынбор болған автономияны құру туралы декрет",
+        "en": "Decree establishing the autonomous republic centred in Orenburg"
+      },
+      {
+        "ru": "Перенос республиканской столицы из Оренбурга в Кызылорду",
+        "kk": "Республика астанасының Орынбордан Қызылордаға көшуі",
+        "en": "Transfer of the capital from Orenburg to Kyzylorda"
+      },
+      {
+        "ru": "Открытие первого высшего учебного заведения в Алма-Ате",
+        "kk": "Алматыда алғашқы жоғары оқу орнының ашылуы",
+        "en": "Opening of the first higher education institution in Alma-Ata"
+      },
+      {
+        "ru": "Открытие казахского национального театра в Кызылорде",
+        "kk": "Қызылордада қазақ ұлттық театрының ашылуы",
+        "en": "Opening of the Kazakh national theatre in Kyzylorda"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1920 — Декрет об образовании автономии со столицей в Оренбурге\n1978 — Принятие последней Конституции Казахской ССР",
+      "kk": "1920 — Астанасы Орынбор болған автономияны құру туралы декрет\n1978 — Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+      "en": "1920 — Decree establishing the autonomous republic centred in Orenburg\n1978 — Adoption of the final constitution of the Kazakh SSR"
+    }
+  },
+  {
+    "id": "practice-history-time0-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "1979 — Выступления в Целинограде против проекта немецкой автономии\nЛет до события: 54. Какое событие пропущено?",
+      "kk": "1979 — Целиноградтағы неміс автономиясы жобасына қарсылық\nОқиғаға дейінгі жыл саны: 54. Қай оқиға түсіп қалған?",
+      "en": "1979 — Protests in Tselinograd against proposed German autonomy\nYears before the event: 54. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Перенос республиканской столицы из Оренбурга в Кызылорду",
+        "kk": "Республика астанасының Орынбордан Қызылордаға көшуі",
+        "en": "Transfer of the capital from Orenburg to Kyzylorda"
+      },
+      {
+        "ru": "Открытие казахского национального театра в Кызылорде",
+        "kk": "Қызылордада қазақ ұлттық театрының ашылуы",
+        "en": "Opening of the Kazakh national theatre in Kyzylorda"
+      },
+      {
+        "ru": "Перенос столицы из Кызылорды в Алма-Ату",
+        "kk": "Астананың Қызылордадан Алматыға көшуі",
+        "en": "Transfer of the capital from Kyzylorda to Alma-Ata"
+      },
+      {
+        "ru": "Открытие первого высшего учебного заведения в Алма-Ате",
+        "kk": "Алматыда алғашқы жоғары оқу орнының ашылуы",
+        "en": "Opening of the first higher education institution in Alma-Ata"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1925 — Перенос республиканской столицы из Оренбурга в Кызылорду\n1979 — Выступления в Целинограде против проекта немецкой автономии",
+      "kk": "1925 — Республика астанасының Орынбордан Қызылордаға көшуі\n1979 — Целиноградтағы неміс автономиясы жобасына қарсылық",
+      "en": "1925 — Transfer of the capital from Orenburg to Kyzylorda\n1979 — Protests in Tselinograd against proposed German autonomy"
+    }
+  },
+  {
+    "id": "practice-history-time0-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "1986 — Декабрьские выступления молодёжи в Алма-Ате\nЛет до события: 60. Какое событие пропущено?",
+      "kk": "1986 — Алматыдағы жастардың Желтоқсан көтерілісі\nОқиғаға дейінгі жыл саны: 60. Қай оқиға түсіп қалған?",
+      "en": "1986 — December youth protests in Alma-Ata\nYears before the event: 60. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Открытие казахского национального театра в Кызылорде",
+        "kk": "Қызылордада қазақ ұлттық театрының ашылуы",
+        "en": "Opening of the Kazakh national theatre in Kyzylorda"
+      },
+      {
+        "ru": "Открытие первого высшего учебного заведения в Алма-Ате",
+        "kk": "Алматыда алғашқы жоғары оқу орнының ашылуы",
+        "en": "Opening of the first higher education institution in Alma-Ata"
+      },
+      {
+        "ru": "Декрет об образовании автономии со столицей в Оренбурге",
+        "kk": "Астанасы Орынбор болған автономияны құру туралы декрет",
+        "en": "Decree establishing the autonomous republic centred in Orenburg"
+      },
+      {
+        "ru": "Перенос столицы из Кызылорды в Алма-Ату",
+        "kk": "Астананың Қызылордадан Алматыға көшуі",
+        "en": "Transfer of the capital from Kyzylorda to Alma-Ata"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1926 — Открытие казахского национального театра в Кызылорде\n1986 — Декабрьские выступления молодёжи в Алма-Ате",
+      "kk": "1926 — Қызылордада қазақ ұлттық театрының ашылуы\n1986 — Алматыдағы жастардың Желтоқсан көтерілісі",
+      "en": "1926 — Opening of the Kazakh national theatre in Kyzylorda\n1986 — December youth protests in Alma-Ata"
+    }
+  },
+  {
+    "id": "practice-history-time0-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "1989 — Признание казахского языка государственным по закону о языках Казахской ССР\nЛет до события: 61. Какое событие пропущено?",
+      "kk": "1989 — Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі\nОқиғаға дейінгі жыл саны: 61. Қай оқиға түсіп қалған?",
+      "en": "1989 — Recognition of Kazakh as the state language under the Kazakh SSR language law\nYears before the event: 61. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Перенос столицы из Кызылорды в Алма-Ату",
+        "kk": "Астананың Қызылордадан Алматыға көшуі",
+        "en": "Transfer of the capital from Kyzylorda to Alma-Ata"
+      },
+      {
+        "ru": "Открытие первого высшего учебного заведения в Алма-Ате",
+        "kk": "Алматыда алғашқы жоғары оқу орнының ашылуы",
+        "en": "Opening of the first higher education institution in Alma-Ata"
+      },
+      {
+        "ru": "Перенос республиканской столицы из Оренбурга в Кызылорду",
+        "kk": "Республика астанасының Орынбордан Қызылордаға көшуі",
+        "en": "Transfer of the capital from Orenburg to Kyzylorda"
+      },
+      {
+        "ru": "Декрет об образовании автономии со столицей в Оренбурге",
+        "kk": "Астанасы Орынбор болған автономияны құру туралы декрет",
+        "en": "Decree establishing the autonomous republic centred in Orenburg"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1928 — Открытие первого высшего учебного заведения в Алма-Ате\n1989 — Признание казахского языка государственным по закону о языках Казахской ССР",
+      "kk": "1928 — Алматыда алғашқы жоғары оқу орнының ашылуы\n1989 — Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+      "en": "1928 — Opening of the first higher education institution in Alma-Ata\n1989 — Recognition of Kazakh as the state language under the Kazakh SSR language law"
+    }
+  },
+  {
+    "id": "practice-history-time0-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "1992 — Первый Всемирный курултай казахов в Алматы\nЛет до события: 63. Какое событие пропущено?",
+      "kk": "1992 — Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі\nОқиғаға дейінгі жыл саны: 63. Қай оқиға түсіп қалған?",
+      "en": "1992 — First World Congress of Kazakhs in Almaty\nYears before the event: 63. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Открытие казахского национального театра в Кызылорде",
+        "kk": "Қызылордада қазақ ұлттық театрының ашылуы",
+        "en": "Opening of the Kazakh national theatre in Kyzylorda"
+      },
+      {
+        "ru": "Перенос столицы из Кызылорды в Алма-Ату",
+        "kk": "Астананың Қызылордадан Алматыға көшуі",
+        "en": "Transfer of the capital from Kyzylorda to Alma-Ata"
+      },
+      {
+        "ru": "Декрет об образовании автономии со столицей в Оренбурге",
+        "kk": "Астанасы Орынбор болған автономияны құру туралы декрет",
+        "en": "Decree establishing the autonomous republic centred in Orenburg"
+      },
+      {
+        "ru": "Перенос республиканской столицы из Оренбурга в Кызылорду",
+        "kk": "Республика астанасының Орынбордан Қызылордаға көшуі",
+        "en": "Transfer of the capital from Orenburg to Kyzylorda"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1929 — Перенос столицы из Кызылорды в Алма-Ату\n1992 — Первый Всемирный курултай казахов в Алматы",
+      "kk": "1929 — Астананың Қызылордадан Алматыға көшуі\n1992 — Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+      "en": "1929 — Transfer of the capital from Kyzylorda to Alma-Ata\n1992 — First World Congress of Kazakhs in Almaty"
+    }
+  }
+]

@@ -46,8 +46,28 @@ class _AdminAppState extends State<AdminApp> {
         debugShowCheckedModeBanner: false,
         theme: buildQadamTheme(Brightness.light).copyWith(
           scaffoldBackgroundColor: const Color(0xfff3f6f5),
+          filledButtonTheme: FilledButtonThemeData(
+            style: FilledButton.styleFrom(
+              backgroundColor: const Color(0xff086951),
+              foregroundColor: Colors.white,
+              minimumSize: const Size(40, 44),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(12),
+              ),
+            ),
+          ),
           inputDecorationTheme: const InputDecorationTheme(
             filled: true,
+            isDense: true,
+            contentPadding: EdgeInsets.symmetric(vertical: 16, horizontal: 14),
+            enabledBorder: OutlineInputBorder(
+              borderRadius: BorderRadius.all(Radius.circular(12)),
+              borderSide: BorderSide(color: Color(0xffdbe5df)),
+            ),
+            focusedBorder: OutlineInputBorder(
+              borderRadius: BorderRadius.all(Radius.circular(12)),
+              borderSide: BorderSide(color: Color(0xff086951), width: 1.5),
+            ),
             fillColor: Colors.white,
             border: OutlineInputBorder(
               borderRadius: BorderRadius.all(Radius.circular(14)),

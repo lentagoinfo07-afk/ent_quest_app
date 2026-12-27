@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-6-3-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Школьная теплица · студия». Кто покажет изменения?",
+      "kk": "«Хабарландыру · Мектеп жылыжайы · студия». Өзгерістерді кім көрсетеді?",
+      "en": "«Notice · School greenhouse · studio». Who will present the changes?"
+    },
+    "options": [
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "После вступления изменения покажет Тимур.",
+      "kk": "Кіріспеден кейін өзгерістерді Тимур көрсетеді.",
+      "en": "Timur presents the changes after the opening."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Школьная теплица · студия",
+        "kk": "Хабарландыру · Мектеп жылыжайы · студия",
+        "en": "Notice · School greenhouse · studio"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Школьная теплица». В старой программе остались две строки: «малый зал» и «11:00». Пожалуйста, зачеркните их. Теперь место встречи — внутренний двор. Двери откроются в 10:00, а обсуждение начнётся в 12:00. Сначала выступит Мира. Затем Тимур покажет, как изменился проект. Лаура запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Мектеп жылыжайы» жобасының ашық кездесуі өтеді. Ескі бағдарламада «кіші зал» және «11:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — ішкі аула. Есіктің ашылу уақыты — 10:00, ал талқылаудың басталуы — 12:00. Алдымен Мира сөз сөйлейді. Содан кейін Тимур жобаның қалай өзгергенін көрсетеді. Лаура залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “School greenhouse” takes place on Saturday. The old programme still says “small hall” and “11:00”. Please cross out both lines. The new meeting place is the courtyard. Doors open at 10:00 and discussion starts at 12:00. First Mira will speak. Then Timur will show how the project changed. Laura will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-6-3-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Школьная теплица · студия». Где состоится встреча?",
+      "kk": "«Хабарландыру · Мектеп жылыжайы · студия». Кездесу қайда өтеді?",
+      "en": "«Notice · School greenhouse · studio». Where will the meeting take place?"
+    },
+    "options": [
+      {
+        "ru": "внутренний двор",
+        "kk": "ішкі аула",
+        "en": "courtyard"
+      },
+      {
+        "ru": "медиатека",
+        "kk": "медиатека",
+        "en": "media library"
+      },
+      {
+        "ru": "студия",
+        "kk": "студия",
+        "en": "studio"
+      },
+      {
+        "ru": "малый зал",
+        "kk": "кіші зал",
+        "en": "small hall"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В исправленной программе указано новое место — внутренний двор.",
+      "kk": "Түзетілген бағдарламадағы орын — ішкі аула.",
+      "en": "The revised venue is the courtyard."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Школьная теплица · студия",
+        "kk": "Хабарландыру · Мектеп жылыжайы · студия",
+        "en": "Notice · School greenhouse · studio"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Школьная теплица». В старой программе остались две строки: «малый зал» и «11:00». Пожалуйста, зачеркните их. Теперь место встречи — внутренний двор. Двери откроются в 10:00, а обсуждение начнётся в 12:00. Сначала выступит Мира. Затем Тимур покажет, как изменился проект. Лаура запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Мектеп жылыжайы» жобасының ашық кездесуі өтеді. Ескі бағдарламада «кіші зал» және «11:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — ішкі аула. Есіктің ашылу уақыты — 10:00, ал талқылаудың басталуы — 12:00. Алдымен Мира сөз сөйлейді. Содан кейін Тимур жобаның қалай өзгергенін көрсетеді. Лаура залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “School greenhouse” takes place on Saturday. The old programme still says “small hall” and “11:00”. Please cross out both lines. The new meeting place is the courtyard. Doors open at 10:00 and discussion starts at 12:00. First Mira will speak. Then Timur will show how the project changed. Laura will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-6-3-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экспедиция в Сарыарке». Какой фрагмент теперь звучит первым?",
+      "kk": "«Сарыарқа экспедициясы». Енді қай үзінді бірінші естіледі?",
+      "en": "«Saryarka expedition». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Публикация",
+        "kk": "Жариялау",
+        "en": "Publication"
+      },
+      {
+        "ru": "Разведка",
+        "kk": "Барлау",
+        "en": "Survey"
+      },
+      {
+        "ru": "Раскопки",
+        "kk": "Қазба",
+        "en": "Excavation"
+      },
+      {
+        "ru": "Сопоставление",
+        "kk": "Салыстыру",
+        "en": "Comparison"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первоначальный выбор «Сопоставление» заменили на «Разведка».",
+      "kk": "Алғашқы «Салыстыру» жазбасын «Барлау» алмастырды.",
+      "en": "The initial choice “Comparison” was replaced by “Survey”."
+    },
+    "context": {
+      "title": {
+        "kk": "Сарыарқа экспедициясы",
+        "ru": "Экспедиция в Сарыарке",
+        "en": "Saryarka expedition"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Разведка». Раньше первой шла запись «Сопоставление».\nРазведка — Группа обследовала местность и нанесла памятник на карту.\nРаскопки — Слои раскрыли, находки сняли на месте.\nСопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\nПубликация — Выводы и чертежи вошли в статью.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Барлау» жазбасы ашады. Бұрын алдымен «Салыстыру» берілетін.\nБарлау — Топ жер бетін қарап, ескерткішті картаға түсірді.\nҚазба — Қабаттарды ашып, заттарды орнында суретке түсірді.\nСалыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\nЖариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Survey” will open the programme. Originally “Comparison” came first.\nSurvey — The team mapped the site.\nExcavation — Layers were exposed and photographed.\nComparison — Patterns were compared with Begazy-Dandybai examples.\nPublication — Findings and drawings appeared in a paper.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-6-3-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экспедиция в Сарыарке». Какой фрагмент относится к записи «Публикация»?",
+      "kk": "«Сарыарқа экспедициясы». «Жариялау» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Saryarka expedition». Which detail belongs to “Publication”?"
+    },
+    "options": [
+      {
+        "ru": "Группа обследовала местность и нанесла памятник на карту.",
+        "kk": "Топ жер бетін қарап, ескерткішті картаға түсірді.",
+        "en": "The team mapped the site."
+      },
+      {
+        "ru": "Выводы и чертежи вошли в статью.",
+        "kk": "Зерттеу нәтижесі мен сызбалар мақалада берілді.",
+        "en": "Findings and drawings appeared in a paper."
+      },
+      {
+        "ru": "Слои раскрыли, находки сняли на месте.",
+        "kk": "Қабаттарды ашып, заттарды орнында суретке түсірді.",
+        "en": "Layers were exposed and photographed."
+      },
+      {
+        "ru": "Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.",
+        "kk": "Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.",
+        "en": "Patterns were compared with Begazy-Dandybai examples."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Публикация — Выводы и чертежи вошли в статью.",
+      "kk": "Жариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.",
+      "en": "Publication — Findings and drawings appeared in a paper."
+    },
+    "context": {
+      "title": {
+        "kk": "Сарыарқа экспедициясы",
+        "ru": "Экспедиция в Сарыарке",
+        "en": "Saryarka expedition"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Разведка». Раньше первой шла запись «Сопоставление».\nРазведка — Группа обследовала местность и нанесла памятник на карту.\nРаскопки — Слои раскрыли, находки сняли на месте.\nСопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\nПубликация — Выводы и чертежи вошли в статью.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Барлау» жазбасы ашады. Бұрын алдымен «Салыстыру» берілетін.\nБарлау — Топ жер бетін қарап, ескерткішті картаға түсірді.\nҚазба — Қабаттарды ашып, заттарды орнында суретке түсірді.\nСалыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\nЖариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Survey” will open the programme. Originally “Comparison” came first.\nSurvey — The team mapped the site.\nExcavation — Layers were exposed and photographed.\nComparison — Patterns were compared with Begazy-Dandybai examples.\nPublication — Findings and drawings appeared in a paper.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-6-3-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экспедиция в Сарыарке». Где можно найти все записи вместе?",
+      "kk": "«Сарыарқа экспедициясы». Барлық жазбаны бірге қайдан табуға болады?",
+      "en": "«Saryarka expedition». Where can all the entries be found together?"
+    },
+    "options": [
+      {
+        "ru": "В указателе имён",
+        "kk": "Есімдер көрсеткішінде",
+        "en": "In the name index"
+      },
+      {
+        "ru": "В сноске",
+        "kk": "Сілтемеде",
+        "en": "In a footnote"
+      },
+      {
+        "ru": "В приложении",
+        "kk": "Қосымшада",
+        "en": "In the appendix"
+      },
+      {
+        "ru": "В заголовке",
+        "kk": "Тақырыпта",
+        "en": "In the heading"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В конце текста дано место полного списка.",
+      "kk": "Толық тізімнің орны мәтін соңында көрсетілген.",
+      "en": "The final paragraph identifies the appendix."
+    },
+    "context": {
+      "title": {
+        "kk": "Сарыарқа экспедициясы",
+        "ru": "Экспедиция в Сарыарке",
+        "en": "Saryarka expedition"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Разведка». Раньше первой шла запись «Сопоставление».\nРазведка — Группа обследовала местность и нанесла памятник на карту.\nРаскопки — Слои раскрыли, находки сняли на месте.\nСопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\nПубликация — Выводы и чертежи вошли в статью.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Барлау» жазбасы ашады. Бұрын алдымен «Салыстыру» берілетін.\nБарлау — Топ жер бетін қарап, ескерткішті картаға түсірді.\nҚазба — Қабаттарды ашып, заттарды орнында суретке түсірді.\nСалыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\nЖариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Survey” will open the programme. Originally “Comparison” came first.\nSurvey — The team mapped the site.\nExcavation — Layers were exposed and photographed.\nComparison — Patterns were compared with Begazy-Dandybai examples.\nPublication — Findings and drawings appeared in a paper.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

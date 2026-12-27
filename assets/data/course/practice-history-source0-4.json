@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source0-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия\nК какой позиции относится описание?\nМастер выбрал камень без трещин.",
+      "kk": "Тастан құрал жасау\nСипаттама қай атауға сәйкес келеді?\nШебер жарықшағы жоқ тас таңдады.",
+      "en": "Stone toolmaking\nWhich entry fits the description?\nThe maker chose an uncracked stone."
+    },
+    "options": [
+      {
+        "ru": "Сырьё",
+        "kk": "Шикізат",
+        "en": "Raw material"
+      },
+      {
+        "ru": "Отщеп",
+        "kk": "Жаңқа",
+        "en": "Flake"
+      },
+      {
+        "ru": "Отбойник",
+        "kk": "Соққыш",
+        "en": "Hammerstone"
+      },
+      {
+        "ru": "След использования",
+        "kk": "Жұмыс ізі",
+        "en": "Use wear"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сырьё — Мастер выбрал камень без трещин.",
+      "kk": "Шикізат — Шебер жарықшағы жоқ тас таңдады.",
+      "en": "Raw material — The maker chose an uncracked stone."
+    }
+  },
+  {
+    "id": "practice-history-source0-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия\nК какой позиции относится описание?\nДругим камнем ударили по краю ядра.",
+      "kk": "Тастан құрал жасау\nСипаттама қай атауға сәйкес келеді?\nЕкінші таспен өзектің шетін ұрды.",
+      "en": "Stone toolmaking\nWhich entry fits the description?\nAnother stone struck the core edge."
+    },
+    "options": [
+      {
+        "ru": "Отбойник",
+        "kk": "Соққыш",
+        "en": "Hammerstone"
+      },
+      {
+        "ru": "След использования",
+        "kk": "Жұмыс ізі",
+        "en": "Use wear"
+      },
+      {
+        "ru": "Отщеп",
+        "kk": "Жаңқа",
+        "en": "Flake"
+      },
+      {
+        "ru": "Сырьё",
+        "kk": "Шикізат",
+        "en": "Raw material"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Отбойник — Другим камнем ударили по краю ядра.",
+      "kk": "Соққыш — Екінші таспен өзектің шетін ұрды.",
+      "en": "Hammerstone — Another stone struck the core edge."
+    }
+  },
+  {
+    "id": "practice-history-source0-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия\nК какой позиции относится описание?\nОтделившаяся часть имела острый край.",
+      "kk": "Тастан құрал жасау\nСипаттама қай атауға сәйкес келеді?\nБөлінген бөліктің қыры өткір болды.",
+      "en": "Stone toolmaking\nWhich entry fits the description?\nThe detached piece had a sharp edge."
+    },
+    "options": [
+      {
+        "ru": "Отщеп",
+        "kk": "Жаңқа",
+        "en": "Flake"
+      },
+      {
+        "ru": "Сырьё",
+        "kk": "Шикізат",
+        "en": "Raw material"
+      },
+      {
+        "ru": "След использования",
+        "kk": "Жұмыс ізі",
+        "en": "Use wear"
+      },
+      {
+        "ru": "Отбойник",
+        "kk": "Соққыш",
+        "en": "Hammerstone"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Отщеп — Отделившаяся часть имела острый край.",
+      "kk": "Жаңқа — Бөлінген бөліктің қыры өткір болды.",
+      "en": "Flake — The detached piece had a sharp edge."
+    }
+  },
+  {
+    "id": "practice-history-source0-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия\nК какой позиции относится описание?\nПосле скобления шкуры на лезвии заметили сколы.",
+      "kk": "Тастан құрал жасау\nСипаттама қай атауға сәйкес келеді?\nТеріні қырған соң жүзінде ұсақ зақым байқалды.",
+      "en": "Stone toolmaking\nWhich entry fits the description?\nScraping hide left tiny chips."
+    },
+    "options": [
+      {
+        "ru": "Отбойник",
+        "kk": "Соққыш",
+        "en": "Hammerstone"
+      },
+      {
+        "ru": "След использования",
+        "kk": "Жұмыс ізі",
+        "en": "Use wear"
+      },
+      {
+        "ru": "Сырьё",
+        "kk": "Шикізат",
+        "en": "Raw material"
+      },
+      {
+        "ru": "Отщеп",
+        "kk": "Жаңқа",
+        "en": "Flake"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "След использования — После скобления шкуры на лезвии заметили сколы.",
+      "kk": "Жұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.",
+      "en": "Use wear — Scraping hide left tiny chips."
+    }
+  },
+  {
+    "id": "practice-history-source0-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия\nУстановите соответствие.\n1. Сырьё\n2. Отщеп\n3. Отбойник\nA. Отделившаяся часть имела острый край.\nB. Мастер выбрал камень без трещин.\nC. Другим камнем ударили по краю ядра.",
+      "kk": "Тастан құрал жасау\nСәйкестікті анықтаңыз.\n1. Шикізат\n2. Жаңқа\n3. Соққыш\nA. Бөлінген бөліктің қыры өткір болды.\nB. Шебер жарықшағы жоқ тас таңдады.\nC. Екінші таспен өзектің шетін ұрды.",
+      "en": "Stone toolmaking\nMatch the two lists.\n1. Raw material\n2. Flake\n3. Hammerstone\nA. The detached piece had a sharp edge.\nB. The maker chose an uncracked stone.\nC. Another stone struck the core edge."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Сырьё — Мастер выбрал камень без трещин.\nОтбойник — Другим камнем ударили по краю ядра.\nОтщеп — Отделившаяся часть имела острый край.",
+      "kk": "Шикізат — Шебер жарықшағы жоқ тас таңдады.\nСоққыш — Екінші таспен өзектің шетін ұрды.\nЖаңқа — Бөлінген бөліктің қыры өткір болды.",
+      "en": "Raw material — The maker chose an uncracked stone.\nHammerstone — Another stone struck the core edge.\nFlake — The detached piece had a sharp edge."
+    }
+  },
+  {
+    "id": "practice-history-source0-4-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия\nУстановите соответствие.\n1. Отбойник\n2. След использования\n3. Отщеп\nA. Другим камнем ударили по краю ядра.\nB. Отделившаяся часть имела острый край.\nC. После скобления шкуры на лезвии заметили сколы.",
+      "kk": "Тастан құрал жасау\nСәйкестікті анықтаңыз.\n1. Соққыш\n2. Жұмыс ізі\n3. Жаңқа\nA. Екінші таспен өзектің шетін ұрды.\nB. Бөлінген бөліктің қыры өткір болды.\nC. Теріні қырған соң жүзінде ұсақ зақым байқалды.",
+      "en": "Stone toolmaking\nMatch the two lists.\n1. Hammerstone\n2. Use wear\n3. Flake\nA. Another stone struck the core edge.\nB. The detached piece had a sharp edge.\nC. Scraping hide left tiny chips."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Отбойник — Другим камнем ударили по краю ядра.\nОтщеп — Отделившаяся часть имела острый край.\nСлед использования — После скобления шкуры на лезвии заметили сколы.",
+      "kk": "Соққыш — Екінші таспен өзектің шетін ұрды.\nЖаңқа — Бөлінген бөліктің қыры өткір болды.\nЖұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.",
+      "en": "Hammerstone — Another stone struck the core edge.\nFlake — The detached piece had a sharp edge.\nUse wear — Scraping hide left tiny chips."
+    }
+  },
+  {
+    "id": "practice-history-source0-4-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия\nУстановите соответствие.\n1. Отщеп\n2. Сырьё\n3. След использования\nA. Отделившаяся часть имела острый край.\nB. Мастер выбрал камень без трещин.\nC. После скобления шкуры на лезвии заметили сколы.",
+      "kk": "Тастан құрал жасау\nСәйкестікті анықтаңыз.\n1. Жаңқа\n2. Шикізат\n3. Жұмыс ізі\nA. Бөлінген бөліктің қыры өткір болды.\nB. Шебер жарықшағы жоқ тас таңдады.\nC. Теріні қырған соң жүзінде ұсақ зақым байқалды.",
+      "en": "Stone toolmaking\nMatch the two lists.\n1. Flake\n2. Raw material\n3. Use wear\nA. The detached piece had a sharp edge.\nB. The maker chose an uncracked stone.\nC. Scraping hide left tiny chips."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Отщеп — Отделившаяся часть имела острый край.\nСлед использования — После скобления шкуры на лезвии заметили сколы.\nСырьё — Мастер выбрал камень без трещин.",
+      "kk": "Жаңқа — Бөлінген бөліктің қыры өткір болды.\nЖұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.\nШикізат — Шебер жарықшағы жоқ тас таңдады.",
+      "en": "Flake — The detached piece had a sharp edge.\nUse wear — Scraping hide left tiny chips.\nRaw material — The maker chose an uncracked stone."
+    }
+  },
+  {
+    "id": "practice-history-source0-4-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия\nУстановите соответствие.\n1. След использования\n2. Отбойник\n3. Сырьё\nA. Мастер выбрал камень без трещин.\nB. После скобления шкуры на лезвии заметили сколы.\nC. Другим камнем ударили по краю ядра.",
+      "kk": "Тастан құрал жасау\nСәйкестікті анықтаңыз.\n1. Жұмыс ізі\n2. Соққыш\n3. Шикізат\nA. Шебер жарықшағы жоқ тас таңдады.\nB. Теріні қырған соң жүзінде ұсақ зақым байқалды.\nC. Екінші таспен өзектің шетін ұрды.",
+      "en": "Stone toolmaking\nMatch the two lists.\n1. Use wear\n2. Hammerstone\n3. Raw material\nA. The maker chose an uncracked stone.\nB. Scraping hide left tiny chips.\nC. Another stone struck the core edge."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "След использования — После скобления шкуры на лезвии заметили сколы.\nСырьё — Мастер выбрал камень без трещин.\nОтбойник — Другим камнем ударили по краю ядра.",
+      "kk": "Жұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.\nШикізат — Шебер жарықшағы жоқ тас таңдады.\nСоққыш — Екінші таспен өзектің шетін ұрды.",
+      "en": "Use wear — Scraping hide left tiny chips.\nRaw material — The maker chose an uncracked stone.\nHammerstone — Another stone struck the core edge."
+    }
+  },
+  {
+    "id": "practice-history-source0-4-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия\nВ какой строке нарушено соответствие?\n1. Отбойник — Другим камнем ударили по краю ядра.\n2. Отщеп — Отделившаяся часть имела острый край.\n3. След использования — После скобления шкуры на лезвии заметили сколы.\n4. Сырьё — Отделившаяся часть имела острый край.",
+      "kk": "Тастан құрал жасау\nҚай жолдағы сәйкестік қате?\n1. Соққыш — Екінші таспен өзектің шетін ұрды.\n2. Жаңқа — Бөлінген бөліктің қыры өткір болды.\n3. Жұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.\n4. Шикізат — Бөлінген бөліктің қыры өткір болды.",
+      "en": "Stone toolmaking\nWhich entry is mismatched?\n1. Hammerstone — Another stone struck the core edge.\n2. Flake — The detached piece had a sharp edge.\n3. Use wear — Scraping hide left tiny chips.\n4. Raw material — The detached piece had a sharp edge."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Сырьё — Мастер выбрал камень без трещин.\nОтщеп — Отделившаяся часть имела острый край.",
+      "kk": "Шикізат — Шебер жарықшағы жоқ тас таңдады.\nЖаңқа — Бөлінген бөліктің қыры өткір болды.",
+      "en": "Raw material — The maker chose an uncracked stone.\nFlake — The detached piece had a sharp edge."
+    }
+  },
+  {
+    "id": "practice-history-source0-4-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия\nВ какой строке нарушено соответствие?\n1. Сырьё — Мастер выбрал камень без трещин.\n2. След использования — После скобления шкуры на лезвии заметили сколы.\n3. Отбойник — После скобления шкуры на лезвии заметили сколы.\n4. Отщеп — Отделившаяся часть имела острый край.",
+      "kk": "Тастан құрал жасау\nҚай жолдағы сәйкестік қате?\n1. Шикізат — Шебер жарықшағы жоқ тас таңдады.\n2. Жұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.\n3. Соққыш — Теріні қырған соң жүзінде ұсақ зақым байқалды.\n4. Жаңқа — Бөлінген бөліктің қыры өткір болды.",
+      "en": "Stone toolmaking\nWhich entry is mismatched?\n1. Raw material — The maker chose an uncracked stone.\n2. Use wear — Scraping hide left tiny chips.\n3. Hammerstone — Scraping hide left tiny chips.\n4. Flake — The detached piece had a sharp edge."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Отбойник — Другим камнем ударили по краю ядра.\nСлед использования — После скобления шкуры на лезвии заметили сколы.",
+      "kk": "Соққыш — Екінші таспен өзектің шетін ұрды.\nЖұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.",
+      "en": "Hammerstone — Another stone struck the core edge.\nUse wear — Scraping hide left tiny chips."
+    }
+  },
+  {
+    "id": "practice-history-source0-4-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия\nВ какой строке нарушено соответствие?\n1. Отщеп — Мастер выбрал камень без трещин.\n2. Отбойник — Другим камнем ударили по краю ядра.\n3. След использования — После скобления шкуры на лезвии заметили сколы.\n4. Сырьё — Мастер выбрал камень без трещин.",
+      "kk": "Тастан құрал жасау\nҚай жолдағы сәйкестік қате?\n1. Жаңқа — Шебер жарықшағы жоқ тас таңдады.\n2. Соққыш — Екінші таспен өзектің шетін ұрды.\n3. Жұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.\n4. Шикізат — Шебер жарықшағы жоқ тас таңдады.",
+      "en": "Stone toolmaking\nWhich entry is mismatched?\n1. Flake — The maker chose an uncracked stone.\n2. Hammerstone — Another stone struck the core edge.\n3. Use wear — Scraping hide left tiny chips.\n4. Raw material — The maker chose an uncracked stone."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Отщеп — Отделившаяся часть имела острый край.\nСырьё — Мастер выбрал камень без трещин.",
+      "kk": "Жаңқа — Бөлінген бөліктің қыры өткір болды.\nШикізат — Шебер жарықшағы жоқ тас таңдады.",
+      "en": "Flake — The detached piece had a sharp edge.\nRaw material — The maker chose an uncracked stone."
+    }
+  },
+  {
+    "id": "practice-history-source0-4-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия\nВ какой строке нарушено соответствие?\n1. Отбойник — Другим камнем ударили по краю ядра.\n2. След использования — Другим камнем ударили по краю ядра.\n3. Отщеп — Отделившаяся часть имела острый край.\n4. Сырьё — Мастер выбрал камень без трещин.",
+      "kk": "Тастан құрал жасау\nҚай жолдағы сәйкестік қате?\n1. Соққыш — Екінші таспен өзектің шетін ұрды.\n2. Жұмыс ізі — Екінші таспен өзектің шетін ұрды.\n3. Жаңқа — Бөлінген бөліктің қыры өткір болды.\n4. Шикізат — Шебер жарықшағы жоқ тас таңдады.",
+      "en": "Stone toolmaking\nWhich entry is mismatched?\n1. Hammerstone — Another stone struck the core edge.\n2. Use wear — Another stone struck the core edge.\n3. Flake — The detached piece had a sharp edge.\n4. Raw material — The maker chose an uncracked stone."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "След использования — После скобления шкуры на лезвии заметили сколы.\nОтбойник — Другим камнем ударили по краю ядра.",
+      "kk": "Жұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.\nСоққыш — Екінші таспен өзектің шетін ұрды.",
+      "en": "Use wear — Scraping hide left tiny chips.\nHammerstone — Another stone struck the core edge."
+    }
+  }
+]

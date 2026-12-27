@@ -186,12 +186,20 @@ void main() {
       final bundle = await ContentRepository.load();
 
       expect(bundle.subjects.length, 3);
-      expect(bundle.lessons.where((l) => l.subject == 'math'), hasLength(144));
+      expect(bundle.lessons.where((l) => l.subject == 'math'), hasLength(200));
       expect(
         bundle.lessons.where((l) => l.subject == 'reading'),
-        hasLength(48),
+        hasLength(200),
       );
-      expect(bundle.byQuestion, hasLength(1488));
+      expect(bundle.byQuestion, hasLength(4000));
+      for (final subject in ['history', 'math', 'reading']) {
+        final ids = [
+          ...bundle.subjectIds(subject),
+          if (subject == 'history')
+            for (final lesson in bundle.historyCases) ...lesson.ids,
+        ];
+        expect(ids.toSet(), hasLength(subject == 'history' ? 2000 : 1000));
+      }
       for (final lesson in bundle.questionSources) {
         final loaded = await lesson.load();
         expect(loaded.questions.map((q) => q.id), lesson.ids);

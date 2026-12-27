@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-6-7-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Обмен книгами · малый зал». Кто покажет изменения?",
+      "kk": "«Хабарландыру · Кітап алмасу · кіші зал». Өзгерістерді кім көрсетеді?",
+      "en": "«Notice · Book exchange · small hall». Who will present the changes?"
+    },
+    "options": [
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Тимур",
+        "kk": "Тимур",
+        "en": "Timur"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "После вступления изменения покажет Дана.",
+      "kk": "Кіріспеден кейін өзгерістерді Дана көрсетеді.",
+      "en": "Dana presents the changes after the opening."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Обмен книгами · малый зал",
+        "kk": "Хабарландыру · Кітап алмасу · кіші зал",
+        "en": "Notice · Book exchange · small hall"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Обмен книгами». В старой программе остались две строки: «студия» и «13:00». Пожалуйста, зачеркните их. Теперь место встречи — галерея. Двери откроются в 12:00, а обсуждение начнётся в 14:00. Сначала выступит Али. Затем Дана покажет, как изменился проект. Тимур запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Кітап алмасу» жобасының ашық кездесуі өтеді. Ескі бағдарламада «студия» және «13:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — галерея. Есіктің ашылу уақыты — 12:00, ал талқылаудың басталуы — 14:00. Алдымен Әли сөз сөйлейді. Содан кейін Дана жобаның қалай өзгергенін көрсетеді. Тимур залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “Book exchange” takes place on Saturday. The old programme still says “studio” and “13:00”. Please cross out both lines. The new meeting place is the gallery. Doors open at 12:00 and discussion starts at 14:00. First Ali will speak. Then Dana will show how the project changed. Timur will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-6-7-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Анонс · Обмен книгами · малый зал». Где состоится встреча?",
+      "kk": "«Хабарландыру · Кітап алмасу · кіші зал». Кездесу қайда өтеді?",
+      "en": "«Notice · Book exchange · small hall». Where will the meeting take place?"
+    },
+    "options": [
+      {
+        "ru": "галерея",
+        "kk": "галерея",
+        "en": "gallery"
+      },
+      {
+        "ru": "студия",
+        "kk": "студия",
+        "en": "studio"
+      },
+      {
+        "ru": "малый зал",
+        "kk": "кіші зал",
+        "en": "small hall"
+      },
+      {
+        "ru": "фойе",
+        "kk": "кіреберіс зал",
+        "en": "lobby"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В исправленной программе указано новое место — галерея.",
+      "kk": "Түзетілген бағдарламадағы орын — галерея.",
+      "en": "The revised venue is the gallery."
+    },
+    "context": {
+      "title": {
+        "ru": "Анонс · Обмен книгами · малый зал",
+        "kk": "Хабарландыру · Кітап алмасу · кіші зал",
+        "en": "Notice · Book exchange · small hall"
+      },
+      "body": {
+        "ru": "В субботу пройдёт открытая встреча «Обмен книгами». В старой программе остались две строки: «студия» и «13:00». Пожалуйста, зачеркните их. Теперь место встречи — галерея. Двери откроются в 12:00, а обсуждение начнётся в 14:00. Сначала выступит Али. Затем Дана покажет, как изменился проект. Тимур запишет вопросы из зала. Тем, кто не успеет прийти к началу, организаторы советуют посмотреть запись. Ссылку разместят вечером на странице проекта.",
+        "kk": "Сенбі күні «Кітап алмасу» жобасының ашық кездесуі өтеді. Ескі бағдарламада «студия» және «13:00» деген екі жол қалған. Оларды сызып тастаңыз. Жаңа кездесу орны — галерея. Есіктің ашылу уақыты — 12:00, ал талқылаудың басталуы — 14:00. Алдымен Әли сөз сөйлейді. Содан кейін Дана жобаның қалай өзгергенін көрсетеді. Тимур залдан түскен сұрақтарды жазып алады. Басына үлгермегендерге ұйымдастырушылар бейнежазбаны көруге кеңес береді. Сілтеме кешке жобаның ресми парақшасында жарияланады.",
+        "en": "The public meeting for “Book exchange” takes place on Saturday. The old programme still says “studio” and “13:00”. Please cross out both lines. The new meeting place is the gallery. Doors open at 12:00 and discussion starts at 14:00. First Ali will speak. Then Dana will show how the project changed. Timur will collect questions from the audience. Latecomers can watch a recording. The link will appear on the project page this evening."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-6-7-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Изготовление орудия». Какой фрагмент теперь звучит первым?",
+      "kk": "«Тастан құрал жасау». Енді қай үзінді бірінші естіледі?",
+      "en": "«Stone toolmaking». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Отщеп",
+        "kk": "Жаңқа",
+        "en": "Flake"
+      },
+      {
+        "ru": "Сырьё",
+        "kk": "Шикізат",
+        "en": "Raw material"
+      },
+      {
+        "ru": "След использования",
+        "kk": "Жұмыс ізі",
+        "en": "Use wear"
+      },
+      {
+        "ru": "Отбойник",
+        "kk": "Соққыш",
+        "en": "Hammerstone"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первоначальный выбор «След использования» заменили на «Сырьё».",
+      "kk": "Алғашқы «Жұмыс ізі» жазбасын «Шикізат» алмастырды.",
+      "en": "The initial choice “Use wear” was replaced by “Raw material”."
+    },
+    "context": {
+      "title": {
+        "kk": "Тастан құрал жасау",
+        "ru": "Изготовление орудия",
+        "en": "Stone toolmaking"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Сырьё». Раньше первой шла запись «След использования».\nСырьё — Мастер выбрал камень без трещин.\nОтбойник — Другим камнем ударили по краю ядра.\nОтщеп — Отделившаяся часть имела острый край.\nСлед использования — После скобления шкуры на лезвии заметили сколы.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Шикізат» жазбасы ашады. Бұрын алдымен «Жұмыс ізі» берілетін.\nШикізат — Шебер жарықшағы жоқ тас таңдады.\nСоққыш — Екінші таспен өзектің шетін ұрды.\nЖаңқа — Бөлінген бөліктің қыры өткір болды.\nЖұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Raw material” will open the programme. Originally “Use wear” came first.\nRaw material — The maker chose an uncracked stone.\nHammerstone — Another stone struck the core edge.\nFlake — The detached piece had a sharp edge.\nUse wear — Scraping hide left tiny chips.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-6-7-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Изготовление орудия». Какой фрагмент относится к записи «Отщеп»?",
+      "kk": "«Тастан құрал жасау». «Жаңқа» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Stone toolmaking». Which detail belongs to “Flake”?"
+    },
+    "options": [
+      {
+        "ru": "Мастер выбрал камень без трещин.",
+        "kk": "Шебер жарықшағы жоқ тас таңдады.",
+        "en": "The maker chose an uncracked stone."
+      },
+      {
+        "ru": "Отделившаяся часть имела острый край.",
+        "kk": "Бөлінген бөліктің қыры өткір болды.",
+        "en": "The detached piece had a sharp edge."
+      },
+      {
+        "ru": "После скобления шкуры на лезвии заметили сколы.",
+        "kk": "Теріні қырған соң жүзінде ұсақ зақым байқалды.",
+        "en": "Scraping hide left tiny chips."
+      },
+      {
+        "ru": "Другим камнем ударили по краю ядра.",
+        "kk": "Екінші таспен өзектің шетін ұрды.",
+        "en": "Another stone struck the core edge."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Отщеп — Отделившаяся часть имела острый край.",
+      "kk": "Жаңқа — Бөлінген бөліктің қыры өткір болды.",
+      "en": "Flake — The detached piece had a sharp edge."
+    },
+    "context": {
+      "title": {
+        "kk": "Тастан құрал жасау",
+        "ru": "Изготовление орудия",
+        "en": "Stone toolmaking"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Сырьё». Раньше первой шла запись «След использования».\nСырьё — Мастер выбрал камень без трещин.\nОтбойник — Другим камнем ударили по краю ядра.\nОтщеп — Отделившаяся часть имела острый край.\nСлед использования — После скобления шкуры на лезвии заметили сколы.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Шикізат» жазбасы ашады. Бұрын алдымен «Жұмыс ізі» берілетін.\nШикізат — Шебер жарықшағы жоқ тас таңдады.\nСоққыш — Екінші таспен өзектің шетін ұрды.\nЖаңқа — Бөлінген бөліктің қыры өткір болды.\nЖұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Raw material” will open the programme. Originally “Use wear” came first.\nRaw material — The maker chose an uncracked stone.\nHammerstone — Another stone struck the core edge.\nFlake — The detached piece had a sharp edge.\nUse wear — Scraping hide left tiny chips.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-6-7-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Изготовление орудия». Для чего в тексте использован цвет?",
+      "kk": "«Тастан құрал жасау». Мәтінде түс не үшін қолданылған?",
+      "en": "«Stone toolmaking». What does colour indicate in this edition?"
+    },
+    "options": [
+      {
+        "ru": "Важность записи",
+        "kk": "Жазба маңызын",
+        "en": "Importance"
+      },
+      {
+        "ru": "Читатели попросили разъяснить слова",
+        "kk": "Оқырмандар сөздерді түсіндіруді сұрады",
+        "en": "Readers asked for clarification"
+      },
+      {
+        "ru": "Хронологию событий",
+        "kk": "Оқиғалар ретін",
+        "en": "Chronology"
+      },
+      {
+        "ru": "Сомнение в точности",
+        "kk": "Дәлдігіне күмәнді",
+        "en": "Doubt about accuracy"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Редактор выделил слова по просьбе аудитории.",
+      "kk": "Редактор оқырман өтініші бойынша сөздерді белгіледі.",
+      "en": "Readers wanted the marked words explained."
+    },
+    "context": {
+      "title": {
+        "kk": "Тастан құрал жасау",
+        "ru": "Изготовление орудия",
+        "en": "Stone toolmaking"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Сырьё». Раньше первой шла запись «След использования».\nСырьё — Мастер выбрал камень без трещин.\nОтбойник — Другим камнем ударили по краю ядра.\nОтщеп — Отделившаяся часть имела острый край.\nСлед использования — После скобления шкуры на лезвии заметили сколы.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Шикізат» жазбасы ашады. Бұрын алдымен «Жұмыс ізі» берілетін.\nШикізат — Шебер жарықшағы жоқ тас таңдады.\nСоққыш — Екінші таспен өзектің шетін ұрды.\nЖаңқа — Бөлінген бөліктің қыры өткір болды.\nЖұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Raw material” will open the programme. Originally “Use wear” came first.\nRaw material — The maker chose an uncracked stone.\nHammerstone — Another stone struck the core edge.\nFlake — The detached piece had a sharp edge.\nUse wear — Scraping hide left tiny chips.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

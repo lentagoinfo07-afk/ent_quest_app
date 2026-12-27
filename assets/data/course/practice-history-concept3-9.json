@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept3-9-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. начало «Ақтабан шұбырынды»\n2. начало восстания Кенесары\n3. решение об автономии Алаш",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. «Ақтабан шұбырындының» басталуы\n2. Кенесары көтерілісінің басталуы\n3. Алаш автономиясы туралы шешім",
+      "en": "Which entry has no definition in this list?\n1. beginning of the Great Disaster\n2. start of Kenesary’s uprising\n3. decision on Alash autonomy"
+    },
+    "options": [
+      {
+        "ru": "1837",
+        "kk": "1837",
+        "en": "1837"
+      },
+      {
+        "ru": "1643",
+        "kk": "1643",
+        "en": "1643"
+      },
+      {
+        "ru": "1917",
+        "kk": "1917",
+        "en": "1917"
+      },
+      {
+        "ru": "1723",
+        "kk": "1723",
+        "en": "1723"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1643 — Орбулакская битва\n1723 — начало «Ақтабан шұбырынды»\n1837 — начало восстания Кенесары\n1917 — решение об автономии Алаш",
+      "kk": "1643 — Орбұлақ шайқасы\n1723 — «Ақтабан шұбырындының» басталуы\n1837 — Кенесары көтерілісінің басталуы\n1917 — Алаш автономиясы туралы шешім",
+      "en": "1643 — Battle of Orbulak\n1723 — beginning of the Great Disaster\n1837 — start of Kenesary’s uprising\n1917 — decision on Alash autonomy"
+    }
+  },
+  {
+    "id": "practice-history-concept3-9-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. начало восстания Кенесары\n2. указ о привлечении населения к тыловым работам\n3. Орбулакская битва",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. Кенесары көтерілісінің басталуы\n2. халықты тыл жұмысына алу туралы жарлық\n3. Орбұлақ шайқасы",
+      "en": "Which entry has no definition in this list?\n1. start of Kenesary’s uprising\n2. decree on recruitment for rear labour\n3. Battle of Orbulak"
+    },
+    "options": [
+      {
+        "ru": "1916",
+        "kk": "1916",
+        "en": "1916"
+      },
+      {
+        "ru": "1723",
+        "kk": "1723",
+        "en": "1723"
+      },
+      {
+        "ru": "1643",
+        "kk": "1643",
+        "en": "1643"
+      },
+      {
+        "ru": "1837",
+        "kk": "1837",
+        "en": "1837"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1723 — начало «Ақтабан шұбырынды»\n1837 — начало восстания Кенесары\n1916 — указ о привлечении населения к тыловым работам\n1643 — Орбулакская битва",
+      "kk": "1723 — «Ақтабан шұбырындының» басталуы\n1837 — Кенесары көтерілісінің басталуы\n1916 — халықты тыл жұмысына алу туралы жарлық\n1643 — Орбұлақ шайқасы",
+      "en": "1723 — beginning of the Great Disaster\n1837 — start of Kenesary’s uprising\n1916 — decree on recruitment for rear labour\n1643 — Battle of Orbulak"
+    }
+  },
+  {
+    "id": "practice-history-concept3-9-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. указ о привлечении населения к тыловым работам\n2. решение об автономии Алаш\n3. начало «Ақтабан шұбырынды»",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. халықты тыл жұмысына алу туралы жарлық\n2. Алаш автономиясы туралы шешім\n3. «Ақтабан шұбырындының» басталуы",
+      "en": "Which entry has no definition in this list?\n1. decree on recruitment for rear labour\n2. decision on Alash autonomy\n3. beginning of the Great Disaster"
+    },
+    "options": [
+      {
+        "ru": "1723",
+        "kk": "1723",
+        "en": "1723"
+      },
+      {
+        "ru": "1917",
+        "kk": "1917",
+        "en": "1917"
+      },
+      {
+        "ru": "1837",
+        "kk": "1837",
+        "en": "1837"
+      },
+      {
+        "ru": "1916",
+        "kk": "1916",
+        "en": "1916"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1837 — начало восстания Кенесары\n1916 — указ о привлечении населения к тыловым работам\n1917 — решение об автономии Алаш\n1723 — начало «Ақтабан шұбырынды»",
+      "kk": "1837 — Кенесары көтерілісінің басталуы\n1916 — халықты тыл жұмысына алу туралы жарлық\n1917 — Алаш автономиясы туралы шешім\n1723 — «Ақтабан шұбырындының» басталуы",
+      "en": "1837 — start of Kenesary’s uprising\n1916 — decree on recruitment for rear labour\n1917 — decision on Alash autonomy\n1723 — beginning of the Great Disaster"
+    }
+  },
+  {
+    "id": "practice-history-concept3-9-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. решение об автономии Алаш\n2. Орбулакская битва\n3. начало восстания Кенесары",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. Алаш автономиясы туралы шешім\n2. Орбұлақ шайқасы\n3. Кенесары көтерілісінің басталуы",
+      "en": "Which entry has no definition in this list?\n1. decision on Alash autonomy\n2. Battle of Orbulak\n3. start of Kenesary’s uprising"
+    },
+    "options": [
+      {
+        "ru": "1837",
+        "kk": "1837",
+        "en": "1837"
+      },
+      {
+        "ru": "1643",
+        "kk": "1643",
+        "en": "1643"
+      },
+      {
+        "ru": "1916",
+        "kk": "1916",
+        "en": "1916"
+      },
+      {
+        "ru": "1917",
+        "kk": "1917",
+        "en": "1917"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1916 — указ о привлечении населения к тыловым работам\n1917 — решение об автономии Алаш\n1643 — Орбулакская битва\n1837 — начало восстания Кенесары",
+      "kk": "1916 — халықты тыл жұмысына алу туралы жарлық\n1917 — Алаш автономиясы туралы шешім\n1643 — Орбұлақ шайқасы\n1837 — Кенесары көтерілісінің басталуы",
+      "en": "1916 — decree on recruitment for rear labour\n1917 — decision on Alash autonomy\n1643 — Battle of Orbulak\n1837 — start of Kenesary’s uprising"
+    }
+  },
+  {
+    "id": "practice-history-concept3-9-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. Орбулакская битва\n2. начало «Ақтабан шұбырынды»\n3. указ о привлечении населения к тыловым работам",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. Орбұлақ шайқасы\n2. «Ақтабан шұбырындының» басталуы\n3. халықты тыл жұмысына алу туралы жарлық",
+      "en": "Which entry has no definition in this list?\n1. Battle of Orbulak\n2. beginning of the Great Disaster\n3. decree on recruitment for rear labour"
+    },
+    "options": [
+      {
+        "ru": "1916",
+        "kk": "1916",
+        "en": "1916"
+      },
+      {
+        "ru": "1723",
+        "kk": "1723",
+        "en": "1723"
+      },
+      {
+        "ru": "1917",
+        "kk": "1917",
+        "en": "1917"
+      },
+      {
+        "ru": "1643",
+        "kk": "1643",
+        "en": "1643"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1917 — решение об автономии Алаш\n1643 — Орбулакская битва\n1723 — начало «Ақтабан шұбырынды»\n1916 — указ о привлечении населения к тыловым работам",
+      "kk": "1917 — Алаш автономиясы туралы шешім\n1643 — Орбұлақ шайқасы\n1723 — «Ақтабан шұбырындының» басталуы\n1916 — халықты тыл жұмысына алу туралы жарлық",
+      "en": "1917 — decision on Alash autonomy\n1643 — Battle of Orbulak\n1723 — beginning of the Great Disaster\n1916 — decree on recruitment for rear labour"
+    }
+  }
+]

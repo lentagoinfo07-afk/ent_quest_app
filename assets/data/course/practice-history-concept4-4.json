@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept4-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Жайлау\n2. Собирательство",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Жайлау\n2. Терімшілік",
+      "en": "Which descriptions match these entries in order?\n1. Jailau\n2. Gathering"
+    },
+    "options": [
+      {
+        "ru": "сбор дикорастущих плодов / летнее пастбище скотоводов",
+        "kk": "жабайы жемістерді жинау / малшылардың жазғы жайылымы",
+        "en": "collecting wild fruit / summer pasture"
+      },
+      {
+        "ru": "защищённое место зимовки / сбор дикорастущих плодов",
+        "kk": "қыста паналайтын ықтасын мекен / жабайы жемістерді жинау",
+        "en": "sheltered winter quarters / collecting wild fruit"
+      },
+      {
+        "ru": "летнее пастбище скотоводов / группа путников с вьючными животными",
+        "kk": "малшылардың жазғы жайылымы / жүк артқан көліктері бар жолаушылар тобы",
+        "en": "summer pasture / group of travellers with pack animals"
+      },
+      {
+        "ru": "летнее пастбище скотоводов / сбор дикорастущих плодов",
+        "kk": "малшылардың жазғы жайылымы / жабайы жемістерді жинау",
+        "en": "summer pasture / collecting wild fruit"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Жайлау — летнее пастбище скотоводов\nСобирательство — сбор дикорастущих плодов",
+      "kk": "Жайлау — малшылардың жазғы жайылымы\nТерімшілік — жабайы жемістерді жинау",
+      "en": "Jailau — summer pasture\nGathering — collecting wild fruit"
+    }
+  },
+  {
+    "id": "practice-history-concept4-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Кыстау\n2. Орошение",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Қыстау\n2. Суару",
+      "en": "Which descriptions match these entries in order?\n1. Qystau\n2. Irrigation"
+    },
+    "options": [
+      {
+        "ru": "подведение воды к полям по каналам / защищённое место зимовки",
+        "kk": "егістікке арнамен су жеткізу / қыста паналайтын ықтасын мекен",
+        "en": "supplying fields with water through channels / sheltered winter quarters"
+      },
+      {
+        "ru": "сбор дикорастущих плодов / подведение воды к полям по каналам",
+        "kk": "жабайы жемістерді жинау / егістікке арнамен су жеткізу",
+        "en": "collecting wild fruit / supplying fields with water through channels"
+      },
+      {
+        "ru": "защищённое место зимовки / летнее пастбище скотоводов",
+        "kk": "қыста паналайтын ықтасын мекен / малшылардың жазғы жайылымы",
+        "en": "sheltered winter quarters / summer pasture"
+      },
+      {
+        "ru": "защищённое место зимовки / подведение воды к полям по каналам",
+        "kk": "қыста паналайтын ықтасын мекен / егістікке арнамен су жеткізу",
+        "en": "sheltered winter quarters / supplying fields with water through channels"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Кыстау — защищённое место зимовки\nОрошение — подведение воды к полям по каналам",
+      "kk": "Қыстау — қыста паналайтын ықтасын мекен\nСуару — егістікке арнамен су жеткізу",
+      "en": "Qystau — sheltered winter quarters\nIrrigation — supplying fields with water through channels"
+    }
+  },
+  {
+    "id": "practice-history-concept4-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Собирательство\n2. Караван",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Терімшілік\n2. Керуен",
+      "en": "Which descriptions match these entries in order?\n1. Gathering\n2. Caravan"
+    },
+    "options": [
+      {
+        "ru": "подведение воды к полям по каналам / группа путников с вьючными животными",
+        "kk": "егістікке арнамен су жеткізу / жүк артқан көліктері бар жолаушылар тобы",
+        "en": "supplying fields with water through channels / group of travellers with pack animals"
+      },
+      {
+        "ru": "группа путников с вьючными животными / сбор дикорастущих плодов",
+        "kk": "жүк артқан көліктері бар жолаушылар тобы / жабайы жемістерді жинау",
+        "en": "group of travellers with pack animals / collecting wild fruit"
+      },
+      {
+        "ru": "сбор дикорастущих плодов / защищённое место зимовки",
+        "kk": "жабайы жемістерді жинау / қыста паналайтын ықтасын мекен",
+        "en": "collecting wild fruit / sheltered winter quarters"
+      },
+      {
+        "ru": "сбор дикорастущих плодов / группа путников с вьючными животными",
+        "kk": "жабайы жемістерді жинау / жүк артқан көліктері бар жолаушылар тобы",
+        "en": "collecting wild fruit / group of travellers with pack animals"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Собирательство — сбор дикорастущих плодов\nКараван — группа путников с вьючными животными",
+      "kk": "Терімшілік — жабайы жемістерді жинау\nКеруен — жүк артқан көліктері бар жолаушылар тобы",
+      "en": "Gathering — collecting wild fruit\nCaravan — group of travellers with pack animals"
+    }
+  },
+  {
+    "id": "practice-history-concept4-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Орошение\n2. Жайлау",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Суару\n2. Жайлау",
+      "en": "Which descriptions match these entries in order?\n1. Irrigation\n2. Jailau"
+    },
+    "options": [
+      {
+        "ru": "группа путников с вьючными животными / летнее пастбище скотоводов",
+        "kk": "жүк артқан көліктері бар жолаушылар тобы / малшылардың жазғы жайылымы",
+        "en": "group of travellers with pack animals / summer pasture"
+      },
+      {
+        "ru": "подведение воды к полям по каналам / сбор дикорастущих плодов",
+        "kk": "егістікке арнамен су жеткізу / жабайы жемістерді жинау",
+        "en": "supplying fields with water through channels / collecting wild fruit"
+      },
+      {
+        "ru": "летнее пастбище скотоводов / подведение воды к полям по каналам",
+        "kk": "малшылардың жазғы жайылымы / егістікке арнамен су жеткізу",
+        "en": "summer pasture / supplying fields with water through channels"
+      },
+      {
+        "ru": "подведение воды к полям по каналам / летнее пастбище скотоводов",
+        "kk": "егістікке арнамен су жеткізу / малшылардың жазғы жайылымы",
+        "en": "supplying fields with water through channels / summer pasture"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Орошение — подведение воды к полям по каналам\nЖайлау — летнее пастбище скотоводов",
+      "kk": "Суару — егістікке арнамен су жеткізу\nЖайлау — малшылардың жазғы жайылымы",
+      "en": "Irrigation — supplying fields with water through channels\nJailau — summer pasture"
+    }
+  },
+  {
+    "id": "practice-history-concept4-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Караван\n2. Кыстау",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Керуен\n2. Қыстау",
+      "en": "Which descriptions match these entries in order?\n1. Caravan\n2. Qystau"
+    },
+    "options": [
+      {
+        "ru": "летнее пастбище скотоводов / защищённое место зимовки",
+        "kk": "малшылардың жазғы жайылымы / қыста паналайтын ықтасын мекен",
+        "en": "summer pasture / sheltered winter quarters"
+      },
+      {
+        "ru": "группа путников с вьючными животными / подведение воды к полям по каналам",
+        "kk": "жүк артқан көліктері бар жолаушылар тобы / егістікке арнамен су жеткізу",
+        "en": "group of travellers with pack animals / supplying fields with water through channels"
+      },
+      {
+        "ru": "защищённое место зимовки / группа путников с вьючными животными",
+        "kk": "қыста паналайтын ықтасын мекен / жүк артқан көліктері бар жолаушылар тобы",
+        "en": "sheltered winter quarters / group of travellers with pack animals"
+      },
+      {
+        "ru": "группа путников с вьючными животными / защищённое место зимовки",
+        "kk": "жүк артқан көліктері бар жолаушылар тобы / қыста паналайтын ықтасын мекен",
+        "en": "group of travellers with pack animals / sheltered winter quarters"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Караван — группа путников с вьючными животными\nКыстау — защищённое место зимовки",
+      "kk": "Керуен — жүк артқан көліктері бар жолаушылар тобы\nҚыстау — қыста паналайтын ықтасын мекен",
+      "en": "Caravan — group of travellers with pack animals\nQystau — sheltered winter quarters"
+    }
+  }
+]

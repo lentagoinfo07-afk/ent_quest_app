@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time5-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nСобрание представителей жузов в Ордабасы",
+      "kk": "Оқиға қай ғасырға жатады?\nОрдабасыда жүз өкілдерінің бас қосуы",
+      "en": "Which century does the event belong to?\nAssembly of representatives of the zhuzes at Ordabasy"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "16",
+        "kk": "16",
+        "en": "16"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1726 — Собрание представителей жузов в Ордабасы\n1701–1800 → 18",
+      "kk": "1726 — Ордабасыда жүз өкілдерінің бас қосуы\n1701–1800 → 18",
+      "en": "1726 — Assembly of representatives of the zhuzes at Ordabasy\n1701–1800 → 18"
+    }
+  },
+  {
+    "id": "practice-history-time5-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nИзбрание Абылая ханом в Туркестане",
+      "kk": "Оқиға қай ғасырға жатады?\nТүркістанда Абылайдың хан сайлануы",
+      "en": "Which century does the event belong to?\nElection of Abylai as khan in Turkestan"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "16",
+        "kk": "16",
+        "en": "16"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1771 — Избрание Абылая ханом в Туркестане\n1701–1800 → 18",
+      "kk": "1771 — Түркістанда Абылайдың хан сайлануы\n1701–1800 → 18",
+      "en": "1771 — Election of Abylai as khan in Turkestan\n1701–1800 → 18"
+    }
+  },
+  {
+    "id": "practice-history-time5-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nНачало движения Сырыма Датулы",
+      "kk": "Оқиға қай ғасырға жатады?\nСырым Датұлы қозғалысының басталуы",
+      "en": "Which century does the event belong to?\nOutbreak of Syrym Datuly’s uprising"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "16",
+        "kk": "16",
+        "en": "16"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1783 — Начало движения Сырыма Датулы\n1701–1800 → 18",
+      "kk": "1783 — Сырым Датұлы қозғалысының басталуы\n1701–1800 → 18",
+      "en": "1783 — Outbreak of Syrym Datuly’s uprising\n1701–1800 → 18"
+    }
+  },
+  {
+    "id": "practice-history-time5-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nУстав о сибирских киргизах и реформа в Среднем жузе",
+      "kk": "Оқиға қай ғасырға жатады?\nСібір қырғыздары туралы жарғы және Орта жүздегі реформа",
+      "en": "Which century does the event belong to?\nSiberian Kirghiz charter and reform in the Middle Zhuz"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1822 — Устав о сибирских киргизах и реформа в Среднем жузе\n1801–1900 → 19",
+      "kk": "1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа\n1801–1900 → 19",
+      "en": "1822 — Siberian Kirghiz charter and reform in the Middle Zhuz\n1801–1900 → 19"
+    }
+  },
+  {
+    "id": "practice-history-time5-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nОренбургский устав и реформа в Младшем жузе",
+      "kk": "Оқиға қай ғасырға жатады?\nОрынбор жарғысы және Кіші жүздегі реформа",
+      "en": "Which century does the event belong to?\nOrenburg charter and reform in the Junior Zhuz"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1824 — Оренбургский устав и реформа в Младшем жузе\n1801–1900 → 19",
+      "kk": "1824 — Орынбор жарғысы және Кіші жүздегі реформа\n1801–1900 → 19",
+      "en": "1824 — Orenburg charter and reform in the Junior Zhuz\n1801–1900 → 19"
+    }
+  }
+]

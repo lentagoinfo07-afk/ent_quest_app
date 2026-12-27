@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-5-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1893 году?",
+      "kk": "1893 жылы қандай оқиға болды?",
+      "en": "What happened in 1893?"
+    },
+    "options": [
+      {
+        "ru": "Выход первого номера газеты «Қазақ»",
+        "kk": "«Қазақ» газетінің алғашқы санының шығуы",
+        "en": "First issue of the newspaper Qazaq"
+      },
+      {
+        "ru": "Учреждение Казревкома",
+        "kk": "Қазревкомның құрылуы",
+        "en": "Establishment of Kazrevkom"
+      },
+      {
+        "ru": "Решение Второго Всеказахского съезда об Алаш-Орде",
+        "kk": "Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+        "en": "Decision on Alash Orda by the Second All-Kazakh Congress"
+      },
+      {
+        "ru": "Расшифровка древнетюркского письма Вильгельмом Томсеном",
+        "kk": "Вильгельм Томсеннің көне түркі жазуын оқуы",
+        "en": "Vilhelm Thomsen’s decipherment of the Old Turkic script"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном.",
+      "kk": "1893 — Вильгельм Томсеннің көне түркі жазуын оқуы.",
+      "en": "1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script."
+    }
+  },
+  {
+    "id": "practice-history-5-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Выход первого номера газеты «Қазақ»",
+      "kk": "Бұл оқиға қай жылы болды? «Қазақ» газетінің алғашқы санының шығуы",
+      "en": "In which year did this happen? First issue of the newspaper Qazaq"
+    },
+    "options": [
+      {
+        "ru": "1917",
+        "kk": "1917",
+        "en": "1917"
+      },
+      {
+        "ru": "1893",
+        "kk": "1893",
+        "en": "1893"
+      },
+      {
+        "ru": "1916",
+        "kk": "1916",
+        "en": "1916"
+      },
+      {
+        "ru": "1913",
+        "kk": "1913",
+        "en": "1913"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1913 — Выход первого номера газеты «Қазақ».",
+      "kk": "1913 — «Қазақ» газетінің алғашқы санының шығуы.",
+      "en": "1913 — First issue of the newspaper Qazaq."
+    }
+  },
+  {
+    "id": "practice-history-5-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1916 году?",
+      "kk": "1916 жылы қандай оқиға болды?",
+      "en": "What happened in 1916?"
+    },
+    "options": [
+      {
+        "ru": "Учреждение Казревкома",
+        "kk": "Қазревкомның құрылуы",
+        "en": "Establishment of Kazrevkom"
+      },
+      {
+        "ru": "Выход первого номера газеты «Қазақ»",
+        "kk": "«Қазақ» газетінің алғашқы санының шығуы",
+        "en": "First issue of the newspaper Qazaq"
+      },
+      {
+        "ru": "Решение Второго Всеказахского съезда об Алаш-Орде",
+        "kk": "Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+        "en": "Decision on Alash Orda by the Second All-Kazakh Congress"
+      },
+      {
+        "ru": "Восстание после июньского указа о тыловых работах",
+        "kk": "Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+        "en": "Revolt after the June decree on rear labour"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1916 — Восстание после июньского указа о тыловых работах.",
+      "kk": "1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс.",
+      "en": "1916 — Revolt after the June decree on rear labour."
+    }
+  },
+  {
+    "id": "practice-history-5-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Решение Второго Всеказахского съезда об Алаш-Орде",
+      "kk": "Бұл оқиға қай жылы болды? Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+      "en": "In which year did this happen? Decision on Alash Orda by the Second All-Kazakh Congress"
+    },
+    "options": [
+      {
+        "ru": "1916",
+        "kk": "1916",
+        "en": "1916"
+      },
+      {
+        "ru": "1919",
+        "kk": "1919",
+        "en": "1919"
+      },
+      {
+        "ru": "1893",
+        "kk": "1893",
+        "en": "1893"
+      },
+      {
+        "ru": "1917",
+        "kk": "1917",
+        "en": "1917"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1917 — Решение Второго Всеказахского съезда об Алаш-Орде.",
+      "kk": "1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі.",
+      "en": "1917 — Decision on Alash Orda by the Second All-Kazakh Congress."
+    }
+  },
+  {
+    "id": "practice-history-5-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1919 году?",
+      "kk": "1919 жылы қандай оқиға болды?",
+      "en": "What happened in 1919?"
+    },
+    "options": [
+      {
+        "ru": "Расшифровка древнетюркского письма Вильгельмом Томсеном",
+        "kk": "Вильгельм Томсеннің көне түркі жазуын оқуы",
+        "en": "Vilhelm Thomsen’s decipherment of the Old Turkic script"
+      },
+      {
+        "ru": "Выход первого номера газеты «Қазақ»",
+        "kk": "«Қазақ» газетінің алғашқы санының шығуы",
+        "en": "First issue of the newspaper Qazaq"
+      },
+      {
+        "ru": "Решение Второго Всеказахского съезда об Алаш-Орде",
+        "kk": "Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+        "en": "Decision on Alash Orda by the Second All-Kazakh Congress"
+      },
+      {
+        "ru": "Учреждение Казревкома",
+        "kk": "Қазревкомның құрылуы",
+        "en": "Establishment of Kazrevkom"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1919 — Учреждение Казревкома.",
+      "kk": "1919 — Қазревкомның құрылуы.",
+      "en": "1919 — Establishment of Kazrevkom."
+    }
+  }
+]

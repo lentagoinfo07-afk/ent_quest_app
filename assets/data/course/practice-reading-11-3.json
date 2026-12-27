@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-11-3-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Выставка фотографий · фойе». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Фотокөрме · кіреберіс зал». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Photo exhibition · lobby». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "В письме назван гость — Айша.",
+      "kk": "Хатта қонақтың есімі аталған — Айша.",
+      "en": "The letter credits guest Aisha."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Выставка фотографий · фойе",
+        "kk": "Хат · Фотокөрме · кіреберіс зал",
+        "en": "Letter · Photo exhibition · lobby"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Выставка фотографий». В подписи к снимку перепутаны роли. Автор фотографии — Дамир. На переднем плане стоит Али, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Айша. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Фотокөрме» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Дамир. Алдыңғы қатарда Әли тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Айша есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Photo exhibition”. The caption mixes up several roles. The photographer is Damir. The person in the foreground is Ali, with a timetable on the board behind them. The words below the photograph are those of our guest Aisha. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-3-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Выставка фотографий · фойе». Кого указать как фотографа?",
+      "kk": "«Хат · Фотокөрме · кіреберіс зал». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Photo exhibition · lobby». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Автор кадра — Дамир.",
+      "kk": "Сурет авторы — Дамир.",
+      "en": "The picture was taken by Damir."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Выставка фотографий · фойе",
+        "kk": "Хат · Фотокөрме · кіреберіс зал",
+        "en": "Letter · Photo exhibition · lobby"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Выставка фотографий». В подписи к снимку перепутаны роли. Автор фотографии — Дамир. На переднем плане стоит Али, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Айша. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Фотокөрме» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Дамир. Алдыңғы қатарда Әли тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Айша есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Photo exhibition”. The caption mixes up several roles. The photographer is Damir. The person in the foreground is Ali, with a timetable on the board behind them. The words below the photograph are those of our guest Aisha. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-3-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». Какой фрагмент теперь звучит первым?",
+      "kk": "«Фотокөрме». Енді қай үзінді бірінші естіледі?",
+      "en": "«Photo exhibition». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первоначальный выбор «Изменение условий» заменили на «Проблема».",
+      "kk": "Алғашқы «Жағдайдың өзгеруі» жазбасын «Мәселе» алмастырды.",
+      "en": "The initial choice “Change in conditions” was replaced by “Problem”."
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий",
+        "kk": "Фотокөрме",
+        "en": "Photo exhibition"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Проблема». Раньше первой шла запись «Изменение условий».\nПроблема — При голосовании зрители путали номера соседних работ.\nПервое решение — список у выхода\nВторое решение — миниатюры на бюллетене\nИзменение условий — Часть снимков отправили на другую выставку, и выбор сократился.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Мәселе» жазбасы ашады. Бұрын алдымен «Жағдайдың өзгеруі» берілетін.\nМәселе — Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды.\nАлғашқы шешім — шығаберістегі тізім\nЕкінші шешім — бюллетеньдегі шағын суреттер\nЖағдайдың өзгеруі — Кей суреттер басқа көрмеге жіберіліп, таңдау азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Problem” will open the programme. Originally “Change in conditions” came first.\nProblem — Voters confused the numbers of neighbouring photographs.\nFirst solution — a list by the exit\nSecond solution — thumbnails on the ballot\nChange in conditions — Some pictures went to another exhibition, leaving fewer choices.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-3-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». Какой фрагмент относится к записи «Второе решение»?",
+      "kk": "«Фотокөрме». «Екінші шешім» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Photo exhibition». Which detail belongs to “Second solution”?"
+    },
+    "options": [
+      {
+        "ru": "список у выхода",
+        "kk": "шығаберістегі тізім",
+        "en": "a list by the exit"
+      },
+      {
+        "ru": "миниатюры на бюллетене",
+        "kk": "бюллетеньдегі шағын суреттер",
+        "en": "thumbnails on the ballot"
+      },
+      {
+        "ru": "При голосовании зрители путали номера соседних работ.",
+        "kk": "Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды.",
+        "en": "Voters confused the numbers of neighbouring photographs."
+      },
+      {
+        "ru": "Часть снимков отправили на другую выставку, и выбор сократился.",
+        "kk": "Кей суреттер басқа көрмеге жіберіліп, таңдау азайды.",
+        "en": "Some pictures went to another exhibition, leaving fewer choices."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Второе решение — миниатюры на бюллетене",
+      "kk": "Екінші шешім — бюллетеньдегі шағын суреттер",
+      "en": "Second solution — thumbnails on the ballot"
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий",
+        "kk": "Фотокөрме",
+        "en": "Photo exhibition"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Проблема». Раньше первой шла запись «Изменение условий».\nПроблема — При голосовании зрители путали номера соседних работ.\nПервое решение — список у выхода\nВторое решение — миниатюры на бюллетене\nИзменение условий — Часть снимков отправили на другую выставку, и выбор сократился.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Мәселе» жазбасы ашады. Бұрын алдымен «Жағдайдың өзгеруі» берілетін.\nМәселе — Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды.\nАлғашқы шешім — шығаберістегі тізім\nЕкінші шешім — бюллетеньдегі шағын суреттер\nЖағдайдың өзгеруі — Кей суреттер басқа көрмеге жіберіліп, таңдау азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Problem” will open the programme. Originally “Change in conditions” came first.\nProblem — Voters confused the numbers of neighbouring photographs.\nFirst solution — a list by the exit\nSecond solution — thumbnails on the ballot\nChange in conditions — Some pictures went to another exhibition, leaving fewer choices.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-3-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Выставка фотографий». Для чего в тексте использован цвет?",
+      "kk": "«Фотокөрме». Мәтінде түс не үшін қолданылған?",
+      "en": "«Photo exhibition». What does colour indicate in this edition?"
+    },
+    "options": [
+      {
+        "ru": "Читатели попросили разъяснить слова",
+        "kk": "Оқырмандар сөздерді түсіндіруді сұрады",
+        "en": "Readers asked for clarification"
+      },
+      {
+        "ru": "Важность записи",
+        "kk": "Жазба маңызын",
+        "en": "Importance"
+      },
+      {
+        "ru": "Сомнение в точности",
+        "kk": "Дәлдігіне күмәнді",
+        "en": "Doubt about accuracy"
+      },
+      {
+        "ru": "Хронологию событий",
+        "kk": "Оқиғалар ретін",
+        "en": "Chronology"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Редактор выделил слова по просьбе аудитории.",
+      "kk": "Редактор оқырман өтініші бойынша сөздерді белгіледі.",
+      "en": "Readers wanted the marked words explained."
+    },
+    "context": {
+      "title": {
+        "ru": "Выставка фотографий",
+        "kk": "Фотокөрме",
+        "en": "Photo exhibition"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Проблема». Раньше первой шла запись «Изменение условий».\nПроблема — При голосовании зрители путали номера соседних работ.\nПервое решение — список у выхода\nВторое решение — миниатюры на бюллетене\nИзменение условий — Часть снимков отправили на другую выставку, и выбор сократился.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Мәселе» жазбасы ашады. Бұрын алдымен «Жағдайдың өзгеруі» берілетін.\nМәселе — Дауыс бергенде көрермендер қатар тұрған жұмыстардың нөмірлерін шатастырды.\nАлғашқы шешім — шығаберістегі тізім\nЕкінші шешім — бюллетеньдегі шағын суреттер\nЖағдайдың өзгеруі — Кей суреттер басқа көрмеге жіберіліп, таңдау азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Problem” will open the programme. Originally “Change in conditions” came first.\nProblem — Voters confused the numbers of neighbouring photographs.\nFirst solution — a list by the exit\nSecond solution — thumbnails on the ballot\nChange in conditions — Some pictures went to another exhibition, leaving fewer choices.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

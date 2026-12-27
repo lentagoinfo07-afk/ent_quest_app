@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-10-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ Великого переселения. Выберите две позиции в порядке описаний.\n1. Изменились политические границы в Европе.\n2. Усилились переселения других групп.",
+      "kk": "Ұлы қоныс аударуды талдау. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. Еуропадағы саяси шекаралар өзгерді.\n2. Басқа топтардың көші күшейді.",
+      "en": "Analysing the Great Migration. Select the two labels in the order described.\n1. Political borders in Europe changed.\n2. Other groups migrated more actively."
+    },
+    "options": [
+      {
+        "ru": "III / IV",
+        "kk": "III / IV",
+        "en": "III / IV"
+      },
+      {
+        "ru": "II / III",
+        "kk": "II / III",
+        "en": "II / III"
+      },
+      {
+        "ru": "I / II",
+        "kk": "I / II",
+        "en": "I / II"
+      },
+      {
+        "ru": "III / II",
+        "kk": "III / II",
+        "en": "III / II"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "III — Изменились политические границы в Европе.\nII — Усилились переселения других групп.",
+      "kk": "III — Еуропадағы саяси шекаралар өзгерді.\nII — Басқа топтардың көші күшейді.",
+      "en": "III — Political borders in Europe changed.\nII — Other groups migrated more actively."
+    },
+    "context": {
+      "title": {
+        "kk": "Ұлы қоныс аударуды талдау",
+        "ru": "Анализ Великого переселения",
+        "en": "Analysing the Great Migration"
+      },
+      "body": {
+        "kk": "I — IV ғасырдың соңында ғұндар батысқа жылжыды.\nII — Басқа топтардың көші күшейді.\nIII — Еуропадағы саяси шекаралар өзгерді.\nIV — Тарихшы әр кезеңнің картасын салыстырды.",
+        "ru": "I — В конце IV века гунны продвинулись на запад.\nII — Усилились переселения других групп.\nIII — Изменились политические границы в Европе.\nIV — Историк сопоставил карты разных периодов.",
+        "en": "I — Huns moved west in the late fourth century.\nII — Other groups migrated more actively.\nIII — Political borders in Europe changed.\nIV — A historian compared maps from different periods."
+      }
+    }
+  },
+  {
+    "id": "practice-history-10-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Анализ Великого переселения. Выберите описания в порядке указанных позиций.\n1. IV\n2. I",
+      "kk": "Ұлы қоныс аударуды талдау. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. IV\n2. I",
+      "en": "Analysing the Great Migration. Match the descriptions in the given order.\n1. IV\n2. I"
+    },
+    "options": [
+      {
+        "ru": "Историк сопоставил карты разных периодов. / Изменились политические границы в Европе.",
+        "kk": "Тарихшы әр кезеңнің картасын салыстырды. / Еуропадағы саяси шекаралар өзгерді.",
+        "en": "A historian compared maps from different periods. / Political borders in Europe changed."
+      },
+      {
+        "ru": "В конце IV века гунны продвинулись на запад. / Историк сопоставил карты разных периодов.",
+        "kk": "IV ғасырдың соңында ғұндар батысқа жылжыды. / Тарихшы әр кезеңнің картасын салыстырды.",
+        "en": "Huns moved west in the late fourth century. / A historian compared maps from different periods."
+      },
+      {
+        "ru": "Усилились переселения других групп. / В конце IV века гунны продвинулись на запад.",
+        "kk": "Басқа топтардың көші күшейді. / IV ғасырдың соңында ғұндар батысқа жылжыды.",
+        "en": "Other groups migrated more actively. / Huns moved west in the late fourth century."
+      },
+      {
+        "ru": "Историк сопоставил карты разных периодов. / В конце IV века гунны продвинулись на запад.",
+        "kk": "Тарихшы әр кезеңнің картасын салыстырды. / IV ғасырдың соңында ғұндар батысқа жылжыды.",
+        "en": "A historian compared maps from different periods. / Huns moved west in the late fourth century."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "IV — Историк сопоставил карты разных периодов.\nI — В конце IV века гунны продвинулись на запад.",
+      "kk": "IV — Тарихшы әр кезеңнің картасын салыстырды.\nI — IV ғасырдың соңында ғұндар батысқа жылжыды.",
+      "en": "IV — A historian compared maps from different periods.\nI — Huns moved west in the late fourth century."
+    },
+    "context": {
+      "title": {
+        "kk": "Ұлы қоныс аударуды талдау",
+        "ru": "Анализ Великого переселения",
+        "en": "Analysing the Great Migration"
+      },
+      "body": {
+        "kk": "I — IV ғасырдың соңында ғұндар батысқа жылжыды.\nII — Басқа топтардың көші күшейді.\nIII — Еуропадағы саяси шекаралар өзгерді.\nIV — Тарихшы әр кезеңнің картасын салыстырды.",
+        "ru": "I — В конце IV века гунны продвинулись на запад.\nII — Усилились переселения других групп.\nIII — Изменились политические границы в Европе.\nIV — Историк сопоставил карты разных периодов.",
+        "en": "I — Huns moved west in the late fourth century.\nII — Other groups migrated more actively.\nIII — Political borders in Europe changed.\nIV — A historian compared maps from different periods."
+      }
+    }
+  }
+]

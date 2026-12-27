@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time6-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Начало ханствования Хакназара\n2. Вступление Тауке на ханский престол\n3. Сражение Жангира с джунгарами у Орбулака\n4. Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Хақназар хан билігінің басталуы\n2. Тәукенің хан тағына отыруы\n3. Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n4. Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы",
+      "en": "Which is second in chronological order?\n1. Beginning of Haqnazar Khan’s rule\n2. Accession of Tauke Khan\n3. Zhangir’s battle against the Dzungars at Orbulak\n4. Start of Abulkhair’s rule in eastern Dasht-i Qipchaq"
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1428 — Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n1538 — Начало ханствования Хакназара\n1643 — Сражение Жангира с джунгарами у Орбулака\n1680 — Вступление Тауке на ханский престол",
+      "kk": "1428 — Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n1538 — Хақназар хан билігінің басталуы\n1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n1680 — Тәукенің хан тағына отыруы",
+      "en": "1428 — Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n1538 — Beginning of Haqnazar Khan’s rule\n1643 — Zhangir’s battle against the Dzungars at Orbulak\n1680 — Accession of Tauke Khan"
+    }
+  },
+  {
+    "id": "practice-history-time6-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие было предпоследним?\n1. Начало ханствования Хакназара\n2. Начало бедствия «Ақтабан шұбырынды»\n3. Вступление Тауке на ханский престол\n4. Сражение Жангира с джунгарами у Орбулака",
+      "kk": "Соңғысының алдында қай оқиға болды?\n1. Хақназар хан билігінің басталуы\n2. «Ақтабан шұбырынды» апатының басталуы\n3. Тәукенің хан тағына отыруы\n4. Жәңгірдің Орбұлақта жоңғарлармен шайқасы",
+      "en": "Which event was next to last?\n1. Beginning of Haqnazar Khan’s rule\n2. Onset of the Great Disaster\n3. Accession of Tauke Khan\n4. Zhangir’s battle against the Dzungars at Orbulak"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1538 — Начало ханствования Хакназара\n1643 — Сражение Жангира с джунгарами у Орбулака\n1680 — Вступление Тауке на ханский престол\n1723 — Начало бедствия «Ақтабан шұбырынды»",
+      "kk": "1538 — Хақназар хан билігінің басталуы\n1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n1680 — Тәукенің хан тағына отыруы\n1723 — «Ақтабан шұбырынды» апатының басталуы",
+      "en": "1538 — Beginning of Haqnazar Khan’s rule\n1643 — Zhangir’s battle against the Dzungars at Orbulak\n1680 — Accession of Tauke Khan\n1723 — Onset of the Great Disaster"
+    }
+  },
+  {
+    "id": "practice-history-time6-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Сражение Жангира с джунгарами у Орбулака\n2. Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n3. Начало бедствия «Ақтабан шұбырынды»\n4. Вступление Тауке на ханский престол",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n2. Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n3. «Ақтабан шұбырынды» апатының басталуы\n4. Тәукенің хан тағына отыруы",
+      "en": "Which is second in chronological order?\n1. Zhangir’s battle against the Dzungars at Orbulak\n2. Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n3. Onset of the Great Disaster\n4. Accession of Tauke Khan"
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1428 — Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n1643 — Сражение Жангира с джунгарами у Орбулака\n1680 — Вступление Тауке на ханский престол\n1723 — Начало бедствия «Ақтабан шұбырынды»",
+      "kk": "1428 — Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n1680 — Тәукенің хан тағына отыруы\n1723 — «Ақтабан шұбырынды» апатының басталуы",
+      "en": "1428 — Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n1643 — Zhangir’s battle against the Dzungars at Orbulak\n1680 — Accession of Tauke Khan\n1723 — Onset of the Great Disaster"
+    }
+  },
+  {
+    "id": "practice-history-time6-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие было предпоследним?\n1. Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n2. Начало ханствования Хакназара\n3. Вступление Тауке на ханский престол\n4. Начало бедствия «Ақтабан шұбырынды»",
+      "kk": "Соңғысының алдында қай оқиға болды?\n1. Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n2. Хақназар хан билігінің басталуы\n3. Тәукенің хан тағына отыруы\n4. «Ақтабан шұбырынды» апатының басталуы",
+      "en": "Which event was next to last?\n1. Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n2. Beginning of Haqnazar Khan’s rule\n3. Accession of Tauke Khan\n4. Onset of the Great Disaster"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1428 — Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n1538 — Начало ханствования Хакназара\n1680 — Вступление Тауке на ханский престол\n1723 — Начало бедствия «Ақтабан шұбырынды»",
+      "kk": "1428 — Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n1538 — Хақназар хан билігінің басталуы\n1680 — Тәукенің хан тағына отыруы\n1723 — «Ақтабан шұбырынды» апатының басталуы",
+      "en": "1428 — Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n1538 — Beginning of Haqnazar Khan’s rule\n1680 — Accession of Tauke Khan\n1723 — Onset of the Great Disaster"
+    }
+  },
+  {
+    "id": "practice-history-time6-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Начало ханствования Хакназара\n2. Начало бедствия «Ақтабан шұбырынды»\n3. Сражение Жангира с джунгарами у Орбулака\n4. Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Хақназар хан билігінің басталуы\n2. «Ақтабан шұбырынды» апатының басталуы\n3. Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n4. Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы",
+      "en": "Which is second in chronological order?\n1. Beginning of Haqnazar Khan’s rule\n2. Onset of the Great Disaster\n3. Zhangir’s battle against the Dzungars at Orbulak\n4. Start of Abulkhair’s rule in eastern Dasht-i Qipchaq"
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1428 — Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n1538 — Начало ханствования Хакназара\n1643 — Сражение Жангира с джунгарами у Орбулака\n1723 — Начало бедствия «Ақтабан шұбырынды»",
+      "kk": "1428 — Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n1538 — Хақназар хан билігінің басталуы\n1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n1723 — «Ақтабан шұбырынды» апатының басталуы",
+      "en": "1428 — Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n1538 — Beginning of Haqnazar Khan’s rule\n1643 — Zhangir’s battle against the Dzungars at Orbulak\n1723 — Onset of the Great Disaster"
+    }
+  }
+]

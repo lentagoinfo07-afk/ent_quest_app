@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-8-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия. Выберите две позиции в порядке описаний.\n1. Мастер выбрал камень без трещин.\n2. Отделившаяся часть имела острый край.",
+      "kk": "Тастан құрал жасау. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. Шебер жарықшағы жоқ тас таңдады.\n2. Бөлінген бөліктің қыры өткір болды.",
+      "en": "Stone toolmaking. Select the two labels in the order described.\n1. The maker chose an uncracked stone.\n2. The detached piece had a sharp edge."
+    },
+    "options": [
+      {
+        "ru": "Отщеп / Сырьё",
+        "kk": "Жаңқа / Шикізат",
+        "en": "Flake / Raw material"
+      },
+      {
+        "ru": "Сырьё / След использования",
+        "kk": "Шикізат / Жұмыс ізі",
+        "en": "Raw material / Use wear"
+      },
+      {
+        "ru": "Сырьё / Отщеп",
+        "kk": "Шикізат / Жаңқа",
+        "en": "Raw material / Flake"
+      },
+      {
+        "ru": "Отбойник / Отщеп",
+        "kk": "Соққыш / Жаңқа",
+        "en": "Hammerstone / Flake"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Сырьё — Мастер выбрал камень без трещин.\nОтщеп — Отделившаяся часть имела острый край.",
+      "kk": "Шикізат — Шебер жарықшағы жоқ тас таңдады.\nЖаңқа — Бөлінген бөліктің қыры өткір болды.",
+      "en": "Raw material — The maker chose an uncracked stone.\nFlake — The detached piece had a sharp edge."
+    },
+    "context": {
+      "title": {
+        "kk": "Тастан құрал жасау",
+        "ru": "Изготовление орудия",
+        "en": "Stone toolmaking"
+      },
+      "body": {
+        "kk": "Палеолит шеберінің жұмысын тәжірибеде қайталады.\nШикізат — Шебер жарықшағы жоқ тас таңдады.\nСоққыш — Екінші таспен өзектің шетін ұрды.\nЖаңқа — Бөлінген бөліктің қыры өткір болды.\nЖұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.",
+        "ru": "В опыте воспроизвели работу мастера палеолита.\nСырьё — Мастер выбрал камень без трещин.\nОтбойник — Другим камнем ударили по краю ядра.\nОтщеп — Отделившаяся часть имела острый край.\nСлед использования — После скобления шкуры на лезвии заметили сколы.",
+        "en": "An experiment reproduced Palaeolithic toolmaking.\nRaw material — The maker chose an uncracked stone.\nHammerstone — Another stone struck the core edge.\nFlake — The detached piece had a sharp edge.\nUse wear — Scraping hide left tiny chips."
+      }
+    }
+  },
+  {
+    "id": "practice-history-8-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Изготовление орудия. Выберите описания в порядке указанных позиций.\n1. След использования\n2. Отбойник",
+      "kk": "Тастан құрал жасау. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. Жұмыс ізі\n2. Соққыш",
+      "en": "Stone toolmaking. Match the descriptions in the given order.\n1. Use wear\n2. Hammerstone"
+    },
+    "options": [
+      {
+        "ru": "Другим камнем ударили по краю ядра. / После скобления шкуры на лезвии заметили сколы.",
+        "kk": "Екінші таспен өзектің шетін ұрды. / Теріні қырған соң жүзінде ұсақ зақым байқалды.",
+        "en": "Another stone struck the core edge. / Scraping hide left tiny chips."
+      },
+      {
+        "ru": "После скобления шкуры на лезвии заметили сколы. / Мастер выбрал камень без трещин.",
+        "kk": "Теріні қырған соң жүзінде ұсақ зақым байқалды. / Шебер жарықшағы жоқ тас таңдады.",
+        "en": "Scraping hide left tiny chips. / The maker chose an uncracked stone."
+      },
+      {
+        "ru": "После скобления шкуры на лезвии заметили сколы. / Другим камнем ударили по краю ядра.",
+        "kk": "Теріні қырған соң жүзінде ұсақ зақым байқалды. / Екінші таспен өзектің шетін ұрды.",
+        "en": "Scraping hide left tiny chips. / Another stone struck the core edge."
+      },
+      {
+        "ru": "Отделившаяся часть имела острый край. / Другим камнем ударили по краю ядра.",
+        "kk": "Бөлінген бөліктің қыры өткір болды. / Екінші таспен өзектің шетін ұрды.",
+        "en": "The detached piece had a sharp edge. / Another stone struck the core edge."
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "След использования — После скобления шкуры на лезвии заметили сколы.\nОтбойник — Другим камнем ударили по краю ядра.",
+      "kk": "Жұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.\nСоққыш — Екінші таспен өзектің шетін ұрды.",
+      "en": "Use wear — Scraping hide left tiny chips.\nHammerstone — Another stone struck the core edge."
+    },
+    "context": {
+      "title": {
+        "kk": "Тастан құрал жасау",
+        "ru": "Изготовление орудия",
+        "en": "Stone toolmaking"
+      },
+      "body": {
+        "kk": "Палеолит шеберінің жұмысын тәжірибеде қайталады.\nШикізат — Шебер жарықшағы жоқ тас таңдады.\nСоққыш — Екінші таспен өзектің шетін ұрды.\nЖаңқа — Бөлінген бөліктің қыры өткір болды.\nЖұмыс ізі — Теріні қырған соң жүзінде ұсақ зақым байқалды.",
+        "ru": "В опыте воспроизвели работу мастера палеолита.\nСырьё — Мастер выбрал камень без трещин.\nОтбойник — Другим камнем ударили по краю ядра.\nОтщеп — Отделившаяся часть имела острый край.\nСлед использования — После скобления шкуры на лезвии заметили сколы.",
+        "en": "An experiment reproduced Palaeolithic toolmaking.\nRaw material — The maker chose an uncracked stone.\nHammerstone — Another stone struck the core edge.\nFlake — The detached piece had a sharp edge.\nUse wear — Scraping hide left tiny chips."
+      }
+    }
+  }
+]

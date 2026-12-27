@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-7-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Начало движения Сырыма Датулы\n2. Декрет об образовании автономии со столицей в Оренбурге\n3. Рождение поэта Шакарима Кудайбердыулы\n4. Начало ханствования Хакназара",
+      "kk": "Қай оқиға ең кейін болды?\n1. Сырым Датұлы қозғалысының басталуы\n2. Астанасы Орынбор болған автономияны құру туралы декрет\n3. Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n4. Хақназар хан билігінің басталуы",
+      "en": "Which event came last?\n1. Outbreak of Syrym Datuly’s uprising\n2. Decree establishing the autonomous republic centred in Orenburg\n3. Birth of the poet Shakarim Kudaiberdiuly\n4. Beginning of Haqnazar Khan’s rule"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1538 — Начало ханствования Хакназара. 1783 — Начало движения Сырыма Датулы. 1858 — Рождение поэта Шакарима Кудайбердыулы. 1920 — Декрет об образовании автономии со столицей в Оренбурге.",
+      "kk": "1538 — Хақназар хан билігінің басталуы. 1783 — Сырым Датұлы қозғалысының басталуы. 1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі. 1920 — Астанасы Орынбор болған автономияны құру туралы декрет.",
+      "en": "1538 — Beginning of Haqnazar Khan’s rule. 1783 — Outbreak of Syrym Datuly’s uprising. 1858 — Birth of the poet Shakarim Kudaiberdiuly. 1920 — Decree establishing the autonomous republic centred in Orenburg."
+    }
+  },
+  {
+    "id": "practice-history-7-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Рождение будущего лидера Алаш Алихана Букейхана\n2. Сражение Жангира с джунгарами у Орбулака\n3. Устав о сибирских киргизах и реформа в Среднем жузе\n4. Перенос республиканской столицы из Оренбурга в Кызылорду",
+      "kk": "Қай оқиға ең кейін болды?\n1. Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n2. Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n3. Сібір қырғыздары туралы жарғы және Орта жүздегі реформа\n4. Республика астанасының Орынбордан Қызылордаға көшуі",
+      "en": "Which event came last?\n1. Birth of future Alash leader Alikhan Bokeikhan\n2. Zhangir’s battle against the Dzungars at Orbulak\n3. Siberian Kirghiz charter and reform in the Middle Zhuz\n4. Transfer of the capital from Orenburg to Kyzylorda"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1643 — Сражение Жангира с джунгарами у Орбулака. 1822 — Устав о сибирских киргизах и реформа в Среднем жузе. 1866 — Рождение будущего лидера Алаш Алихана Букейхана. 1925 — Перенос республиканской столицы из Оренбурга в Кызылорду.",
+      "kk": "1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы. 1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа. 1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі. 1925 — Республика астанасының Орынбордан Қызылордаға көшуі.",
+      "en": "1643 — Zhangir’s battle against the Dzungars at Orbulak. 1822 — Siberian Kirghiz charter and reform in the Middle Zhuz. 1866 — Birth of future Alash leader Alikhan Bokeikhan. 1925 — Transfer of the capital from Orenburg to Kyzylorda."
+    }
+  },
+  {
+    "id": "practice-history-7-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Вступление Тауке на ханский престол\n2. Оренбургский устав и реформа в Младшем жузе\n3. Открытие казахского национального театра в Кызылорде\n4. Расшифровка древнетюркского письма Вильгельмом Томсеном",
+      "kk": "Қай оқиға ең кейін болды?\n1. Тәукенің хан тағына отыруы\n2. Орынбор жарғысы және Кіші жүздегі реформа\n3. Қызылордада қазақ ұлттық театрының ашылуы\n4. Вильгельм Томсеннің көне түркі жазуын оқуы",
+      "en": "Which event came last?\n1. Accession of Tauke Khan\n2. Orenburg charter and reform in the Junior Zhuz\n3. Opening of the Kazakh national theatre in Kyzylorda\n4. Vilhelm Thomsen’s decipherment of the Old Turkic script"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1680 — Вступление Тауке на ханский престол. 1824 — Оренбургский устав и реформа в Младшем жузе. 1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном. 1926 — Открытие казахского национального театра в Кызылорде.",
+      "kk": "1680 — Тәукенің хан тағына отыруы. 1824 — Орынбор жарғысы және Кіші жүздегі реформа. 1893 — Вильгельм Томсеннің көне түркі жазуын оқуы. 1926 — Қызылордада қазақ ұлттық театрының ашылуы.",
+      "en": "1680 — Accession of Tauke Khan. 1824 — Orenburg charter and reform in the Junior Zhuz. 1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script. 1926 — Opening of the Kazakh national theatre in Kyzylorda."
+    }
+  },
+  {
+    "id": "practice-history-7-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Открытие первого высшего учебного заведения в Алма-Ате\n2. Выход первого номера газеты «Қазақ»\n3. Начало бедствия «Ақтабан шұбырынды»\n4. Рождение исследователя Шокана Уалиханова",
+      "kk": "Қай оқиға ең кейін болды?\n1. Алматыда алғашқы жоғары оқу орнының ашылуы\n2. «Қазақ» газетінің алғашқы санының шығуы\n3. «Ақтабан шұбырынды» апатының басталуы\n4. Зерттеуші Шоқан Уәлихановтың дүниеге келуі",
+      "en": "Which event came last?\n1. Opening of the first higher education institution in Alma-Ata\n2. First issue of the newspaper Qazaq\n3. Onset of the Great Disaster\n4. Birth of the scholar Shokan Ualikhanov"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1723 — Начало бедствия «Ақтабан шұбырынды». 1835 — Рождение исследователя Шокана Уалиханова. 1913 — Выход первого номера газеты «Қазақ». 1928 — Открытие первого высшего учебного заведения в Алма-Ате.",
+      "kk": "1723 — «Ақтабан шұбырынды» апатының басталуы. 1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі. 1913 — «Қазақ» газетінің алғашқы санының шығуы. 1928 — Алматыда алғашқы жоғары оқу орнының ашылуы.",
+      "en": "1723 — Onset of the Great Disaster. 1835 — Birth of the scholar Shokan Ualikhanov. 1913 — First issue of the newspaper Qazaq. 1928 — Opening of the first higher education institution in Alma-Ata."
+    }
+  },
+  {
+    "id": "practice-history-7-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло последним?\n1. Начало восстания под руководством Кенесары\n2. Восстание после июньского указа о тыловых работах\n3. Собрание представителей жузов в Ордабасы\n4. Перенос столицы из Кызылорды в Алма-Ату",
+      "kk": "Қай оқиға ең кейін болды?\n1. Кенесары бастаған көтерілістің басталуы\n2. Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс\n3. Ордабасыда жүз өкілдерінің бас қосуы\n4. Астананың Қызылордадан Алматыға көшуі",
+      "en": "Which event came last?\n1. Start of the revolt led by Kenesary\n2. Revolt after the June decree on rear labour\n3. Assembly of representatives of the zhuzes at Ordabasy\n4. Transfer of the capital from Kyzylorda to Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1726 — Собрание представителей жузов в Ордабасы. 1837 — Начало восстания под руководством Кенесары. 1916 — Восстание после июньского указа о тыловых работах. 1929 — Перенос столицы из Кызылорды в Алма-Ату.",
+      "kk": "1726 — Ордабасыда жүз өкілдерінің бас қосуы. 1837 — Кенесары бастаған көтерілістің басталуы. 1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс. 1929 — Астананың Қызылордадан Алматыға көшуі.",
+      "en": "1726 — Assembly of representatives of the zhuzes at Ordabasy. 1837 — Start of the revolt led by Kenesary. 1916 — Revolt after the June decree on rear labour. 1929 — Transfer of the capital from Kyzylorda to Alma-Ata."
+    }
+  }
+]

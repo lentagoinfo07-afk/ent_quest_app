@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source0-5-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Коллективная охота\nК какой позиции относится описание?\nПо следам копыт определил путь стада.",
+      "kk": "Топтық аңшылық\nСипаттама қай атауға сәйкес келеді?\nТұяқ ізінен табынның қайда кеткенін анықтады.",
+      "en": "Group hunting\nWhich entry fits the description?\nHoofprints revealed the route."
+    },
+    "options": [
+      {
+        "ru": "Охотник в засаде",
+        "kk": "Тосқауылшы",
+        "en": "Ambusher"
+      },
+      {
+        "ru": "Дозорный",
+        "kk": "Бақылаушы",
+        "en": "Lookout"
+      },
+      {
+        "ru": "Загонщик",
+        "kk": "Айдаушы",
+        "en": "Beater"
+      },
+      {
+        "ru": "Следопыт",
+        "kk": "Із кесуші",
+        "en": "Tracker"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Следопыт — По следам копыт определил путь стада.",
+      "kk": "Із кесуші — Тұяқ ізінен табынның қайда кеткенін анықтады.",
+      "en": "Tracker — Hoofprints revealed the route."
+    }
+  },
+  {
+    "id": "practice-history-source0-5-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Коллективная охота\nК какой позиции относится описание?\nНаправил животных к узкому проходу.",
+      "kk": "Топтық аңшылық\nСипаттама қай атауға сәйкес келеді?\nАңды тар өткелге бағыттады.",
+      "en": "Group hunting\nWhich entry fits the description?\nAnimals were driven to a narrow pass."
+    },
+    "options": [
+      {
+        "ru": "Следопыт",
+        "kk": "Із кесуші",
+        "en": "Tracker"
+      },
+      {
+        "ru": "Дозорный",
+        "kk": "Бақылаушы",
+        "en": "Lookout"
+      },
+      {
+        "ru": "Охотник в засаде",
+        "kk": "Тосқауылшы",
+        "en": "Ambusher"
+      },
+      {
+        "ru": "Загонщик",
+        "kk": "Айдаушы",
+        "en": "Beater"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Загонщик — Направил животных к узкому проходу.",
+      "kk": "Айдаушы — Аңды тар өткелге бағыттады.",
+      "en": "Beater — Animals were driven to a narrow pass."
+    }
+  },
+  {
+    "id": "practice-history-source0-5-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Коллективная охота\nК какой позиции относится описание?\nЖдал у выхода из прохода.",
+      "kk": "Топтық аңшылық\nСипаттама қай атауға сәйкес келеді?\nӨткелдің шыға берісінде күтті.",
+      "en": "Group hunting\nWhich entry fits the description?\nWaited at the exit."
+    },
+    "options": [
+      {
+        "ru": "Загонщик",
+        "kk": "Айдаушы",
+        "en": "Beater"
+      },
+      {
+        "ru": "Следопыт",
+        "kk": "Із кесуші",
+        "en": "Tracker"
+      },
+      {
+        "ru": "Дозорный",
+        "kk": "Бақылаушы",
+        "en": "Lookout"
+      },
+      {
+        "ru": "Охотник в засаде",
+        "kk": "Тосқауылшы",
+        "en": "Ambusher"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Охотник в засаде — Ждал у выхода из прохода.",
+      "kk": "Тосқауылшы — Өткелдің шыға берісінде күтті.",
+      "en": "Ambusher — Waited at the exit."
+    }
+  },
+  {
+    "id": "practice-history-source0-5-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Коллективная охота\nК какой позиции относится описание?\nС высоты подавал сигнал об опасности.",
+      "kk": "Топтық аңшылық\nСипаттама қай атауға сәйкес келеді?\nБиіктен қауіп байқаса, белгі берді.",
+      "en": "Group hunting\nWhich entry fits the description?\nSignalled danger from above."
+    },
+    "options": [
+      {
+        "ru": "Загонщик",
+        "kk": "Айдаушы",
+        "en": "Beater"
+      },
+      {
+        "ru": "Следопыт",
+        "kk": "Із кесуші",
+        "en": "Tracker"
+      },
+      {
+        "ru": "Охотник в засаде",
+        "kk": "Тосқауылшы",
+        "en": "Ambusher"
+      },
+      {
+        "ru": "Дозорный",
+        "kk": "Бақылаушы",
+        "en": "Lookout"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Дозорный — С высоты подавал сигнал об опасности.",
+      "kk": "Бақылаушы — Биіктен қауіп байқаса, белгі берді.",
+      "en": "Lookout — Signalled danger from above."
+    }
+  },
+  {
+    "id": "practice-history-source0-5-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Коллективная охота\nУстановите соответствие.\n1. Следопыт\n2. Охотник в засаде\n3. Загонщик\nA. Направил животных к узкому проходу.\nB. Ждал у выхода из прохода.\nC. По следам копыт определил путь стада.",
+      "kk": "Топтық аңшылық\nСәйкестікті анықтаңыз.\n1. Із кесуші\n2. Тосқауылшы\n3. Айдаушы\nA. Аңды тар өткелге бағыттады.\nB. Өткелдің шыға берісінде күтті.\nC. Тұяқ ізінен табынның қайда кеткенін анықтады.",
+      "en": "Group hunting\nMatch the two lists.\n1. Tracker\n2. Ambusher\n3. Beater\nA. Animals were driven to a narrow pass.\nB. Waited at the exit.\nC. Hoofprints revealed the route."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Следопыт — По следам копыт определил путь стада.\nЗагонщик — Направил животных к узкому проходу.\nОхотник в засаде — Ждал у выхода из прохода.",
+      "kk": "Із кесуші — Тұяқ ізінен табынның қайда кеткенін анықтады.\nАйдаушы — Аңды тар өткелге бағыттады.\nТосқауылшы — Өткелдің шыға берісінде күтті.",
+      "en": "Tracker — Hoofprints revealed the route.\nBeater — Animals were driven to a narrow pass.\nAmbusher — Waited at the exit."
+    }
+  },
+  {
+    "id": "practice-history-source0-5-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Коллективная охота\nУстановите соответствие.\n1. Загонщик\n2. Дозорный\n3. Охотник в засаде\nA. С высоты подавал сигнал об опасности.\nB. Направил животных к узкому проходу.\nC. Ждал у выхода из прохода.",
+      "kk": "Топтық аңшылық\nСәйкестікті анықтаңыз.\n1. Айдаушы\n2. Бақылаушы\n3. Тосқауылшы\nA. Биіктен қауіп байқаса, белгі берді.\nB. Аңды тар өткелге бағыттады.\nC. Өткелдің шыға берісінде күтті.",
+      "en": "Group hunting\nMatch the two lists.\n1. Beater\n2. Lookout\n3. Ambusher\nA. Signalled danger from above.\nB. Animals were driven to a narrow pass.\nC. Waited at the exit."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Загонщик — Направил животных к узкому проходу.\nОхотник в засаде — Ждал у выхода из прохода.\nДозорный — С высоты подавал сигнал об опасности.",
+      "kk": "Айдаушы — Аңды тар өткелге бағыттады.\nТосқауылшы — Өткелдің шыға берісінде күтті.\nБақылаушы — Биіктен қауіп байқаса, белгі берді.",
+      "en": "Beater — Animals were driven to a narrow pass.\nAmbusher — Waited at the exit.\nLookout — Signalled danger from above."
+    }
+  },
+  {
+    "id": "practice-history-source0-5-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Коллективная охота\nУстановите соответствие.\n1. Охотник в засаде\n2. Следопыт\n3. Дозорный\nA. С высоты подавал сигнал об опасности.\nB. По следам копыт определил путь стада.\nC. Ждал у выхода из прохода.",
+      "kk": "Топтық аңшылық\nСәйкестікті анықтаңыз.\n1. Тосқауылшы\n2. Із кесуші\n3. Бақылаушы\nA. Биіктен қауіп байқаса, белгі берді.\nB. Тұяқ ізінен табынның қайда кеткенін анықтады.\nC. Өткелдің шыға берісінде күтті.",
+      "en": "Group hunting\nMatch the two lists.\n1. Ambusher\n2. Tracker\n3. Lookout\nA. Signalled danger from above.\nB. Hoofprints revealed the route.\nC. Waited at the exit."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Охотник в засаде — Ждал у выхода из прохода.\nДозорный — С высоты подавал сигнал об опасности.\nСледопыт — По следам копыт определил путь стада.",
+      "kk": "Тосқауылшы — Өткелдің шыға берісінде күтті.\nБақылаушы — Биіктен қауіп байқаса, белгі берді.\nІз кесуші — Тұяқ ізінен табынның қайда кеткенін анықтады.",
+      "en": "Ambusher — Waited at the exit.\nLookout — Signalled danger from above.\nTracker — Hoofprints revealed the route."
+    }
+  },
+  {
+    "id": "practice-history-source0-5-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Коллективная охота\nУстановите соответствие.\n1. Дозорный\n2. Загонщик\n3. Следопыт\nA. С высоты подавал сигнал об опасности.\nB. Направил животных к узкому проходу.\nC. По следам копыт определил путь стада.",
+      "kk": "Топтық аңшылық\nСәйкестікті анықтаңыз.\n1. Бақылаушы\n2. Айдаушы\n3. Із кесуші\nA. Биіктен қауіп байқаса, белгі берді.\nB. Аңды тар өткелге бағыттады.\nC. Тұяқ ізінен табынның қайда кеткенін анықтады.",
+      "en": "Group hunting\nMatch the two lists.\n1. Lookout\n2. Beater\n3. Tracker\nA. Signalled danger from above.\nB. Animals were driven to a narrow pass.\nC. Hoofprints revealed the route."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Дозорный — С высоты подавал сигнал об опасности.\nСледопыт — По следам копыт определил путь стада.\nЗагонщик — Направил животных к узкому проходу.",
+      "kk": "Бақылаушы — Биіктен қауіп байқаса, белгі берді.\nІз кесуші — Тұяқ ізінен табынның қайда кеткенін анықтады.\nАйдаушы — Аңды тар өткелге бағыттады.",
+      "en": "Lookout — Signalled danger from above.\nTracker — Hoofprints revealed the route.\nBeater — Animals were driven to a narrow pass."
+    }
+  },
+  {
+    "id": "practice-history-source0-5-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Коллективная охота\nВ какой строке нарушено соответствие?\n1. Следопыт — Ждал у выхода из прохода.\n2. Дозорный — С высоты подавал сигнал об опасности.\n3. Загонщик — Направил животных к узкому проходу.\n4. Охотник в засаде — Ждал у выхода из прохода.",
+      "kk": "Топтық аңшылық\nҚай жолдағы сәйкестік қате?\n1. Із кесуші — Өткелдің шыға берісінде күтті.\n2. Бақылаушы — Биіктен қауіп байқаса, белгі берді.\n3. Айдаушы — Аңды тар өткелге бағыттады.\n4. Тосқауылшы — Өткелдің шыға берісінде күтті.",
+      "en": "Group hunting\nWhich entry is mismatched?\n1. Tracker — Waited at the exit.\n2. Lookout — Signalled danger from above.\n3. Beater — Animals were driven to a narrow pass.\n4. Ambusher — Waited at the exit."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Следопыт — По следам копыт определил путь стада.\nОхотник в засаде — Ждал у выхода из прохода.",
+      "kk": "Із кесуші — Тұяқ ізінен табынның қайда кеткенін анықтады.\nТосқауылшы — Өткелдің шыға берісінде күтті.",
+      "en": "Tracker — Hoofprints revealed the route.\nAmbusher — Waited at the exit."
+    }
+  },
+  {
+    "id": "practice-history-source0-5-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Коллективная охота\nВ какой строке нарушено соответствие?\n1. Дозорный — С высоты подавал сигнал об опасности.\n2. Загонщик — С высоты подавал сигнал об опасности.\n3. Следопыт — По следам копыт определил путь стада.\n4. Охотник в засаде — Ждал у выхода из прохода.",
+      "kk": "Топтық аңшылық\nҚай жолдағы сәйкестік қате?\n1. Бақылаушы — Биіктен қауіп байқаса, белгі берді.\n2. Айдаушы — Биіктен қауіп байқаса, белгі берді.\n3. Із кесуші — Тұяқ ізінен табынның қайда кеткенін анықтады.\n4. Тосқауылшы — Өткелдің шыға берісінде күтті.",
+      "en": "Group hunting\nWhich entry is mismatched?\n1. Lookout — Signalled danger from above.\n2. Beater — Signalled danger from above.\n3. Tracker — Hoofprints revealed the route.\n4. Ambusher — Waited at the exit."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Загонщик — Направил животных к узкому проходу.\nДозорный — С высоты подавал сигнал об опасности.",
+      "kk": "Айдаушы — Аңды тар өткелге бағыттады.\nБақылаушы — Биіктен қауіп байқаса, белгі берді.",
+      "en": "Beater — Animals were driven to a narrow pass.\nLookout — Signalled danger from above."
+    }
+  },
+  {
+    "id": "practice-history-source0-5-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Коллективная охота\nВ какой строке нарушено соответствие?\n1. Дозорный — С высоты подавал сигнал об опасности.\n2. Следопыт — По следам копыт определил путь стада.\n3. Охотник в засаде — По следам копыт определил путь стада.\n4. Загонщик — Направил животных к узкому проходу.",
+      "kk": "Топтық аңшылық\nҚай жолдағы сәйкестік қате?\n1. Бақылаушы — Биіктен қауіп байқаса, белгі берді.\n2. Із кесуші — Тұяқ ізінен табынның қайда кеткенін анықтады.\n3. Тосқауылшы — Тұяқ ізінен табынның қайда кеткенін анықтады.\n4. Айдаушы — Аңды тар өткелге бағыттады.",
+      "en": "Group hunting\nWhich entry is mismatched?\n1. Lookout — Signalled danger from above.\n2. Tracker — Hoofprints revealed the route.\n3. Ambusher — Hoofprints revealed the route.\n4. Beater — Animals were driven to a narrow pass."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Охотник в засаде — Ждал у выхода из прохода.\nСледопыт — По следам копыт определил путь стада.",
+      "kk": "Тосқауылшы — Өткелдің шыға берісінде күтті.\nІз кесуші — Тұяқ ізінен табынның қайда кеткенін анықтады.",
+      "en": "Ambusher — Waited at the exit.\nTracker — Hoofprints revealed the route."
+    }
+  },
+  {
+    "id": "practice-history-source0-5-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Коллективная охота\nВ какой строке нарушено соответствие?\n1. Загонщик — Направил животных к узкому проходу.\n2. Охотник в засаде — Ждал у выхода из прохода.\n3. Следопыт — По следам копыт определил путь стада.\n4. Дозорный — Направил животных к узкому проходу.",
+      "kk": "Топтық аңшылық\nҚай жолдағы сәйкестік қате?\n1. Айдаушы — Аңды тар өткелге бағыттады.\n2. Тосқауылшы — Өткелдің шыға берісінде күтті.\n3. Із кесуші — Тұяқ ізінен табынның қайда кеткенін анықтады.\n4. Бақылаушы — Аңды тар өткелге бағыттады.",
+      "en": "Group hunting\nWhich entry is mismatched?\n1. Beater — Animals were driven to a narrow pass.\n2. Ambusher — Waited at the exit.\n3. Tracker — Hoofprints revealed the route.\n4. Lookout — Animals were driven to a narrow pass."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Дозорный — С высоты подавал сигнал об опасности.\nЗагонщик — Направил животных к узкому проходу.",
+      "kk": "Бақылаушы — Биіктен қауіп байқаса, белгі берді.\nАйдаушы — Аңды тар өткелге бағыттады.",
+      "en": "Lookout — Signalled danger from above.\nBeater — Animals were driven to a narrow pass."
+    }
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-5-4-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1726 году?",
+      "kk": "1726 жылы қандай оқиға болды?",
+      "en": "What happened in 1726?"
+    },
+    "options": [
+      {
+        "ru": "Избрание Абылая ханом в Туркестане",
+        "kk": "Түркістанда Абылайдың хан сайлануы",
+        "en": "Election of Abylai as khan in Turkestan"
+      },
+      {
+        "ru": "Собрание представителей жузов в Ордабасы",
+        "kk": "Ордабасыда жүз өкілдерінің бас қосуы",
+        "en": "Assembly of representatives of the zhuzes at Ordabasy"
+      },
+      {
+        "ru": "Начало движения Сырыма Датулы",
+        "kk": "Сырым Датұлы қозғалысының басталуы",
+        "en": "Outbreak of Syrym Datuly’s uprising"
+      },
+      {
+        "ru": "Оренбургский устав и реформа в Младшем жузе",
+        "kk": "Орынбор жарғысы және Кіші жүздегі реформа",
+        "en": "Orenburg charter and reform in the Junior Zhuz"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1726 — Собрание представителей жузов в Ордабасы.",
+      "kk": "1726 — Ордабасыда жүз өкілдерінің бас қосуы.",
+      "en": "1726 — Assembly of representatives of the zhuzes at Ordabasy."
+    }
+  },
+  {
+    "id": "practice-history-5-4-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Избрание Абылая ханом в Туркестане",
+      "kk": "Бұл оқиға қай жылы болды? Түркістанда Абылайдың хан сайлануы",
+      "en": "In which year did this happen? Election of Abylai as khan in Turkestan"
+    },
+    "options": [
+      {
+        "ru": "1822",
+        "kk": "1822",
+        "en": "1822"
+      },
+      {
+        "ru": "1783",
+        "kk": "1783",
+        "en": "1783"
+      },
+      {
+        "ru": "1771",
+        "kk": "1771",
+        "en": "1771"
+      },
+      {
+        "ru": "1726",
+        "kk": "1726",
+        "en": "1726"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1771 — Избрание Абылая ханом в Туркестане.",
+      "kk": "1771 — Түркістанда Абылайдың хан сайлануы.",
+      "en": "1771 — Election of Abylai as khan in Turkestan."
+    }
+  },
+  {
+    "id": "practice-history-5-4-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1783 году?",
+      "kk": "1783 жылы қандай оқиға болды?",
+      "en": "What happened in 1783?"
+    },
+    "options": [
+      {
+        "ru": "Собрание представителей жузов в Ордабасы",
+        "kk": "Ордабасыда жүз өкілдерінің бас қосуы",
+        "en": "Assembly of representatives of the zhuzes at Ordabasy"
+      },
+      {
+        "ru": "Оренбургский устав и реформа в Младшем жузе",
+        "kk": "Орынбор жарғысы және Кіші жүздегі реформа",
+        "en": "Orenburg charter and reform in the Junior Zhuz"
+      },
+      {
+        "ru": "Начало движения Сырыма Датулы",
+        "kk": "Сырым Датұлы қозғалысының басталуы",
+        "en": "Outbreak of Syrym Datuly’s uprising"
+      },
+      {
+        "ru": "Устав о сибирских киргизах и реформа в Среднем жузе",
+        "kk": "Сібір қырғыздары туралы жарғы және Орта жүздегі реформа",
+        "en": "Siberian Kirghiz charter and reform in the Middle Zhuz"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1783 — Начало движения Сырыма Датулы.",
+      "kk": "1783 — Сырым Датұлы қозғалысының басталуы.",
+      "en": "1783 — Outbreak of Syrym Datuly’s uprising."
+    }
+  },
+  {
+    "id": "practice-history-5-4-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Устав о сибирских киргизах и реформа в Среднем жузе",
+      "kk": "Бұл оқиға қай жылы болды? Сібір қырғыздары туралы жарғы және Орта жүздегі реформа",
+      "en": "In which year did this happen? Siberian Kirghiz charter and reform in the Middle Zhuz"
+    },
+    "options": [
+      {
+        "ru": "1771",
+        "kk": "1771",
+        "en": "1771"
+      },
+      {
+        "ru": "1824",
+        "kk": "1824",
+        "en": "1824"
+      },
+      {
+        "ru": "1822",
+        "kk": "1822",
+        "en": "1822"
+      },
+      {
+        "ru": "1726",
+        "kk": "1726",
+        "en": "1726"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1822 — Устав о сибирских киргизах и реформа в Среднем жузе.",
+      "kk": "1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа.",
+      "en": "1822 — Siberian Kirghiz charter and reform in the Middle Zhuz."
+    }
+  },
+  {
+    "id": "practice-history-5-4-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1824 году?",
+      "kk": "1824 жылы қандай оқиға болды?",
+      "en": "What happened in 1824?"
+    },
+    "options": [
+      {
+        "ru": "Начало движения Сырыма Датулы",
+        "kk": "Сырым Датұлы қозғалысының басталуы",
+        "en": "Outbreak of Syrym Datuly’s uprising"
+      },
+      {
+        "ru": "Оренбургский устав и реформа в Младшем жузе",
+        "kk": "Орынбор жарғысы және Кіші жүздегі реформа",
+        "en": "Orenburg charter and reform in the Junior Zhuz"
+      },
+      {
+        "ru": "Собрание представителей жузов в Ордабасы",
+        "kk": "Ордабасыда жүз өкілдерінің бас қосуы",
+        "en": "Assembly of representatives of the zhuzes at Ordabasy"
+      },
+      {
+        "ru": "Избрание Абылая ханом в Туркестане",
+        "kk": "Түркістанда Абылайдың хан сайлануы",
+        "en": "Election of Abylai as khan in Turkestan"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1824 — Оренбургский устав и реформа в Младшем жузе.",
+      "kk": "1824 — Орынбор жарғысы және Кіші жүздегі реформа.",
+      "en": "1824 — Orenburg charter and reform in the Junior Zhuz."
+    }
+  }
+]

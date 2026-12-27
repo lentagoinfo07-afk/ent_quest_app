@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-9-17-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Дневник · Школьный музей · малый зал». Кто первым выступил перед зрителями?",
+      "kk": "«Күнделік · Мектеп музейі · кіші зал». Көрермен алдында бірінші кім сөйледі?",
+      "en": "«Diary · School museum · small hall». Who spoke first?"
+    },
+    "options": [
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В журнале первым стоит имя Айша.",
+      "kk": "Журналдағы бірінші есім — Айша.",
+      "en": "The log lists Aisha first."
+    },
+    "context": {
+      "title": {
+        "ru": "Дневник · Школьный музей · малый зал",
+        "kk": "Күнделік · Мектеп музейі · кіші зал",
+        "en": "Diary · School museum · small hall"
+      },
+      "body": {
+        "ru": "Сегодня я впервые отвечаю за звук на встрече «Школьный музей». В 12:00 мы с командой проверили микрофоны. Из первого ряда поступило сообщение о неполадке. Его автор — Дана. На замену кабеля ушёл час. Зрителей впустили в 13:00. Я думал, что первым на сцену выйдет Мира, но ведущий передал слово другому участнику. Это был наш фотограф. В журнале выступлений теперь такой порядок: Айша, Мира, Дамир. Завтра я подпишу записи по журналу.",
+        "kk": "Бүгін «Мектеп музейі» кездесуінде дыбысқа алғаш рет мен жауап бердім. Сағат 12:00 болғанда топпен бірге микрофондарды тексердік. Алдыңғы қатардағы ақауды Дана байқады. Сымды ауыстыруға бір сағат кетті. Сағат 13:00 болғанда көрермендерді кіргіздік. Сахнаға бірінші болып Мира шығады деп ойладым. Бірақ жүргізуші сөзді басқа қатысушыға берді. Ол біздің фотограф еді. Журналдағы рет енді мынадай: Айша, Мира, Дамир. Ертең әр дыбыс жазбасына осы журнал бойынша атау беремін.",
+        "en": "Today I managed sound for “School museum” for the first time. At 12:00 our team tested the microphones. Dana noticed a fault in the front row. It took an hour to replace the cable. We let the audience in at 13:00. I expected Mira to take the stage first but the host invited our photographer instead. The running order in the log now reads Aisha, Mira, Damir. Tomorrow I will use the log to label the recordings."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-17-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Дневник · Школьный музей · малый зал». От кого поступило сообщение о неполадке?",
+      "kk": "«Күнделік · Мектеп музейі · кіші зал». Ақауды кім байқады?",
+      "en": "«Diary · School museum · small hall». Who noticed the fault?"
+    },
+    "options": [
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "О проблеме сообщил участник по имени Дана.",
+      "kk": "Ақауды байқаған адам — Дана.",
+      "en": "The account attributes the discovery to Dana."
+    },
+    "context": {
+      "title": {
+        "ru": "Дневник · Школьный музей · малый зал",
+        "kk": "Күнделік · Мектеп музейі · кіші зал",
+        "en": "Diary · School museum · small hall"
+      },
+      "body": {
+        "ru": "Сегодня я впервые отвечаю за звук на встрече «Школьный музей». В 12:00 мы с командой проверили микрофоны. Из первого ряда поступило сообщение о неполадке. Его автор — Дана. На замену кабеля ушёл час. Зрителей впустили в 13:00. Я думал, что первым на сцену выйдет Мира, но ведущий передал слово другому участнику. Это был наш фотограф. В журнале выступлений теперь такой порядок: Айша, Мира, Дамир. Завтра я подпишу записи по журналу.",
+        "kk": "Бүгін «Мектеп музейі» кездесуінде дыбысқа алғаш рет мен жауап бердім. Сағат 12:00 болғанда топпен бірге микрофондарды тексердік. Алдыңғы қатардағы ақауды Дана байқады. Сымды ауыстыруға бір сағат кетті. Сағат 13:00 болғанда көрермендерді кіргіздік. Сахнаға бірінші болып Мира шығады деп ойладым. Бірақ жүргізуші сөзді басқа қатысушыға берді. Ол біздің фотограф еді. Журналдағы рет енді мынадай: Айша, Мира, Дамир. Ертең әр дыбыс жазбасына осы журнал бойынша атау беремін.",
+        "en": "Today I managed sound for “School museum” for the first time. At 12:00 our team tested the microphones. Dana noticed a fault in the front row. It took an hour to replace the cable. We let the audience in at 13:00. I expected Mira to take the stage first but the host invited our photographer instead. The running order in the log now reads Aisha, Mira, Damir. Tomorrow I will use the log to label the recordings."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-17-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Причины и последствия вынужденного переселения». Что теперь вынесено на обложку?",
+      "kk": "«Босқыншылықтың себеп-салдарын ажырату». Мұқабада қазір қай жазба бар?",
+      "en": "«Displacement and its causes». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "I",
+        "kk": "I",
+        "en": "I"
+      },
+      {
+        "ru": "II",
+        "kk": "II",
+        "en": "II"
+      },
+      {
+        "ru": "III",
+        "kk": "III",
+        "en": "III"
+      },
+      {
+        "ru": "IV",
+        "kk": "IV",
+        "en": "IV"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первоначальный выбор «IV» заменили на «II».",
+      "kk": "Алғашқы «IV» жазбасын «II» алмастырды.",
+      "en": "The initial choice “IV” was replaced by “II”."
+    },
+    "context": {
+      "title": {
+        "kk": "Босқыншылықтың себеп-салдарын ажырату",
+        "ru": "Причины и последствия вынужденного переселения",
+        "en": "Displacement and its causes"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «IV» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «II».\nI — В 1723 году усилилось джунгарское вторжение.\nII — Под угрозой люди вынужденно покидали дома.\nIII — Потеря жилья и скота затрудняла выживание.\nIV — В народной памяти 1723–1727 годы получили имя «Ақтабан шұбырынды».\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «IV» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «II» деп жазылған.\nI — 1723 жылы жоңғар шапқыншылығы күшейді.\nII — Қауіп төнген ел мекенін тастауға мәжбүр болды.\nIII — Қоныс пен малдан айырылу күнкөрісті қиындатты.\nIV — 1723–1727 жылдар халық жадында «Ақтабан шұбырынды» аталды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “IV”, but after discussion it moved inside. The cover now reads “II”.\nI — The Dzungar invasion intensified in 1723.\nII — People were forced from their homes.\nIII — Loss of shelter and livestock threatened livelihoods.\nIV — The period is remembered as Aktaban Shubyryndy.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-17-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Причины и последствия вынужденного переселения». Какой фрагмент относится к записи «III»?",
+      "kk": "«Босқыншылықтың себеп-салдарын ажырату». «III» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Displacement and its causes». Which detail belongs to “III”?"
+    },
+    "options": [
+      {
+        "ru": "В 1723 году усилилось джунгарское вторжение.",
+        "kk": "1723 жылы жоңғар шапқыншылығы күшейді.",
+        "en": "The Dzungar invasion intensified in 1723."
+      },
+      {
+        "ru": "Потеря жилья и скота затрудняла выживание.",
+        "kk": "Қоныс пен малдан айырылу күнкөрісті қиындатты.",
+        "en": "Loss of shelter and livestock threatened livelihoods."
+      },
+      {
+        "ru": "Под угрозой люди вынужденно покидали дома.",
+        "kk": "Қауіп төнген ел мекенін тастауға мәжбүр болды.",
+        "en": "People were forced from their homes."
+      },
+      {
+        "ru": "В народной памяти 1723–1727 годы получили имя «Ақтабан шұбырынды».",
+        "kk": "1723–1727 жылдар халық жадында «Ақтабан шұбырынды» аталды.",
+        "en": "The period is remembered as Aktaban Shubyryndy."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "III — Потеря жилья и скота затрудняла выживание.",
+      "kk": "III — Қоныс пен малдан айырылу күнкөрісті қиындатты.",
+      "en": "III — Loss of shelter and livestock threatened livelihoods."
+    },
+    "context": {
+      "title": {
+        "kk": "Босқыншылықтың себеп-салдарын ажырату",
+        "ru": "Причины и последствия вынужденного переселения",
+        "en": "Displacement and its causes"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «IV» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «II».\nI — В 1723 году усилилось джунгарское вторжение.\nII — Под угрозой люди вынужденно покидали дома.\nIII — Потеря жилья и скота затрудняла выживание.\nIV — В народной памяти 1723–1727 годы получили имя «Ақтабан шұбырынды».\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «IV» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «II» деп жазылған.\nI — 1723 жылы жоңғар шапқыншылығы күшейді.\nII — Қауіп төнген ел мекенін тастауға мәжбүр болды.\nIII — Қоныс пен малдан айырылу күнкөрісті қиындатты.\nIV — 1723–1727 жылдар халық жадында «Ақтабан шұбырынды» аталды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “IV”, but after discussion it moved inside. The cover now reads “II”.\nI — The Dzungar invasion intensified in 1723.\nII — People were forced from their homes.\nIII — Loss of shelter and livestock threatened livelihoods.\nIV — The period is remembered as Aktaban Shubyryndy.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-9-17-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Причины и последствия вынужденного переселения». Как обозначена запись со словами «В 1723 году усилилось джунгарское вторжение.»?",
+      "kk": "«Босқыншылықтың себеп-салдарын ажырату». «1723 жылы жоңғар шапқыншылығы күшейді.» деген сөздер қай жазбада берілген?",
+      "en": "«Displacement and its causes». Which label accompanies “The Dzungar invasion intensified in 1723.”?"
+    },
+    "options": [
+      {
+        "ru": "III",
+        "kk": "III",
+        "en": "III"
+      },
+      {
+        "ru": "I",
+        "kk": "I",
+        "en": "I"
+      },
+      {
+        "ru": "II",
+        "kk": "II",
+        "en": "II"
+      },
+      {
+        "ru": "IV",
+        "kk": "IV",
+        "en": "IV"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "I — В 1723 году усилилось джунгарское вторжение.",
+      "kk": "I — 1723 жылы жоңғар шапқыншылығы күшейді.",
+      "en": "I — The Dzungar invasion intensified in 1723."
+    },
+    "context": {
+      "title": {
+        "kk": "Босқыншылықтың себеп-салдарын ажырату",
+        "ru": "Причины и последствия вынужденного переселения",
+        "en": "Displacement and its causes"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «IV» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «II».\nI — В 1723 году усилилось джунгарское вторжение.\nII — Под угрозой люди вынужденно покидали дома.\nIII — Потеря жилья и скота затрудняла выживание.\nIV — В народной памяти 1723–1727 годы получили имя «Ақтабан шұбырынды».\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «IV» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «II» деп жазылған.\nI — 1723 жылы жоңғар шапқыншылығы күшейді.\nII — Қауіп төнген ел мекенін тастауға мәжбүр болды.\nIII — Қоныс пен малдан айырылу күнкөрісті қиындатты.\nIV — 1723–1727 жылдар халық жадында «Ақтабан шұбырынды» аталды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “IV”, but after discussion it moved inside. The cover now reads “II”.\nI — The Dzungar invasion intensified in 1723.\nII — People were forced from their homes.\nIII — Loss of shelter and livestock threatened livelihoods.\nIV — The period is remembered as Aktaban Shubyryndy.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

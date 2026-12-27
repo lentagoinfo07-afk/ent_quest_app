@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-12-9-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Кружок перевода · галерея». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Аударма үйірмесі · галерея». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Translation club · gallery». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "В письме назван гость — Зере.",
+      "kk": "Хатта қонақтың есімі аталған — Зере.",
+      "en": "The letter credits guest Zere."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Кружок перевода · галерея",
+        "kk": "Хат · Аударма үйірмесі · галерея",
+        "en": "Letter · Translation club · gallery"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Кружок перевода». В подписи к снимку перепутаны роли. Автор фотографии — Айша. На переднем плане стоит Дана, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Зере. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Аударма үйірмесі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Айша. Алдыңғы қатарда Дана тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Зере есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Translation club”. The caption mixes up several roles. The photographer is Aisha. The person in the foreground is Dana, with a timetable on the board behind them. The words below the photograph are those of our guest Zere. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-9-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Кружок перевода · галерея». Кого указать как фотографа?",
+      "kk": "«Хат · Аударма үйірмесі · галерея». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Translation club · gallery». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Автор кадра — Айша.",
+      "kk": "Сурет авторы — Айша.",
+      "en": "The picture was taken by Aisha."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Кружок перевода · галерея",
+        "kk": "Хат · Аударма үйірмесі · галерея",
+        "en": "Letter · Translation club · gallery"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Кружок перевода». В подписи к снимку перепутаны роли. Автор фотографии — Айша. На переднем плане стоит Дана, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Зере. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Аударма үйірмесі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Айша. Алдыңғы қатарда Дана тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Зере есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Translation club”. The caption mixes up several roles. The photographer is Aisha. The person in the foreground is Dana, with a timetable on the board behind them. The words below the photograph are those of our guest Zere. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-9-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». Что теперь вынесено на обложку?",
+      "kk": "«Аударма үйірмесі». Мұқабада қазір қай жазба бар?",
+      "en": "«Translation club». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Первоначальный выбор «Проблема» заменили на «Первое решение».",
+      "kk": "Алғашқы «Мәселе» жазбасын «Алғашқы шешім» алмастырды.",
+      "en": "The initial choice “Problem” was replaced by “First solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода",
+        "kk": "Аударма үйірмесі",
+        "en": "Translation club"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Проблема» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Первое решение».\nПроблема — Один термин переводили по-разному в соседних главах.\nПервое решение — личные заметки\nВторое решение — общий словарь группы\nИзменение условий — Новые главы редактировал один человек вместо трёх.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Мәселе» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Алғашқы шешім» деп жазылған.\nМәселе — Көршілес тарауларда бір термин әртүрлі аударылатын.\nАлғашқы шешім — жеке жазбалар\nЕкінші шешім — топтың ортақ сөздігі\nЖағдайдың өзгеруі — Жаңа тарауларды үш адамның орнына бір адам өңдеді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Problem”, but after discussion it moved inside. The cover now reads “First solution”.\nProblem — The same term was translated differently in adjacent chapters.\nFirst solution — personal notes\nSecond solution — a shared glossary\nChange in conditions — One person edited the new chapters instead of three.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-9-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». Какой фрагмент относится к записи «Изменение условий»?",
+      "kk": "«Аударма үйірмесі». «Жағдайдың өзгеруі» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Translation club». Which detail belongs to “Change in conditions”?"
+    },
+    "options": [
+      {
+        "ru": "общий словарь группы",
+        "kk": "топтың ортақ сөздігі",
+        "en": "a shared glossary"
+      },
+      {
+        "ru": "личные заметки",
+        "kk": "жеке жазбалар",
+        "en": "personal notes"
+      },
+      {
+        "ru": "Один термин переводили по-разному в соседних главах.",
+        "kk": "Көршілес тарауларда бір термин әртүрлі аударылатын.",
+        "en": "The same term was translated differently in adjacent chapters."
+      },
+      {
+        "ru": "Новые главы редактировал один человек вместо трёх.",
+        "kk": "Жаңа тарауларды үш адамның орнына бір адам өңдеді.",
+        "en": "One person edited the new chapters instead of three."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Изменение условий — Новые главы редактировал один человек вместо трёх.",
+      "kk": "Жағдайдың өзгеруі — Жаңа тарауларды үш адамның орнына бір адам өңдеді.",
+      "en": "Change in conditions — One person edited the new chapters instead of three."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода",
+        "kk": "Аударма үйірмесі",
+        "en": "Translation club"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Проблема» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Первое решение».\nПроблема — Один термин переводили по-разному в соседних главах.\nПервое решение — личные заметки\nВторое решение — общий словарь группы\nИзменение условий — Новые главы редактировал один человек вместо трёх.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Мәселе» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Алғашқы шешім» деп жазылған.\nМәселе — Көршілес тарауларда бір термин әртүрлі аударылатын.\nАлғашқы шешім — жеке жазбалар\nЕкінші шешім — топтың ортақ сөздігі\nЖағдайдың өзгеруі — Жаңа тарауларды үш адамның орнына бір адам өңдеді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Problem”, but after discussion it moved inside. The cover now reads “First solution”.\nProblem — The same term was translated differently in adjacent chapters.\nFirst solution — personal notes\nSecond solution — a shared glossary\nChange in conditions — One person edited the new chapters instead of three.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-9-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Кружок перевода». Где можно найти все записи вместе?",
+      "kk": "«Аударма үйірмесі». Барлық жазбаны бірге қайдан табуға болады?",
+      "en": "«Translation club». Where can all the entries be found together?"
+    },
+    "options": [
+      {
+        "ru": "В указателе имён",
+        "kk": "Есімдер көрсеткішінде",
+        "en": "In the name index"
+      },
+      {
+        "ru": "В сноске",
+        "kk": "Сілтемеде",
+        "en": "In a footnote"
+      },
+      {
+        "ru": "В заголовке",
+        "kk": "Тақырыпта",
+        "en": "In the heading"
+      },
+      {
+        "ru": "В приложении",
+        "kk": "Қосымшада",
+        "en": "In the appendix"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "В конце текста дано место полного списка.",
+      "kk": "Толық тізімнің орны мәтін соңында көрсетілген.",
+      "en": "The final paragraph identifies the appendix."
+    },
+    "context": {
+      "title": {
+        "ru": "Кружок перевода",
+        "kk": "Аударма үйірмесі",
+        "en": "Translation club"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Проблема» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Первое решение».\nПроблема — Один термин переводили по-разному в соседних главах.\nПервое решение — личные заметки\nВторое решение — общий словарь группы\nИзменение условий — Новые главы редактировал один человек вместо трёх.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Мәселе» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Алғашқы шешім» деп жазылған.\nМәселе — Көршілес тарауларда бір термин әртүрлі аударылатын.\nАлғашқы шешім — жеке жазбалар\nЕкінші шешім — топтың ортақ сөздігі\nЖағдайдың өзгеруі — Жаңа тарауларды үш адамның орнына бір адам өңдеді.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Problem”, but after discussion it moved inside. The cover now reads “First solution”.\nProblem — The same term was translated differently in adjacent chapters.\nFirst solution — personal notes\nSecond solution — a shared glossary\nChange in conditions — One person edited the new chapters instead of three.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

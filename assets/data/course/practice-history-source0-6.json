@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source0-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Следы пищи на стоянке\nК какой позиции относится описание?\nСохранились остатки плодов дикого дерева.",
+      "kk": "Тұрақтағы азық іздері\nСипаттама қай атауға сәйкес келеді?\nЖабайы ағаш жемісінің қалдығы сақталған.",
+      "en": "Food remains\nWhich entry fits the description?\nRemains of wild tree fruits survived."
+    },
+    "options": [
+      {
+        "ru": "Обугленное зерно",
+        "kk": "Күйген дән",
+        "en": "Charred grain"
+      },
+      {
+        "ru": "Скорлупа ореха",
+        "kk": "Жаңғақ қабығы",
+        "en": "Nut shell"
+      },
+      {
+        "ru": "Наконечник стрелы",
+        "kk": "Жебе ұшы",
+        "en": "Arrowhead"
+      },
+      {
+        "ru": "Кость с надрезом",
+        "kk": "Кесілген сүйек",
+        "en": "Cut bone"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Скорлупа ореха — Сохранились остатки плодов дикого дерева.",
+      "kk": "Жаңғақ қабығы — Жабайы ағаш жемісінің қалдығы сақталған.",
+      "en": "Nut shell — Remains of wild tree fruits survived."
+    }
+  },
+  {
+    "id": "practice-history-source0-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Следы пищи на стоянке\nК какой позиции относится описание?\nСлед лезвия связан с отделением мяса.",
+      "kk": "Тұрақтағы азық іздері\nСипаттама қай атауға сәйкес келеді?\nЖүздің ізі етті ажыратқанда түскен.",
+      "en": "Food remains\nWhich entry fits the description?\nCuts resulted from removing meat."
+    },
+    "options": [
+      {
+        "ru": "Скорлупа ореха",
+        "kk": "Жаңғақ қабығы",
+        "en": "Nut shell"
+      },
+      {
+        "ru": "Наконечник стрелы",
+        "kk": "Жебе ұшы",
+        "en": "Arrowhead"
+      },
+      {
+        "ru": "Кость с надрезом",
+        "kk": "Кесілген сүйек",
+        "en": "Cut bone"
+      },
+      {
+        "ru": "Обугленное зерно",
+        "kk": "Күйген дән",
+        "en": "Charred grain"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Кость с надрезом — След лезвия связан с отделением мяса.",
+      "kk": "Кесілген сүйек — Жүздің ізі етті ажыратқанда түскен.",
+      "en": "Cut bone — Cuts resulted from removing meat."
+    }
+  },
+  {
+    "id": "practice-history-source0-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Следы пищи на стоянке\nК какой позиции относится описание?\nНа растительный остаток воздействовал огонь.",
+      "kk": "Тұрақтағы азық іздері\nСипаттама қай атауға сәйкес келеді?\nӨсімдік қалдығына от әсер еткен.",
+      "en": "Food remains\nWhich entry fits the description?\nFire affected plant remains."
+    },
+    "options": [
+      {
+        "ru": "Кость с надрезом",
+        "kk": "Кесілген сүйек",
+        "en": "Cut bone"
+      },
+      {
+        "ru": "Скорлупа ореха",
+        "kk": "Жаңғақ қабығы",
+        "en": "Nut shell"
+      },
+      {
+        "ru": "Обугленное зерно",
+        "kk": "Күйген дән",
+        "en": "Charred grain"
+      },
+      {
+        "ru": "Наконечник стрелы",
+        "kk": "Жебе ұшы",
+        "en": "Arrowhead"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Обугленное зерно — На растительный остаток воздействовал огонь.",
+      "kk": "Күйген дән — Өсімдік қалдығына от әсер еткен.",
+      "en": "Charred grain — Fire affected plant remains."
+    }
+  },
+  {
+    "id": "practice-history-source0-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Следы пищи на стоянке\nК какой позиции относится описание?\nОстриё застряло в ребре зверя.",
+      "kk": "Тұрақтағы азық іздері\nСипаттама қай атауға сәйкес келеді?\nҰшы аңның қабырғасына қадалған.",
+      "en": "Food remains\nWhich entry fits the description?\nA point was embedded in a rib."
+    },
+    "options": [
+      {
+        "ru": "Обугленное зерно",
+        "kk": "Күйген дән",
+        "en": "Charred grain"
+      },
+      {
+        "ru": "Кость с надрезом",
+        "kk": "Кесілген сүйек",
+        "en": "Cut bone"
+      },
+      {
+        "ru": "Наконечник стрелы",
+        "kk": "Жебе ұшы",
+        "en": "Arrowhead"
+      },
+      {
+        "ru": "Скорлупа ореха",
+        "kk": "Жаңғақ қабығы",
+        "en": "Nut shell"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Наконечник стрелы — Остриё застряло в ребре зверя.",
+      "kk": "Жебе ұшы — Ұшы аңның қабырғасына қадалған.",
+      "en": "Arrowhead — A point was embedded in a rib."
+    }
+  },
+  {
+    "id": "practice-history-source0-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Следы пищи на стоянке\nУстановите соответствие.\n1. Скорлупа ореха\n2. Обугленное зерно\n3. Кость с надрезом\nA. След лезвия связан с отделением мяса.\nB. Сохранились остатки плодов дикого дерева.\nC. На растительный остаток воздействовал огонь.",
+      "kk": "Тұрақтағы азық іздері\nСәйкестікті анықтаңыз.\n1. Жаңғақ қабығы\n2. Күйген дән\n3. Кесілген сүйек\nA. Жүздің ізі етті ажыратқанда түскен.\nB. Жабайы ағаш жемісінің қалдығы сақталған.\nC. Өсімдік қалдығына от әсер еткен.",
+      "en": "Food remains\nMatch the two lists.\n1. Nut shell\n2. Charred grain\n3. Cut bone\nA. Cuts resulted from removing meat.\nB. Remains of wild tree fruits survived.\nC. Fire affected plant remains."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Скорлупа ореха — Сохранились остатки плодов дикого дерева.\nКость с надрезом — След лезвия связан с отделением мяса.\nОбугленное зерно — На растительный остаток воздействовал огонь.",
+      "kk": "Жаңғақ қабығы — Жабайы ағаш жемісінің қалдығы сақталған.\nКесілген сүйек — Жүздің ізі етті ажыратқанда түскен.\nКүйген дән — Өсімдік қалдығына от әсер еткен.",
+      "en": "Nut shell — Remains of wild tree fruits survived.\nCut bone — Cuts resulted from removing meat.\nCharred grain — Fire affected plant remains."
+    }
+  },
+  {
+    "id": "practice-history-source0-6-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Следы пищи на стоянке\nУстановите соответствие.\n1. Кость с надрезом\n2. Наконечник стрелы\n3. Обугленное зерно\nA. На растительный остаток воздействовал огонь.\nB. Остриё застряло в ребре зверя.\nC. След лезвия связан с отделением мяса.",
+      "kk": "Тұрақтағы азық іздері\nСәйкестікті анықтаңыз.\n1. Кесілген сүйек\n2. Жебе ұшы\n3. Күйген дән\nA. Өсімдік қалдығына от әсер еткен.\nB. Ұшы аңның қабырғасына қадалған.\nC. Жүздің ізі етті ажыратқанда түскен.",
+      "en": "Food remains\nMatch the two lists.\n1. Cut bone\n2. Arrowhead\n3. Charred grain\nA. Fire affected plant remains.\nB. A point was embedded in a rib.\nC. Cuts resulted from removing meat."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Кость с надрезом — След лезвия связан с отделением мяса.\nОбугленное зерно — На растительный остаток воздействовал огонь.\nНаконечник стрелы — Остриё застряло в ребре зверя.",
+      "kk": "Кесілген сүйек — Жүздің ізі етті ажыратқанда түскен.\nКүйген дән — Өсімдік қалдығына от әсер еткен.\nЖебе ұшы — Ұшы аңның қабырғасына қадалған.",
+      "en": "Cut bone — Cuts resulted from removing meat.\nCharred grain — Fire affected plant remains.\nArrowhead — A point was embedded in a rib."
+    }
+  },
+  {
+    "id": "practice-history-source0-6-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Следы пищи на стоянке\nУстановите соответствие.\n1. Обугленное зерно\n2. Скорлупа ореха\n3. Наконечник стрелы\nA. Остриё застряло в ребре зверя.\nB. На растительный остаток воздействовал огонь.\nC. Сохранились остатки плодов дикого дерева.",
+      "kk": "Тұрақтағы азық іздері\nСәйкестікті анықтаңыз.\n1. Күйген дән\n2. Жаңғақ қабығы\n3. Жебе ұшы\nA. Ұшы аңның қабырғасына қадалған.\nB. Өсімдік қалдығына от әсер еткен.\nC. Жабайы ағаш жемісінің қалдығы сақталған.",
+      "en": "Food remains\nMatch the two lists.\n1. Charred grain\n2. Nut shell\n3. Arrowhead\nA. A point was embedded in a rib.\nB. Fire affected plant remains.\nC. Remains of wild tree fruits survived."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Обугленное зерно — На растительный остаток воздействовал огонь.\nНаконечник стрелы — Остриё застряло в ребре зверя.\nСкорлупа ореха — Сохранились остатки плодов дикого дерева.",
+      "kk": "Күйген дән — Өсімдік қалдығына от әсер еткен.\nЖебе ұшы — Ұшы аңның қабырғасына қадалған.\nЖаңғақ қабығы — Жабайы ағаш жемісінің қалдығы сақталған.",
+      "en": "Charred grain — Fire affected plant remains.\nArrowhead — A point was embedded in a rib.\nNut shell — Remains of wild tree fruits survived."
+    }
+  },
+  {
+    "id": "practice-history-source0-6-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Следы пищи на стоянке\nУстановите соответствие.\n1. Наконечник стрелы\n2. Кость с надрезом\n3. Скорлупа ореха\nA. След лезвия связан с отделением мяса.\nB. Сохранились остатки плодов дикого дерева.\nC. Остриё застряло в ребре зверя.",
+      "kk": "Тұрақтағы азық іздері\nСәйкестікті анықтаңыз.\n1. Жебе ұшы\n2. Кесілген сүйек\n3. Жаңғақ қабығы\nA. Жүздің ізі етті ажыратқанда түскен.\nB. Жабайы ағаш жемісінің қалдығы сақталған.\nC. Ұшы аңның қабырғасына қадалған.",
+      "en": "Food remains\nMatch the two lists.\n1. Arrowhead\n2. Cut bone\n3. Nut shell\nA. Cuts resulted from removing meat.\nB. Remains of wild tree fruits survived.\nC. A point was embedded in a rib."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Наконечник стрелы — Остриё застряло в ребре зверя.\nСкорлупа ореха — Сохранились остатки плодов дикого дерева.\nКость с надрезом — След лезвия связан с отделением мяса.",
+      "kk": "Жебе ұшы — Ұшы аңның қабырғасына қадалған.\nЖаңғақ қабығы — Жабайы ағаш жемісінің қалдығы сақталған.\nКесілген сүйек — Жүздің ізі етті ажыратқанда түскен.",
+      "en": "Arrowhead — A point was embedded in a rib.\nNut shell — Remains of wild tree fruits survived.\nCut bone — Cuts resulted from removing meat."
+    }
+  },
+  {
+    "id": "practice-history-source0-6-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Следы пищи на стоянке\nВ какой строке нарушено соответствие?\n1. Кость с надрезом — След лезвия связан с отделением мяса.\n2. Обугленное зерно — На растительный остаток воздействовал огонь.\n3. Скорлупа ореха — На растительный остаток воздействовал огонь.\n4. Наконечник стрелы — Остриё застряло в ребре зверя.",
+      "kk": "Тұрақтағы азық іздері\nҚай жолдағы сәйкестік қате?\n1. Кесілген сүйек — Жүздің ізі етті ажыратқанда түскен.\n2. Күйген дән — Өсімдік қалдығына от әсер еткен.\n3. Жаңғақ қабығы — Өсімдік қалдығына от әсер еткен.\n4. Жебе ұшы — Ұшы аңның қабырғасына қадалған.",
+      "en": "Food remains\nWhich entry is mismatched?\n1. Cut bone — Cuts resulted from removing meat.\n2. Charred grain — Fire affected plant remains.\n3. Nut shell — Fire affected plant remains.\n4. Arrowhead — A point was embedded in a rib."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Скорлупа ореха — Сохранились остатки плодов дикого дерева.\nОбугленное зерно — На растительный остаток воздействовал огонь.",
+      "kk": "Жаңғақ қабығы — Жабайы ағаш жемісінің қалдығы сақталған.\nКүйген дән — Өсімдік қалдығына от әсер еткен.",
+      "en": "Nut shell — Remains of wild tree fruits survived.\nCharred grain — Fire affected plant remains."
+    }
+  },
+  {
+    "id": "practice-history-source0-6-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Следы пищи на стоянке\nВ какой строке нарушено соответствие?\n1. Скорлупа ореха — Сохранились остатки плодов дикого дерева.\n2. Наконечник стрелы — Остриё застряло в ребре зверя.\n3. Обугленное зерно — На растительный остаток воздействовал огонь.\n4. Кость с надрезом — Остриё застряло в ребре зверя.",
+      "kk": "Тұрақтағы азық іздері\nҚай жолдағы сәйкестік қате?\n1. Жаңғақ қабығы — Жабайы ағаш жемісінің қалдығы сақталған.\n2. Жебе ұшы — Ұшы аңның қабырғасына қадалған.\n3. Күйген дән — Өсімдік қалдығына от әсер еткен.\n4. Кесілген сүйек — Ұшы аңның қабырғасына қадалған.",
+      "en": "Food remains\nWhich entry is mismatched?\n1. Nut shell — Remains of wild tree fruits survived.\n2. Arrowhead — A point was embedded in a rib.\n3. Charred grain — Fire affected plant remains.\n4. Cut bone — A point was embedded in a rib."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Кость с надрезом — След лезвия связан с отделением мяса.\nНаконечник стрелы — Остриё застряло в ребре зверя.",
+      "kk": "Кесілген сүйек — Жүздің ізі етті ажыратқанда түскен.\nЖебе ұшы — Ұшы аңның қабырғасына қадалған.",
+      "en": "Cut bone — Cuts resulted from removing meat.\nArrowhead — A point was embedded in a rib."
+    }
+  },
+  {
+    "id": "practice-history-source0-6-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Следы пищи на стоянке\nВ какой строке нарушено соответствие?\n1. Обугленное зерно — Сохранились остатки плодов дикого дерева.\n2. Скорлупа ореха — Сохранились остатки плодов дикого дерева.\n3. Кость с надрезом — След лезвия связан с отделением мяса.\n4. Наконечник стрелы — Остриё застряло в ребре зверя.",
+      "kk": "Тұрақтағы азық іздері\nҚай жолдағы сәйкестік қате?\n1. Күйген дән — Жабайы ағаш жемісінің қалдығы сақталған.\n2. Жаңғақ қабығы — Жабайы ағаш жемісінің қалдығы сақталған.\n3. Кесілген сүйек — Жүздің ізі етті ажыратқанда түскен.\n4. Жебе ұшы — Ұшы аңның қабырғасына қадалған.",
+      "en": "Food remains\nWhich entry is mismatched?\n1. Charred grain — Remains of wild tree fruits survived.\n2. Nut shell — Remains of wild tree fruits survived.\n3. Cut bone — Cuts resulted from removing meat.\n4. Arrowhead — A point was embedded in a rib."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Обугленное зерно — На растительный остаток воздействовал огонь.\nСкорлупа ореха — Сохранились остатки плодов дикого дерева.",
+      "kk": "Күйген дән — Өсімдік қалдығына от әсер еткен.\nЖаңғақ қабығы — Жабайы ағаш жемісінің қалдығы сақталған.",
+      "en": "Charred grain — Fire affected plant remains.\nNut shell — Remains of wild tree fruits survived."
+    }
+  },
+  {
+    "id": "practice-history-source0-6-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Следы пищи на стоянке\nВ какой строке нарушено соответствие?\n1. Скорлупа ореха — Сохранились остатки плодов дикого дерева.\n2. Обугленное зерно — На растительный остаток воздействовал огонь.\n3. Наконечник стрелы — След лезвия связан с отделением мяса.\n4. Кость с надрезом — След лезвия связан с отделением мяса.",
+      "kk": "Тұрақтағы азық іздері\nҚай жолдағы сәйкестік қате?\n1. Жаңғақ қабығы — Жабайы ағаш жемісінің қалдығы сақталған.\n2. Күйген дән — Өсімдік қалдығына от әсер еткен.\n3. Жебе ұшы — Жүздің ізі етті ажыратқанда түскен.\n4. Кесілген сүйек — Жүздің ізі етті ажыратқанда түскен.",
+      "en": "Food remains\nWhich entry is mismatched?\n1. Nut shell — Remains of wild tree fruits survived.\n2. Charred grain — Fire affected plant remains.\n3. Arrowhead — Cuts resulted from removing meat.\n4. Cut bone — Cuts resulted from removing meat."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Наконечник стрелы — Остриё застряло в ребре зверя.\nКость с надрезом — След лезвия связан с отделением мяса.",
+      "kk": "Жебе ұшы — Ұшы аңның қабырғасына қадалған.\nКесілген сүйек — Жүздің ізі етті ажыратқанда түскен.",
+      "en": "Arrowhead — A point was embedded in a rib.\nCut bone — Cuts resulted from removing meat."
+    }
+  }
+]

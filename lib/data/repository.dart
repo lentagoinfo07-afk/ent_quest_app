@@ -4,7 +4,8 @@ import 'models.dart';
 
 class LessonRef {
   LessonRef(this.subject, this.lessonNumber, Map<String, dynamic> data)
-    : skills = List<String>.from(data['skills'] ?? const []),
+    : historyTopic = data['historyTopic'],
+      skills = List<String>.from(data['skills'] ?? const []),
       levels = data['levels'] ?? '',
       domains = data['domains'] ?? '',
       passages = List<int>.from(data['passages'] ?? const []),
@@ -19,6 +20,7 @@ class LessonRef {
       id = data['id'],
       title = LocalizedText.fromJson(data['title']),
       ids = List<String>.from(data['ids']);
+  final String? historyTopic;
   final List<String> skills;
   final String levels, domains;
   final List<int> passages;

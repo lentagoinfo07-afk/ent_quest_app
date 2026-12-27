@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time5-5-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nРождение исследователя Шокана Уалиханова",
+      "kk": "Оқиға қай ғасырға жатады?\nЗерттеуші Шоқан Уәлихановтың дүниеге келуі",
+      "en": "Which century does the event belong to?\nBirth of the scholar Shokan Ualikhanov"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1835 — Рождение исследователя Шокана Уалиханова\n1801–1900 → 19",
+      "kk": "1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n1801–1900 → 19",
+      "en": "1835 — Birth of the scholar Shokan Ualikhanov\n1801–1900 → 19"
+    }
+  },
+  {
+    "id": "practice-history-time5-5-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nНачало восстания под руководством Кенесары",
+      "kk": "Оқиға қай ғасырға жатады?\nКенесары бастаған көтерілістің басталуы",
+      "en": "Which century does the event belong to?\nStart of the revolt led by Kenesary"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1837 — Начало восстания под руководством Кенесары\n1801–1900 → 19",
+      "kk": "1837 — Кенесары бастаған көтерілістің басталуы\n1801–1900 → 19",
+      "en": "1837 — Start of the revolt led by Kenesary\n1801–1900 → 19"
+    }
+  },
+  {
+    "id": "practice-history-time5-5-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nРождение педагога Ибрая Алтынсарина",
+      "kk": "Оқиға қай ғасырға жатады?\nАғартушы Ыбырай Алтынсариннің дүниеге келуі",
+      "en": "Which century does the event belong to?\nBirth of the educator Ybyrai Altynsarin"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1841 — Рождение педагога Ибрая Алтынсарина\n1801–1900 → 19",
+      "kk": "1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n1801–1900 → 19",
+      "en": "1841 — Birth of the educator Ybyrai Altynsarin\n1801–1900 → 19"
+    }
+  },
+  {
+    "id": "practice-history-time5-5-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nРождение поэта Шакарима Кудайбердыулы",
+      "kk": "Оқиға қай ғасырға жатады?\nАқын Шәкәрім Құдайбердіұлының дүниеге келуі",
+      "en": "Which century does the event belong to?\nBirth of the poet Shakarim Kudaiberdiuly"
+    },
+    "options": [
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1858 — Рождение поэта Шакарима Кудайбердыулы\n1801–1900 → 19",
+      "kk": "1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\n1801–1900 → 19",
+      "en": "1858 — Birth of the poet Shakarim Kudaiberdiuly\n1801–1900 → 19"
+    }
+  },
+  {
+    "id": "practice-history-time5-5-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nРождение будущего лидера Алаш Алихана Букейхана",
+      "kk": "Оқиға қай ғасырға жатады?\nБолашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+      "en": "Which century does the event belong to?\nBirth of future Alash leader Alikhan Bokeikhan"
+    },
+    "options": [
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1866 — Рождение будущего лидера Алаш Алихана Букейхана\n1801–1900 → 19",
+      "kk": "1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n1801–1900 → 19",
+      "en": "1866 — Birth of future Alash leader Alikhan Bokeikhan\n1801–1900 → 19"
+    }
+  }
+]

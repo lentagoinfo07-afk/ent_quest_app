@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept2-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Алихан Букейханов — председатель совета Алаш-Орда\n2. Абай Кунанбаев — первый космонавт, стартовавший на «Востоке-1»\n3. Модэ — шаньюй, объединивший племена хунну\n4. Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Әлихан Бөкейхан — Алашорда кеңесінің төрағасы\n2. Абай Құнанбайұлы — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер\n3. Мөде — ғұн тайпаларын біріктірген шаньюй\n4. Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Alikhan Bokeikhan — chairman of the Alash Orda council\n2. Abai Kunanbaiuly — first human in space aboard Vostok 1\n3. Modu — chanyu who united Xiongnu tribes\n4. Ybyrai Altynsarin — educator who opened a school in Turgai in 1864"
+    },
+    "options": [
+      {
+        "ru": "шаньюй, объединивший племена хунну",
+        "kk": "ғұн тайпаларын біріктірген шаньюй",
+        "en": "chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "председатель совета Алаш-Орда",
+        "kk": "Алашорда кеңесінің төрағасы",
+        "en": "chairman of the Alash Orda council"
+      },
+      {
+        "ru": "просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "«Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "first human in space aboard Vostok 1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Абай Кунанбаев — автор «Слов назидания»\nЮрий Гагарин — первый космонавт, стартовавший на «Востоке-1»",
+      "kk": "Абай Құнанбайұлы — «Қара сөздердің» авторы\nЮрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+      "en": "Abai Kunanbaiuly — author of the Book of Words\nYuri Gagarin — first human in space aboard Vostok 1"
+    }
+  },
+  {
+    "id": "practice-history-concept2-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Ибрай Алтынсарин — шаньюй, объединивший племена хунну\n2. Алихан Букейханов — председатель совета Алаш-Орда\n3. Абай Кунанбаев — автор «Слов назидания»\n4. Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1»",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Ыбырай Алтынсарин — ғұн тайпаларын біріктірген шаньюй\n2. Әлихан Бөкейхан — Алашорда кеңесінің төрағасы\n3. Абай Құнанбайұлы — «Қара сөздердің» авторы\n4. Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Ybyrai Altynsarin — chanyu who united Xiongnu tribes\n2. Alikhan Bokeikhan — chairman of the Alash Orda council\n3. Abai Kunanbaiuly — author of the Book of Words\n4. Yuri Gagarin — first human in space aboard Vostok 1"
+    },
+    "options": [
+      {
+        "ru": "автор «Слов назидания»",
+        "kk": "«Қара сөздердің» авторы",
+        "en": "author of the Book of Words"
+      },
+      {
+        "ru": "первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "«Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "first human in space aboard Vostok 1"
+      },
+      {
+        "ru": "председатель совета Алаш-Орда",
+        "kk": "Алашорда кеңесінің төрағасы",
+        "en": "chairman of the Alash Orda council"
+      },
+      {
+        "ru": "шаньюй, объединивший племена хунну",
+        "kk": "ғұн тайпаларын біріктірген шаньюй",
+        "en": "chanyu who united Xiongnu tribes"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году\nМодэ — шаньюй, объединивший племена хунну",
+      "kk": "Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы\nМөде — ғұн тайпаларын біріктірген шаньюй",
+      "en": "Ybyrai Altynsarin — educator who opened a school in Turgai in 1864\nModu — chanyu who united Xiongnu tribes"
+    }
+  },
+  {
+    "id": "practice-history-concept2-10-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Модэ — шаньюй, объединивший племена хунну\n2. Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1»\n3. Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году\n4. Алихан Букейханов — автор «Слов назидания»",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Мөде — ғұн тайпаларын біріктірген шаньюй\n2. Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер\n3. Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы\n4. Әлихан Бөкейхан — «Қара сөздердің» авторы",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Modu — chanyu who united Xiongnu tribes\n2. Yuri Gagarin — first human in space aboard Vostok 1\n3. Ybyrai Altynsarin — educator who opened a school in Turgai in 1864\n4. Alikhan Bokeikhan — author of the Book of Words"
+    },
+    "options": [
+      {
+        "ru": "просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "шаньюй, объединивший племена хунну",
+        "kk": "ғұн тайпаларын біріктірген шаньюй",
+        "en": "chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "«Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "first human in space aboard Vostok 1"
+      },
+      {
+        "ru": "автор «Слов назидания»",
+        "kk": "«Қара сөздердің» авторы",
+        "en": "author of the Book of Words"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Алихан Букейханов — председатель совета Алаш-Орда\nАбай Кунанбаев — автор «Слов назидания»",
+      "kk": "Әлихан Бөкейхан — Алашорда кеңесінің төрағасы\nАбай Құнанбайұлы — «Қара сөздердің» авторы",
+      "en": "Alikhan Bokeikhan — chairman of the Alash Orda council\nAbai Kunanbaiuly — author of the Book of Words"
+    }
+  },
+  {
+    "id": "practice-history-concept2-10-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Юрий Гагарин — просветитель, открывший школу в Тургае в 1864 году\n2. Абай Кунанбаев — автор «Слов назидания»\n3. Алихан Букейханов — председатель совета Алаш-Орда\n4. Модэ — шаньюй, объединивший племена хунну",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Юрий Гагарин — 1864 жылы Торғайда мектеп ашқан ағартушы\n2. Абай Құнанбайұлы — «Қара сөздердің» авторы\n3. Әлихан Бөкейхан — Алашорда кеңесінің төрағасы\n4. Мөде — ғұн тайпаларын біріктірген шаньюй",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Yuri Gagarin — educator who opened a school in Turgai in 1864\n2. Abai Kunanbaiuly — author of the Book of Words\n3. Alikhan Bokeikhan — chairman of the Alash Orda council\n4. Modu — chanyu who united Xiongnu tribes"
+    },
+    "options": [
+      {
+        "ru": "председатель совета Алаш-Орда",
+        "kk": "Алашорда кеңесінің төрағасы",
+        "en": "chairman of the Alash Orda council"
+      },
+      {
+        "ru": "автор «Слов назидания»",
+        "kk": "«Қара сөздердің» авторы",
+        "en": "author of the Book of Words"
+      },
+      {
+        "ru": "шаньюй, объединивший племена хунну",
+        "kk": "ғұн тайпаларын біріктірген шаньюй",
+        "en": "chanyu who united Xiongnu tribes"
+      },
+      {
+        "ru": "просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "educator who opened a school in Turgai in 1864"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1»\nИбрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году",
+      "kk": "Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер\nЫбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы",
+      "en": "Yuri Gagarin — first human in space aboard Vostok 1\nYbyrai Altynsarin — educator who opened a school in Turgai in 1864"
+    }
+  },
+  {
+    "id": "practice-history-concept2-10-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Модэ — председатель совета Алаш-Орда\n2. Ибрай Алтынсарин — просветитель, открывший школу в Тургае в 1864 году\n3. Абай Кунанбаев — автор «Слов назидания»\n4. Юрий Гагарин — первый космонавт, стартовавший на «Востоке-1»",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Мөде — Алашорда кеңесінің төрағасы\n2. Ыбырай Алтынсарин — 1864 жылы Торғайда мектеп ашқан ағартушы\n3. Абай Құнанбайұлы — «Қара сөздердің» авторы\n4. Юрий Гагарин — «Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Modu — chairman of the Alash Orda council\n2. Ybyrai Altynsarin — educator who opened a school in Turgai in 1864\n3. Abai Kunanbaiuly — author of the Book of Words\n4. Yuri Gagarin — first human in space aboard Vostok 1"
+    },
+    "options": [
+      {
+        "ru": "просветитель, открывший школу в Тургае в 1864 году",
+        "kk": "1864 жылы Торғайда мектеп ашқан ағартушы",
+        "en": "educator who opened a school in Turgai in 1864"
+      },
+      {
+        "ru": "автор «Слов назидания»",
+        "kk": "«Қара сөздердің» авторы",
+        "en": "author of the Book of Words"
+      },
+      {
+        "ru": "первый космонавт, стартовавший на «Востоке-1»",
+        "kk": "«Восток-1» кемесімен ұшқан тұңғыш ғарышкер",
+        "en": "first human in space aboard Vostok 1"
+      },
+      {
+        "ru": "председатель совета Алаш-Орда",
+        "kk": "Алашорда кеңесінің төрағасы",
+        "en": "chairman of the Alash Orda council"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Модэ — шаньюй, объединивший племена хунну\nАлихан Букейханов — председатель совета Алаш-Орда",
+      "kk": "Мөде — ғұн тайпаларын біріктірген шаньюй\nӘлихан Бөкейхан — Алашорда кеңесінің төрағасы",
+      "en": "Modu — chanyu who united Xiongnu tribes\nAlikhan Bokeikhan — chairman of the Alash Orda council"
+    }
+  }
+]

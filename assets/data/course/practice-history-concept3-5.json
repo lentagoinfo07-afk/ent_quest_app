@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept3-5-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. курган Жетысу с находкой Золотого человека\n2. культура с курганами с каменными «усами»\n3. культура поздней бронзы Сарыарки",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. Алтын адам табылған Жетісу қорғаны\n2. мұртты обаларымен белгілі мәдениет\n3. Сарыарқаның кейінгі қола мәдениеті",
+      "en": "Which entry has no definition in this list?\n1. Zhetysu burial mound where the Golden Man was found\n2. culture known for mounds with stone whiskers\n3. Late Bronze Age culture of Saryarka"
+    },
+    "options": [
+      {
+        "ru": "Тасмола",
+        "kk": "Тасмола",
+        "en": "Tasmola"
+      },
+      {
+        "ru": "Ботай",
+        "kk": "Ботай",
+        "en": "Botai"
+      },
+      {
+        "ru": "Иссык",
+        "kk": "Есік",
+        "en": "Issyk"
+      },
+      {
+        "ru": "Бегазы-Дандыбай",
+        "kk": "Беғазы-Дәндібай",
+        "en": "Begazy-Dandybai"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Ботай — энеолитическое поселение на севере Казахстана\nИссык — курган Жетысу с находкой Золотого человека\nТасмола — культура с курганами с каменными «усами»\nБегазы-Дандыбай — культура поздней бронзы Сарыарки",
+      "kk": "Ботай — Қазақстанның солтүстігіндегі энеолит қонысы\nЕсік — Алтын адам табылған Жетісу қорғаны\nТасмола — мұртты обаларымен белгілі мәдениет\nБеғазы-Дәндібай — Сарыарқаның кейінгі қола мәдениеті",
+      "en": "Botai — Eneolithic settlement in northern Kazakhstan\nIssyk — Zhetysu burial mound where the Golden Man was found\nTasmola — culture known for mounds with stone whiskers\nBegazy-Dandybai — Late Bronze Age culture of Saryarka"
+    }
+  },
+  {
+    "id": "practice-history-concept3-5-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. культура с курганами с каменными «усами»\n2. алтайские курганы с замёрзшими погребениями коней\n3. энеолитическое поселение на севере Казахстана",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. мұртты обаларымен белгілі мәдениет\n2. жылқы жерленген тоң басқан Алтай обалары\n3. Қазақстанның солтүстігіндегі энеолит қонысы",
+      "en": "Which entry has no definition in this list?\n1. culture known for mounds with stone whiskers\n2. Altai mounds with frozen horse burials\n3. Eneolithic settlement in northern Kazakhstan"
+    },
+    "options": [
+      {
+        "ru": "Тасмола",
+        "kk": "Тасмола",
+        "en": "Tasmola"
+      },
+      {
+        "ru": "Берель",
+        "kk": "Берел",
+        "en": "Berel"
+      },
+      {
+        "ru": "Иссык",
+        "kk": "Есік",
+        "en": "Issyk"
+      },
+      {
+        "ru": "Ботай",
+        "kk": "Ботай",
+        "en": "Botai"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Иссык — курган Жетысу с находкой Золотого человека\nТасмола — культура с курганами с каменными «усами»\nБерель — алтайские курганы с замёрзшими погребениями коней\nБотай — энеолитическое поселение на севере Казахстана",
+      "kk": "Есік — Алтын адам табылған Жетісу қорғаны\nТасмола — мұртты обаларымен белгілі мәдениет\nБерел — жылқы жерленген тоң басқан Алтай обалары\nБотай — Қазақстанның солтүстігіндегі энеолит қонысы",
+      "en": "Issyk — Zhetysu burial mound where the Golden Man was found\nTasmola — culture known for mounds with stone whiskers\nBerel — Altai mounds with frozen horse burials\nBotai — Eneolithic settlement in northern Kazakhstan"
+    }
+  },
+  {
+    "id": "practice-history-concept3-5-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. алтайские курганы с замёрзшими погребениями коней\n2. культура поздней бронзы Сарыарки\n3. курган Жетысу с находкой Золотого человека",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. жылқы жерленген тоң басқан Алтай обалары\n2. Сарыарқаның кейінгі қола мәдениеті\n3. Алтын адам табылған Жетісу қорғаны",
+      "en": "Which entry has no definition in this list?\n1. Altai mounds with frozen horse burials\n2. Late Bronze Age culture of Saryarka\n3. Zhetysu burial mound where the Golden Man was found"
+    },
+    "options": [
+      {
+        "ru": "Берель",
+        "kk": "Берел",
+        "en": "Berel"
+      },
+      {
+        "ru": "Бегазы-Дандыбай",
+        "kk": "Беғазы-Дәндібай",
+        "en": "Begazy-Dandybai"
+      },
+      {
+        "ru": "Тасмола",
+        "kk": "Тасмола",
+        "en": "Tasmola"
+      },
+      {
+        "ru": "Иссык",
+        "kk": "Есік",
+        "en": "Issyk"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Тасмола — культура с курганами с каменными «усами»\nБерель — алтайские курганы с замёрзшими погребениями коней\nБегазы-Дандыбай — культура поздней бронзы Сарыарки\nИссык — курган Жетысу с находкой Золотого человека",
+      "kk": "Тасмола — мұртты обаларымен белгілі мәдениет\nБерел — жылқы жерленген тоң басқан Алтай обалары\nБеғазы-Дәндібай — Сарыарқаның кейінгі қола мәдениеті\nЕсік — Алтын адам табылған Жетісу қорғаны",
+      "en": "Tasmola — culture known for mounds with stone whiskers\nBerel — Altai mounds with frozen horse burials\nBegazy-Dandybai — Late Bronze Age culture of Saryarka\nIssyk — Zhetysu burial mound where the Golden Man was found"
+    }
+  },
+  {
+    "id": "practice-history-concept3-5-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. культура поздней бронзы Сарыарки\n2. энеолитическое поселение на севере Казахстана\n3. культура с курганами с каменными «усами»",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. Сарыарқаның кейінгі қола мәдениеті\n2. Қазақстанның солтүстігіндегі энеолит қонысы\n3. мұртты обаларымен белгілі мәдениет",
+      "en": "Which entry has no definition in this list?\n1. Late Bronze Age culture of Saryarka\n2. Eneolithic settlement in northern Kazakhstan\n3. culture known for mounds with stone whiskers"
+    },
+    "options": [
+      {
+        "ru": "Бегазы-Дандыбай",
+        "kk": "Беғазы-Дәндібай",
+        "en": "Begazy-Dandybai"
+      },
+      {
+        "ru": "Ботай",
+        "kk": "Ботай",
+        "en": "Botai"
+      },
+      {
+        "ru": "Берель",
+        "kk": "Берел",
+        "en": "Berel"
+      },
+      {
+        "ru": "Тасмола",
+        "kk": "Тасмола",
+        "en": "Tasmola"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Берель — алтайские курганы с замёрзшими погребениями коней\nБегазы-Дандыбай — культура поздней бронзы Сарыарки\nБотай — энеолитическое поселение на севере Казахстана\nТасмола — культура с курганами с каменными «усами»",
+      "kk": "Берел — жылқы жерленген тоң басқан Алтай обалары\nБеғазы-Дәндібай — Сарыарқаның кейінгі қола мәдениеті\nБотай — Қазақстанның солтүстігіндегі энеолит қонысы\nТасмола — мұртты обаларымен белгілі мәдениет",
+      "en": "Berel — Altai mounds with frozen horse burials\nBegazy-Dandybai — Late Bronze Age culture of Saryarka\nBotai — Eneolithic settlement in northern Kazakhstan\nTasmola — culture known for mounds with stone whiskers"
+    }
+  },
+  {
+    "id": "practice-history-concept3-5-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое понятие не раскрыто в этих трёх описаниях?\n1. энеолитическое поселение на севере Казахстана\n2. курган Жетысу с находкой Золотого человека\n3. алтайские курганы с замёрзшими погребениями коней",
+      "kk": "Үш сипаттамада қай ұғым ашылмаған?\n1. Қазақстанның солтүстігіндегі энеолит қонысы\n2. Алтын адам табылған Жетісу қорғаны\n3. жылқы жерленген тоң басқан Алтай обалары",
+      "en": "Which entry has no definition in this list?\n1. Eneolithic settlement in northern Kazakhstan\n2. Zhetysu burial mound where the Golden Man was found\n3. Altai mounds with frozen horse burials"
+    },
+    "options": [
+      {
+        "ru": "Ботай",
+        "kk": "Ботай",
+        "en": "Botai"
+      },
+      {
+        "ru": "Бегазы-Дандыбай",
+        "kk": "Беғазы-Дәндібай",
+        "en": "Begazy-Dandybai"
+      },
+      {
+        "ru": "Иссык",
+        "kk": "Есік",
+        "en": "Issyk"
+      },
+      {
+        "ru": "Берель",
+        "kk": "Берел",
+        "en": "Berel"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Бегазы-Дандыбай — культура поздней бронзы Сарыарки\nБотай — энеолитическое поселение на севере Казахстана\nИссык — курган Жетысу с находкой Золотого человека\nБерель — алтайские курганы с замёрзшими погребениями коней",
+      "kk": "Беғазы-Дәндібай — Сарыарқаның кейінгі қола мәдениеті\nБотай — Қазақстанның солтүстігіндегі энеолит қонысы\nЕсік — Алтын адам табылған Жетісу қорғаны\nБерел — жылқы жерленген тоң басқан Алтай обалары",
+      "en": "Begazy-Dandybai — Late Bronze Age culture of Saryarka\nBotai — Eneolithic settlement in northern Kazakhstan\nIssyk — Zhetysu burial mound where the Golden Man was found\nBerel — Altai mounds with frozen horse burials"
+    }
+  }
+]

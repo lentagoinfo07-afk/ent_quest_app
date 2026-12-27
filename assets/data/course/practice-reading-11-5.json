@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-11-5-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Театр теней · внутренний двор». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Көлеңке театры · ішкі аула». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Shadow theatre · courtyard». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Олжас",
+        "kk": "Олжас",
+        "en": "Olzhas"
+      },
+      {
+        "ru": "Амина",
+        "kk": "Әмина",
+        "en": "Amina"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В письме назван гость — Олжас.",
+      "kk": "Хатта қонақтың есімі аталған — Олжас.",
+      "en": "The letter credits guest Olzhas."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Театр теней · внутренний двор",
+        "kk": "Хат · Көлеңке театры · ішкі аула",
+        "en": "Letter · Shadow theatre · courtyard"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Театр теней». В подписи к снимку перепутаны роли. Автор фотографии — Амина. На переднем плане стоит Зере, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Олжас. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Көлеңке театры» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Әмина. Алдыңғы қатарда Зере тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Олжас есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Shadow theatre”. The caption mixes up several roles. The photographer is Amina. The person in the foreground is Zere, with a timetable on the board behind them. The words below the photograph are those of our guest Olzhas. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-5-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Театр теней · внутренний двор». Кого указать как фотографа?",
+      "kk": "«Хат · Көлеңке театры · ішкі аула». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Shadow theatre · courtyard». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Амина",
+        "kk": "Әмина",
+        "en": "Amina"
+      },
+      {
+        "ru": "Мира",
+        "kk": "Мира",
+        "en": "Mira"
+      },
+      {
+        "ru": "Олжас",
+        "kk": "Олжас",
+        "en": "Olzhas"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Автор кадра — Амина.",
+      "kk": "Сурет авторы — Әмина.",
+      "en": "The picture was taken by Amina."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Театр теней · внутренний двор",
+        "kk": "Хат · Көлеңке театры · ішкі аула",
+        "en": "Letter · Shadow theatre · courtyard"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Театр теней». В подписи к снимку перепутаны роли. Автор фотографии — Амина. На переднем плане стоит Зере, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Олжас. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Көлеңке театры» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Әмина. Алдыңғы қатарда Зере тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Олжас есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Shadow theatre”. The caption mixes up several roles. The photographer is Amina. The person in the foreground is Zere, with a timetable on the board behind them. The words below the photograph are those of our guest Olzhas. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-5-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». Что теперь вынесено на обложку?",
+      "kk": "«Көлеңке театры». Мұқабада қазір қай жазба бар?",
+      "en": "«Shadow theatre». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первоначальный выбор «Первое решение» заменили на «Проблема».",
+      "kk": "Алғашқы «Алғашқы шешім» жазбасын «Мәселе» алмастырды.",
+      "en": "The initial choice “First solution” was replaced by “Problem”."
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней",
+        "kk": "Көлеңке театры",
+        "en": "Shadow theatre"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Первое решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Проблема».\nПроблема — Актёры за ширмой опаздывали с выходом фигурок.\nПервое решение — устная команда\nВторое решение — метки в музыкальной записи\nИзменение условий — Перед второй серией показов провели дополнительные репетиции.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Алғашқы шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Мәселе» деп жазылған.\nМәселе — Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді.\nАлғашқы шешім — ауызша бұйрық\nЕкінші шешім — музыка жазбасындағы белгілер\nЖағдайдың өзгеруі — Екінші көрсетілімдер алдында қосымша дайындық өтті.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “First solution”, but after discussion it moved inside. The cover now reads “Problem”.\nProblem — Performers behind the screen were late moving puppets into view.\nFirst solution — a spoken cue\nSecond solution — cues in the soundtrack\nChange in conditions — The cast had extra rehearsals before the second run.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-5-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». Какой фрагмент относится к записи «Второе решение»?",
+      "kk": "«Көлеңке театры». «Екінші шешім» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Shadow theatre». Which detail belongs to “Second solution”?"
+    },
+    "options": [
+      {
+        "ru": "метки в музыкальной записи",
+        "kk": "музыка жазбасындағы белгілер",
+        "en": "cues in the soundtrack"
+      },
+      {
+        "ru": "Перед второй серией показов провели дополнительные репетиции.",
+        "kk": "Екінші көрсетілімдер алдында қосымша дайындық өтті.",
+        "en": "The cast had extra rehearsals before the second run."
+      },
+      {
+        "ru": "Актёры за ширмой опаздывали с выходом фигурок.",
+        "kk": "Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді.",
+        "en": "Performers behind the screen were late moving puppets into view."
+      },
+      {
+        "ru": "устная команда",
+        "kk": "ауызша бұйрық",
+        "en": "a spoken cue"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Второе решение — метки в музыкальной записи",
+      "kk": "Екінші шешім — музыка жазбасындағы белгілер",
+      "en": "Second solution — cues in the soundtrack"
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней",
+        "kk": "Көлеңке театры",
+        "en": "Shadow theatre"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Первое решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Проблема».\nПроблема — Актёры за ширмой опаздывали с выходом фигурок.\nПервое решение — устная команда\nВторое решение — метки в музыкальной записи\nИзменение условий — Перед второй серией показов провели дополнительные репетиции.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Алғашқы шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Мәселе» деп жазылған.\nМәселе — Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді.\nАлғашқы шешім — ауызша бұйрық\nЕкінші шешім — музыка жазбасындағы белгілер\nЖағдайдың өзгеруі — Екінші көрсетілімдер алдында қосымша дайындық өтті.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “First solution”, but after discussion it moved inside. The cover now reads “Problem”.\nProblem — Performers behind the screen were late moving puppets into view.\nFirst solution — a spoken cue\nSecond solution — cues in the soundtrack\nChange in conditions — The cast had extra rehearsals before the second run.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-11-5-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Театр теней». Где можно найти все записи вместе?",
+      "kk": "«Көлеңке театры». Барлық жазбаны бірге қайдан табуға болады?",
+      "en": "«Shadow theatre». Where can all the entries be found together?"
+    },
+    "options": [
+      {
+        "ru": "В указателе имён",
+        "kk": "Есімдер көрсеткішінде",
+        "en": "In the name index"
+      },
+      {
+        "ru": "В приложении",
+        "kk": "Қосымшада",
+        "en": "In the appendix"
+      },
+      {
+        "ru": "В заголовке",
+        "kk": "Тақырыпта",
+        "en": "In the heading"
+      },
+      {
+        "ru": "В сноске",
+        "kk": "Сілтемеде",
+        "en": "In a footnote"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В конце текста дано место полного списка.",
+      "kk": "Толық тізімнің орны мәтін соңында көрсетілген.",
+      "en": "The final paragraph identifies the appendix."
+    },
+    "context": {
+      "title": {
+        "ru": "Театр теней",
+        "kk": "Көлеңке театры",
+        "en": "Shadow theatre"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Первое решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Проблема».\nПроблема — Актёры за ширмой опаздывали с выходом фигурок.\nПервое решение — устная команда\nВторое решение — метки в музыкальной записи\nИзменение условий — Перед второй серией показов провели дополнительные репетиции.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Алғашқы шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Мәселе» деп жазылған.\nМәселе — Шымылдық артындағы актерлер кейіпкерді уақытында шығара алмай жүрді.\nАлғашқы шешім — ауызша бұйрық\nЕкінші шешім — музыка жазбасындағы белгілер\nЖағдайдың өзгеруі — Екінші көрсетілімдер алдында қосымша дайындық өтті.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “First solution”, but after discussion it moved inside. The cover now reads “Problem”.\nProblem — Performers behind the screen were late moving puppets into view.\nFirst solution — a spoken cue\nSecond solution — cues in the soundtrack\nChange in conditions — The cast had extra rehearsals before the second run.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

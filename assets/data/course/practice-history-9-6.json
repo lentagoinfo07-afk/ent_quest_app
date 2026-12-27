@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-9-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов. Выберите две позиции в порядке описаний.\n1. Записаны масса и форма каждого украшения.\n2. Показаны длина и направление каменных рядов.",
+      "kk": "Екі қорғанды салыстыру. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. Әр әшекейдің салмағы мен пішіні жазылған.\n2. Тас қатарларының ұзындығы мен бағыты сызылған.",
+      "en": "Comparing two mounds. Select the two labels in the order described.\n1. Lists weight and shape of each ornament.\n2. Shows length and direction of stone rows."
+    },
+    "options": [
+      {
+        "ru": "Объект Б / План",
+        "kk": "Ә нысаны / Жоспар",
+        "en": "Site B / Plan"
+      },
+      {
+        "ru": "Каталог / План",
+        "kk": "Каталог / Жоспар",
+        "en": "Catalogue / Plan"
+      },
+      {
+        "ru": "План / Каталог",
+        "kk": "Жоспар / Каталог",
+        "en": "Plan / Catalogue"
+      },
+      {
+        "ru": "Каталог / Объект А",
+        "kk": "Каталог / А нысаны",
+        "en": "Catalogue / Site A"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Каталог — Записаны масса и форма каждого украшения.\nПлан — Показаны длина и направление каменных рядов.",
+      "kk": "Каталог — Әр әшекейдің салмағы мен пішіні жазылған.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.",
+      "en": "Catalogue — Lists weight and shape of each ornament.\nPlan — Shows length and direction of stone rows."
+    },
+    "context": {
+      "title": {
+        "kk": "Екі қорғанды салыстыру",
+        "ru": "Сопоставление двух курганов",
+        "en": "Comparing two mounds"
+      },
+      "body": {
+        "kk": "А нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.",
+        "ru": "Объект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.",
+        "en": "Site A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament."
+      }
+    }
+  },
+  {
+    "id": "practice-history-9-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сопоставление двух курганов. Выберите описания в порядке указанных позиций.\n1. Объект А\n2. Объект Б",
+      "kk": "Екі қорғанды салыстыру. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. А нысаны\n2. Ә нысаны",
+      "en": "Comparing two mounds. Match the descriptions in the given order.\n1. Site A\n2. Site B"
+    },
+    "options": [
+      {
+        "ru": "Показаны длина и направление каменных рядов. / В сакском погребении у Иссыка найдены золотые украшения одежды.",
+        "kk": "Тас қатарларының ұзындығы мен бағыты сызылған. / Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.",
+        "en": "Shows length and direction of stone rows. / Gold clothing ornaments came from an Issyk burial."
+      },
+      {
+        "ru": "В Центральном Казахстане от насыпи отходят длинные ряды камней. / В сакском погребении у Иссыка найдены золотые украшения одежды.",
+        "kk": "Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды. / Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.",
+        "en": "Long stone rows extend from a mound in Central Kazakhstan. / Gold clothing ornaments came from an Issyk burial."
+      },
+      {
+        "ru": "В сакском погребении у Иссыка найдены золотые украшения одежды. / В Центральном Казахстане от насыпи отходят длинные ряды камней.",
+        "kk": "Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды. / Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.",
+        "en": "Gold clothing ornaments came from an Issyk burial. / Long stone rows extend from a mound in Central Kazakhstan."
+      },
+      {
+        "ru": "В Центральном Казахстане от насыпи отходят длинные ряды камней. / Записаны масса и форма каждого украшения.",
+        "kk": "Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды. / Әр әшекейдің салмағы мен пішіні жазылған.",
+        "en": "Long stone rows extend from a mound in Central Kazakhstan. / Lists weight and shape of each ornament."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Объект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.",
+      "kk": "А нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.",
+      "en": "Site A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial."
+    },
+    "context": {
+      "title": {
+        "kk": "Екі қорғанды салыстыру",
+        "ru": "Сопоставление двух курганов",
+        "en": "Comparing two mounds"
+      },
+      "body": {
+        "kk": "А нысаны — Орталық Қазақстанда үйіндіден ұзын тас қатары тарайды.\nӘ нысаны — Есік маңындағы сақ жерлеуінен алтын киім әшекейлері табылды.\nЖоспар — Тас қатарларының ұзындығы мен бағыты сызылған.\nКаталог — Әр әшекейдің салмағы мен пішіні жазылған.",
+        "ru": "Объект А — В Центральном Казахстане от насыпи отходят длинные ряды камней.\nОбъект Б — В сакском погребении у Иссыка найдены золотые украшения одежды.\nПлан — Показаны длина и направление каменных рядов.\nКаталог — Записаны масса и форма каждого украшения.",
+        "en": "Site A — Long stone rows extend from a mound in Central Kazakhstan.\nSite B — Gold clothing ornaments came from an Issyk burial.\nPlan — Shows length and direction of stone rows.\nCatalogue — Lists weight and shape of each ornament."
+      }
+    }
+  }
+]

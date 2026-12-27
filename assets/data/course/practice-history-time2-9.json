@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time2-9-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nБитва у Атлаха на Таласе\nВыступления рабочих в Темиртау",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТалас бойындағы Атлах шайқасы\nТеміртаудағы жұмысшылар толқуы",
+      "en": "Which event took place between these two?\nBattle of Atlakh on the Talas\nWorkers’ unrest in Temirtau"
+    },
+    "options": [
+      {
+        "ru": "Акмола становится столицей вместо Алматы",
+        "kk": "Алматының орнына Ақмоланың астана болуы",
+        "en": "Akmola replacing Almaty as capital"
+      },
+      {
+        "ru": "Начало движения Сырыма Датулы",
+        "kk": "Сырым Датұлы қозғалысының басталуы",
+        "en": "Outbreak of Syrym Datuly’s uprising"
+      },
+      {
+        "ru": "Признание казахского языка государственным по закону о языках Казахской ССР",
+        "kk": "Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+        "en": "Recognition of Kazakh as the state language under the Kazakh SSR language law"
+      },
+      {
+        "ru": "Возникновение Тюркского каганата",
+        "kk": "Түрік қағанатының құрылуы",
+        "en": "Formation of the Turkic Khaganate"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "751 — Битва у Атлаха на Таласе\n1783 — Начало движения Сырыма Датулы\n1959 — Выступления рабочих в Темиртау",
+      "kk": "751 — Талас бойындағы Атлах шайқасы\n1783 — Сырым Датұлы қозғалысының басталуы\n1959 — Теміртаудағы жұмысшылар толқуы",
+      "en": "751 — Battle of Atlakh on the Talas\n1783 — Outbreak of Syrym Datuly’s uprising\n1959 — Workers’ unrest in Temirtau"
+    }
+  },
+  {
+    "id": "practice-history-time2-9-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало власти карлуков в Жетысу\nПринятие последней Конституции Казахской ССР",
+      "kk": "Осы екі оқиғаның арасында не болды?\nЖетісуда қарлұқтар билігінің басталуы\nҚазақ КСР-інің соңғы Конституциясының қабылдануы",
+      "en": "Which event took place between these two?\nBeginning of Karluk rule in Zhetysu\nAdoption of the final constitution of the Kazakh SSR"
+    },
+    "options": [
+      {
+        "ru": "Возникновение Тюркского каганата",
+        "kk": "Түрік қағанатының құрылуы",
+        "en": "Formation of the Turkic Khaganate"
+      },
+      {
+        "ru": "Устав о сибирских киргизах и реформа в Среднем жузе",
+        "kk": "Сібір қырғыздары туралы жарғы және Орта жүздегі реформа",
+        "en": "Siberian Kirghiz charter and reform in the Middle Zhuz"
+      },
+      {
+        "ru": "Декабрьские выступления молодёжи в Алма-Ате",
+        "kk": "Алматыдағы жастардың Желтоқсан көтерілісі",
+        "en": "December youth protests in Alma-Ata"
+      },
+      {
+        "ru": "Разделение Тюркского каганата на западную и восточную части",
+        "kk": "Түрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+        "en": "Division into the Western and Eastern Turkic khaganates"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "756 — Начало власти карлуков в Жетысу\n1822 — Устав о сибирских киргизах и реформа в Среднем жузе\n1978 — Принятие последней Конституции Казахской ССР",
+      "kk": "756 — Жетісуда қарлұқтар билігінің басталуы\n1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа\n1978 — Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+      "en": "756 — Beginning of Karluk rule in Zhetysu\n1822 — Siberian Kirghiz charter and reform in the Middle Zhuz\n1978 — Adoption of the final constitution of the Kazakh SSR"
+    }
+  },
+  {
+    "id": "practice-history-time2-9-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nТрадиционная дата рождения аль-Фараби\nВыступления в Целинограде против проекта немецкой автономии",
+      "kk": "Осы екі оқиғаның арасында не болды?\nӘл-Фарабидің дәстүрлі туған жылы\nЦелиноградтағы неміс автономиясы жобасына қарсылық",
+      "en": "Which event took place between these two?\nTraditional birth date of al-Farabi\nProtests in Tselinograd against proposed German autonomy"
+    },
+    "options": [
+      {
+        "ru": "Битва у Атлаха на Таласе",
+        "kk": "Талас бойындағы Атлах шайқасы",
+        "en": "Battle of Atlakh on the Talas"
+      },
+      {
+        "ru": "Оренбургский устав и реформа в Младшем жузе",
+        "kk": "Орынбор жарғысы және Кіші жүздегі реформа",
+        "en": "Orenburg charter and reform in the Junior Zhuz"
+      },
+      {
+        "ru": "Акмола становится столицей вместо Алматы",
+        "kk": "Алматының орнына Ақмоланың астана болуы",
+        "en": "Akmola replacing Almaty as capital"
+      },
+      {
+        "ru": "Международная выставка ЭКСПО в Астане",
+        "kk": "Астанадағы халықаралық ЭКСПО көрмесі",
+        "en": "International EXPO in Astana"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби\n1824 — Оренбургский устав и реформа в Младшем жузе\n1979 — Выступления в Целинограде против проекта немецкой автономии",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы\n1824 — Орынбор жарғысы және Кіші жүздегі реформа\n1979 — Целиноградтағы неміс автономиясы жобасына қарсылық",
+      "en": "870 — Traditional birth date of al-Farabi\n1824 — Orenburg charter and reform in the Junior Zhuz\n1979 — Protests in Tselinograd against proposed German autonomy"
+    }
+  },
+  {
+    "id": "practice-history-time2-9-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало государства Караханидов по школьной периодизации\nДекабрьские выступления молодёжи в Алма-Ате",
+      "kk": "Осы екі оқиғаның арасында не болды?\nМектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\nАлматыдағы жастардың Желтоқсан көтерілісі",
+      "en": "Which event took place between these two?\nStart of the Karakhanid state in the school timeline\nDecember youth protests in Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "Проведение седьмых зимних Азиатских игр",
+        "kk": "Жетінші қысқы Азия ойындарының өтуі",
+        "en": "Hosting the seventh Asian Winter Games"
+      },
+      {
+        "ru": "Рождение исследователя Шокана Уалиханова",
+        "kk": "Зерттеуші Шоқан Уәлихановтың дүниеге келуі",
+        "en": "Birth of the scholar Shokan Ualikhanov"
+      },
+      {
+        "ru": "Председательство Казахстана в ОБСЕ",
+        "kk": "Қазақстанның ЕҚЫҰ-ға төрағалығы",
+        "en": "Kazakhstan chairing the OSCE"
+      },
+      {
+        "ru": "Первый Всемирный курултай казахов в Алматы",
+        "kk": "Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+        "en": "First World Congress of Kazakhs in Almaty"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "942 — Начало государства Караханидов по школьной периодизации\n1835 — Рождение исследователя Шокана Уалиханова\n1986 — Декабрьские выступления молодёжи в Алма-Ате",
+      "kk": "942 — Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n1986 — Алматыдағы жастардың Желтоқсан көтерілісі",
+      "en": "942 — Start of the Karakhanid state in the school timeline\n1835 — Birth of the scholar Shokan Ualikhanov\n1986 — December youth protests in Alma-Ata"
+    }
+  },
+  {
+    "id": "practice-history-time2-9-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nПринятие ислама как государственной религии Караханидами\nПризнание казахского языка государственным по закону о языках Казахской ССР",
+      "kk": "Осы екі оқиғаның арасында не болды?\nҚарахан мемлекетінде исламның мемлекеттік дінге айналуы\nҚазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+      "en": "Which event took place between these two?\nAdoption of Islam as the Karakhanid state religion\nRecognition of Kazakh as the state language under the Kazakh SSR language law"
+    },
+    "options": [
+      {
+        "ru": "Разделение Тюркского каганата на западную и восточную части",
+        "kk": "Түрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+        "en": "Division into the Western and Eastern Turkic khaganates"
+      },
+      {
+        "ru": "Акмола становится столицей вместо Алматы",
+        "kk": "Алматының орнына Ақмоланың астана болуы",
+        "en": "Akmola replacing Almaty as capital"
+      },
+      {
+        "ru": "Возникновение Тюркского каганата",
+        "kk": "Түрік қағанатының құрылуы",
+        "en": "Formation of the Turkic Khaganate"
+      },
+      {
+        "ru": "Начало восстания под руководством Кенесары",
+        "kk": "Кенесары бастаған көтерілістің басталуы",
+        "en": "Start of the revolt led by Kenesary"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "960 — Принятие ислама как государственной религии Караханидами\n1837 — Начало восстания под руководством Кенесары\n1989 — Признание казахского языка государственным по закону о языках Казахской ССР",
+      "kk": "960 — Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n1837 — Кенесары бастаған көтерілістің басталуы\n1989 — Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+      "en": "960 — Adoption of Islam as the Karakhanid state religion\n1837 — Start of the revolt led by Kenesary\n1989 — Recognition of Kazakh as the state language under the Kazakh SSR language law"
+    }
+  }
+]

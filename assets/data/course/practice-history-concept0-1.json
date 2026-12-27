@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept0-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Археолог\n2. Культурный слой\n3. Очаг\nA. место разведения огня в жилище\nB. исследователь поселений по раскопкам\nC. толща отложений со следами жизни людей",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Археолог\n2. Мәдени қабат\n3. Ошақ\nA. баспанада от жағатын орын\nB. қоныстарды қазба арқылы зерттейтін маман\nC. адам тіршілігінің іздері бар шөгінді қабаты",
+      "en": "Match the two lists.\n1. Archaeologist\n2. Cultural layer\n3. Hearth\nA. place for a fire inside a dwelling\nB. researcher who excavates settlements\nC. deposit containing traces of human activity"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Археолог — исследователь поселений по раскопкам\nКультурный слой — толща отложений со следами жизни людей\nОчаг — место разведения огня в жилище",
+      "kk": "Археолог — қоныстарды қазба арқылы зерттейтін маман\nМәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты\nОшақ — баспанада от жағатын орын",
+      "en": "Archaeologist — researcher who excavates settlements\nCultural layer — deposit containing traces of human activity\nHearth — place for a fire inside a dwelling"
+    }
+  },
+  {
+    "id": "practice-history-concept0-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Культурный слой\n2. Скребок\n3. Шлак\nA. орудие для обработки шкур\nB. отход плавки руды\nC. толща отложений со следами жизни людей",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Мәдени қабат\n2. Қырғыш\n3. Қож\nA. тері өңдейтін құрал\nB. кен балқытудан қалған қалдық\nC. адам тіршілігінің іздері бар шөгінді қабаты",
+      "en": "Match the two lists.\n1. Cultural layer\n2. Scraper\n3. Slag\nA. tool for treating hides\nB. waste left by ore smelting\nC. deposit containing traces of human activity"
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Культурный слой — толща отложений со следами жизни людей\nСкребок — орудие для обработки шкур\nШлак — отход плавки руды",
+      "kk": "Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты\nҚырғыш — тері өңдейтін құрал\nҚож — кен балқытудан қалған қалдық",
+      "en": "Cultural layer — deposit containing traces of human activity\nScraper — tool for treating hides\nSlag — waste left by ore smelting"
+    }
+  },
+  {
+    "id": "practice-history-concept0-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Скребок\n2. Очаг\n3. Археолог\nA. исследователь поселений по раскопкам\nB. орудие для обработки шкур\nC. место разведения огня в жилище",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Қырғыш\n2. Ошақ\n3. Археолог\nA. қоныстарды қазба арқылы зерттейтін маман\nB. тері өңдейтін құрал\nC. баспанада от жағатын орын",
+      "en": "Match the two lists.\n1. Scraper\n2. Hearth\n3. Archaeologist\nA. researcher who excavates settlements\nB. tool for treating hides\nC. place for a fire inside a dwelling"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Скребок — орудие для обработки шкур\nОчаг — место разведения огня в жилище\nАрхеолог — исследователь поселений по раскопкам",
+      "kk": "Қырғыш — тері өңдейтін құрал\nОшақ — баспанада от жағатын орын\nАрхеолог — қоныстарды қазба арқылы зерттейтін маман",
+      "en": "Scraper — tool for treating hides\nHearth — place for a fire inside a dwelling\nArchaeologist — researcher who excavates settlements"
+    }
+  },
+  {
+    "id": "practice-history-concept0-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Очаг\n2. Шлак\n3. Культурный слой\nA. отход плавки руды\nB. место разведения огня в жилище\nC. толща отложений со следами жизни людей",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Ошақ\n2. Қож\n3. Мәдени қабат\nA. кен балқытудан қалған қалдық\nB. баспанада от жағатын орын\nC. адам тіршілігінің іздері бар шөгінді қабаты",
+      "en": "Match the two lists.\n1. Hearth\n2. Slag\n3. Cultural layer\nA. waste left by ore smelting\nB. place for a fire inside a dwelling\nC. deposit containing traces of human activity"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Очаг — место разведения огня в жилище\nШлак — отход плавки руды\nКультурный слой — толща отложений со следами жизни людей",
+      "kk": "Ошақ — баспанада от жағатын орын\nҚож — кен балқытудан қалған қалдық\nМәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты",
+      "en": "Hearth — place for a fire inside a dwelling\nSlag — waste left by ore smelting\nCultural layer — deposit containing traces of human activity"
+    }
+  },
+  {
+    "id": "practice-history-concept0-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. Шлак\n2. Археолог\n3. Скребок\nA. исследователь поселений по раскопкам\nB. орудие для обработки шкур\nC. отход плавки руды",
+      "kk": "Сәйкестікті анықтаңыз.\n1. Қож\n2. Археолог\n3. Қырғыш\nA. қоныстарды қазба арқылы зерттейтін маман\nB. тері өңдейтін құрал\nC. кен балқытудан қалған қалдық",
+      "en": "Match the two lists.\n1. Slag\n2. Archaeologist\n3. Scraper\nA. researcher who excavates settlements\nB. tool for treating hides\nC. waste left by ore smelting"
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Шлак — отход плавки руды\nАрхеолог — исследователь поселений по раскопкам\nСкребок — орудие для обработки шкур",
+      "kk": "Қож — кен балқытудан қалған қалдық\nАрхеолог — қоныстарды қазба арқылы зерттейтін маман\nҚырғыш — тері өңдейтін құрал",
+      "en": "Slag — waste left by ore smelting\nArchaeologist — researcher who excavates settlements\nScraper — tool for treating hides"
+    }
+  }
+]

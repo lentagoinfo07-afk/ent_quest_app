@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept4-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Археолог\n2. Скребок",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Археолог\n2. Қырғыш",
+      "en": "Which descriptions match these entries in order?\n1. Archaeologist\n2. Scraper"
+    },
+    "options": [
+      {
+        "ru": "исследователь поселений по раскопкам / отход плавки руды",
+        "kk": "қоныстарды қазба арқылы зерттейтін маман / кен балқытудан қалған қалдық",
+        "en": "researcher who excavates settlements / waste left by ore smelting"
+      },
+      {
+        "ru": "исследователь поселений по раскопкам / орудие для обработки шкур",
+        "kk": "қоныстарды қазба арқылы зерттейтін маман / тері өңдейтін құрал",
+        "en": "researcher who excavates settlements / tool for treating hides"
+      },
+      {
+        "ru": "толща отложений со следами жизни людей / орудие для обработки шкур",
+        "kk": "адам тіршілігінің іздері бар шөгінді қабаты / тері өңдейтін құрал",
+        "en": "deposit containing traces of human activity / tool for treating hides"
+      },
+      {
+        "ru": "орудие для обработки шкур / исследователь поселений по раскопкам",
+        "kk": "тері өңдейтін құрал / қоныстарды қазба арқылы зерттейтін маман",
+        "en": "tool for treating hides / researcher who excavates settlements"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Археолог — исследователь поселений по раскопкам\nСкребок — орудие для обработки шкур",
+      "kk": "Археолог — қоныстарды қазба арқылы зерттейтін маман\nҚырғыш — тері өңдейтін құрал",
+      "en": "Archaeologist — researcher who excavates settlements\nScraper — tool for treating hides"
+    }
+  },
+  {
+    "id": "practice-history-concept4-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Культурный слой\n2. Очаг",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Мәдени қабат\n2. Ошақ",
+      "en": "Which descriptions match these entries in order?\n1. Cultural layer\n2. Hearth"
+    },
+    "options": [
+      {
+        "ru": "место разведения огня в жилище / толща отложений со следами жизни людей",
+        "kk": "баспанада от жағатын орын / адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "place for a fire inside a dwelling / deposit containing traces of human activity"
+      },
+      {
+        "ru": "толща отложений со следами жизни людей / место разведения огня в жилище",
+        "kk": "адам тіршілігінің іздері бар шөгінді қабаты / баспанада от жағатын орын",
+        "en": "deposit containing traces of human activity / place for a fire inside a dwelling"
+      },
+      {
+        "ru": "орудие для обработки шкур / место разведения огня в жилище",
+        "kk": "тері өңдейтін құрал / баспанада от жағатын орын",
+        "en": "tool for treating hides / place for a fire inside a dwelling"
+      },
+      {
+        "ru": "толща отложений со следами жизни людей / исследователь поселений по раскопкам",
+        "kk": "адам тіршілігінің іздері бар шөгінді қабаты / қоныстарды қазба арқылы зерттейтін маман",
+        "en": "deposit containing traces of human activity / researcher who excavates settlements"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Культурный слой — толща отложений со следами жизни людей\nОчаг — место разведения огня в жилище",
+      "kk": "Мәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты\nОшақ — баспанада от жағатын орын",
+      "en": "Cultural layer — deposit containing traces of human activity\nHearth — place for a fire inside a dwelling"
+    }
+  },
+  {
+    "id": "practice-history-concept4-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Скребок\n2. Шлак",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Қырғыш\n2. Қож",
+      "en": "Which descriptions match these entries in order?\n1. Scraper\n2. Slag"
+    },
+    "options": [
+      {
+        "ru": "отход плавки руды / орудие для обработки шкур",
+        "kk": "кен балқытудан қалған қалдық / тері өңдейтін құрал",
+        "en": "waste left by ore smelting / tool for treating hides"
+      },
+      {
+        "ru": "орудие для обработки шкур / отход плавки руды",
+        "kk": "тері өңдейтін құрал / кен балқытудан қалған қалдық",
+        "en": "tool for treating hides / waste left by ore smelting"
+      },
+      {
+        "ru": "место разведения огня в жилище / отход плавки руды",
+        "kk": "баспанада от жағатын орын / кен балқытудан қалған қалдық",
+        "en": "place for a fire inside a dwelling / waste left by ore smelting"
+      },
+      {
+        "ru": "орудие для обработки шкур / толща отложений со следами жизни людей",
+        "kk": "тері өңдейтін құрал / адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "tool for treating hides / deposit containing traces of human activity"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Скребок — орудие для обработки шкур\nШлак — отход плавки руды",
+      "kk": "Қырғыш — тері өңдейтін құрал\nҚож — кен балқытудан қалған қалдық",
+      "en": "Scraper — tool for treating hides\nSlag — waste left by ore smelting"
+    }
+  },
+  {
+    "id": "practice-history-concept4-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Очаг\n2. Археолог",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Ошақ\n2. Археолог",
+      "en": "Which descriptions match these entries in order?\n1. Hearth\n2. Archaeologist"
+    },
+    "options": [
+      {
+        "ru": "исследователь поселений по раскопкам / место разведения огня в жилище",
+        "kk": "қоныстарды қазба арқылы зерттейтін маман / баспанада от жағатын орын",
+        "en": "researcher who excavates settlements / place for a fire inside a dwelling"
+      },
+      {
+        "ru": "место разведения огня в жилище / исследователь поселений по раскопкам",
+        "kk": "баспанада от жағатын орын / қоныстарды қазба арқылы зерттейтін маман",
+        "en": "place for a fire inside a dwelling / researcher who excavates settlements"
+      },
+      {
+        "ru": "отход плавки руды / исследователь поселений по раскопкам",
+        "kk": "кен балқытудан қалған қалдық / қоныстарды қазба арқылы зерттейтін маман",
+        "en": "waste left by ore smelting / researcher who excavates settlements"
+      },
+      {
+        "ru": "место разведения огня в жилище / орудие для обработки шкур",
+        "kk": "баспанада от жағатын орын / тері өңдейтін құрал",
+        "en": "place for a fire inside a dwelling / tool for treating hides"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Очаг — место разведения огня в жилище\nАрхеолог — исследователь поселений по раскопкам",
+      "kk": "Ошақ — баспанада от жағатын орын\nАрхеолог — қоныстарды қазба арқылы зерттейтін маман",
+      "en": "Hearth — place for a fire inside a dwelling\nArchaeologist — researcher who excavates settlements"
+    }
+  },
+  {
+    "id": "practice-history-concept4-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Шлак\n2. Культурный слой",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Қож\n2. Мәдени қабат",
+      "en": "Which descriptions match these entries in order?\n1. Slag\n2. Cultural layer"
+    },
+    "options": [
+      {
+        "ru": "исследователь поселений по раскопкам / толща отложений со следами жизни людей",
+        "kk": "қоныстарды қазба арқылы зерттейтін маман / адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "researcher who excavates settlements / deposit containing traces of human activity"
+      },
+      {
+        "ru": "толща отложений со следами жизни людей / отход плавки руды",
+        "kk": "адам тіршілігінің іздері бар шөгінді қабаты / кен балқытудан қалған қалдық",
+        "en": "deposit containing traces of human activity / waste left by ore smelting"
+      },
+      {
+        "ru": "отход плавки руды / толща отложений со следами жизни людей",
+        "kk": "кен балқытудан қалған қалдық / адам тіршілігінің іздері бар шөгінді қабаты",
+        "en": "waste left by ore smelting / deposit containing traces of human activity"
+      },
+      {
+        "ru": "отход плавки руды / место разведения огня в жилище",
+        "kk": "кен балқытудан қалған қалдық / баспанада от жағатын орын",
+        "en": "waste left by ore smelting / place for a fire inside a dwelling"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Шлак — отход плавки руды\nКультурный слой — толща отложений со следами жизни людей",
+      "kk": "Қож — кен балқытудан қалған қалдық\nМәдени қабат — адам тіршілігінің іздері бар шөгінді қабаты",
+      "en": "Slag — waste left by ore smelting\nCultural layer — deposit containing traces of human activity"
+    }
+  }
+]

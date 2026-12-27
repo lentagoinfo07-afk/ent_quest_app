@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time2-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nПринятие ислама как государственной религии Караханидами\nДекабрьские выступления молодёжи в Алма-Ате",
+      "kk": "Осы екі оқиғаның арасында не болды?\nҚарахан мемлекетінде исламның мемлекеттік дінге айналуы\nАлматыдағы жастардың Желтоқсан көтерілісі",
+      "en": "Which event took place between these two?\nAdoption of Islam as the Karakhanid state religion\nDecember youth protests in Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "Декрет об образовании автономии со столицей в Оренбурге",
+        "kk": "Астанасы Орынбор болған автономияны құру туралы декрет",
+        "en": "Decree establishing the autonomous republic centred in Orenburg"
+      },
+      {
+        "ru": "Акмола становится столицей вместо Алматы",
+        "kk": "Алматының орнына Ақмоланың астана болуы",
+        "en": "Akmola replacing Almaty as capital"
+      },
+      {
+        "ru": "Председательство Казахстана в ОБСЕ",
+        "kk": "Қазақстанның ЕҚЫҰ-ға төрағалығы",
+        "en": "Kazakhstan chairing the OSCE"
+      },
+      {
+        "ru": "Начало государства Караханидов по школьной периодизации",
+        "kk": "Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы",
+        "en": "Start of the Karakhanid state in the school timeline"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "960 — Принятие ислама как государственной религии Караханидами\n1920 — Декрет об образовании автономии со столицей в Оренбурге\n1986 — Декабрьские выступления молодёжи в Алма-Ате",
+      "kk": "960 — Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n1920 — Астанасы Орынбор болған автономияны құру туралы декрет\n1986 — Алматыдағы жастардың Желтоқсан көтерілісі",
+      "en": "960 — Adoption of Islam as the Karakhanid state religion\n1920 — Decree establishing the autonomous republic centred in Orenburg\n1986 — December youth protests in Alma-Ata"
+    }
+  },
+  {
+    "id": "practice-history-time2-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало правления Узбек-хана в Золотой Орде\nПризнание казахского языка государственным по закону о языках Казахской ССР",
+      "kk": "Осы екі оқиғаның арасында не болды?\nАлтын Ордада Өзбек хан билігінің басталуы\nҚазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+      "en": "Which event took place between these two?\nStart of Uzbek Khan’s reign in the Golden Horde\nRecognition of Kazakh as the state language under the Kazakh SSR language law"
+    },
+    "options": [
+      {
+        "ru": "Перенос республиканской столицы из Оренбурга в Кызылорду",
+        "kk": "Республика астанасының Орынбордан Қызылордаға көшуі",
+        "en": "Transfer of the capital from Orenburg to Kyzylorda"
+      },
+      {
+        "ru": "Председательство Казахстана в ОБСЕ",
+        "kk": "Қазақстанның ЕҚЫҰ-ға төрағалығы",
+        "en": "Kazakhstan chairing the OSCE"
+      },
+      {
+        "ru": "Традиционная дата рождения аль-Фараби",
+        "kk": "Әл-Фарабидің дәстүрлі туған жылы",
+        "en": "Traditional birth date of al-Farabi"
+      },
+      {
+        "ru": "Первый Всемирный курултай казахов в Алматы",
+        "kk": "Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+        "en": "First World Congress of Kazakhs in Almaty"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1312 — Начало правления Узбек-хана в Золотой Орде\n1925 — Перенос республиканской столицы из Оренбурга в Кызылорду\n1989 — Признание казахского языка государственным по закону о языках Казахской ССР",
+      "kk": "1312 — Алтын Ордада Өзбек хан билігінің басталуы\n1925 — Республика астанасының Орынбордан Қызылордаға көшуі\n1989 — Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+      "en": "1312 — Start of Uzbek Khan’s reign in the Golden Horde\n1925 — Transfer of the capital from Orenburg to Kyzylorda\n1989 — Recognition of Kazakh as the state language under the Kazakh SSR language law"
+    }
+  },
+  {
+    "id": "practice-history-time2-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nПоход Тохтамыша с захватом Москвы\nПервый Всемирный курултай казахов в Алматы",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТоқтамыстың Мәскеуді басып алған жорығы\nАлматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+      "en": "Which event took place between these two?\nTokhtamysh’s capture of Moscow\nFirst World Congress of Kazakhs in Almaty"
+    },
+    "options": [
+      {
+        "ru": "Открытие казахского национального театра в Кызылорде",
+        "kk": "Қызылордада қазақ ұлттық театрының ашылуы",
+        "en": "Opening of the Kazakh national theatre in Kyzylorda"
+      },
+      {
+        "ru": "Начало правления Узбек-хана в Золотой Орде",
+        "kk": "Алтын Ордада Өзбек хан билігінің басталуы",
+        "en": "Start of Uzbek Khan’s reign in the Golden Horde"
+      },
+      {
+        "ru": "Принятие ислама как государственной религии Караханидами",
+        "kk": "Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+        "en": "Adoption of Islam as the Karakhanid state religion"
+      },
+      {
+        "ru": "Возникновение Тюркского каганата",
+        "kk": "Түрік қағанатының құрылуы",
+        "en": "Formation of the Turkic Khaganate"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1382 — Поход Тохтамыша с захватом Москвы\n1926 — Открытие казахского национального театра в Кызылорде\n1992 — Первый Всемирный курултай казахов в Алматы",
+      "kk": "1382 — Тоқтамыстың Мәскеуді басып алған жорығы\n1926 — Қызылордада қазақ ұлттық театрының ашылуы\n1992 — Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+      "en": "1382 — Tokhtamysh’s capture of Moscow\n1926 — Opening of the Kazakh national theatre in Kyzylorda\n1992 — First World Congress of Kazakhs in Almaty"
+    }
+  },
+  {
+    "id": "practice-history-time2-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало правления Абулхаира в Восточном Дешт-и-Кыпчаке\nАкмола становится столицей вместо Алматы",
+      "kk": "Осы екі оқиғаның арасында не болды?\nШығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\nАлматының орнына Ақмоланың астана болуы",
+      "en": "Which event took place between these two?\nStart of Abulkhair’s rule in eastern Dasht-i Qipchaq\nAkmola replacing Almaty as capital"
+    },
+    "options": [
+      {
+        "ru": "Начало власти карлуков в Жетысу",
+        "kk": "Жетісуда қарлұқтар билігінің басталуы",
+        "en": "Beginning of Karluk rule in Zhetysu"
+      },
+      {
+        "ru": "Возникновение Тюркского каганата",
+        "kk": "Түрік қағанатының құрылуы",
+        "en": "Formation of the Turkic Khaganate"
+      },
+      {
+        "ru": "Открытие первого высшего учебного заведения в Алма-Ате",
+        "kk": "Алматыда алғашқы жоғары оқу орнының ашылуы",
+        "en": "Opening of the first higher education institution in Alma-Ata"
+      },
+      {
+        "ru": "Начало правления Узбек-хана в Золотой Орде",
+        "kk": "Алтын Ордада Өзбек хан билігінің басталуы",
+        "en": "Start of Uzbek Khan’s reign in the Golden Horde"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1428 — Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n1928 — Открытие первого высшего учебного заведения в Алма-Ате\n1997 — Акмола становится столицей вместо Алматы",
+      "kk": "1428 — Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n1928 — Алматыда алғашқы жоғары оқу орнының ашылуы\n1997 — Алматының орнына Ақмоланың астана болуы",
+      "en": "1428 — Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n1928 — Opening of the first higher education institution in Alma-Ata\n1997 — Akmola replacing Almaty as capital"
+    }
+  },
+  {
+    "id": "practice-history-time2-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало ханствования Хакназара\nПредседательство Казахстана в ОБСЕ",
+      "kk": "Осы екі оқиғаның арасында не болды?\nХақназар хан билігінің басталуы\nҚазақстанның ЕҚЫҰ-ға төрағалығы",
+      "en": "Which event took place between these two?\nBeginning of Haqnazar Khan’s rule\nKazakhstan chairing the OSCE"
+    },
+    "options": [
+      {
+        "ru": "Начало правления Узбек-хана в Золотой Орде",
+        "kk": "Алтын Ордада Өзбек хан билігінің басталуы",
+        "en": "Start of Uzbek Khan’s reign in the Golden Horde"
+      },
+      {
+        "ru": "Проведение седьмых зимних Азиатских игр",
+        "kk": "Жетінші қысқы Азия ойындарының өтуі",
+        "en": "Hosting the seventh Asian Winter Games"
+      },
+      {
+        "ru": "Перенос столицы из Кызылорды в Алма-Ату",
+        "kk": "Астананың Қызылордадан Алматыға көшуі",
+        "en": "Transfer of the capital from Kyzylorda to Alma-Ata"
+      },
+      {
+        "ru": "Принятие ислама как государственной религии Караханидами",
+        "kk": "Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+        "en": "Adoption of Islam as the Karakhanid state religion"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1538 — Начало ханствования Хакназара\n1929 — Перенос столицы из Кызылорды в Алма-Ату\n2010 — Председательство Казахстана в ОБСЕ",
+      "kk": "1538 — Хақназар хан билігінің басталуы\n1929 — Астананың Қызылордадан Алматыға көшуі\n2010 — Қазақстанның ЕҚЫҰ-ға төрағалығы",
+      "en": "1538 — Beginning of Haqnazar Khan’s rule\n1929 — Transfer of the capital from Kyzylorda to Alma-Ata\n2010 — Kazakhstan chairing the OSCE"
+    }
+  }
+]

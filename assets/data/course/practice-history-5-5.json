@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-5-5-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Рождение исследователя Шокана Уалиханова",
+      "kk": "Бұл оқиға қай жылы болды? Зерттеуші Шоқан Уәлихановтың дүниеге келуі",
+      "en": "In which year did this happen? Birth of the scholar Shokan Ualikhanov"
+    },
+    "options": [
+      {
+        "ru": "1841",
+        "kk": "1841",
+        "en": "1841"
+      },
+      {
+        "ru": "1835",
+        "kk": "1835",
+        "en": "1835"
+      },
+      {
+        "ru": "1866",
+        "kk": "1866",
+        "en": "1866"
+      },
+      {
+        "ru": "1858",
+        "kk": "1858",
+        "en": "1858"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1835 — Рождение исследователя Шокана Уалиханова.",
+      "kk": "1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі.",
+      "en": "1835 — Birth of the scholar Shokan Ualikhanov."
+    }
+  },
+  {
+    "id": "practice-history-5-5-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1837 году?",
+      "kk": "1837 жылы қандай оқиға болды?",
+      "en": "What happened in 1837?"
+    },
+    "options": [
+      {
+        "ru": "Рождение исследователя Шокана Уалиханова",
+        "kk": "Зерттеуші Шоқан Уәлихановтың дүниеге келуі",
+        "en": "Birth of the scholar Shokan Ualikhanov"
+      },
+      {
+        "ru": "Начало восстания под руководством Кенесары",
+        "kk": "Кенесары бастаған көтерілістің басталуы",
+        "en": "Start of the revolt led by Kenesary"
+      },
+      {
+        "ru": "Рождение поэта Шакарима Кудайбердыулы",
+        "kk": "Ақын Шәкәрім Құдайбердіұлының дүниеге келуі",
+        "en": "Birth of the poet Shakarim Kudaiberdiuly"
+      },
+      {
+        "ru": "Рождение будущего лидера Алаш Алихана Букейхана",
+        "kk": "Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+        "en": "Birth of future Alash leader Alikhan Bokeikhan"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1837 — Начало восстания под руководством Кенесары.",
+      "kk": "1837 — Кенесары бастаған көтерілістің басталуы.",
+      "en": "1837 — Start of the revolt led by Kenesary."
+    }
+  },
+  {
+    "id": "practice-history-5-5-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Рождение педагога Ибрая Алтынсарина",
+      "kk": "Бұл оқиға қай жылы болды? Ағартушы Ыбырай Алтынсариннің дүниеге келуі",
+      "en": "In which year did this happen? Birth of the educator Ybyrai Altynsarin"
+    },
+    "options": [
+      {
+        "ru": "1841",
+        "kk": "1841",
+        "en": "1841"
+      },
+      {
+        "ru": "1835",
+        "kk": "1835",
+        "en": "1835"
+      },
+      {
+        "ru": "1837",
+        "kk": "1837",
+        "en": "1837"
+      },
+      {
+        "ru": "1866",
+        "kk": "1866",
+        "en": "1866"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1841 — Рождение педагога Ибрая Алтынсарина.",
+      "kk": "1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі.",
+      "en": "1841 — Birth of the educator Ybyrai Altynsarin."
+    }
+  },
+  {
+    "id": "practice-history-5-5-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1858 году?",
+      "kk": "1858 жылы қандай оқиға болды?",
+      "en": "What happened in 1858?"
+    },
+    "options": [
+      {
+        "ru": "Рождение поэта Шакарима Кудайбердыулы",
+        "kk": "Ақын Шәкәрім Құдайбердіұлының дүниеге келуі",
+        "en": "Birth of the poet Shakarim Kudaiberdiuly"
+      },
+      {
+        "ru": "Рождение педагога Ибрая Алтынсарина",
+        "kk": "Ағартушы Ыбырай Алтынсариннің дүниеге келуі",
+        "en": "Birth of the educator Ybyrai Altynsarin"
+      },
+      {
+        "ru": "Начало восстания под руководством Кенесары",
+        "kk": "Кенесары бастаған көтерілістің басталуы",
+        "en": "Start of the revolt led by Kenesary"
+      },
+      {
+        "ru": "Рождение исследователя Шокана Уалиханова",
+        "kk": "Зерттеуші Шоқан Уәлихановтың дүниеге келуі",
+        "en": "Birth of the scholar Shokan Ualikhanov"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1858 — Рождение поэта Шакарима Кудайбердыулы.",
+      "kk": "1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі.",
+      "en": "1858 — Birth of the poet Shakarim Kudaiberdiuly."
+    }
+  },
+  {
+    "id": "practice-history-5-5-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Рождение будущего лидера Алаш Алихана Букейхана",
+      "kk": "Бұл оқиға қай жылы болды? Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+      "en": "In which year did this happen? Birth of future Alash leader Alikhan Bokeikhan"
+    },
+    "options": [
+      {
+        "ru": "1837",
+        "kk": "1837",
+        "en": "1837"
+      },
+      {
+        "ru": "1858",
+        "kk": "1858",
+        "en": "1858"
+      },
+      {
+        "ru": "1841",
+        "kk": "1841",
+        "en": "1841"
+      },
+      {
+        "ru": "1866",
+        "kk": "1866",
+        "en": "1866"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1866 — Рождение будущего лидера Алаш Алихана Букейхана.",
+      "kk": "1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі.",
+      "en": "1866 — Birth of future Alash leader Alikhan Bokeikhan."
+    }
+  }
+]

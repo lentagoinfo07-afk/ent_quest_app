@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time5-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nДекрет об образовании автономии со столицей в Оренбурге",
+      "kk": "Оқиға қай ғасырға жатады?\nАстанасы Орынбор болған автономияны құру туралы декрет",
+      "en": "Which century does the event belong to?\nDecree establishing the autonomous republic centred in Orenburg"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1920 — Декрет об образовании автономии со столицей в Оренбурге\n1901–2000 → 20",
+      "kk": "1920 — Астанасы Орынбор болған автономияны құру туралы декрет\n1901–2000 → 20",
+      "en": "1920 — Decree establishing the autonomous republic centred in Orenburg\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nПеренос республиканской столицы из Оренбурга в Кызылорду",
+      "kk": "Оқиға қай ғасырға жатады?\nРеспублика астанасының Орынбордан Қызылордаға көшуі",
+      "en": "Which century does the event belong to?\nTransfer of the capital from Orenburg to Kyzylorda"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1925 — Перенос республиканской столицы из Оренбурга в Кызылорду\n1901–2000 → 20",
+      "kk": "1925 — Республика астанасының Орынбордан Қызылордаға көшуі\n1901–2000 → 20",
+      "en": "1925 — Transfer of the capital from Orenburg to Kyzylorda\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nОткрытие казахского национального театра в Кызылорде",
+      "kk": "Оқиға қай ғасырға жатады?\nҚызылордада қазақ ұлттық театрының ашылуы",
+      "en": "Which century does the event belong to?\nOpening of the Kazakh national theatre in Kyzylorda"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1926 — Открытие казахского национального театра в Кызылорде\n1901–2000 → 20",
+      "kk": "1926 — Қызылордада қазақ ұлттық театрының ашылуы\n1901–2000 → 20",
+      "en": "1926 — Opening of the Kazakh national theatre in Kyzylorda\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nОткрытие первого высшего учебного заведения в Алма-Ате",
+      "kk": "Оқиға қай ғасырға жатады?\nАлматыда алғашқы жоғары оқу орнының ашылуы",
+      "en": "Which century does the event belong to?\nOpening of the first higher education institution in Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1928 — Открытие первого высшего учебного заведения в Алма-Ате\n1901–2000 → 20",
+      "kk": "1928 — Алматыда алғашқы жоғары оқу орнының ашылуы\n1901–2000 → 20",
+      "en": "1928 — Opening of the first higher education institution in Alma-Ata\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nПеренос столицы из Кызылорды в Алма-Ату",
+      "kk": "Оқиға қай ғасырға жатады?\nАстананың Қызылордадан Алматыға көшуі",
+      "en": "Which century does the event belong to?\nTransfer of the capital from Kyzylorda to Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1929 — Перенос столицы из Кызылорды в Алма-Ату\n1901–2000 → 20",
+      "kk": "1929 — Астананың Қызылордадан Алматыға көшуі\n1901–2000 → 20",
+      "en": "1929 — Transfer of the capital from Kyzylorda to Alma-Ata\n1901–2000 → 20"
+    }
+  }
+]

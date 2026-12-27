@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source0-9-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда\nК какой позиции относится описание?\nВ глину добавляют воду.",
+      "kk": "Құмыра жасау тәжірибесі\nСипаттама қай атауға сәйкес келеді?\nСазға су қосылады.",
+      "en": "Making a pot\nWhich entry fits the description?\nWater is added to clay."
+    },
+    "options": [
+      {
+        "ru": "Сушка",
+        "kk": "Кептіру",
+        "en": "Drying"
+      },
+      {
+        "ru": "Лепка",
+        "kk": "Мүсіндеу",
+        "en": "Shaping"
+      },
+      {
+        "ru": "Обжиг",
+        "kk": "Күйдіру",
+        "en": "Firing"
+      },
+      {
+        "ru": "Замешивание",
+        "kk": "Илеу",
+        "en": "Kneading"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Замешивание — В глину добавляют воду.",
+      "kk": "Илеу — Сазға су қосылады.",
+      "en": "Kneading — Water is added to clay."
+    }
+  },
+  {
+    "id": "practice-history-source0-9-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда\nК какой позиции относится описание?\nФормируют дно и стенки.",
+      "kk": "Құмыра жасау тәжірибесі\nСипаттама қай атауға сәйкес келеді?\nТүбі мен қабырғасы жасалады.",
+      "en": "Making a pot\nWhich entry fits the description?\nThe base and walls take shape."
+    },
+    "options": [
+      {
+        "ru": "Замешивание",
+        "kk": "Илеу",
+        "en": "Kneading"
+      },
+      {
+        "ru": "Сушка",
+        "kk": "Кептіру",
+        "en": "Drying"
+      },
+      {
+        "ru": "Обжиг",
+        "kk": "Күйдіру",
+        "en": "Firing"
+      },
+      {
+        "ru": "Лепка",
+        "kk": "Мүсіндеу",
+        "en": "Shaping"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Лепка — Формируют дно и стенки.",
+      "kk": "Мүсіндеу — Түбі мен қабырғасы жасалады.",
+      "en": "Shaping — The base and walls take shape."
+    }
+  },
+  {
+    "id": "practice-history-source0-9-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда\nК какой позиции относится описание?\nДо нагрева уменьшается влажность.",
+      "kk": "Құмыра жасау тәжірибесі\nСипаттама қай атауға сәйкес келеді?\nОтқа салмай тұрып ылғал азаяды.",
+      "en": "Making a pot\nWhich entry fits the description?\nMoisture decreases before heating."
+    },
+    "options": [
+      {
+        "ru": "Лепка",
+        "kk": "Мүсіндеу",
+        "en": "Shaping"
+      },
+      {
+        "ru": "Обжиг",
+        "kk": "Күйдіру",
+        "en": "Firing"
+      },
+      {
+        "ru": "Замешивание",
+        "kk": "Илеу",
+        "en": "Kneading"
+      },
+      {
+        "ru": "Сушка",
+        "kk": "Кептіру",
+        "en": "Drying"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Сушка — До нагрева уменьшается влажность.",
+      "kk": "Кептіру — Отқа салмай тұрып ылғал азаяды.",
+      "en": "Drying — Moisture decreases before heating."
+    }
+  },
+  {
+    "id": "practice-history-source0-9-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда\nК какой позиции относится описание?\nОт жара сосуд твердеет.",
+      "kk": "Құмыра жасау тәжірибесі\nСипаттама қай атауға сәйкес келеді?\nҚызудан ыдыс қатаяды.",
+      "en": "Making a pot\nWhich entry fits the description?\nHeat hardens the vessel."
+    },
+    "options": [
+      {
+        "ru": "Сушка",
+        "kk": "Кептіру",
+        "en": "Drying"
+      },
+      {
+        "ru": "Замешивание",
+        "kk": "Илеу",
+        "en": "Kneading"
+      },
+      {
+        "ru": "Лепка",
+        "kk": "Мүсіндеу",
+        "en": "Shaping"
+      },
+      {
+        "ru": "Обжиг",
+        "kk": "Күйдіру",
+        "en": "Firing"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Обжиг — От жара сосуд твердеет.",
+      "kk": "Күйдіру — Қызудан ыдыс қатаяды.",
+      "en": "Firing — Heat hardens the vessel."
+    }
+  },
+  {
+    "id": "practice-history-source0-9-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда\nУстановите соответствие.\n1. Замешивание\n2. Сушка\n3. Лепка\nA. В глину добавляют воду.\nB. Формируют дно и стенки.\nC. До нагрева уменьшается влажность.",
+      "kk": "Құмыра жасау тәжірибесі\nСәйкестікті анықтаңыз.\n1. Илеу\n2. Кептіру\n3. Мүсіндеу\nA. Сазға су қосылады.\nB. Түбі мен қабырғасы жасалады.\nC. Отқа салмай тұрып ылғал азаяды.",
+      "en": "Making a pot\nMatch the two lists.\n1. Kneading\n2. Drying\n3. Shaping\nA. Water is added to clay.\nB. The base and walls take shape.\nC. Moisture decreases before heating."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Замешивание — В глину добавляют воду.\nЛепка — Формируют дно и стенки.\nСушка — До нагрева уменьшается влажность.",
+      "kk": "Илеу — Сазға су қосылады.\nМүсіндеу — Түбі мен қабырғасы жасалады.\nКептіру — Отқа салмай тұрып ылғал азаяды.",
+      "en": "Kneading — Water is added to clay.\nShaping — The base and walls take shape.\nDrying — Moisture decreases before heating."
+    }
+  },
+  {
+    "id": "practice-history-source0-9-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда\nУстановите соответствие.\n1. Лепка\n2. Обжиг\n3. Сушка\nA. От жара сосуд твердеет.\nB. До нагрева уменьшается влажность.\nC. Формируют дно и стенки.",
+      "kk": "Құмыра жасау тәжірибесі\nСәйкестікті анықтаңыз.\n1. Мүсіндеу\n2. Күйдіру\n3. Кептіру\nA. Қызудан ыдыс қатаяды.\nB. Отқа салмай тұрып ылғал азаяды.\nC. Түбі мен қабырғасы жасалады.",
+      "en": "Making a pot\nMatch the two lists.\n1. Shaping\n2. Firing\n3. Drying\nA. Heat hardens the vessel.\nB. Moisture decreases before heating.\nC. The base and walls take shape."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Лепка — Формируют дно и стенки.\nСушка — До нагрева уменьшается влажность.\nОбжиг — От жара сосуд твердеет.",
+      "kk": "Мүсіндеу — Түбі мен қабырғасы жасалады.\nКептіру — Отқа салмай тұрып ылғал азаяды.\nКүйдіру — Қызудан ыдыс қатаяды.",
+      "en": "Shaping — The base and walls take shape.\nDrying — Moisture decreases before heating.\nFiring — Heat hardens the vessel."
+    }
+  },
+  {
+    "id": "practice-history-source0-9-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда\nУстановите соответствие.\n1. Сушка\n2. Замешивание\n3. Обжиг\nA. До нагрева уменьшается влажность.\nB. От жара сосуд твердеет.\nC. В глину добавляют воду.",
+      "kk": "Құмыра жасау тәжірибесі\nСәйкестікті анықтаңыз.\n1. Кептіру\n2. Илеу\n3. Күйдіру\nA. Отқа салмай тұрып ылғал азаяды.\nB. Қызудан ыдыс қатаяды.\nC. Сазға су қосылады.",
+      "en": "Making a pot\nMatch the two lists.\n1. Drying\n2. Kneading\n3. Firing\nA. Moisture decreases before heating.\nB. Heat hardens the vessel.\nC. Water is added to clay."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Сушка — До нагрева уменьшается влажность.\nОбжиг — От жара сосуд твердеет.\nЗамешивание — В глину добавляют воду.",
+      "kk": "Кептіру — Отқа салмай тұрып ылғал азаяды.\nКүйдіру — Қызудан ыдыс қатаяды.\nИлеу — Сазға су қосылады.",
+      "en": "Drying — Moisture decreases before heating.\nFiring — Heat hardens the vessel.\nKneading — Water is added to clay."
+    }
+  },
+  {
+    "id": "practice-history-source0-9-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда\nУстановите соответствие.\n1. Обжиг\n2. Лепка\n3. Замешивание\nA. Формируют дно и стенки.\nB. В глину добавляют воду.\nC. От жара сосуд твердеет.",
+      "kk": "Құмыра жасау тәжірибесі\nСәйкестікті анықтаңыз.\n1. Күйдіру\n2. Мүсіндеу\n3. Илеу\nA. Түбі мен қабырғасы жасалады.\nB. Сазға су қосылады.\nC. Қызудан ыдыс қатаяды.",
+      "en": "Making a pot\nMatch the two lists.\n1. Firing\n2. Shaping\n3. Kneading\nA. The base and walls take shape.\nB. Water is added to clay.\nC. Heat hardens the vessel."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Обжиг — От жара сосуд твердеет.\nЗамешивание — В глину добавляют воду.\nЛепка — Формируют дно и стенки.",
+      "kk": "Күйдіру — Қызудан ыдыс қатаяды.\nИлеу — Сазға су қосылады.\nМүсіндеу — Түбі мен қабырғасы жасалады.",
+      "en": "Firing — Heat hardens the vessel.\nKneading — Water is added to clay.\nShaping — The base and walls take shape."
+    }
+  },
+  {
+    "id": "practice-history-source0-9-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда\nВ какой строке нарушено соответствие?\n1. Лепка — Формируют дно и стенки.\n2. Замешивание — До нагрева уменьшается влажность.\n3. Обжиг — От жара сосуд твердеет.\n4. Сушка — До нагрева уменьшается влажность.",
+      "kk": "Құмыра жасау тәжірибесі\nҚай жолдағы сәйкестік қате?\n1. Мүсіндеу — Түбі мен қабырғасы жасалады.\n2. Илеу — Отқа салмай тұрып ылғал азаяды.\n3. Күйдіру — Қызудан ыдыс қатаяды.\n4. Кептіру — Отқа салмай тұрып ылғал азаяды.",
+      "en": "Making a pot\nWhich entry is mismatched?\n1. Shaping — The base and walls take shape.\n2. Kneading — Moisture decreases before heating.\n3. Firing — Heat hardens the vessel.\n4. Drying — Moisture decreases before heating."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Замешивание — В глину добавляют воду.\nСушка — До нагрева уменьшается влажность.",
+      "kk": "Илеу — Сазға су қосылады.\nКептіру — Отқа салмай тұрып ылғал азаяды.",
+      "en": "Kneading — Water is added to clay.\nDrying — Moisture decreases before heating."
+    }
+  },
+  {
+    "id": "practice-history-source0-9-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда\nВ какой строке нарушено соответствие?\n1. Лепка — От жара сосуд твердеет.\n2. Замешивание — В глину добавляют воду.\n3. Обжиг — От жара сосуд твердеет.\n4. Сушка — До нагрева уменьшается влажность.",
+      "kk": "Құмыра жасау тәжірибесі\nҚай жолдағы сәйкестік қате?\n1. Мүсіндеу — Қызудан ыдыс қатаяды.\n2. Илеу — Сазға су қосылады.\n3. Күйдіру — Қызудан ыдыс қатаяды.\n4. Кептіру — Отқа салмай тұрып ылғал азаяды.",
+      "en": "Making a pot\nWhich entry is mismatched?\n1. Shaping — Heat hardens the vessel.\n2. Kneading — Water is added to clay.\n3. Firing — Heat hardens the vessel.\n4. Drying — Moisture decreases before heating."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Лепка — Формируют дно и стенки.\nОбжиг — От жара сосуд твердеет.",
+      "kk": "Мүсіндеу — Түбі мен қабырғасы жасалады.\nКүйдіру — Қызудан ыдыс қатаяды.",
+      "en": "Shaping — The base and walls take shape.\nFiring — Heat hardens the vessel."
+    }
+  },
+  {
+    "id": "practice-history-source0-9-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда\nВ какой строке нарушено соответствие?\n1. Обжиг — От жара сосуд твердеет.\n2. Сушка — В глину добавляют воду.\n3. Лепка — Формируют дно и стенки.\n4. Замешивание — В глину добавляют воду.",
+      "kk": "Құмыра жасау тәжірибесі\nҚай жолдағы сәйкестік қате?\n1. Күйдіру — Қызудан ыдыс қатаяды.\n2. Кептіру — Сазға су қосылады.\n3. Мүсіндеу — Түбі мен қабырғасы жасалады.\n4. Илеу — Сазға су қосылады.",
+      "en": "Making a pot\nWhich entry is mismatched?\n1. Firing — Heat hardens the vessel.\n2. Drying — Water is added to clay.\n3. Shaping — The base and walls take shape.\n4. Kneading — Water is added to clay."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Сушка — До нагрева уменьшается влажность.\nЗамешивание — В глину добавляют воду.",
+      "kk": "Кептіру — Отқа салмай тұрып ылғал азаяды.\nИлеу — Сазға су қосылады.",
+      "en": "Drying — Moisture decreases before heating.\nKneading — Water is added to clay."
+    }
+  },
+  {
+    "id": "practice-history-source0-9-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Опыт изготовления сосуда\nВ какой строке нарушено соответствие?\n1. Лепка — Формируют дно и стенки.\n2. Сушка — До нагрева уменьшается влажность.\n3. Обжиг — Формируют дно и стенки.\n4. Замешивание — В глину добавляют воду.",
+      "kk": "Құмыра жасау тәжірибесі\nҚай жолдағы сәйкестік қате?\n1. Мүсіндеу — Түбі мен қабырғасы жасалады.\n2. Кептіру — Отқа салмай тұрып ылғал азаяды.\n3. Күйдіру — Түбі мен қабырғасы жасалады.\n4. Илеу — Сазға су қосылады.",
+      "en": "Making a pot\nWhich entry is mismatched?\n1. Shaping — The base and walls take shape.\n2. Drying — Moisture decreases before heating.\n3. Firing — The base and walls take shape.\n4. Kneading — Water is added to clay."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Обжиг — От жара сосуд твердеет.\nЛепка — Формируют дно и стенки.",
+      "kk": "Күйдіру — Қызудан ыдыс қатаяды.\nМүсіндеу — Түбі мен қабырғасы жасалады.",
+      "en": "Firing — Heat hardens the vessel.\nShaping — The base and walls take shape."
+    }
+  }
+]

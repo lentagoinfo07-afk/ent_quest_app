@@ -175,6 +175,28 @@ Future<Map<String, dynamic>> historyBook(ContentBundle catalog, bool kk) async {
       });
     }
   }
+  // Append extra practice after the case so saved answer indices stay stable.
+  final practice = await Future.wait([
+    for (final ref in catalog.lessons)
+      if (ref.historyTopic != null)
+        ref.load().then((lesson) => (ref.historyTopic, lesson)),
+  ]);
+  for (final (number, lesson) in practice) {
+    final topic = byNumber[number];
+    if (topic == null) continue;
+    for (final q in lesson.questions) {
+      topic['quiz'].add(<String, dynamic>{
+        'practice': true,
+        'contextId': q.id,
+        'prompt': q.prompt.of(lang),
+        'passage': q.context?.body.of(lang),
+        'passageTitle': q.context?.title.of(lang),
+        'options': [for (final o in q.options) o.of(lang)],
+        'correct': q.options[q.correctIndex].of(lang),
+        'explanation': q.explanation.of(lang),
+      });
+    }
+  }
   return data;
 }
 

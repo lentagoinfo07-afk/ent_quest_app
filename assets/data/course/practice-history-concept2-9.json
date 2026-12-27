@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept2-9-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. 1837 — начало восстания Кенесары\n2. 1643 — указ о привлечении населения к тыловым работам\n3. 1917 — решение об автономии Алаш\n4. 1723 — начало «Ақтабан шұбырынды»",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. 1837 — Кенесары көтерілісінің басталуы\n2. 1643 — халықты тыл жұмысына алу туралы жарлық\n3. 1917 — Алаш автономиясы туралы шешім\n4. 1723 — «Ақтабан шұбырындының» басталуы",
+      "en": "Which caption needs correction if headings stay fixed?\n1. 1837 — start of Kenesary’s uprising\n2. 1643 — decree on recruitment for rear labour\n3. 1917 — decision on Alash autonomy\n4. 1723 — beginning of the Great Disaster"
+    },
+    "options": [
+      {
+        "ru": "начало «Ақтабан шұбырынды»",
+        "kk": "«Ақтабан шұбырындының» басталуы",
+        "en": "beginning of the Great Disaster"
+      },
+      {
+        "ru": "начало восстания Кенесары",
+        "kk": "Кенесары көтерілісінің басталуы",
+        "en": "start of Kenesary’s uprising"
+      },
+      {
+        "ru": "решение об автономии Алаш",
+        "kk": "Алаш автономиясы туралы шешім",
+        "en": "decision on Alash autonomy"
+      },
+      {
+        "ru": "указ о привлечении населения к тыловым работам",
+        "kk": "халықты тыл жұмысына алу туралы жарлық",
+        "en": "decree on recruitment for rear labour"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1643 — Орбулакская битва\n1916 — указ о привлечении населения к тыловым работам",
+      "kk": "1643 — Орбұлақ шайқасы\n1916 — халықты тыл жұмысына алу туралы жарлық",
+      "en": "1643 — Battle of Orbulak\n1916 — decree on recruitment for rear labour"
+    }
+  },
+  {
+    "id": "practice-history-concept2-9-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. 1723 — решение об автономии Алаш\n2. 1837 — начало восстания Кенесары\n3. 1643 — Орбулакская битва\n4. 1916 — указ о привлечении населения к тыловым работам",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. 1723 — Алаш автономиясы туралы шешім\n2. 1837 — Кенесары көтерілісінің басталуы\n3. 1643 — Орбұлақ шайқасы\n4. 1916 — халықты тыл жұмысына алу туралы жарлық",
+      "en": "Which caption needs correction if headings stay fixed?\n1. 1723 — decision on Alash autonomy\n2. 1837 — start of Kenesary’s uprising\n3. 1643 — Battle of Orbulak\n4. 1916 — decree on recruitment for rear labour"
+    },
+    "options": [
+      {
+        "ru": "начало восстания Кенесары",
+        "kk": "Кенесары көтерілісінің басталуы",
+        "en": "start of Kenesary’s uprising"
+      },
+      {
+        "ru": "указ о привлечении населения к тыловым работам",
+        "kk": "халықты тыл жұмысына алу туралы жарлық",
+        "en": "decree on recruitment for rear labour"
+      },
+      {
+        "ru": "Орбулакская битва",
+        "kk": "Орбұлақ шайқасы",
+        "en": "Battle of Orbulak"
+      },
+      {
+        "ru": "решение об автономии Алаш",
+        "kk": "Алаш автономиясы туралы шешім",
+        "en": "decision on Alash autonomy"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1723 — начало «Ақтабан шұбырынды»\n1917 — решение об автономии Алаш",
+      "kk": "1723 — «Ақтабан шұбырындының» басталуы\n1917 — Алаш автономиясы туралы шешім",
+      "en": "1723 — beginning of the Great Disaster\n1917 — decision on Alash autonomy"
+    }
+  },
+  {
+    "id": "practice-history-concept2-9-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. 1917 — решение об автономии Алаш\n2. 1916 — указ о привлечении населения к тыловым работам\n3. 1723 — начало «Ақтабан шұбырынды»\n4. 1837 — Орбулакская битва",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. 1917 — Алаш автономиясы туралы шешім\n2. 1916 — халықты тыл жұмысына алу туралы жарлық\n3. 1723 — «Ақтабан шұбырындының» басталуы\n4. 1837 — Орбұлақ шайқасы",
+      "en": "Which caption needs correction if headings stay fixed?\n1. 1917 — decision on Alash autonomy\n2. 1916 — decree on recruitment for rear labour\n3. 1723 — beginning of the Great Disaster\n4. 1837 — Battle of Orbulak"
+    },
+    "options": [
+      {
+        "ru": "указ о привлечении населения к тыловым работам",
+        "kk": "халықты тыл жұмысына алу туралы жарлық",
+        "en": "decree on recruitment for rear labour"
+      },
+      {
+        "ru": "начало «Ақтабан шұбырынды»",
+        "kk": "«Ақтабан шұбырындының» басталуы",
+        "en": "beginning of the Great Disaster"
+      },
+      {
+        "ru": "решение об автономии Алаш",
+        "kk": "Алаш автономиясы туралы шешім",
+        "en": "decision on Alash autonomy"
+      },
+      {
+        "ru": "Орбулакская битва",
+        "kk": "Орбұлақ шайқасы",
+        "en": "Battle of Orbulak"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1837 — начало восстания Кенесары\n1643 — Орбулакская битва",
+      "kk": "1837 — Кенесары көтерілісінің басталуы\n1643 — Орбұлақ шайқасы",
+      "en": "1837 — start of Kenesary’s uprising\n1643 — Battle of Orbulak"
+    }
+  },
+  {
+    "id": "practice-history-concept2-9-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. 1643 — Орбулакская битва\n2. 1916 — начало «Ақтабан шұбырынды»\n3. 1837 — начало восстания Кенесары\n4. 1917 — решение об автономии Алаш",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. 1643 — Орбұлақ шайқасы\n2. 1916 — «Ақтабан шұбырындының» басталуы\n3. 1837 — Кенесары көтерілісінің басталуы\n4. 1917 — Алаш автономиясы туралы шешім",
+      "en": "Which caption needs correction if headings stay fixed?\n1. 1643 — Battle of Orbulak\n2. 1916 — beginning of the Great Disaster\n3. 1837 — start of Kenesary’s uprising\n4. 1917 — decision on Alash autonomy"
+    },
+    "options": [
+      {
+        "ru": "решение об автономии Алаш",
+        "kk": "Алаш автономиясы туралы шешім",
+        "en": "decision on Alash autonomy"
+      },
+      {
+        "ru": "начало восстания Кенесары",
+        "kk": "Кенесары көтерілісінің басталуы",
+        "en": "start of Kenesary’s uprising"
+      },
+      {
+        "ru": "Орбулакская битва",
+        "kk": "Орбұлақ шайқасы",
+        "en": "Battle of Orbulak"
+      },
+      {
+        "ru": "начало «Ақтабан шұбырынды»",
+        "kk": "«Ақтабан шұбырындының» басталуы",
+        "en": "beginning of the Great Disaster"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1916 — указ о привлечении населения к тыловым работам\n1723 — начало «Ақтабан шұбырынды»",
+      "kk": "1916 — халықты тыл жұмысына алу туралы жарлық\n1723 — «Ақтабан шұбырындының» басталуы",
+      "en": "1916 — decree on recruitment for rear labour\n1723 — beginning of the Great Disaster"
+    }
+  },
+  {
+    "id": "practice-history-concept2-9-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. 1723 — начало «Ақтабан шұбырынды»\n2. 1643 — Орбулакская битва\n3. 1917 — начало восстания Кенесары\n4. 1916 — указ о привлечении населения к тыловым работам",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. 1723 — «Ақтабан шұбырындының» басталуы\n2. 1643 — Орбұлақ шайқасы\n3. 1917 — Кенесары көтерілісінің басталуы\n4. 1916 — халықты тыл жұмысына алу туралы жарлық",
+      "en": "Which caption needs correction if headings stay fixed?\n1. 1723 — beginning of the Great Disaster\n2. 1643 — Battle of Orbulak\n3. 1917 — start of Kenesary’s uprising\n4. 1916 — decree on recruitment for rear labour"
+    },
+    "options": [
+      {
+        "ru": "указ о привлечении населения к тыловым работам",
+        "kk": "халықты тыл жұмысына алу туралы жарлық",
+        "en": "decree on recruitment for rear labour"
+      },
+      {
+        "ru": "Орбулакская битва",
+        "kk": "Орбұлақ шайқасы",
+        "en": "Battle of Orbulak"
+      },
+      {
+        "ru": "начало «Ақтабан шұбырынды»",
+        "kk": "«Ақтабан шұбырындының» басталуы",
+        "en": "beginning of the Great Disaster"
+      },
+      {
+        "ru": "начало восстания Кенесары",
+        "kk": "Кенесары көтерілісінің басталуы",
+        "en": "start of Kenesary’s uprising"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1917 — решение об автономии Алаш\n1837 — начало восстания Кенесары",
+      "kk": "1917 — Алаш автономиясы туралы шешім\n1837 — Кенесары көтерілісінің басталуы",
+      "en": "1917 — decision on Alash autonomy\n1837 — start of Kenesary’s uprising"
+    }
+  }
+]

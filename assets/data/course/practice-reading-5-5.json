@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-5-5-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут». Из-за какой трудности пригласили помощников?",
+      "kk": "«Экобағыт». Қандай қиындыққа байланысты көмекшілер шақырылды?",
+      "en": "«Nature walk». Which difficulty prompted the call for volunteers?"
+    },
+    "options": [
+      {
+        "ru": "Во время записи ведущие иногда начинали говорить одновременно.",
+        "kk": "Жазба кезінде жүргізушілер кейде бір мезгілде сөйлей бастайтын.",
+        "en": "Presenters sometimes started speaking at the same time during recording."
+      },
+      {
+        "ru": "Читатели долго искали тихие места перед экзаменом.",
+        "kk": "Оқырмандар емтихан алдында тыныш орындарды ұзақ іздеді.",
+        "en": "Readers spent a long time looking for quiet seats before exams."
+      },
+      {
+        "ru": "Игроки путали номера столов перед началом тура.",
+        "kk": "Ойыншылар тур басталарда үстел нөмірлерін шатастыратын.",
+        "en": "Players mixed up table numbers before each round."
+      },
+      {
+        "ru": "Участники прогулок оставляли мусор у родника.",
+        "kk": "Серуенге шыққандар бұлақ маңында қоқыс қалдыратын.",
+        "en": "Walkers left litter near the spring."
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Проблема описана в начале. Участники прогулок оставляли мусор у родника. Прежний способ — плакат на старте. На смену ему предложен новый — выдача многоразовых мешков.",
+      "kk": "Мәселе басында айтылған. Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Бұрынғы амал — бастапқы жердегі плакат. Жаңа ұсыныс — көп рет қолданылатын қаптарды тарату.",
+      "en": "The notice starts with the issue. Walkers left litter near the spring. The previous approach was a poster at the start. Its proposed replacement is distribution of reusable bags."
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут · Объявление",
+        "kk": "Экобағыт · Хабарландыру",
+        "en": "Nature walk · Notice"
+      },
+      "body": {
+        "ru": "Участники прогулок оставляли мусор у родника. Поэтому команда «Экомаршрут» приглашает помощников. В субботу в 11:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (плакат на старте). Теперь проверяется новая идея — выдача многоразовых мешков. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Сол себепті «Экобағыт» тобы көмекшілерді шақырады. Сенбі күні сағат 11:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (бастапқы жердегі плакат). Енді жаңа ұсыныс сыналады. Ол — көп рет қолданылатын қаптарды тарату. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Walkers left litter near the spring. That is why the team behind “Nature walk” is inviting volunteers. On Saturday at 11:00 the coordinator will demonstrate the new approach. Last season the team used a poster at the start. The new proposal is distribution of reusable bags. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-5-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут». Как оставить отзыв без имени?",
+      "kk": "«Экобағыт». Аты-жөнсіз пікірді қалай қалдырады?",
+      "en": "«Nature walk». How can you leave anonymous feedback?"
+    },
+    "options": [
+      {
+        "ru": "Записаться в журнал",
+        "kk": "Журналға жазылу",
+        "en": "Sign the log"
+      },
+      {
+        "ru": "Позвонить ведущему",
+        "kk": "Жүргізушіге хабарласу",
+        "en": "Phone the host"
+      },
+      {
+        "ru": "Отправить снимок лица",
+        "kk": "Бет суретін жіберу",
+        "en": "Send a portrait"
+      },
+      {
+        "ru": "Использовать ящик у выхода",
+        "kk": "Шығаберістегі жәшікке салу",
+        "en": "Use the exit box"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут · Объявление",
+        "kk": "Экобағыт · Хабарландыру",
+        "en": "Nature walk · Notice"
+      },
+      "body": {
+        "ru": "Участники прогулок оставляли мусор у родника. Поэтому команда «Экомаршрут» приглашает помощников. В субботу в 11:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (плакат на старте). Теперь проверяется новая идея — выдача многоразовых мешков. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Сол себепті «Экобағыт» тобы көмекшілерді шақырады. Сенбі күні сағат 11:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (бастапқы жердегі плакат). Енді жаңа ұсыныс сыналады. Ол — көп рет қолданылатын қаптарды тарату. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Walkers left litter near the spring. That is why the team behind “Nature walk” is inviting volunteers. On Saturday at 11:00 the coordinator will demonstrate the new approach. Last season the team used a poster at the start. The new proposal is distribution of reusable bags. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-5-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут». Что именно отмечали в журнале?",
+      "kk": "«Экобағыт». Журналда нақты нені белгіледі?",
+      "en": "«Nature walk». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "поиски дольше пяти минут",
+        "kk": "бес минуттан ұзақ іздеу",
+        "en": "searches lasting over five minutes"
+      },
+      {
+        "ru": "ошибки рассадки",
+        "kk": "орынға қате отыру",
+        "en": "seating errors"
+      },
+      {
+        "ru": "наложения голосов",
+        "kk": "дауыстардың қабаттасуы",
+        "en": "overlapping voices"
+      },
+      {
+        "ru": "находки мусора у воды",
+        "kk": "су маңынан табылған қоқыс",
+        "en": "pieces of litter near water"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Для этого выделили строку «находки мусора у воды».",
+      "kk": "Оған «су маңынан табылған қоқыс» деген жол бөлінді.",
+      "en": "The dedicated line was for “pieces of litter near water”."
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут · Записи группы",
+        "kk": "Экобағыт · Топ жазбалары",
+        "en": "Nature walk · Team log"
+      },
+      "body": {
+        "ru": "Группа «Экомаршрут» решила проверить впечатления с помощью журнала. Участники прогулок оставляли мусор у родника. В журнале была отдельная строка «находки мусора у воды». Сначала действовал прежний способ (плакат на старте). В ста наблюдениях отметку в этой строке поставили 40 раз. Затем появился новый вариант (выдача многоразовых мешков). На следующую сотню наблюдений пришлось 9 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. На маршруте стала работать уборочная бригада. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Экобағыт» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Журналда «су маңынан табылған қоқыс» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (бастапқы жердегі плакат). Алғашқы жүз бақылаудың ішінде осы жолға 40 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (көп рет қолданылатын қаптарды тарату). Келесі жүз бақылауда 9 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Бағытта тазалық тобы жұмыс істей бастады. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Nature walk” team checked its impressions against a log. Walkers left litter near the spring. The log had a separate line for “pieces of litter near water”. The first method was a poster at the start. In a hundred observations that line was marked 40 times. The team then introduced distribution of reusable bags. In the next hundred observations there were 9 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. A cleaning crew began working along the route. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-5-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут». Сколько отметок было после изменения?",
+      "kk": "«Экобағыт». Өзгерістен кейін неше белгі болды?",
+      "en": "«Nature walk». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "49",
+        "kk": "49",
+        "en": "49"
+      },
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      },
+      {
+        "ru": "40",
+        "kk": "40",
+        "en": "40"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Вторая сотня дала 9 отметок, первая — 40.",
+      "kk": "Екінші жүздікте 9, алғашқы жүздікте 40 белгі болды.",
+      "en": "The second hundred yielded 9 marks compared with 40 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут · Записи группы",
+        "kk": "Экобағыт · Топ жазбалары",
+        "en": "Nature walk · Team log"
+      },
+      "body": {
+        "ru": "Группа «Экомаршрут» решила проверить впечатления с помощью журнала. Участники прогулок оставляли мусор у родника. В журнале была отдельная строка «находки мусора у воды». Сначала действовал прежний способ (плакат на старте). В ста наблюдениях отметку в этой строке поставили 40 раз. Затем появился новый вариант (выдача многоразовых мешков). На следующую сотню наблюдений пришлось 9 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. На маршруте стала работать уборочная бригада. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Экобағыт» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Журналда «су маңынан табылған қоқыс» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (бастапқы жердегі плакат). Алғашқы жүз бақылаудың ішінде осы жолға 40 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (көп рет қолданылатын қаптарды тарату). Келесі жүз бақылауда 9 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Бағытта тазалық тобы жұмыс істей бастады. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Nature walk” team checked its impressions against a log. Walkers left litter near the spring. The log had a separate line for “pieces of litter near water”. The first method was a poster at the start. In a hundred observations that line was marked 40 times. The team then introduced distribution of reusable bags. In the next hundred observations there were 9 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. A cleaning crew began working along the route. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-5-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут». Почему первый день оставили?",
+      "kk": "«Экобағыт». Бірінші күнді неге қалдырды?",
+      "en": "«Nature walk». Why was the first day retained?"
+    },
+    "options": [
+      {
+        "ru": "Исключение не согласовали заранее",
+        "kk": "Алып тастау алдын ала келісілмеді",
+        "en": "No exclusion was agreed in advance"
+      },
+      {
+        "ru": "Других дней не было",
+        "kk": "Басқа күн болмады",
+        "en": "It was the only day"
+      },
+      {
+        "ru": "Все результаты равны",
+        "kk": "Нәтиже бірдей",
+        "en": "All results matched"
+      },
+      {
+        "ru": "Журнал потеряли",
+        "kk": "Журнал жоғалды",
+        "en": "The log was lost"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Редактор отверг изменение правил после сбора данных.",
+      "kk": "Редактор дерек жиналған соң ережені өзгертуді қолдамады.",
+      "en": "The editor opposed changing the rules after collection."
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут · Записи группы",
+        "kk": "Экобағыт · Топ жазбалары",
+        "en": "Nature walk · Team log"
+      },
+      "body": {
+        "ru": "Группа «Экомаршрут» решила проверить впечатления с помощью журнала. Участники прогулок оставляли мусор у родника. В журнале была отдельная строка «находки мусора у воды». Сначала действовал прежний способ (плакат на старте). В ста наблюдениях отметку в этой строке поставили 40 раз. Затем появился новый вариант (выдача многоразовых мешков). На следующую сотню наблюдений пришлось 9 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. На маршруте стала работать уборочная бригада. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Экобағыт» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Серуенге шыққандар бұлақ маңында қоқыс қалдыратын. Журналда «су маңынан табылған қоқыс» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (бастапқы жердегі плакат). Алғашқы жүз бақылаудың ішінде осы жолға 40 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (көп рет қолданылатын қаптарды тарату). Келесі жүз бақылауда 9 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Бағытта тазалық тобы жұмыс істей бастады. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Nature walk” team checked its impressions against a log. Walkers left litter near the spring. The log had a separate line for “pieces of litter near water”. The first method was a poster at the start. In a hundred observations that line was marked 40 times. The team then introduced distribution of reusable bags. In the next hundred observations there were 9 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. A cleaning crew began working along the route. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-12-5-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Экомаршрут · малый зал». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Экобағыт · кіші зал». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Nature walk · small hall». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В письме назван гость — Аслан.",
+      "kk": "Хатта қонақтың есімі аталған — Аслан.",
+      "en": "The letter credits guest Aslan."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Экомаршрут · малый зал",
+        "kk": "Хат · Экобағыт · кіші зал",
+        "en": "Letter · Nature walk · small hall"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Экомаршрут». В подписи к снимку перепутаны роли. Автор фотографии — Дамир. На переднем плане стоит Али, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Аслан. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Экобағыт» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Дамир. Алдыңғы қатарда Әли тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Аслан есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Nature walk”. The caption mixes up several roles. The photographer is Damir. The person in the foreground is Ali, with a timetable on the board behind them. The words below the photograph are those of our guest Aslan. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-5-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Экомаршрут · малый зал». Кого указать как фотографа?",
+      "kk": "«Хат · Экобағыт · кіші зал». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Nature walk · small hall». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      },
+      {
+        "ru": "Зере",
+        "kk": "Зере",
+        "en": "Zere"
+      },
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Автор кадра — Дамир.",
+      "kk": "Сурет авторы — Дамир.",
+      "en": "The picture was taken by Damir."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Экомаршрут · малый зал",
+        "kk": "Хат · Экобағыт · кіші зал",
+        "en": "Letter · Nature walk · small hall"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Экомаршрут». В подписи к снимку перепутаны роли. Автор фотографии — Дамир. На переднем плане стоит Али, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Аслан. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Экобағыт» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Дамир. Алдыңғы қатарда Әли тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Аслан есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Nature walk”. The caption mixes up several roles. The photographer is Damir. The person in the foreground is Ali, with a timetable on the board behind them. The words below the photograph are those of our guest Aslan. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-5-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут». Что теперь вынесено на обложку?",
+      "kk": "«Экобағыт». Мұқабада қазір қай жазба бар?",
+      "en": "«Nature walk». What is now on the cover?"
+    },
+    "options": [
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Первоначальный выбор «Второе решение» заменили на «Проблема».",
+      "kk": "Алғашқы «Екінші шешім» жазбасын «Мәселе» алмастырды.",
+      "en": "The initial choice “Second solution” was replaced by “Problem”."
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут",
+        "kk": "Экобағыт",
+        "en": "Nature walk"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Второе решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Проблема».\nПроблема — Участники прогулок оставляли мусор у родника.\nПервое решение — плакат на старте\nВторое решение — выдача многоразовых мешков\nИзменение условий — На маршруте стала работать уборочная бригада.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Екінші шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Мәселе» деп жазылған.\nМәселе — Серуенге шыққандар бұлақ маңында қоқыс қалдыратын.\nАлғашқы шешім — бастапқы жердегі плакат\nЕкінші шешім — көп рет қолданылатын қаптарды тарату\nЖағдайдың өзгеруі — Бағытта тазалық тобы жұмыс істей бастады.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Second solution”, but after discussion it moved inside. The cover now reads “Problem”.\nProblem — Walkers left litter near the spring.\nFirst solution — a poster at the start\nSecond solution — distribution of reusable bags\nChange in conditions — A cleaning crew began working along the route.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-5-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут». Какой фрагмент относится к записи «Изменение условий»?",
+      "kk": "«Экобағыт». «Жағдайдың өзгеруі» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Nature walk». Which detail belongs to “Change in conditions”?"
+    },
+    "options": [
+      {
+        "ru": "На маршруте стала работать уборочная бригада.",
+        "kk": "Бағытта тазалық тобы жұмыс істей бастады.",
+        "en": "A cleaning crew began working along the route."
+      },
+      {
+        "ru": "плакат на старте",
+        "kk": "бастапқы жердегі плакат",
+        "en": "a poster at the start"
+      },
+      {
+        "ru": "выдача многоразовых мешков",
+        "kk": "көп рет қолданылатын қаптарды тарату",
+        "en": "distribution of reusable bags"
+      },
+      {
+        "ru": "Участники прогулок оставляли мусор у родника.",
+        "kk": "Серуенге шыққандар бұлақ маңында қоқыс қалдыратын.",
+        "en": "Walkers left litter near the spring."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Изменение условий — На маршруте стала работать уборочная бригада.",
+      "kk": "Жағдайдың өзгеруі — Бағытта тазалық тобы жұмыс істей бастады.",
+      "en": "Change in conditions — A cleaning crew began working along the route."
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут",
+        "kk": "Экобағыт",
+        "en": "Nature walk"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Второе решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Проблема».\nПроблема — Участники прогулок оставляли мусор у родника.\nПервое решение — плакат на старте\nВторое решение — выдача многоразовых мешков\nИзменение условий — На маршруте стала работать уборочная бригада.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Екінші шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Мәселе» деп жазылған.\nМәселе — Серуенге шыққандар бұлақ маңында қоқыс қалдыратын.\nАлғашқы шешім — бастапқы жердегі плакат\nЕкінші шешім — көп рет қолданылатын қаптарды тарату\nЖағдайдың өзгеруі — Бағытта тазалық тобы жұмыс істей бастады.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Second solution”, but after discussion it moved inside. The cover now reads “Problem”.\nProblem — Walkers left litter near the spring.\nFirst solution — a poster at the start\nSecond solution — distribution of reusable bags\nChange in conditions — A cleaning crew began working along the route.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-5-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Экомаршрут». Как обозначена запись со словами «плакат на старте»?",
+      "kk": "«Экобағыт». «бастапқы жердегі плакат» деген сөздер қай жазбада берілген?",
+      "en": "«Nature walk». Which label accompanies “a poster at the start”?"
+    },
+    "options": [
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Первое решение — плакат на старте",
+      "kk": "Алғашқы шешім — бастапқы жердегі плакат",
+      "en": "First solution — a poster at the start"
+    },
+    "context": {
+      "title": {
+        "ru": "Экомаршрут",
+        "kk": "Экобағыт",
+        "en": "Nature walk"
+      },
+      "body": {
+        "ru": "В редакцию пришли четыре записи. Порядок строк меняли при вёрстке, поэтому он не указывает на время событий. В первой версии макета строка «Второе решение» стояла на обложке, но после обсуждения её перенесли внутрь. Теперь на обложке стоит «Проблема».\nПроблема — Участники прогулок оставляли мусор у родника.\nПервое решение — плакат на старте\nВторое решение — выдача многоразовых мешков\nИзменение условий — На маршруте стала работать уборочная бригада.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Редакцияға төрт жазба келді. Бетті әзірлегенде жолдардың реті өзгерді, сондықтан олар оқиғаның уақытын білдірмейді. Алғашқы нұсқада мұқабаға «Екінші шешім» деген жол шыққан еді. Талқылаудан кейін ол ішкі бетке ауысты. Қазір мұқабада «Мәселе» деп жазылған.\nМәселе — Серуенге шыққандар бұлақ маңында қоқыс қалдыратын.\nАлғашқы шешім — бастапқы жердегі плакат\nЕкінші шешім — көп рет қолданылатын қаптарды тарату\nЖағдайдың өзгеруі — Бағытта тазалық тобы жұмыс істей бастады.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "Four entries reached the editors. The order was changed during layout and does not indicate chronology. In the first draft the cover featured “Second solution”, but after discussion it moved inside. The cover now reads “Problem”.\nProblem — Walkers left litter near the spring.\nFirst solution — a poster at the start\nSecond solution — distribution of reusable bags\nChange in conditions — A cleaning crew began working along the route.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

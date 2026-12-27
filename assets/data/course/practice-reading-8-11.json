@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-8-11-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Дневник · Обмен книгами · галерея». Кто первым выступил перед зрителями?",
+      "kk": "«Күнделік · Кітап алмасу · галерея». Көрермен алдында бірінші кім сөйледі?",
+      "en": "«Diary · Book exchange · gallery». Who spoke first?"
+    },
+    "options": [
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Олжас",
+        "kk": "Олжас",
+        "en": "Olzhas"
+      },
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      },
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В журнале первым стоит имя Лаура.",
+      "kk": "Журналдағы бірінші есім — Лаура.",
+      "en": "The log lists Laura first."
+    },
+    "context": {
+      "title": {
+        "ru": "Дневник · Обмен книгами · галерея",
+        "kk": "Күнделік · Кітап алмасу · галерея",
+        "en": "Diary · Book exchange · gallery"
+      },
+      "body": {
+        "ru": "Сегодня я впервые отвечаю за звук на встрече «Обмен книгами». В 13:00 мы с командой проверили микрофоны. Из первого ряда поступило сообщение о неполадке. Его автор — Аслан. На замену кабеля ушёл час. Зрителей впустили в 14:00. Я думал, что первым на сцену выйдет Олжас, но ведущий передал слово другому участнику. Это был наш фотограф. В журнале выступлений теперь такой порядок: Лаура, Олжас, Али. Завтра я подпишу записи по журналу.",
+        "kk": "Бүгін «Кітап алмасу» кездесуінде дыбысқа алғаш рет мен жауап бердім. Сағат 13:00 болғанда топпен бірге микрофондарды тексердік. Алдыңғы қатардағы ақауды Аслан байқады. Сымды ауыстыруға бір сағат кетті. Сағат 14:00 болғанда көрермендерді кіргіздік. Сахнаға бірінші болып Олжас шығады деп ойладым. Бірақ жүргізуші сөзді басқа қатысушыға берді. Ол біздің фотограф еді. Журналдағы рет енді мынадай: Лаура, Олжас, Әли. Ертең әр дыбыс жазбасына осы журнал бойынша атау беремін.",
+        "en": "Today I managed sound for “Book exchange” for the first time. At 13:00 our team tested the microphones. Aslan noticed a fault in the front row. It took an hour to replace the cable. We let the audience in at 14:00. I expected Olzhas to take the stage first but the host invited our photographer instead. The running order in the log now reads Laura, Olzhas, Ali. Tomorrow I will use the log to label the recordings."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-11-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Дневник · Обмен книгами · галерея». От кого поступило сообщение о неполадке?",
+      "kk": "«Күнделік · Кітап алмасу · галерея». Ақауды кім байқады?",
+      "en": "«Diary · Book exchange · gallery». Who noticed the fault?"
+    },
+    "options": [
+      {
+        "ru": "Али",
+        "kk": "Әли",
+        "en": "Ali"
+      },
+      {
+        "ru": "Олжас",
+        "kk": "Олжас",
+        "en": "Olzhas"
+      },
+      {
+        "ru": "Аслан",
+        "kk": "Аслан",
+        "en": "Aslan"
+      },
+      {
+        "ru": "Лаура",
+        "kk": "Лаура",
+        "en": "Laura"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "О проблеме сообщил участник по имени Аслан.",
+      "kk": "Ақауды байқаған адам — Аслан.",
+      "en": "The account attributes the discovery to Aslan."
+    },
+    "context": {
+      "title": {
+        "ru": "Дневник · Обмен книгами · галерея",
+        "kk": "Күнделік · Кітап алмасу · галерея",
+        "en": "Diary · Book exchange · gallery"
+      },
+      "body": {
+        "ru": "Сегодня я впервые отвечаю за звук на встрече «Обмен книгами». В 13:00 мы с командой проверили микрофоны. Из первого ряда поступило сообщение о неполадке. Его автор — Аслан. На замену кабеля ушёл час. Зрителей впустили в 14:00. Я думал, что первым на сцену выйдет Олжас, но ведущий передал слово другому участнику. Это был наш фотограф. В журнале выступлений теперь такой порядок: Лаура, Олжас, Али. Завтра я подпишу записи по журналу.",
+        "kk": "Бүгін «Кітап алмасу» кездесуінде дыбысқа алғаш рет мен жауап бердім. Сағат 13:00 болғанда топпен бірге микрофондарды тексердік. Алдыңғы қатардағы ақауды Аслан байқады. Сымды ауыстыруға бір сағат кетті. Сағат 14:00 болғанда көрермендерді кіргіздік. Сахнаға бірінші болып Олжас шығады деп ойладым. Бірақ жүргізуші сөзді басқа қатысушыға берді. Ол біздің фотограф еді. Журналдағы рет енді мынадай: Лаура, Олжас, Әли. Ертең әр дыбыс жазбасына осы журнал бойынша атау беремін.",
+        "en": "Today I managed sound for “Book exchange” for the first time. At 13:00 our team tested the microphones. Aslan noticed a fault in the front row. It took an hour to replace the cable. We let the audience in at 14:00. I expected Olzhas to take the stage first but the host invited our photographer instead. The running order in the log now reads Laura, Olzhas, Ali. Tomorrow I will use the log to label the recordings."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-11-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Модель орошения у Сырдарьи». Какой фрагмент теперь звучит первым?",
+      "kk": "«Сырдария бойындағы су жүйесінің үлгісі». Енді қай үзінді бірінші естіледі?",
+      "en": "«Syr Darya irrigation model». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Пастбище",
+        "kk": "Жайылым",
+        "en": "Pasture"
+      },
+      {
+        "ru": "Арык",
+        "kk": "Арық",
+        "en": "Ditch"
+      },
+      {
+        "ru": "Магистральный канал",
+        "kk": "Бас канал",
+        "en": "Main canal"
+      },
+      {
+        "ru": "Река",
+        "kk": "Өзен",
+        "en": "River"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Первоначальный выбор «Арык» заменили на «Магистральный канал».",
+      "kk": "Алғашқы «Арық» жазбасын «Бас канал» алмастырды.",
+      "en": "The initial choice “Ditch” was replaced by “Main canal”."
+    },
+    "context": {
+      "title": {
+        "kk": "Сырдария бойындағы су жүйесінің үлгісі",
+        "ru": "Модель орошения у Сырдарьи",
+        "en": "Syr Darya irrigation model"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Магистральный канал». Раньше первой шла запись «Арык».\nРека — Отсюда берут воду для полей.\nМагистральный канал — Идёт от источника к нескольким полям.\nАрык — Распределяет воду на одном поле.\nПастбище — В степи за пределами каналов пасут стада.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Бас канал» жазбасы ашады. Бұрын алдымен «Арық» берілетін.\nӨзен — Егістікке су осы жерден алынады.\nБас канал — Су көзінен бірнеше танапқа қарай созылады.\nАрық — Бір танапқа су таратады.\nЖайылым — Арналардан тыс далада мал жайылады.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Main canal” will open the programme. Originally “Ditch” came first.\nRiver — Provides water.\nMain canal — Carries water towards several fields.\nDitch — Distributes water within one field.\nPasture — Livestock graze beyond the canals.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-11-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Модель орошения у Сырдарьи». Какой фрагмент относится к записи «Река»?",
+      "kk": "«Сырдария бойындағы су жүйесінің үлгісі». «Өзен» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Syr Darya irrigation model». Which detail belongs to “River”?"
+    },
+    "options": [
+      {
+        "ru": "Отсюда берут воду для полей.",
+        "kk": "Егістікке су осы жерден алынады.",
+        "en": "Provides water."
+      },
+      {
+        "ru": "Распределяет воду на одном поле.",
+        "kk": "Бір танапқа су таратады.",
+        "en": "Distributes water within one field."
+      },
+      {
+        "ru": "В степи за пределами каналов пасут стада.",
+        "kk": "Арналардан тыс далада мал жайылады.",
+        "en": "Livestock graze beyond the canals."
+      },
+      {
+        "ru": "Идёт от источника к нескольким полям.",
+        "kk": "Су көзінен бірнеше танапқа қарай созылады.",
+        "en": "Carries water towards several fields."
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Река — Отсюда берут воду для полей.",
+      "kk": "Өзен — Егістікке су осы жерден алынады.",
+      "en": "River — Provides water."
+    },
+    "context": {
+      "title": {
+        "kk": "Сырдария бойындағы су жүйесінің үлгісі",
+        "ru": "Модель орошения у Сырдарьи",
+        "en": "Syr Darya irrigation model"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Магистральный канал». Раньше первой шла запись «Арык».\nРека — Отсюда берут воду для полей.\nМагистральный канал — Идёт от источника к нескольким полям.\nАрык — Распределяет воду на одном поле.\nПастбище — В степи за пределами каналов пасут стада.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Бас канал» жазбасы ашады. Бұрын алдымен «Арық» берілетін.\nӨзен — Егістікке су осы жерден алынады.\nБас канал — Су көзінен бірнеше танапқа қарай созылады.\nАрық — Бір танапқа су таратады.\nЖайылым — Арналардан тыс далада мал жайылады.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Main canal” will open the programme. Originally “Ditch” came first.\nRiver — Provides water.\nMain canal — Carries water towards several fields.\nDitch — Distributes water within one field.\nPasture — Livestock graze beyond the canals.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-8-11-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Модель орошения у Сырдарьи». Где можно найти все записи вместе?",
+      "kk": "«Сырдария бойындағы су жүйесінің үлгісі». Барлық жазбаны бірге қайдан табуға болады?",
+      "en": "«Syr Darya irrigation model». Where can all the entries be found together?"
+    },
+    "options": [
+      {
+        "ru": "В приложении",
+        "kk": "Қосымшада",
+        "en": "In the appendix"
+      },
+      {
+        "ru": "В заголовке",
+        "kk": "Тақырыпта",
+        "en": "In the heading"
+      },
+      {
+        "ru": "В указателе имён",
+        "kk": "Есімдер көрсеткішінде",
+        "en": "In the name index"
+      },
+      {
+        "ru": "В сноске",
+        "kk": "Сілтемеде",
+        "en": "In a footnote"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "В конце текста дано место полного списка.",
+      "kk": "Толық тізімнің орны мәтін соңында көрсетілген.",
+      "en": "The final paragraph identifies the appendix."
+    },
+    "context": {
+      "title": {
+        "kk": "Сырдария бойындағы су жүйесінің үлгісі",
+        "ru": "Модель орошения у Сырдарьи",
+        "en": "Syr Darya irrigation model"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Магистральный канал». Раньше первой шла запись «Арык».\nРека — Отсюда берут воду для полей.\nМагистральный канал — Идёт от источника к нескольким полям.\nАрык — Распределяет воду на одном поле.\nПастбище — В степи за пределами каналов пасут стада.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Бас канал» жазбасы ашады. Бұрын алдымен «Арық» берілетін.\nӨзен — Егістікке су осы жерден алынады.\nБас канал — Су көзінен бірнеше танапқа қарай созылады.\nАрық — Бір танапқа су таратады.\nЖайылым — Арналардан тыс далада мал жайылады.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Main canal” will open the programme. Originally “Ditch” came first.\nRiver — Provides water.\nMain canal — Carries water towards several fields.\nDitch — Distributes water within one field.\nPasture — Livestock graze beyond the canals.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

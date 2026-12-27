@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-5-8-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1936 году?",
+      "kk": "1936 жылы қандай оқиға болды?",
+      "en": "What happened in 1936?"
+    },
+    "options": [
+      {
+        "ru": "Начало массового освоения целины",
+        "kk": "Тың игерудің жаппай басталуы",
+        "en": "Start of the mass Virgin Lands campaign"
+      },
+      {
+        "ru": "Получение Казахстаном статуса союзной республики",
+        "kk": "Қазақстанның одақтас республика мәртебесін алуы",
+        "en": "Kazakhstan gaining Union republic status"
+      },
+      {
+        "ru": "Первая Конституция Казахстана в статусе союзной республики",
+        "kk": "Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+        "en": "First constitution of Kazakhstan as a Union republic"
+      },
+      {
+        "ru": "Первое испытание атомной бомбы на Семипалатинском полигоне",
+        "kk": "Семей полигонындағы алғашқы атом бомбасының сынағы",
+        "en": "First atomic bomb test at Semipalatinsk"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1936 — Получение Казахстаном статуса союзной республики.",
+      "kk": "1936 — Қазақстанның одақтас республика мәртебесін алуы.",
+      "en": "1936 — Kazakhstan gaining Union republic status."
+    }
+  },
+  {
+    "id": "practice-history-5-8-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Первая Конституция Казахстана в статусе союзной республики",
+      "kk": "Бұл оқиға қай жылы болды? Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+      "en": "In which year did this happen? First constitution of Kazakhstan as a Union republic"
+    },
+    "options": [
+      {
+        "ru": "1936",
+        "kk": "1936",
+        "en": "1936"
+      },
+      {
+        "ru": "1937",
+        "kk": "1937",
+        "en": "1937"
+      },
+      {
+        "ru": "1946",
+        "kk": "1946",
+        "en": "1946"
+      },
+      {
+        "ru": "1954",
+        "kk": "1954",
+        "en": "1954"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1937 — Первая Конституция Казахстана в статусе союзной республики.",
+      "kk": "1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы.",
+      "en": "1937 — First constitution of Kazakhstan as a Union republic."
+    }
+  },
+  {
+    "id": "practice-history-5-8-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1946 году?",
+      "kk": "1946 жылы қандай оқиға болды?",
+      "en": "What happened in 1946?"
+    },
+    "options": [
+      {
+        "ru": "Первое испытание атомной бомбы на Семипалатинском полигоне",
+        "kk": "Семей полигонындағы алғашқы атом бомбасының сынағы",
+        "en": "First atomic bomb test at Semipalatinsk"
+      },
+      {
+        "ru": "Получение Казахстаном статуса союзной республики",
+        "kk": "Қазақстанның одақтас республика мәртебесін алуы",
+        "en": "Kazakhstan gaining Union republic status"
+      },
+      {
+        "ru": "Создание республиканской Академии наук",
+        "kk": "Республикалық Ғылым академиясының құрылуы",
+        "en": "Founding of the republic’s Academy of Sciences"
+      },
+      {
+        "ru": "Первая Конституция Казахстана в статусе союзной республики",
+        "kk": "Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+        "en": "First constitution of Kazakhstan as a Union republic"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1946 — Создание республиканской Академии наук.",
+      "kk": "1946 — Республикалық Ғылым академиясының құрылуы.",
+      "en": "1946 — Founding of the republic’s Academy of Sciences."
+    }
+  },
+  {
+    "id": "practice-history-5-8-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Первое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "Бұл оқиға қай жылы болды? Семей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "In which year did this happen? First atomic bomb test at Semipalatinsk"
+    },
+    "options": [
+      {
+        "ru": "1937",
+        "kk": "1937",
+        "en": "1937"
+      },
+      {
+        "ru": "1954",
+        "kk": "1954",
+        "en": "1954"
+      },
+      {
+        "ru": "1949",
+        "kk": "1949",
+        "en": "1949"
+      },
+      {
+        "ru": "1946",
+        "kk": "1946",
+        "en": "1946"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1949 — Первое испытание атомной бомбы на Семипалатинском полигоне.",
+      "kk": "1949 — Семей полигонындағы алғашқы атом бомбасының сынағы.",
+      "en": "1949 — First atomic bomb test at Semipalatinsk."
+    }
+  },
+  {
+    "id": "practice-history-5-8-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1954 году?",
+      "kk": "1954 жылы қандай оқиға болды?",
+      "en": "What happened in 1954?"
+    },
+    "options": [
+      {
+        "ru": "Создание республиканской Академии наук",
+        "kk": "Республикалық Ғылым академиясының құрылуы",
+        "en": "Founding of the republic’s Academy of Sciences"
+      },
+      {
+        "ru": "Первое испытание атомной бомбы на Семипалатинском полигоне",
+        "kk": "Семей полигонындағы алғашқы атом бомбасының сынағы",
+        "en": "First atomic bomb test at Semipalatinsk"
+      },
+      {
+        "ru": "Начало массового освоения целины",
+        "kk": "Тың игерудің жаппай басталуы",
+        "en": "Start of the mass Virgin Lands campaign"
+      },
+      {
+        "ru": "Получение Казахстаном статуса союзной республики",
+        "kk": "Қазақстанның одақтас республика мәртебесін алуы",
+        "en": "Kazakhstan gaining Union republic status"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1954 — Начало массового освоения целины.",
+      "kk": "1954 — Тың игерудің жаппай басталуы.",
+      "en": "1954 — Start of the mass Virgin Lands campaign."
+    }
+  }
+]

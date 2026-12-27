@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-5-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 870 году?",
+      "kk": "870 жылы қандай оқиға болды?",
+      "en": "What happened in 870?"
+    },
+    "options": [
+      {
+        "ru": "Начало правления Узбек-хана в Золотой Орде",
+        "kk": "Алтын Ордада Өзбек хан билігінің басталуы",
+        "en": "Start of Uzbek Khan’s reign in the Golden Horde"
+      },
+      {
+        "ru": "Принятие ислама как государственной религии Караханидами",
+        "kk": "Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+        "en": "Adoption of Islam as the Karakhanid state religion"
+      },
+      {
+        "ru": "Традиционная дата рождения аль-Фараби",
+        "kk": "Әл-Фарабидің дәстүрлі туған жылы",
+        "en": "Traditional birth date of al-Farabi"
+      },
+      {
+        "ru": "Начало государства Караханидов по школьной периодизации",
+        "kk": "Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы",
+        "en": "Start of the Karakhanid state in the school timeline"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби.",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы.",
+      "en": "870 — Traditional birth date of al-Farabi."
+    }
+  },
+  {
+    "id": "practice-history-5-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Начало государства Караханидов по школьной периодизации",
+      "kk": "Бұл оқиға қай жылы болды? Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы",
+      "en": "In which year did this happen? Start of the Karakhanid state in the school timeline"
+    },
+    "options": [
+      {
+        "ru": "1382",
+        "kk": "1382",
+        "en": "1382"
+      },
+      {
+        "ru": "960",
+        "kk": "960",
+        "en": "960"
+      },
+      {
+        "ru": "942",
+        "kk": "942",
+        "en": "942"
+      },
+      {
+        "ru": "1312",
+        "kk": "1312",
+        "en": "1312"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "942 — Начало государства Караханидов по школьной периодизации.",
+      "kk": "942 — Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы.",
+      "en": "942 — Start of the Karakhanid state in the school timeline."
+    }
+  },
+  {
+    "id": "practice-history-5-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 960 году?",
+      "kk": "960 жылы қандай оқиға болды?",
+      "en": "What happened in 960?"
+    },
+    "options": [
+      {
+        "ru": "Поход Тохтамыша с захватом Москвы",
+        "kk": "Тоқтамыстың Мәскеуді басып алған жорығы",
+        "en": "Tokhtamysh’s capture of Moscow"
+      },
+      {
+        "ru": "Традиционная дата рождения аль-Фараби",
+        "kk": "Әл-Фарабидің дәстүрлі туған жылы",
+        "en": "Traditional birth date of al-Farabi"
+      },
+      {
+        "ru": "Принятие ислама как государственной религии Караханидами",
+        "kk": "Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+        "en": "Adoption of Islam as the Karakhanid state religion"
+      },
+      {
+        "ru": "Начало правления Узбек-хана в Золотой Орде",
+        "kk": "Алтын Ордада Өзбек хан билігінің басталуы",
+        "en": "Start of Uzbek Khan’s reign in the Golden Horde"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "960 — Принятие ислама как государственной религии Караханидами.",
+      "kk": "960 — Қарахан мемлекетінде исламның мемлекеттік дінге айналуы.",
+      "en": "960 — Adoption of Islam as the Karakhanid state religion."
+    }
+  },
+  {
+    "id": "practice-history-5-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Начало правления Узбек-хана в Золотой Орде",
+      "kk": "Бұл оқиға қай жылы болды? Алтын Ордада Өзбек хан билігінің басталуы",
+      "en": "In which year did this happen? Start of Uzbek Khan’s reign in the Golden Horde"
+    },
+    "options": [
+      {
+        "ru": "1382",
+        "kk": "1382",
+        "en": "1382"
+      },
+      {
+        "ru": "870",
+        "kk": "870",
+        "en": "870"
+      },
+      {
+        "ru": "1312",
+        "kk": "1312",
+        "en": "1312"
+      },
+      {
+        "ru": "942",
+        "kk": "942",
+        "en": "942"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1312 — Начало правления Узбек-хана в Золотой Орде.",
+      "kk": "1312 — Алтын Ордада Өзбек хан билігінің басталуы.",
+      "en": "1312 — Start of Uzbek Khan’s reign in the Golden Horde."
+    }
+  },
+  {
+    "id": "practice-history-5-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1382 году?",
+      "kk": "1382 жылы қандай оқиға болды?",
+      "en": "What happened in 1382?"
+    },
+    "options": [
+      {
+        "ru": "Поход Тохтамыша с захватом Москвы",
+        "kk": "Тоқтамыстың Мәскеуді басып алған жорығы",
+        "en": "Tokhtamysh’s capture of Moscow"
+      },
+      {
+        "ru": "Принятие ислама как государственной религии Караханидами",
+        "kk": "Қарахан мемлекетінде исламның мемлекеттік дінге айналуы",
+        "en": "Adoption of Islam as the Karakhanid state religion"
+      },
+      {
+        "ru": "Начало государства Караханидов по школьной периодизации",
+        "kk": "Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы",
+        "en": "Start of the Karakhanid state in the school timeline"
+      },
+      {
+        "ru": "Начало правления Узбек-хана в Золотой Орде",
+        "kk": "Алтын Ордада Өзбек хан билігінің басталуы",
+        "en": "Start of Uzbek Khan’s reign in the Golden Horde"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1382 — Поход Тохтамыша с захватом Москвы.",
+      "kk": "1382 — Тоқтамыстың Мәскеуді басып алған жорығы.",
+      "en": "1382 — Tokhtamysh’s capture of Moscow."
+    }
+  }
+]

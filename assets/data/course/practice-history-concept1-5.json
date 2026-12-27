@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept1-5-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nИссык — энеолитическое поселение на севере Казахстана",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nЕсік — Қазақстанның солтүстігіндегі энеолит қонысы",
+      "en": "Which replacement heading corrects this entry?\nIssyk — Eneolithic settlement in northern Kazakhstan"
+    },
+    "options": [
+      {
+        "ru": "Берель",
+        "kk": "Берел",
+        "en": "Berel"
+      },
+      {
+        "ru": "Ботай",
+        "kk": "Ботай",
+        "en": "Botai"
+      },
+      {
+        "ru": "Бегазы-Дандыбай",
+        "kk": "Беғазы-Дәндібай",
+        "en": "Begazy-Dandybai"
+      },
+      {
+        "ru": "Тасмола",
+        "kk": "Тасмола",
+        "en": "Tasmola"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Ботай — энеолитическое поселение на севере Казахстана\nИссык — курган Жетысу с находкой Золотого человека",
+      "kk": "Ботай — Қазақстанның солтүстігіндегі энеолит қонысы\nЕсік — Алтын адам табылған Жетісу қорғаны",
+      "en": "Botai — Eneolithic settlement in northern Kazakhstan\nIssyk — Zhetysu burial mound where the Golden Man was found"
+    }
+  },
+  {
+    "id": "practice-history-concept1-5-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nТасмола — курган Жетысу с находкой Золотого человека",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nТасмола — Алтын адам табылған Жетісу қорғаны",
+      "en": "Which replacement heading corrects this entry?\nTasmola — Zhetysu burial mound where the Golden Man was found"
+    },
+    "options": [
+      {
+        "ru": "Бегазы-Дандыбай",
+        "kk": "Беғазы-Дәндібай",
+        "en": "Begazy-Dandybai"
+      },
+      {
+        "ru": "Иссык",
+        "kk": "Есік",
+        "en": "Issyk"
+      },
+      {
+        "ru": "Ботай",
+        "kk": "Ботай",
+        "en": "Botai"
+      },
+      {
+        "ru": "Берель",
+        "kk": "Берел",
+        "en": "Berel"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Иссык — курган Жетысу с находкой Золотого человека\nТасмола — культура с курганами с каменными «усами»",
+      "kk": "Есік — Алтын адам табылған Жетісу қорғаны\nТасмола — мұртты обаларымен белгілі мәдениет",
+      "en": "Issyk — Zhetysu burial mound where the Golden Man was found\nTasmola — culture known for mounds with stone whiskers"
+    }
+  },
+  {
+    "id": "practice-history-concept1-5-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nБерель — культура с курганами с каменными «усами»",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nБерел — мұртты обаларымен белгілі мәдениет",
+      "en": "Which replacement heading corrects this entry?\nBerel — culture known for mounds with stone whiskers"
+    },
+    "options": [
+      {
+        "ru": "Тасмола",
+        "kk": "Тасмола",
+        "en": "Tasmola"
+      },
+      {
+        "ru": "Ботай",
+        "kk": "Ботай",
+        "en": "Botai"
+      },
+      {
+        "ru": "Иссык",
+        "kk": "Есік",
+        "en": "Issyk"
+      },
+      {
+        "ru": "Бегазы-Дандыбай",
+        "kk": "Беғазы-Дәндібай",
+        "en": "Begazy-Dandybai"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Тасмола — культура с курганами с каменными «усами»\nБерель — алтайские курганы с замёрзшими погребениями коней",
+      "kk": "Тасмола — мұртты обаларымен белгілі мәдениет\nБерел — жылқы жерленген тоң басқан Алтай обалары",
+      "en": "Tasmola — culture known for mounds with stone whiskers\nBerel — Altai mounds with frozen horse burials"
+    }
+  },
+  {
+    "id": "practice-history-concept1-5-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nБегазы-Дандыбай — алтайские курганы с замёрзшими погребениями коней",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nБеғазы-Дәндібай — жылқы жерленген тоң басқан Алтай обалары",
+      "en": "Which replacement heading corrects this entry?\nBegazy-Dandybai — Altai mounds with frozen horse burials"
+    },
+    "options": [
+      {
+        "ru": "Иссык",
+        "kk": "Есік",
+        "en": "Issyk"
+      },
+      {
+        "ru": "Тасмола",
+        "kk": "Тасмола",
+        "en": "Tasmola"
+      },
+      {
+        "ru": "Берель",
+        "kk": "Берел",
+        "en": "Berel"
+      },
+      {
+        "ru": "Ботай",
+        "kk": "Ботай",
+        "en": "Botai"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Берель — алтайские курганы с замёрзшими погребениями коней\nБегазы-Дандыбай — культура поздней бронзы Сарыарки",
+      "kk": "Берел — жылқы жерленген тоң басқан Алтай обалары\nБеғазы-Дәндібай — Сарыарқаның кейінгі қола мәдениеті",
+      "en": "Berel — Altai mounds with frozen horse burials\nBegazy-Dandybai — Late Bronze Age culture of Saryarka"
+    }
+  },
+  {
+    "id": "practice-history-concept1-5-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nБотай — культура поздней бронзы Сарыарки",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nБотай — Сарыарқаның кейінгі қола мәдениеті",
+      "en": "Which replacement heading corrects this entry?\nBotai — Late Bronze Age culture of Saryarka"
+    },
+    "options": [
+      {
+        "ru": "Тасмола",
+        "kk": "Тасмола",
+        "en": "Tasmola"
+      },
+      {
+        "ru": "Берель",
+        "kk": "Берел",
+        "en": "Berel"
+      },
+      {
+        "ru": "Бегазы-Дандыбай",
+        "kk": "Беғазы-Дәндібай",
+        "en": "Begazy-Dandybai"
+      },
+      {
+        "ru": "Иссык",
+        "kk": "Есік",
+        "en": "Issyk"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Бегазы-Дандыбай — культура поздней бронзы Сарыарки\nБотай — энеолитическое поселение на севере Казахстана",
+      "kk": "Беғазы-Дәндібай — Сарыарқаның кейінгі қола мәдениеті\nБотай — Қазақстанның солтүстігіндегі энеолит қонысы",
+      "en": "Begazy-Dandybai — Late Bronze Age culture of Saryarka\nBotai — Eneolithic settlement in northern Kazakhstan"
+    }
+  }
+]

@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source12-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Дневник исследования могильника\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nК какой позиции относится описание?\nВ могиле нашли сосуд.",
+      "kk": "Қорымды зерттеу күнделігі\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nСипаттама қай атауға сәйкес келеді?\nҚабірден ыдыс табылды.",
+      "en": "Cemetery field diary\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nWhich entry fits the description?\nA vessel lay in the grave."
+    },
+    "options": [
+      {
+        "ru": "Сравнение",
+        "kk": "Салыстыру",
+        "en": "Comparison"
+      },
+      {
+        "ru": "Ограничение",
+        "kk": "Шектеу",
+        "en": "Limitation"
+      },
+      {
+        "ru": "Гипотеза",
+        "kk": "Болжам",
+        "en": "Hypothesis"
+      },
+      {
+        "ru": "Наблюдение",
+        "kk": "Бақылау",
+        "en": "Observation"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Наблюдение — В могиле нашли сосуд.",
+      "kk": "Бақылау — Қабірден ыдыс табылды.",
+      "en": "Observation — A vessel lay in the grave."
+    }
+  },
+  {
+    "id": "practice-history-source12-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Дневник исследования могильника\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nК какой позиции относится описание?\nВозможна связь с верой в загробную жизнь.",
+      "kk": "Қорымды зерттеу күнделігі\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nСипаттама қай атауға сәйкес келеді?\nЫдыс о дүниеге сеніммен байланысты болуы мүмкін.",
+      "en": "Cemetery field diary\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nWhich entry fits the description?\nIt may reflect afterlife beliefs."
+    },
+    "options": [
+      {
+        "ru": "Ограничение",
+        "kk": "Шектеу",
+        "en": "Limitation"
+      },
+      {
+        "ru": "Наблюдение",
+        "kk": "Бақылау",
+        "en": "Observation"
+      },
+      {
+        "ru": "Сравнение",
+        "kk": "Салыстыру",
+        "en": "Comparison"
+      },
+      {
+        "ru": "Гипотеза",
+        "kk": "Болжам",
+        "en": "Hypothesis"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Гипотеза — Возможна связь с верой в загробную жизнь.",
+      "kk": "Болжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.",
+      "en": "Hypothesis — It may reflect afterlife beliefs."
+    }
+  },
+  {
+    "id": "practice-history-source12-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Дневник исследования могильника\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nК какой позиции относится описание?\nПодсчитали сосуды в соседних могилах.",
+      "kk": "Қорымды зерттеу күнделігі\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nСипаттама қай атауға сәйкес келеді?\nКөрші қабірлердегі ыдыстар есептелді.",
+      "en": "Cemetery field diary\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nWhich entry fits the description?\nNearby grave vessels were counted."
+    },
+    "options": [
+      {
+        "ru": "Наблюдение",
+        "kk": "Бақылау",
+        "en": "Observation"
+      },
+      {
+        "ru": "Гипотеза",
+        "kk": "Болжам",
+        "en": "Hypothesis"
+      },
+      {
+        "ru": "Ограничение",
+        "kk": "Шектеу",
+        "en": "Limitation"
+      },
+      {
+        "ru": "Сравнение",
+        "kk": "Салыстыру",
+        "en": "Comparison"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Сравнение — Подсчитали сосуды в соседних могилах.",
+      "kk": "Салыстыру — Көрші қабірлердегі ыдыстар есептелді.",
+      "en": "Comparison — Nearby grave vessels were counted."
+    }
+  },
+  {
+    "id": "practice-history-source12-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Дневник исследования могильника\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nК какой позиции относится описание?\nТочные мысли владельца неизвестны.",
+      "kk": "Қорымды зерттеу күнделігі\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nСипаттама қай атауға сәйкес келеді?\nЫдыс иесінің нақты ойын біле алмаймыз.",
+      "en": "Cemetery field diary\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nWhich entry fits the description?\nThe owner’s thoughts remain unknown."
+    },
+    "options": [
+      {
+        "ru": "Сравнение",
+        "kk": "Салыстыру",
+        "en": "Comparison"
+      },
+      {
+        "ru": "Гипотеза",
+        "kk": "Болжам",
+        "en": "Hypothesis"
+      },
+      {
+        "ru": "Ограничение",
+        "kk": "Шектеу",
+        "en": "Limitation"
+      },
+      {
+        "ru": "Наблюдение",
+        "kk": "Бақылау",
+        "en": "Observation"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Ограничение — Точные мысли владельца неизвестны.",
+      "kk": "Шектеу — Ыдыс иесінің нақты ойын біле алмаймыз.",
+      "en": "Limitation — The owner’s thoughts remain unknown."
+    }
+  },
+  {
+    "id": "practice-history-source12-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Дневник исследования могильника\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nУстановите соответствие.\n1. Наблюдение\n2. Сравнение\n3. Гипотеза\nA. Подсчитали сосуды в соседних могилах.\nB. В могиле нашли сосуд.\nC. Возможна связь с верой в загробную жизнь.",
+      "kk": "Қорымды зерттеу күнделігі\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nСәйкестікті анықтаңыз.\n1. Бақылау\n2. Салыстыру\n3. Болжам\nA. Көрші қабірлердегі ыдыстар есептелді.\nB. Қабірден ыдыс табылды.\nC. Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.",
+      "en": "Cemetery field diary\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nMatch the two lists.\n1. Observation\n2. Comparison\n3. Hypothesis\nA. Nearby grave vessels were counted.\nB. A vessel lay in the grave.\nC. It may reflect afterlife beliefs."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Наблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.",
+      "kk": "Бақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.",
+      "en": "Observation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted."
+    }
+  },
+  {
+    "id": "practice-history-source12-1-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Дневник исследования могильника\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nУстановите соответствие.\n1. Гипотеза\n2. Ограничение\n3. Сравнение\nA. Подсчитали сосуды в соседних могилах.\nB. Возможна связь с верой в загробную жизнь.\nC. Точные мысли владельца неизвестны.",
+      "kk": "Қорымды зерттеу күнделігі\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nСәйкестікті анықтаңыз.\n1. Болжам\n2. Шектеу\n3. Салыстыру\nA. Көрші қабірлердегі ыдыстар есептелді.\nB. Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nC. Ыдыс иесінің нақты ойын біле алмаймыз.",
+      "en": "Cemetery field diary\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nMatch the two lists.\n1. Hypothesis\n2. Limitation\n3. Comparison\nA. Nearby grave vessels were counted.\nB. It may reflect afterlife beliefs.\nC. The owner’s thoughts remain unknown."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Гипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.",
+      "kk": "Болжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.",
+      "en": "Hypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown."
+    }
+  },
+  {
+    "id": "practice-history-source12-1-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Дневник исследования могильника\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nУстановите соответствие.\n1. Сравнение\n2. Наблюдение\n3. Ограничение\nA. Подсчитали сосуды в соседних могилах.\nB. В могиле нашли сосуд.\nC. Точные мысли владельца неизвестны.",
+      "kk": "Қорымды зерттеу күнделігі\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nСәйкестікті анықтаңыз.\n1. Салыстыру\n2. Бақылау\n3. Шектеу\nA. Көрші қабірлердегі ыдыстар есептелді.\nB. Қабірден ыдыс табылды.\nC. Ыдыс иесінің нақты ойын біле алмаймыз.",
+      "en": "Cemetery field diary\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nMatch the two lists.\n1. Comparison\n2. Observation\n3. Limitation\nA. Nearby grave vessels were counted.\nB. A vessel lay in the grave.\nC. The owner’s thoughts remain unknown."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Сравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nНаблюдение — В могиле нашли сосуд.",
+      "kk": "Салыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nБақылау — Қабірден ыдыс табылды.",
+      "en": "Comparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nObservation — A vessel lay in the grave."
+    }
+  },
+  {
+    "id": "practice-history-source12-1-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Дневник исследования могильника\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nУстановите соответствие.\n1. Ограничение\n2. Гипотеза\n3. Наблюдение\nA. В могиле нашли сосуд.\nB. Точные мысли владельца неизвестны.\nC. Возможна связь с верой в загробную жизнь.",
+      "kk": "Қорымды зерттеу күнделігі\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nСәйкестікті анықтаңыз.\n1. Шектеу\n2. Болжам\n3. Бақылау\nA. Қабірден ыдыс табылды.\nB. Ыдыс иесінің нақты ойын біле алмаймыз.\nC. Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.",
+      "en": "Cemetery field diary\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nMatch the two lists.\n1. Limitation\n2. Hypothesis\n3. Observation\nA. A vessel lay in the grave.\nB. The owner’s thoughts remain unknown.\nC. It may reflect afterlife beliefs."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Ограничение — Точные мысли владельца неизвестны.\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.",
+      "kk": "Шектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.",
+      "en": "Limitation — The owner’s thoughts remain unknown.\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs."
+    }
+  },
+  {
+    "id": "practice-history-source12-1-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Дневник исследования могильника\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nВ какой строке нарушено соответствие?\n1. Сравнение — Подсчитали сосуды в соседних могилах.\n2. Ограничение — Точные мысли владельца неизвестны.\n3. Гипотеза — Возможна связь с верой в загробную жизнь.\n4. Наблюдение — Подсчитали сосуды в соседних могилах.",
+      "kk": "Қорымды зерттеу күнделігі\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nҚай жолдағы сәйкестік қате?\n1. Салыстыру — Көрші қабірлердегі ыдыстар есептелді.\n2. Шектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\n3. Болжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\n4. Бақылау — Көрші қабірлердегі ыдыстар есептелді.",
+      "en": "Cemetery field diary\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nWhich entry is mismatched?\n1. Comparison — Nearby grave vessels were counted.\n2. Limitation — The owner’s thoughts remain unknown.\n3. Hypothesis — It may reflect afterlife beliefs.\n4. Observation — Nearby grave vessels were counted."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Наблюдение — В могиле нашли сосуд.\nСравнение — Подсчитали сосуды в соседних могилах.",
+      "kk": "Бақылау — Қабірден ыдыс табылды.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.",
+      "en": "Observation — A vessel lay in the grave.\nComparison — Nearby grave vessels were counted."
+    }
+  },
+  {
+    "id": "practice-history-source12-1-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Дневник исследования могильника\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nВ какой строке нарушено соответствие?\n1. Сравнение — Подсчитали сосуды в соседних могилах.\n2. Ограничение — Точные мысли владельца неизвестны.\n3. Гипотеза — Точные мысли владельца неизвестны.\n4. Наблюдение — В могиле нашли сосуд.",
+      "kk": "Қорымды зерттеу күнделігі\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nҚай жолдағы сәйкестік қате?\n1. Салыстыру — Көрші қабірлердегі ыдыстар есептелді.\n2. Шектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\n3. Болжам — Ыдыс иесінің нақты ойын біле алмаймыз.\n4. Бақылау — Қабірден ыдыс табылды.",
+      "en": "Cemetery field diary\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nWhich entry is mismatched?\n1. Comparison — Nearby grave vessels were counted.\n2. Limitation — The owner’s thoughts remain unknown.\n3. Hypothesis — The owner’s thoughts remain unknown.\n4. Observation — A vessel lay in the grave."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Гипотеза — Возможна связь с верой в загробную жизнь.\nОграничение — Точные мысли владельца неизвестны.",
+      "kk": "Болжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.",
+      "en": "Hypothesis — It may reflect afterlife beliefs.\nLimitation — The owner’s thoughts remain unknown."
+    }
+  },
+  {
+    "id": "practice-history-source12-1-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Дневник исследования могильника\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nВ какой строке нарушено соответствие?\n1. Сравнение — В могиле нашли сосуд.\n2. Гипотеза — Возможна связь с верой в загробную жизнь.\n3. Ограничение — Точные мысли владельца неизвестны.\n4. Наблюдение — В могиле нашли сосуд.",
+      "kk": "Қорымды зерттеу күнделігі\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nҚай жолдағы сәйкестік қате?\n1. Салыстыру — Қабірден ыдыс табылды.\n2. Болжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\n3. Шектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\n4. Бақылау — Қабірден ыдыс табылды.",
+      "en": "Cemetery field diary\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nWhich entry is mismatched?\n1. Comparison — A vessel lay in the grave.\n2. Hypothesis — It may reflect afterlife beliefs.\n3. Limitation — The owner’s thoughts remain unknown.\n4. Observation — A vessel lay in the grave."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сравнение — Подсчитали сосуды в соседних могилах.\nНаблюдение — В могиле нашли сосуд.",
+      "kk": "Салыстыру — Көрші қабірлердегі ыдыстар есептелді.\nБақылау — Қабірден ыдыс табылды.",
+      "en": "Comparison — Nearby grave vessels were counted.\nObservation — A vessel lay in the grave."
+    }
+  },
+  {
+    "id": "practice-history-source12-1-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Дневник исследования могильника\nНаблюдение — В могиле нашли сосуд.\nГипотеза — Возможна связь с верой в загробную жизнь.\nСравнение — Подсчитали сосуды в соседних могилах.\nОграничение — Точные мысли владельца неизвестны.\nВ какой строке нарушено соответствие?\n1. Гипотеза — Возможна связь с верой в загробную жизнь.\n2. Ограничение — Возможна связь с верой в загробную жизнь.\n3. Сравнение — Подсчитали сосуды в соседних могилах.\n4. Наблюдение — В могиле нашли сосуд.",
+      "kk": "Қорымды зерттеу күнделігі\nБақылау — Қабірден ыдыс табылды.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\nСалыстыру — Көрші қабірлердегі ыдыстар есептелді.\nШектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nҚай жолдағы сәйкестік қате?\n1. Болжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\n2. Шектеу — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.\n3. Салыстыру — Көрші қабірлердегі ыдыстар есептелді.\n4. Бақылау — Қабірден ыдыс табылды.",
+      "en": "Cemetery field diary\nObservation — A vessel lay in the grave.\nHypothesis — It may reflect afterlife beliefs.\nComparison — Nearby grave vessels were counted.\nLimitation — The owner’s thoughts remain unknown.\nWhich entry is mismatched?\n1. Hypothesis — It may reflect afterlife beliefs.\n2. Limitation — It may reflect afterlife beliefs.\n3. Comparison — Nearby grave vessels were counted.\n4. Observation — A vessel lay in the grave."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Ограничение — Точные мысли владельца неизвестны.\nГипотеза — Возможна связь с верой в загробную жизнь.",
+      "kk": "Шектеу — Ыдыс иесінің нақты ойын біле алмаймыз.\nБолжам — Ыдыс о дүниеге сеніммен байланысты болуы мүмкін.",
+      "en": "Limitation — The owner’s thoughts remain unknown.\nHypothesis — It may reflect afterlife beliefs."
+    }
+  }
+]

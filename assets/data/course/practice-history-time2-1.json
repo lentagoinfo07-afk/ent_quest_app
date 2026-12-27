@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time2-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nВозникновение Тюркского каганата\nВосстание после июньского указа о тыловых работах",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТүрік қағанатының құрылуы\nМаусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+      "en": "Which event took place between these two?\nFormation of the Turkic Khaganate\nRevolt after the June decree on rear labour"
+    },
+    "options": [
+      {
+        "ru": "Первая Конституция Казахстана в статусе союзной республики",
+        "kk": "Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+        "en": "First constitution of Kazakhstan as a Union republic"
+      },
+      {
+        "ru": "Принятие последней Конституции Казахской ССР",
+        "kk": "Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+        "en": "Adoption of the final constitution of the Kazakh SSR"
+      },
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      },
+      {
+        "ru": "Вступление Тауке на ханский престол",
+        "kk": "Тәукенің хан тағына отыруы",
+        "en": "Accession of Tauke Khan"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "552 — Возникновение Тюркского каганата\n1680 — Вступление Тауке на ханский престол\n1916 — Восстание после июньского указа о тыловых работах",
+      "kk": "552 — Түрік қағанатының құрылуы\n1680 — Тәукенің хан тағына отыруы\n1916 — Маусымдағы тыл жұмысы туралы жарлықтан кейінгі көтеріліс",
+      "en": "552 — Formation of the Turkic Khaganate\n1680 — Accession of Tauke Khan\n1916 — Revolt after the June decree on rear labour"
+    }
+  },
+  {
+    "id": "practice-history-time2-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nРазделение Тюркского каганата на западную и восточную части\nРешение Второго Всеказахского съезда об Алаш-Орде",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТүрік қағанатының батыс және шығыс бөліктерге бөлінуі\nЕкінші жалпықазақ съезінің Алашорда туралы шешімі",
+      "en": "Which event took place between these two?\nDivision into the Western and Eastern Turkic khaganates\nDecision on Alash Orda by the Second All-Kazakh Congress"
+    },
+    "options": [
+      {
+        "ru": "Признание казахского языка государственным по закону о языках Казахской ССР",
+        "kk": "Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+        "en": "Recognition of Kazakh as the state language under the Kazakh SSR language law"
+      },
+      {
+        "ru": "Открытие казахского национального театра в Кызылорде",
+        "kk": "Қызылордада қазақ ұлттық театрының ашылуы",
+        "en": "Opening of the Kazakh national theatre in Kyzylorda"
+      },
+      {
+        "ru": "Создание республиканской Академии наук",
+        "kk": "Республикалық Ғылым академиясының құрылуы",
+        "en": "Founding of the republic’s Academy of Sciences"
+      },
+      {
+        "ru": "Начало бедствия «Ақтабан шұбырынды»",
+        "kk": "«Ақтабан шұбырынды» апатының басталуы",
+        "en": "Onset of the Great Disaster"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "603 — Разделение Тюркского каганата на западную и восточную части\n1723 — Начало бедствия «Ақтабан шұбырынды»\n1917 — Решение Второго Всеказахского съезда об Алаш-Орде",
+      "kk": "603 — Түрік қағанатының батыс және шығыс бөліктерге бөлінуі\n1723 — «Ақтабан шұбырынды» апатының басталуы\n1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі",
+      "en": "603 — Division into the Western and Eastern Turkic khaganates\n1723 — Onset of the Great Disaster\n1917 — Decision on Alash Orda by the Second All-Kazakh Congress"
+    }
+  },
+  {
+    "id": "practice-history-time2-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало Тюргешского каганата\nУчреждение Казревкома",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТүргеш қағанатының құрылуы\nҚазревкомның құрылуы",
+      "en": "Which event took place between these two?\nRise of the Turgesh Khaganate\nEstablishment of Kazrevkom"
+    },
+    "options": [
+      {
+        "ru": "Декрет об образовании автономии со столицей в Оренбурге",
+        "kk": "Астанасы Орынбор болған автономияны құру туралы декрет",
+        "en": "Decree establishing the autonomous republic centred in Orenburg"
+      },
+      {
+        "ru": "Первое испытание атомной бомбы на Семипалатинском полигоне",
+        "kk": "Семей полигонындағы алғашқы атом бомбасының сынағы",
+        "en": "First atomic bomb test at Semipalatinsk"
+      },
+      {
+        "ru": "Перенос республиканской столицы из Оренбурга в Кызылорду",
+        "kk": "Республика астанасының Орынбордан Қызылордаға көшуі",
+        "en": "Transfer of the capital from Orenburg to Kyzylorda"
+      },
+      {
+        "ru": "Собрание представителей жузов в Ордабасы",
+        "kk": "Ордабасыда жүз өкілдерінің бас қосуы",
+        "en": "Assembly of representatives of the zhuzes at Ordabasy"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "704 — Начало Тюргешского каганата\n1726 — Собрание представителей жузов в Ордабасы\n1919 — Учреждение Казревкома",
+      "kk": "704 — Түргеш қағанатының құрылуы\n1726 — Ордабасыда жүз өкілдерінің бас қосуы\n1919 — Қазревкомның құрылуы",
+      "en": "704 — Rise of the Turgesh Khaganate\n1726 — Assembly of representatives of the zhuzes at Ordabasy\n1919 — Establishment of Kazrevkom"
+    }
+  },
+  {
+    "id": "practice-history-time2-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nБитва у Атлаха на Таласе\nДекрет об образовании автономии со столицей в Оренбурге",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТалас бойындағы Атлах шайқасы\nАстанасы Орынбор болған автономияны құру туралы декрет",
+      "en": "Which event took place between these two?\nBattle of Atlakh on the Talas\nDecree establishing the autonomous republic centred in Orenburg"
+    },
+    "options": [
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      },
+      {
+        "ru": "Начало массового освоения целины",
+        "kk": "Тың игерудің жаппай басталуы",
+        "en": "Start of the mass Virgin Lands campaign"
+      },
+      {
+        "ru": "Перенос республиканской столицы из Оренбурга в Кызылорду",
+        "kk": "Республика астанасының Орынбордан Қызылордаға көшуі",
+        "en": "Transfer of the capital from Orenburg to Kyzylorda"
+      },
+      {
+        "ru": "Избрание Абылая ханом в Туркестане",
+        "kk": "Түркістанда Абылайдың хан сайлануы",
+        "en": "Election of Abylai as khan in Turkestan"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "751 — Битва у Атлаха на Таласе\n1771 — Избрание Абылая ханом в Туркестане\n1920 — Декрет об образовании автономии со столицей в Оренбурге",
+      "kk": "751 — Талас бойындағы Атлах шайқасы\n1771 — Түркістанда Абылайдың хан сайлануы\n1920 — Астанасы Орынбор болған автономияны құру туралы декрет",
+      "en": "751 — Battle of Atlakh on the Talas\n1771 — Election of Abylai as khan in Turkestan\n1920 — Decree establishing the autonomous republic centred in Orenburg"
+    }
+  },
+  {
+    "id": "practice-history-time2-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало власти карлуков в Жетысу\nПеренос республиканской столицы из Оренбурга в Кызылорду",
+      "kk": "Осы екі оқиғаның арасында не болды?\nЖетісуда қарлұқтар билігінің басталуы\nРеспублика астанасының Орынбордан Қызылордаға көшуі",
+      "en": "Which event took place between these two?\nBeginning of Karluk rule in Zhetysu\nTransfer of the capital from Orenburg to Kyzylorda"
+    },
+    "options": [
+      {
+        "ru": "Начало Тюргешского каганата",
+        "kk": "Түргеш қағанатының құрылуы",
+        "en": "Rise of the Turgesh Khaganate"
+      },
+      {
+        "ru": "Признание казахского языка государственным по закону о языках Казахской ССР",
+        "kk": "Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+        "en": "Recognition of Kazakh as the state language under the Kazakh SSR language law"
+      },
+      {
+        "ru": "Первый Всемирный курултай казахов в Алматы",
+        "kk": "Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+        "en": "First World Congress of Kazakhs in Almaty"
+      },
+      {
+        "ru": "Начало движения Сырыма Датулы",
+        "kk": "Сырым Датұлы қозғалысының басталуы",
+        "en": "Outbreak of Syrym Datuly’s uprising"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "756 — Начало власти карлуков в Жетысу\n1783 — Начало движения Сырыма Датулы\n1925 — Перенос республиканской столицы из Оренбурга в Кызылорду",
+      "kk": "756 — Жетісуда қарлұқтар билігінің басталуы\n1783 — Сырым Датұлы қозғалысының басталуы\n1925 — Республика астанасының Орынбордан Қызылордаға көшуі",
+      "en": "756 — Beginning of Karluk rule in Zhetysu\n1783 — Outbreak of Syrym Datuly’s uprising\n1925 — Transfer of the capital from Orenburg to Kyzylorda"
+    }
+  }
+]

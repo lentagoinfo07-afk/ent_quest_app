@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time5-1-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nВозникновение Тюркского каганата",
+      "kk": "Оқиға қай ғасырға жатады?\nТүрік қағанатының құрылуы",
+      "en": "Which century does the event belong to?\nFormation of the Turkic Khaganate"
+    },
+    "options": [
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      },
+      {
+        "ru": "5",
+        "kk": "5",
+        "en": "5"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "552 — Возникновение Тюркского каганата\n501–600 → 6",
+      "kk": "552 — Түрік қағанатының құрылуы\n501–600 → 6",
+      "en": "552 — Formation of the Turkic Khaganate\n501–600 → 6"
+    }
+  },
+  {
+    "id": "practice-history-time5-1-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nРазделение Тюркского каганата на западную и восточную части",
+      "kk": "Оқиға қай ғасырға жатады?\nТүрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+      "en": "Which century does the event belong to?\nDivision into the Western and Eastern Turkic khaganates"
+    },
+    "options": [
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      },
+      {
+        "ru": "5",
+        "kk": "5",
+        "en": "5"
+      },
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "603 — Разделение Тюркского каганата на западную и восточную части\n601–700 → 7",
+      "kk": "603 — Түрік қағанатының батыс және шығыс бөліктерге бөлінуі\n601–700 → 7",
+      "en": "603 — Division into the Western and Eastern Turkic khaganates\n601–700 → 7"
+    }
+  },
+  {
+    "id": "practice-history-time5-1-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nНачало Тюргешского каганата",
+      "kk": "Оқиға қай ғасырға жатады?\nТүргеш қағанатының құрылуы",
+      "en": "Which century does the event belong to?\nRise of the Turgesh Khaganate"
+    },
+    "options": [
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "704 — Начало Тюргешского каганата\n701–800 → 8",
+      "kk": "704 — Түргеш қағанатының құрылуы\n701–800 → 8",
+      "en": "704 — Rise of the Turgesh Khaganate\n701–800 → 8"
+    }
+  },
+  {
+    "id": "practice-history-time5-1-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nБитва у Атлаха на Таласе",
+      "kk": "Оқиға қай ғасырға жатады?\nТалас бойындағы Атлах шайқасы",
+      "en": "Which century does the event belong to?\nBattle of Atlakh on the Talas"
+    },
+    "options": [
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "751 — Битва у Атлаха на Таласе\n701–800 → 8",
+      "kk": "751 — Талас бойындағы Атлах шайқасы\n701–800 → 8",
+      "en": "751 — Battle of Atlakh on the Talas\n701–800 → 8"
+    }
+  },
+  {
+    "id": "practice-history-time5-1-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nНачало власти карлуков в Жетысу",
+      "kk": "Оқиға қай ғасырға жатады?\nЖетісуда қарлұқтар билігінің басталуы",
+      "en": "Which century does the event belong to?\nBeginning of Karluk rule in Zhetysu"
+    },
+    "options": [
+      {
+        "ru": "7",
+        "kk": "7",
+        "en": "7"
+      },
+      {
+        "ru": "6",
+        "kk": "6",
+        "en": "6"
+      },
+      {
+        "ru": "8",
+        "kk": "8",
+        "en": "8"
+      },
+      {
+        "ru": "9",
+        "kk": "9",
+        "en": "9"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "756 — Начало власти карлуков в Жетысу\n701–800 → 8",
+      "kk": "756 — Жетісуда қарлұқтар билігінің басталуы\n701–800 → 8",
+      "en": "756 — Beginning of Karluk rule in Zhetysu\n701–800 → 8"
+    }
+  }
+]

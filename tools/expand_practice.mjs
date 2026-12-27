@@ -1,4 +1,6 @@
 // Generate only the extra practice sections. Existing IDs and student progress stay intact.
+import {expandBank} from './bank.mjs';
+import {extend} from './history_practice.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 const dir=new URL('../assets/data/course/',import.meta.url);
@@ -41,7 +43,8 @@ function unit(title,questions,meta={}){
   }
   return {id:id+'-q'+(j+1),subject,prompt,options,correctIndex:order.indexOf(0),explanation,context};
  });
- assert.equal(rows.length,5);
+ assert.equal(rows.length,meta.historyTopic?2:section.id.startsWith("practice-history-source")?12:5);
+ if(meta.historyTopic)meta.contextIds=rows.map(row=>row.id);
  section.lessons.push({id,title,ids:rows.map(r=>r.id),...meta});
  files.push([id,rows]);
 }
@@ -156,6 +159,10 @@ for(const [mode,label] of modes.entries()){
 // Each skill supplies the operands, a worked calculation and an independently evaluated answer.
 const domains=['Числа и покупки|Сандар мен сатып алу|Numbers and shopping','Данные и шансы|Деректер мен мүмкіндік|Data and chance','Движение и зависимости|Қозғалыс пен тәуелділік|Motion and relationships','Геометрия и измерения|Геометрия және өлшеу|Geometry and measurement'];
 const methods={
+43:'Длина окружности равна 2πr.|Шеңбер ұзындығы 2πr болады.|Circumference is 2πr.',
+45:'В худшем случае сначала выпадут все жёлтые и зелёные фишки.|Ең қолайсыз жағдайда алдымен барлық сары және жасыл фишка шығады.|In the worst case all yellow and green tokens are drawn first.',
+48:'Сложите доли заказа за час и возьмите обратную величину.|Бір сағатта орындалатын үлестерді қосып, кері шаманы табыңыз.|Add the hourly rates and take the reciprocal.',
+49:'Снимите окрашенный слой с обеих сторон каждого измерения.|Әр өлшемнің екі жағынан боялған қабатты алып тастаңыз.|Remove one painted layer from each end of each dimension.',
 2:'В литре 1000 мл.|Бір литрде 1000 мл бар.|One litre is 1000 ml.',
 3:'Сначала найдите одну долю.|Алдымен бір бөлікті табыңыз.|Find one share first.',
 5:'После скидки осталось 80% цены.|Жеңілдіктен соң бағаның 80%-ы қалды.|The reduced price is 80% of the original.',
@@ -181,7 +188,7 @@ const methods={
 37:'Стороны и диагональ образуют треугольник с отношением 3 : 4 : 5.|Қабырғалар мен диагональ қатынасы 3 : 4 : 5 болатын үшбұрыш құрайды.|The sides and diagonal form a scaled 3 : 4 : 5 triangle.',
 38:'С каждой стороны добавляется по метру. Найдите разность площадей.|Әр жақтан бір метр қосылады. Аудандар айырмасын табыңыз.|Add one metre on each side and subtract the inner area.'
 };
-function problems(n){
+function problems(n,applied=true){
  const a=n+4,b=n%4+3,c=2*a+1,m=100*a,r=5*(n%5+1),k=a*b;
  const list=[];
  function add(s,ans,calc,wrong=[]){
@@ -204,6 +211,7 @@ function problems(n){
    assert.equal(opts.length,4);
    const skill=list.length;
    const explanation=tr((i,l)=>{
+     if(skill===41)return t('Дважды встречается только число|Екі рет кездесетін жалғыз сан|The only value occurring twice is')[l]+' '+ans+'.';
      if(skill===10)return t('Середина упорядоченного ряда|Реттелген қатардың ортасы|Middle of the ordered list')[l]+' · '+[a-2,a-1,'['+a+']',a+3,a+7].join(', ');
      const method=methods[skill];
      return (method?t(method)[l]+' ':'')+stack[0].slice(1,-1)+' = '+ans+'.';
@@ -251,6 +259,18 @@ function problems(n){
  add(`Прямоугольная площадка имеет стороны ${3*a} и ${4*a} м. Сколько метров по диагонали?|Тік төртбұрыш алаңның қабырғалары ${3*a} және ${4*a} м. Диагоналі неше метр?|Find the diagonal in metres of a rectangle with sides ${3*a} and ${4*a} m.`,5*a,`${a} 5 *`,[7*a,6*a,4*a]);
  add(`Вокруг клумбы ${c} × ${a} м снаружи проложили дорожку шириной 1 м с прямыми углами. Площадь дорожки в м²?|${c} × ${a} м гүлзардың сыртына ені 1 м тік бұрышты жол салынды. Жол ауданы неше м²?|A rectangular path 1 m wide surrounds a ${c} by ${a} m flower bed on the outside. Find the path area in m².`,2*(a+c)+4,`${c+2} ${a+2} * ${c} ${a} * -`,[2*(a+c),a*c,(c+2)*(a+2)]);
  add(`Бак с основанием ${a} × ${b} дм заполнен на 40% при высоте 10 дм. Сколько литров долить до 90%?|Табаны ${a} × ${b} дм, биіктігі 10 дм тікбұрышты бак 40% толы. 90% болу үшін неше литр қосу керек?|A rectangular tank with base ${a} × ${b} dm and height 10 dm is 40% full. How many litres must be added to reach 90%?`,5*k,`${a} ${b} * 10 * 90 40 - * 100 /`,[4*k,9*k,6*k]);
+ if(!applied)return list;
+ // Additional applied tasks, one complete 5A/3B/2C set per scenario.
+ add(`Из ${a*12} фотографий четверть отобрали для печати. Сколько осталось за пределами подборки?|${a*12} фотосуреттің төрттен бірін басып шығаруға таңдады. Нешеуі таңдалмады?|One quarter of ${a*12} photos were selected for printing. How many were left out?`,a*9,`${a*12} ${a*12} 4 / -`,[3*a,6*a,8*a]);
+ add(`Найдите моду ряда ${a}, ${a+3}, ${a+5}, ${a+3}, ${a+1}.|${a}, ${a+3}, ${a+5}, ${a+3}, ${a+1} қатарының модасын табыңыз.|Find the mode of ${a}, ${a+3}, ${a+5}, ${a+3}, ${a+1}.`,a+3,`${a} 3 +`,[a,a+5,a+1]);
+ add(`Спортсмен пробежал ${a} кругов по 400 м. Сколько метров осталось до цели ${500*a} м?|Спортшы 400 метрлік жолды ${a} рет айналды. ${500*a} м межеге неше метр қалды?|A runner completes ${a} laps of 400 m. How many metres remain to reach ${500*a} m?`,m,`${500*a} ${a} 400 * -`,[a*400,a*500,100]);
+ add(`Длина окружности равна ${6*a} см. Принимая π за 3, найдите радиус в см.|Шеңбер ұзындығы ${6*a} см. π мәнін 3 деп алып, радиусын см-мен табыңыз.|A circle measures ${6*a} cm around. Using 3 for π, find its radius in cm.`,a,`${6*a} 2 3 * /`,[2*a,3*a,6*a]);
+ add(`Счёт на ${k*100} ₸ разделили поровну между ${b} друзьями. Сколько тенге сдачи получит один друг с 2000 ₸?|${b} дос ${k*100} ₸ шотты тең бөлісті. Бір досы 2000 ₸ берсе, неше теңге қайтарылады?|A bill of ${k*100} tenge is split equally among ${b} friends. How much change in tenge does one friend get from 2000?`,2000-m,`2000 ${k*100} ${b} / -`,[m,2000-100*b,2000-m+50]);
+ add(`В мешке ${a} жёлтых, ${a+1} зелёных и ${a+2} красных фишек. Сколько нужно вынуть вслепую без возврата, чтобы точно получить красную?|Қапта ${a} сары, ${a+1} жасыл және ${a+2} қызыл фишка бар. Кемінде бір қызыл фишка шығуына кепіл болу үшін қарамай, кері салмай нешеуін алу керек?|A bag holds ${a} yellow, ${a+1} green and ${a+2} red tokens. What minimum number of blind draws without replacement guarantees a red token?`,2*a+2,`${a} ${a+1} + 1 +`,[a+2,2*a+1,3*a+3]);
+ add(`У принтера запас ${a*70} листов. Он печатает ${a} страниц в минуту по одной странице на листе. После ${b*5} минут работы сколько листов осталось?|Принтерде ${a*70} парақ бар. Ол минутына ${a} бет басады, әр бетке бір парақ кетеді. ${b*5} минуттан соң неше парақ қалады?|A printer has ${a*70} sheets and prints ${a} single-sided pages per minute. How many sheets remain after ${b*5} minutes?`,a*(70-5*b),`${a*70} ${a} ${5*b} * -`,[a*5*b,a*70-b*5]);
+ add(`Фотографию ${a} × ${b} см увеличили вдвое по обеим сторонам. На сколько см² увеличилась площадь?|Өлшемі ${a} × ${b} см фотосуреттің екі қабырғасын да екі есе үлкейтті. Аудан неше см²-ге артты?|Both dimensions of a ${a} by ${b} cm photo double. By how many cm² does its area increase?`,3*k,`${a*2} ${b*2} * ${k} -`,[4*k,k,2*k]);
+ add(`Мастер выполняет заказ за ${a*3} ч, помощник за ${a*6} ч. За сколько часов они выполнят заказ вместе при постоянной производительности?|Шебер тапсырысты ${a*3} сағатта, көмекші ${a*6} сағатта орындайды. Жұмыс қарқыны тұрақты болса, екеуі бірге неше сағатта бітіреді?|A worker takes ${a*3} hours per order and an assistant takes ${a*6}. How many hours do they need working together at constant rates?`,2*a,`${3*a} ${6*a} * ${3*a} ${6*a} + /`,[a,3*a,4*a]);
+ add(`Куб с ребром ${a} см покрасили снаружи и разрезали на кубики с ребром 1 см. Сколько кубиков совсем без краски?|Қыры ${a} см текшенің сыртын бояп, қыры 1 см текшелерге бөлді. Бояу тимеген текшелер нешеу?|A cube of side ${a} cm is painted outside and cut into 1 cm cubes. How many small cubes have no paint?`,(a-2)**3,`${a} 2 - ${a} 2 - * ${a} 2 - *`,[a**3,(a-1)**3,6*(a-2)**2]);
  return list;
 }
 const batches=seq(15).map(i=>problems(i+1));
@@ -390,17 +410,64 @@ const projects=`Тихая библиотека|Тыныш кітапхана|Qu
 штамп на каждом конверте|әр қалтадағы мөр|a stamp on each envelope
 конверты без года сбора|жылы жазылмаған қалталар|envelopes without harvest years
 На ярмарку пришло меньше новых участников.|Жәрмеңкеге жаңадан келгендер азайды.|Fewer first-time participants attended the fair.
-доля новичков|жаңа қатысушылар үлесі|share of newcomers`.split('\n\n').map(row=>row.split('\n').map(t));
+доля новичков|жаңа қатысушылар үлесі|share of newcomers\n\nШкольный музей|Мектеп музейі|School museum
+В каталоге экспонатов часто забывали указывать дарителя.|Жәдігерлер тізімінде сыйға тартқан адамды жиі көрсетпейтін.|The catalogue often omitted the donor of an exhibit.
+бумажная анкета|қағаз сауалнама|a paper questionnaire
+карточка с примером заполнения|толтыру үлгісі бар карточка|a sample record card
+записи без имени дарителя|сыйлаушының аты жоқ жазбалар|records without donor names
+Часть новых экспонатов поступила вместе с готовыми описаниями.|Жаңа жәдігерлердің бір бөлігі дайын сипаттамамен келді.|Some new exhibits arrived with completed descriptions.
+наличие готовых описаний|дайын сипаттаманың болуы|availability of descriptions
+
+Бюро находок|Табылған заттар бөлімі|Lost property desk
+Посетители долго ждали, пока отыщется их вещь.|Адамдар өз заты табылғанша ұзақ күтетін.|Visitors waited a long time for staff to locate their belongings.
+хранение по дате|күн бойынша сақтау|storage by date
+распределение по типу вещи|зат түріне қарай бөлу|grouping by item type
+поиски дольше десяти минут|он минуттан асқан іздеу|searches over ten minutes
+Второй сотрудник стал помогать в часы пик.|Қарбалас уақытта екінші қызметкер көмектесе бастады.|Another employee began helping at peak times.
+число сотрудников|қызметкерлер саны|staff numbers
+
+Экомаршрут|Экобағыт|Nature walk
+Участники прогулок оставляли мусор у родника.|Серуенге шыққандар бұлақ маңында қоқыс қалдыратын.|Walkers left litter near the spring.
+плакат на старте|бастапқы жердегі плакат|a poster at the start
+выдача многоразовых мешков|көп рет қолданылатын қаптарды тарату|distribution of reusable bags
+находки мусора у воды|су маңынан табылған қоқыс|pieces of litter near water
+На маршруте стала работать уборочная бригада.|Бағытта тазалық тобы жұмыс істей бастады.|A cleaning crew began working along the route.
+график уборки|тазалау кестесі|cleaning schedule
+
+Шахматный турнир|Шахмат турнирі|Chess tournament
+Игроки путали номера столов перед началом тура.|Ойыншылар тур басталарда үстел нөмірлерін шатастыратын.|Players mixed up table numbers before each round.
+список в коридоре|дәліздегі тізім|a list in the corridor
+персональные талоны с номером|нөмірі бар жеке талондар|individual numbered slips
+ошибки рассадки|орынға қате отыру|seating errors
+В полуфинале в зале осталось вдвое меньше столов.|Жартылай финалда залдағы үстел саны екі есе азайды.|The number of tables halved in the semi-final.
+количество столов|үстел саны|number of tables
+
+Кружок перевода|Аударма үйірмесі|Translation club
+Один термин переводили по-разному в соседних главах.|Көршілес тарауларда бір термин әртүрлі аударылатын.|The same term was translated differently in adjacent chapters.
+личные заметки|жеке жазбалар|personal notes
+общий словарь группы|топтың ортақ сөздігі|a shared glossary
+расхождения в терминах|терминдердегі алшақтық|terminology inconsistencies
+Новые главы редактировал один человек вместо трёх.|Жаңа тарауларды үш адамның орнына бір адам өңдеді.|One person edited the new chapters instead of three.
+число редакторов|редакторлар саны|number of editors
+
+Курьерская служба|Жеткізу қызметі|Delivery service
+Курьеры ошибались при выборе подъезда.|Жеткізушілер кіреберісті жиі шатастыратын.|Couriers went to the wrong entrances.
+адрес в сообщении|хабарламадағы мекенжай|an address in a message
+фотография нужного входа|қажетті кіреберіс суреті|a photo of the correct entrance
+ошибки выбора подъезда|кіреберісті таңдау қателері|entrance errors
+В этот период заказы принимали только из одного микрорайона.|Осы кезеңде тапсырыстар тек бір шағын ауданнан қабылданды.|Orders during this period came from just one neighbourhood.
+география заказов|тапсырыстар аумағы|delivery area`.split('\n\n').map(row=>row.split('\n').map(t));
 const words=s=>s.trim().split(/\s+/).length;
 group('reading',1,'Чтение документов|Құжаттарды оқу|Reading documents');
 for(const [n,p] of projects.entries()){
- if(n && n%4===0)group('reading',n/4+1,['','Наблюдения и выводы|Бақылау мен қорытынды|Observation and inference','Анализ аргументов|Дәлелдерді талдау|Evaluating arguments','Сравнение источников|Деректерді салыстыру|Comparing sources'][n/4]);
+ if(n===16)group('reading',5,'Новые исследования|Жаңа зерттеулер|New investigations');
+ if(n && n<16 && n%4===0)group('reading',n/4+1,['','Наблюдения и выводы|Бақылау мен қорытынды|Observation and inference','Анализ аргументов|Дәлелдерді талдау|Evaluating arguments','Сравнение источников|Деректерді салыстыру|Comparing sources'][n/4]);
  const [title,problem,old,change,metric,conflict,factor]=p;
- const other=projects[(n+3)%16];
+ const other=projects[(n+3)%(n<16?16:22)];
  const x=22+n,y=6+n%5,z=y+2+n%4;
  const text=(ru,kk,en)=>tr((i,l)=>[ru,kk,en][i].replace(/@(\d+)/g,(_,k)=>p[k][l]).replace(/#(\d+)/g,(_,k)=>other[k][l]));
  const pick=(...args)=>args.map(x=>typeof x==='string'?t(x):x);
- const nearby=i=>[p[i],...[1,4,9].map(j=>projects[(n+j)%16][i])];
+ const nearby=i=>[p[i],...[1,4,9].map(j=>projects[(n+j)%(n<16?16:22)][i])];
  const records=[];
  function article(kind,body,lo,hi){
    const context={title:tr((i,l)=>title[l]+' · '+t(kind)[l]),body};
@@ -461,7 +528,7 @@ The editors printed the letters together and asked readers which result looked p
  c('Какой вывод первой команды редакция считает преждевременным?|Редакция бірінші топтың қай тұжырымын асығыс деп санайды?|Which proposal from the first team did the editors consider premature?',
  pick(change,old,other[3],other[2]),text('Авторы предложили повсеместно внедрить новый способ — @3. @5','Авторлар жаңа тәсілді барлық топқа ұсынды (@3). @5','The writers wanted everyone to adopt @3. @5'));
  c('О какой проблеме написали во втором письме?|Екінші хатта қандай мәселе көтерілді?|Which problem was raised in the second letter?',
- [other[1],problem,projects[(n+1)%16][1],projects[(n+6)%16][1]],other[1]);
+ [other[1],problem,projects[(n+1)%(n<16?16:22)][1],projects[(n+6)%(n<16?16:22)][1]],other[1]);
  c('Что использовала первая группа второго проекта на второй неделе?|Екінші жобаның бірінші тобы екінші аптада нені қолданды?|What did group one of the second project use in week two?',
  [other[3],other[2],change,old],text('После обмена первая группа получила новый способ — #3.','Алмасудан кейін бірінші топ жаңа тәсілге көшті (#3).','After the exchange group one used #3.'));
  const inference=[
@@ -482,9 +549,30 @@ The editors printed the letters together and asked readers which result looked p
  c('Какое обстоятельство первой проверки важно учесть при повторении?|Бірінші сынақты қайталағанда қандай жағдайды ескеру қажет?|Which condition in the first trial should be considered in a repeat?',nearby(6),conflict);
  const label=kind=>tr((i,l)=>title[l]+' · '+t(kind)[l]);
  unit(label('Факты|Деректер|Facts'),records.slice(0,5),{levels:'AAAAB',passages:[2,3],skills:['story-'+n]});
- unit(label('Выводы|Қорытындылар|Inferences'),records.slice(5),{levels:'ABBCC',passages:[5],skills:['story-'+n,'story-'+((n+3)%16)]});
+ unit(label('Выводы|Қорытындылар|Inferences'),records.slice(5),{levels:'ABBCC',passages:[5],skills:['story-'+n,'story-'+((n+3)%(n<16?16:22))]});
 }
-assert.deepEqual(totals,{history:240,math:600,reading:160});
+
+group('math',5,'Смешанные задачи|Аралас есептер|Mixed problems');
+for(let i=0;i<12;i++){
+  const batch=batches[i].slice(40);
+  for(const [j,ix] of [[0,1,2,5,9],[3,4,6,7,8]].entries()){
+    const num=2*i+j+1;
+    unit(t('Расчёты на практике · '+num+'|Тәжірибелік есептер · '+num+'|Applied problems · '+num),
+      ix.map(k=>batch[k]),{levels:j?'AABBC':'AAABC',domains:j?'41343':'12324',skills:ix.map(k=>'math-'+(40+k))});
+  }
+}
+const cases=JSON.parse(fs.readFileSync(new URL('../history_cases.json',dir)));
+extend({t,tr,seq,shuffled,group,unit,cases});
+assert.deepEqual(totals,{history:486,math:720,reading:220});
+expandBank({t,tr,seq,shuffled,group,unit,problems,facts,projects,cases});
+assert.deepEqual(totals,{history:1712,math:880,reading:920});
+for(const [subject,n] of Object.entries({history:2000,math:1000,reading:1000})){
+ const lessons=index.sections.filter(s=>s.subject===subject).flatMap(s=>s.lessons);
+ const ids=lessons.flatMap(l=>l.ids);
+ if(subject==='history')ids.push(...cases.flatMap(c=>c.questions.map(q=>q.id)));
+ assert.equal(ids.length,n);
+ assert.equal(new Set(ids).size,ids.length);
+}
 for(const [id,rows] of files)fs.writeFileSync(path(id),JSON.stringify(rows,null,2)+'\n');
 fs.writeFileSync(path('index'),JSON.stringify(index,null,2)+'\n');
 console.log(totals);

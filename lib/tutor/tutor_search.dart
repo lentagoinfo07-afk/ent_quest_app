@@ -250,6 +250,15 @@ _SearchResult _find(List<_Entry> entries, String subject, String text) {
     )) {
       continue;
     }
+    // A shared prefix alone can confuse a name with an ordinary word
+    // (for example, Бұрындық and бұрын in a timeline prompt).
+    if (subject == 'history' && terms.contains('хан') && terms.length == 2) {
+      final name = terms.firstWhere((term) => term != 'хан');
+      if (!entry.primary.any((term) => term.startsWith(name)) &&
+          !entry.secondary.any((term) => term.startsWith(name))) {
+        continue;
+      }
+    }
     var score = 0;
     var count = 0;
     for (final term in terms) {

@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source0-12-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Рабочая цепочка металлурга\nК какой позиции относится описание?\nПриродное сырьё для получения металла.",
+      "kk": "Металлургтің жұмыс тізбегі\nСипаттама қай атауға сәйкес келеді?\nМеталл алынатын табиғи шикізат.",
+      "en": "Metalworking chain\nWhich entry fits the description?\nNatural raw material."
+    },
+    "options": [
+      {
+        "ru": "Руда",
+        "kk": "Кен",
+        "en": "Ore"
+      },
+      {
+        "ru": "Печь",
+        "kk": "Пеш",
+        "en": "Furnace"
+      },
+      {
+        "ru": "Шлак",
+        "kk": "Қож",
+        "en": "Slag"
+      },
+      {
+        "ru": "Отливка",
+        "kk": "Құйма",
+        "en": "Casting"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Руда — Природное сырьё для получения металла.",
+      "kk": "Кен — Металл алынатын табиғи шикізат.",
+      "en": "Ore — Natural raw material."
+    }
+  },
+  {
+    "id": "practice-history-source0-12-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Рабочая цепочка металлурга\nК какой позиции относится описание?\nМесто сильного нагрева.",
+      "kk": "Металлургтің жұмыс тізбегі\nСипаттама қай атауға сәйкес келеді?\nЖоғары температура қажет болатын орын.",
+      "en": "Metalworking chain\nWhich entry fits the description?\nPlace of intense heat."
+    },
+    "options": [
+      {
+        "ru": "Печь",
+        "kk": "Пеш",
+        "en": "Furnace"
+      },
+      {
+        "ru": "Отливка",
+        "kk": "Құйма",
+        "en": "Casting"
+      },
+      {
+        "ru": "Шлак",
+        "kk": "Қож",
+        "en": "Slag"
+      },
+      {
+        "ru": "Руда",
+        "kk": "Кен",
+        "en": "Ore"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Печь — Место сильного нагрева.",
+      "kk": "Пеш — Жоғары температура қажет болатын орын.",
+      "en": "Furnace — Place of intense heat."
+    }
+  },
+  {
+    "id": "practice-history-source0-12-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Рабочая цепочка металлурга\nК какой позиции относится описание?\nОтход выплавки.",
+      "kk": "Металлургтің жұмыс тізбегі\nСипаттама қай атауға сәйкес келеді?\nБалқытудан қалған қалдық.",
+      "en": "Metalworking chain\nWhich entry fits the description?\nSmelting residue."
+    },
+    "options": [
+      {
+        "ru": "Шлак",
+        "kk": "Қож",
+        "en": "Slag"
+      },
+      {
+        "ru": "Руда",
+        "kk": "Кен",
+        "en": "Ore"
+      },
+      {
+        "ru": "Отливка",
+        "kk": "Құйма",
+        "en": "Casting"
+      },
+      {
+        "ru": "Печь",
+        "kk": "Пеш",
+        "en": "Furnace"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Шлак — Отход выплавки.",
+      "kk": "Қож — Балқытудан қалған қалдық.",
+      "en": "Slag — Smelting residue."
+    }
+  },
+  {
+    "id": "practice-history-source0-12-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Рабочая цепочка металлурга\nК какой позиции относится описание?\nМеталл, застывший в форме.",
+      "kk": "Металлургтің жұмыс тізбегі\nСипаттама қай атауға сәйкес келеді?\nҚалыпта суып қатқан металл.",
+      "en": "Metalworking chain\nWhich entry fits the description?\nMetal solidified in a mould."
+    },
+    "options": [
+      {
+        "ru": "Шлак",
+        "kk": "Қож",
+        "en": "Slag"
+      },
+      {
+        "ru": "Печь",
+        "kk": "Пеш",
+        "en": "Furnace"
+      },
+      {
+        "ru": "Руда",
+        "kk": "Кен",
+        "en": "Ore"
+      },
+      {
+        "ru": "Отливка",
+        "kk": "Құйма",
+        "en": "Casting"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Отливка — Металл, застывший в форме.",
+      "kk": "Құйма — Қалыпта суып қатқан металл.",
+      "en": "Casting — Metal solidified in a mould."
+    }
+  },
+  {
+    "id": "practice-history-source0-12-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Рабочая цепочка металлурга\nУстановите соответствие.\n1. Руда\n2. Шлак\n3. Печь\nA. Природное сырьё для получения металла.\nB. Место сильного нагрева.\nC. Отход выплавки.",
+      "kk": "Металлургтің жұмыс тізбегі\nСәйкестікті анықтаңыз.\n1. Кен\n2. Қож\n3. Пеш\nA. Металл алынатын табиғи шикізат.\nB. Жоғары температура қажет болатын орын.\nC. Балқытудан қалған қалдық.",
+      "en": "Metalworking chain\nMatch the two lists.\n1. Ore\n2. Slag\n3. Furnace\nA. Natural raw material.\nB. Place of intense heat.\nC. Smelting residue."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Руда — Природное сырьё для получения металла.\nПечь — Место сильного нагрева.\nШлак — Отход выплавки.",
+      "kk": "Кен — Металл алынатын табиғи шикізат.\nПеш — Жоғары температура қажет болатын орын.\nҚож — Балқытудан қалған қалдық.",
+      "en": "Ore — Natural raw material.\nFurnace — Place of intense heat.\nSlag — Smelting residue."
+    }
+  },
+  {
+    "id": "practice-history-source0-12-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Рабочая цепочка металлурга\nУстановите соответствие.\n1. Печь\n2. Отливка\n3. Шлак\nA. Отход выплавки.\nB. Металл, застывший в форме.\nC. Место сильного нагрева.",
+      "kk": "Металлургтің жұмыс тізбегі\nСәйкестікті анықтаңыз.\n1. Пеш\n2. Құйма\n3. Қож\nA. Балқытудан қалған қалдық.\nB. Қалыпта суып қатқан металл.\nC. Жоғары температура қажет болатын орын.",
+      "en": "Metalworking chain\nMatch the two lists.\n1. Furnace\n2. Casting\n3. Slag\nA. Smelting residue.\nB. Metal solidified in a mould.\nC. Place of intense heat."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Печь — Место сильного нагрева.\nШлак — Отход выплавки.\nОтливка — Металл, застывший в форме.",
+      "kk": "Пеш — Жоғары температура қажет болатын орын.\nҚож — Балқытудан қалған қалдық.\nҚұйма — Қалыпта суып қатқан металл.",
+      "en": "Furnace — Place of intense heat.\nSlag — Smelting residue.\nCasting — Metal solidified in a mould."
+    }
+  },
+  {
+    "id": "practice-history-source0-12-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Рабочая цепочка металлурга\nУстановите соответствие.\n1. Шлак\n2. Руда\n3. Отливка\nA. Металл, застывший в форме.\nB. Отход выплавки.\nC. Природное сырьё для получения металла.",
+      "kk": "Металлургтің жұмыс тізбегі\nСәйкестікті анықтаңыз.\n1. Қож\n2. Кен\n3. Құйма\nA. Қалыпта суып қатқан металл.\nB. Балқытудан қалған қалдық.\nC. Металл алынатын табиғи шикізат.",
+      "en": "Metalworking chain\nMatch the two lists.\n1. Slag\n2. Ore\n3. Casting\nA. Metal solidified in a mould.\nB. Smelting residue.\nC. Natural raw material."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Шлак — Отход выплавки.\nОтливка — Металл, застывший в форме.\nРуда — Природное сырьё для получения металла.",
+      "kk": "Қож — Балқытудан қалған қалдық.\nҚұйма — Қалыпта суып қатқан металл.\nКен — Металл алынатын табиғи шикізат.",
+      "en": "Slag — Smelting residue.\nCasting — Metal solidified in a mould.\nOre — Natural raw material."
+    }
+  },
+  {
+    "id": "practice-history-source0-12-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Рабочая цепочка металлурга\nУстановите соответствие.\n1. Отливка\n2. Печь\n3. Руда\nA. Природное сырьё для получения металла.\nB. Место сильного нагрева.\nC. Металл, застывший в форме.",
+      "kk": "Металлургтің жұмыс тізбегі\nСәйкестікті анықтаңыз.\n1. Құйма\n2. Пеш\n3. Кен\nA. Металл алынатын табиғи шикізат.\nB. Жоғары температура қажет болатын орын.\nC. Қалыпта суып қатқан металл.",
+      "en": "Metalworking chain\nMatch the two lists.\n1. Casting\n2. Furnace\n3. Ore\nA. Natural raw material.\nB. Place of intense heat.\nC. Metal solidified in a mould."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Отливка — Металл, застывший в форме.\nРуда — Природное сырьё для получения металла.\nПечь — Место сильного нагрева.",
+      "kk": "Құйма — Қалыпта суып қатқан металл.\nКен — Металл алынатын табиғи шикізат.\nПеш — Жоғары температура қажет болатын орын.",
+      "en": "Casting — Metal solidified in a mould.\nOre — Natural raw material.\nFurnace — Place of intense heat."
+    }
+  },
+  {
+    "id": "practice-history-source0-12-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Рабочая цепочка металлурга\nВ какой строке нарушено соответствие?\n1. Руда — Отход выплавки.\n2. Шлак — Отход выплавки.\n3. Отливка — Металл, застывший в форме.\n4. Печь — Место сильного нагрева.",
+      "kk": "Металлургтің жұмыс тізбегі\nҚай жолдағы сәйкестік қате?\n1. Кен — Балқытудан қалған қалдық.\n2. Қож — Балқытудан қалған қалдық.\n3. Құйма — Қалыпта суып қатқан металл.\n4. Пеш — Жоғары температура қажет болатын орын.",
+      "en": "Metalworking chain\nWhich entry is mismatched?\n1. Ore — Smelting residue.\n2. Slag — Smelting residue.\n3. Casting — Metal solidified in a mould.\n4. Furnace — Place of intense heat."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Руда — Природное сырьё для получения металла.\nШлак — Отход выплавки.",
+      "kk": "Кен — Металл алынатын табиғи шикізат.\nҚож — Балқытудан қалған қалдық.",
+      "en": "Ore — Natural raw material.\nSlag — Smelting residue."
+    }
+  },
+  {
+    "id": "practice-history-source0-12-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Рабочая цепочка металлурга\nВ какой строке нарушено соответствие?\n1. Печь — Металл, застывший в форме.\n2. Руда — Природное сырьё для получения металла.\n3. Шлак — Отход выплавки.\n4. Отливка — Металл, застывший в форме.",
+      "kk": "Металлургтің жұмыс тізбегі\nҚай жолдағы сәйкестік қате?\n1. Пеш — Қалыпта суып қатқан металл.\n2. Кен — Металл алынатын табиғи шикізат.\n3. Қож — Балқытудан қалған қалдық.\n4. Құйма — Қалыпта суып қатқан металл.",
+      "en": "Metalworking chain\nWhich entry is mismatched?\n1. Furnace — Metal solidified in a mould.\n2. Ore — Natural raw material.\n3. Slag — Smelting residue.\n4. Casting — Metal solidified in a mould."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Печь — Место сильного нагрева.\nОтливка — Металл, застывший в форме.",
+      "kk": "Пеш — Жоғары температура қажет болатын орын.\nҚұйма — Қалыпта суып қатқан металл.",
+      "en": "Furnace — Place of intense heat.\nCasting — Metal solidified in a mould."
+    }
+  },
+  {
+    "id": "practice-history-source0-12-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Рабочая цепочка металлурга\nВ какой строке нарушено соответствие?\n1. Отливка — Металл, застывший в форме.\n2. Руда — Природное сырьё для получения металла.\n3. Печь — Место сильного нагрева.\n4. Шлак — Природное сырьё для получения металла.",
+      "kk": "Металлургтің жұмыс тізбегі\nҚай жолдағы сәйкестік қате?\n1. Құйма — Қалыпта суып қатқан металл.\n2. Кен — Металл алынатын табиғи шикізат.\n3. Пеш — Жоғары температура қажет болатын орын.\n4. Қож — Металл алынатын табиғи шикізат.",
+      "en": "Metalworking chain\nWhich entry is mismatched?\n1. Casting — Metal solidified in a mould.\n2. Ore — Natural raw material.\n3. Furnace — Place of intense heat.\n4. Slag — Natural raw material."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Шлак — Отход выплавки.\nРуда — Природное сырьё для получения металла.",
+      "kk": "Қож — Балқытудан қалған қалдық.\nКен — Металл алынатын табиғи шикізат.",
+      "en": "Slag — Smelting residue.\nOre — Natural raw material."
+    }
+  },
+  {
+    "id": "practice-history-source0-12-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Рабочая цепочка металлурга\nВ какой строке нарушено соответствие?\n1. Печь — Место сильного нагрева.\n2. Руда — Природное сырьё для получения металла.\n3. Отливка — Место сильного нагрева.\n4. Шлак — Отход выплавки.",
+      "kk": "Металлургтің жұмыс тізбегі\nҚай жолдағы сәйкестік қате?\n1. Пеш — Жоғары температура қажет болатын орын.\n2. Кен — Металл алынатын табиғи шикізат.\n3. Құйма — Жоғары температура қажет болатын орын.\n4. Қож — Балқытудан қалған қалдық.",
+      "en": "Metalworking chain\nWhich entry is mismatched?\n1. Furnace — Place of intense heat.\n2. Ore — Natural raw material.\n3. Casting — Place of intense heat.\n4. Slag — Smelting residue."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Отливка — Металл, застывший в форме.\nПечь — Место сильного нагрева.",
+      "kk": "Құйма — Қалыпта суып қатқан металл.\nПеш — Жоғары температура қажет болатын орын.",
+      "en": "Casting — Metal solidified in a mould.\nFurnace — Place of intense heat."
+    }
+  }
+]

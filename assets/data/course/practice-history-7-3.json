@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-7-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло раньше остальных событий?\n1. Рождение педагога Ибрая Алтынсарина\n2. Решение Второго Всеказахского съезда об Алаш-Орде\n3. Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n4. Избрание Абылая ханом в Туркестане",
+      "kk": "Қай оқиға басқаларынан бұрын болды?\n1. Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n2. Екінші жалпықазақ съезінің Алашорда туралы шешімі\n3. Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n4. Түркістанда Абылайдың хан сайлануы",
+      "en": "Which event came first?\n1. Birth of the educator Ybyrai Altynsarin\n2. Decision on Alash Orda by the Second All-Kazakh Congress\n3. Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n4. Election of Abylai as khan in Turkestan"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1428 — Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке. 1771 — Избрание Абылая ханом в Туркестане. 1841 — Рождение педагога Ибрая Алтынсарина. 1917 — Решение Второго Всеказахского съезда об Алаш-Орде.",
+      "kk": "1428 — Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы. 1771 — Түркістанда Абылайдың хан сайлануы. 1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі. 1917 — Екінші жалпықазақ съезінің Алашорда туралы шешімі.",
+      "en": "1428 — Start of Abulkhair’s rule in eastern Dasht-i Qipchaq. 1771 — Election of Abylai as khan in Turkestan. 1841 — Birth of the educator Ybyrai Altynsarin. 1917 — Decision on Alash Orda by the Second All-Kazakh Congress."
+    }
+  },
+  {
+    "id": "practice-history-7-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло раньше остальных событий?\n1. Начало ханствования Хакназара\n2. Учреждение Казревкома\n3. Начало движения Сырыма Датулы\n4. Рождение поэта Шакарима Кудайбердыулы",
+      "kk": "Қай оқиға басқаларынан бұрын болды?\n1. Хақназар хан билігінің басталуы\n2. Қазревкомның құрылуы\n3. Сырым Датұлы қозғалысының басталуы\n4. Ақын Шәкәрім Құдайбердіұлының дүниеге келуі",
+      "en": "Which event came first?\n1. Beginning of Haqnazar Khan’s rule\n2. Establishment of Kazrevkom\n3. Outbreak of Syrym Datuly’s uprising\n4. Birth of the poet Shakarim Kudaiberdiuly"
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1538 — Начало ханствования Хакназара. 1783 — Начало движения Сырыма Датулы. 1858 — Рождение поэта Шакарима Кудайбердыулы. 1919 — Учреждение Казревкома.",
+      "kk": "1538 — Хақназар хан билігінің басталуы. 1783 — Сырым Датұлы қозғалысының басталуы. 1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі. 1919 — Қазревкомның құрылуы.",
+      "en": "1538 — Beginning of Haqnazar Khan’s rule. 1783 — Outbreak of Syrym Datuly’s uprising. 1858 — Birth of the poet Shakarim Kudaiberdiuly. 1919 — Establishment of Kazrevkom."
+    }
+  },
+  {
+    "id": "practice-history-7-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло раньше остальных событий?\n1. Устав о сибирских киргизах и реформа в Среднем жузе\n2. Рождение будущего лидера Алаш Алихана Букейхана\n3. Сражение Жангира с джунгарами у Орбулака\n4. Декрет об образовании автономии со столицей в Оренбурге",
+      "kk": "Қай оқиға басқаларынан бұрын болды?\n1. Сібір қырғыздары туралы жарғы және Орта жүздегі реформа\n2. Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\n3. Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n4. Астанасы Орынбор болған автономияны құру туралы декрет",
+      "en": "Which event came first?\n1. Siberian Kirghiz charter and reform in the Middle Zhuz\n2. Birth of future Alash leader Alikhan Bokeikhan\n3. Zhangir’s battle against the Dzungars at Orbulak\n4. Decree establishing the autonomous republic centred in Orenburg"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1643 — Сражение Жангира с джунгарами у Орбулака. 1822 — Устав о сибирских киргизах и реформа в Среднем жузе. 1866 — Рождение будущего лидера Алаш Алихана Букейхана. 1920 — Декрет об образовании автономии со столицей в Оренбурге.",
+      "kk": "1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы. 1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа. 1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі. 1920 — Астанасы Орынбор болған автономияны құру туралы декрет.",
+      "en": "1643 — Zhangir’s battle against the Dzungars at Orbulak. 1822 — Siberian Kirghiz charter and reform in the Middle Zhuz. 1866 — Birth of future Alash leader Alikhan Bokeikhan. 1920 — Decree establishing the autonomous republic centred in Orenburg."
+    }
+  },
+  {
+    "id": "practice-history-7-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло раньше остальных событий?\n1. Расшифровка древнетюркского письма Вильгельмом Томсеном\n2. Перенос республиканской столицы из Оренбурга в Кызылорду\n3. Оренбургский устав и реформа в Младшем жузе\n4. Вступление Тауке на ханский престол",
+      "kk": "Қай оқиға басқаларынан бұрын болды?\n1. Вильгельм Томсеннің көне түркі жазуын оқуы\n2. Республика астанасының Орынбордан Қызылордаға көшуі\n3. Орынбор жарғысы және Кіші жүздегі реформа\n4. Тәукенің хан тағына отыруы",
+      "en": "Which event came first?\n1. Vilhelm Thomsen’s decipherment of the Old Turkic script\n2. Transfer of the capital from Orenburg to Kyzylorda\n3. Orenburg charter and reform in the Junior Zhuz\n4. Accession of Tauke Khan"
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1680 — Вступление Тауке на ханский престол. 1824 — Оренбургский устав и реформа в Младшем жузе. 1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном. 1925 — Перенос республиканской столицы из Оренбурга в Кызылорду.",
+      "kk": "1680 — Тәукенің хан тағына отыруы. 1824 — Орынбор жарғысы және Кіші жүздегі реформа. 1893 — Вильгельм Томсеннің көне түркі жазуын оқуы. 1925 — Республика астанасының Орынбордан Қызылордаға көшуі.",
+      "en": "1680 — Accession of Tauke Khan. 1824 — Orenburg charter and reform in the Junior Zhuz. 1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script. 1925 — Transfer of the capital from Orenburg to Kyzylorda."
+    }
+  },
+  {
+    "id": "practice-history-7-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло раньше остальных событий?\n1. Открытие казахского национального театра в Кызылорде\n2. Начало бедствия «Ақтабан шұбырынды»\n3. Выход первого номера газеты «Қазақ»\n4. Рождение исследователя Шокана Уалиханова",
+      "kk": "Қай оқиға басқаларынан бұрын болды?\n1. Қызылордада қазақ ұлттық театрының ашылуы\n2. «Ақтабан шұбырынды» апатының басталуы\n3. «Қазақ» газетінің алғашқы санының шығуы\n4. Зерттеуші Шоқан Уәлихановтың дүниеге келуі",
+      "en": "Which event came first?\n1. Opening of the Kazakh national theatre in Kyzylorda\n2. Onset of the Great Disaster\n3. First issue of the newspaper Qazaq\n4. Birth of the scholar Shokan Ualikhanov"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1723 — Начало бедствия «Ақтабан шұбырынды». 1835 — Рождение исследователя Шокана Уалиханова. 1913 — Выход первого номера газеты «Қазақ». 1926 — Открытие казахского национального театра в Кызылорде.",
+      "kk": "1723 — «Ақтабан шұбырынды» апатының басталуы. 1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі. 1913 — «Қазақ» газетінің алғашқы санының шығуы. 1926 — Қызылордада қазақ ұлттық театрының ашылуы.",
+      "en": "1723 — Onset of the Great Disaster. 1835 — Birth of the scholar Shokan Ualikhanov. 1913 — First issue of the newspaper Qazaq. 1926 — Opening of the Kazakh national theatre in Kyzylorda."
+    }
+  }
+]

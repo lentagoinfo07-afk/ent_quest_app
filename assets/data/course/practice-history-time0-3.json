@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time0-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "1837 — Начало восстания под руководством Кенесары\nЛет до события: 409. Какое событие пропущено?",
+      "kk": "1837 — Кенесары бастаған көтерілістің басталуы\nОқиғаға дейінгі жыл саны: 409. Қай оқиға түсіп қалған?",
+      "en": "1837 — Start of the revolt led by Kenesary\nYears before the event: 409. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Вступление Тауке на ханский престол",
+        "kk": "Тәукенің хан тағына отыруы",
+        "en": "Accession of Tauke Khan"
+      },
+      {
+        "ru": "Начало ханствования Хакназара",
+        "kk": "Хақназар хан билігінің басталуы",
+        "en": "Beginning of Haqnazar Khan’s rule"
+      },
+      {
+        "ru": "Сражение Жангира с джунгарами у Орбулака",
+        "kk": "Жәңгірдің Орбұлақта жоңғарлармен шайқасы",
+        "en": "Zhangir’s battle against the Dzungars at Orbulak"
+      },
+      {
+        "ru": "Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке",
+        "kk": "Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы",
+        "en": "Start of Abulkhair’s rule in eastern Dasht-i Qipchaq"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1428 — Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n1837 — Начало восстания под руководством Кенесары",
+      "kk": "1428 — Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n1837 — Кенесары бастаған көтерілістің басталуы",
+      "en": "1428 — Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n1837 — Start of the revolt led by Kenesary"
+    }
+  },
+  {
+    "id": "practice-history-time0-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "1841 — Рождение педагога Ибрая Алтынсарина\nЛет до события: 303. Какое событие пропущено?",
+      "kk": "1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі\nОқиғаға дейінгі жыл саны: 303. Қай оқиға түсіп қалған?",
+      "en": "1841 — Birth of the educator Ybyrai Altynsarin\nYears before the event: 303. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало бедствия «Ақтабан шұбырынды»",
+        "kk": "«Ақтабан шұбырынды» апатының басталуы",
+        "en": "Onset of the Great Disaster"
+      },
+      {
+        "ru": "Сражение Жангира с джунгарами у Орбулака",
+        "kk": "Жәңгірдің Орбұлақта жоңғарлармен шайқасы",
+        "en": "Zhangir’s battle against the Dzungars at Orbulak"
+      },
+      {
+        "ru": "Вступление Тауке на ханский престол",
+        "kk": "Тәукенің хан тағына отыруы",
+        "en": "Accession of Tauke Khan"
+      },
+      {
+        "ru": "Начало ханствования Хакназара",
+        "kk": "Хақназар хан билігінің басталуы",
+        "en": "Beginning of Haqnazar Khan’s rule"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1538 — Начало ханствования Хакназара\n1841 — Рождение педагога Ибрая Алтынсарина",
+      "kk": "1538 — Хақназар хан билігінің басталуы\n1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі",
+      "en": "1538 — Beginning of Haqnazar Khan’s rule\n1841 — Birth of the educator Ybyrai Altynsarin"
+    }
+  },
+  {
+    "id": "practice-history-time0-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "1858 — Рождение поэта Шакарима Кудайбердыулы\nЛет до события: 215. Какое событие пропущено?",
+      "kk": "1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі\nОқиғаға дейінгі жыл саны: 215. Қай оқиға түсіп қалған?",
+      "en": "1858 — Birth of the poet Shakarim Kudaiberdiuly\nYears before the event: 215. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало бедствия «Ақтабан шұбырынды»",
+        "kk": "«Ақтабан шұбырынды» апатының басталуы",
+        "en": "Onset of the Great Disaster"
+      },
+      {
+        "ru": "Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке",
+        "kk": "Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы",
+        "en": "Start of Abulkhair’s rule in eastern Dasht-i Qipchaq"
+      },
+      {
+        "ru": "Вступление Тауке на ханский престол",
+        "kk": "Тәукенің хан тағына отыруы",
+        "en": "Accession of Tauke Khan"
+      },
+      {
+        "ru": "Сражение Жангира с джунгарами у Орбулака",
+        "kk": "Жәңгірдің Орбұлақта жоңғарлармен шайқасы",
+        "en": "Zhangir’s battle against the Dzungars at Orbulak"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1643 — Сражение Жангира с джунгарами у Орбулака\n1858 — Рождение поэта Шакарима Кудайбердыулы",
+      "kk": "1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n1858 — Ақын Шәкәрім Құдайбердіұлының дүниеге келуі",
+      "en": "1643 — Zhangir’s battle against the Dzungars at Orbulak\n1858 — Birth of the poet Shakarim Kudaiberdiuly"
+    }
+  },
+  {
+    "id": "practice-history-time0-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "1866 — Рождение будущего лидера Алаш Алихана Букейхана\nЛет до события: 186. Какое событие пропущено?",
+      "kk": "1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі\nОқиғаға дейінгі жыл саны: 186. Қай оқиға түсіп қалған?",
+      "en": "1866 — Birth of future Alash leader Alikhan Bokeikhan\nYears before the event: 186. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке",
+        "kk": "Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы",
+        "en": "Start of Abulkhair’s rule in eastern Dasht-i Qipchaq"
+      },
+      {
+        "ru": "Начало ханствования Хакназара",
+        "kk": "Хақназар хан билігінің басталуы",
+        "en": "Beginning of Haqnazar Khan’s rule"
+      },
+      {
+        "ru": "Начало бедствия «Ақтабан шұбырынды»",
+        "kk": "«Ақтабан шұбырынды» апатының басталуы",
+        "en": "Onset of the Great Disaster"
+      },
+      {
+        "ru": "Вступление Тауке на ханский престол",
+        "kk": "Тәукенің хан тағына отыруы",
+        "en": "Accession of Tauke Khan"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1680 — Вступление Тауке на ханский престол\n1866 — Рождение будущего лидера Алаш Алихана Букейхана",
+      "kk": "1680 — Тәукенің хан тағына отыруы\n1866 — Болашақ Алаш жетекшісі Әлихан Бөкейханның дүниеге келуі",
+      "en": "1680 — Accession of Tauke Khan\n1866 — Birth of future Alash leader Alikhan Bokeikhan"
+    }
+  },
+  {
+    "id": "practice-history-time0-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном\nЛет до события: 170. Какое событие пропущено?",
+      "kk": "1893 — Вильгельм Томсеннің көне түркі жазуын оқуы\nОқиғаға дейінгі жыл саны: 170. Қай оқиға түсіп қалған?",
+      "en": "1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script\nYears before the event: 170. Which event is missing?"
+    },
+    "options": [
+      {
+        "ru": "Начало ханствования Хакназара",
+        "kk": "Хақназар хан билігінің басталуы",
+        "en": "Beginning of Haqnazar Khan’s rule"
+      },
+      {
+        "ru": "Сражение Жангира с джунгарами у Орбулака",
+        "kk": "Жәңгірдің Орбұлақта жоңғарлармен шайқасы",
+        "en": "Zhangir’s battle against the Dzungars at Orbulak"
+      },
+      {
+        "ru": "Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке",
+        "kk": "Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы",
+        "en": "Start of Abulkhair’s rule in eastern Dasht-i Qipchaq"
+      },
+      {
+        "ru": "Начало бедствия «Ақтабан шұбырынды»",
+        "kk": "«Ақтабан шұбырынды» апатының басталуы",
+        "en": "Onset of the Great Disaster"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1723 — Начало бедствия «Ақтабан шұбырынды»\n1893 — Расшифровка древнетюркского письма Вильгельмом Томсеном",
+      "kk": "1723 — «Ақтабан шұбырынды» апатының басталуы\n1893 — Вильгельм Томсеннің көне түркі жазуын оқуы",
+      "en": "1723 — Onset of the Great Disaster\n1893 — Vilhelm Thomsen’s decipherment of the Old Turkic script"
+    }
+  }
+]

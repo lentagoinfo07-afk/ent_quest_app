@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-5-7-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». Что команда хочет изменить по сравнению с прошлым сезоном?",
+      "kk": "«Шахмат турнирі». Топ өткен маусыммен салыстырғанда нені жаңартқысы келеді?",
+      "en": "«Chess tournament». What does the team plan to try instead of last season’s approach?"
+    },
+    "options": [
+      {
+        "ru": "персональные талоны с номером",
+        "kk": "нөмірі бар жеке талондар",
+        "en": "individual numbered slips"
+      },
+      {
+        "ru": "план зала у входа",
+        "kk": "кіреберістегі зал сызбасы",
+        "en": "a floor plan at the entrance"
+      },
+      {
+        "ru": "цветные метки на столах",
+        "kk": "үстелдегі түрлі түсті белгілер",
+        "en": "colour markers on tables"
+      },
+      {
+        "ru": "список в коридоре",
+        "kk": "дәліздегі тізім",
+        "en": "a list in the corridor"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Проблема описана в начале. Игроки путали номера столов перед началом тура. Прежний способ — список в коридоре. На смену ему предложен новый — персональные талоны с номером.",
+      "kk": "Мәселе басында айтылған. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Бұрынғы амал — дәліздегі тізім. Жаңа ұсыныс — нөмірі бар жеке талондар.",
+      "en": "The notice starts with the issue. Players mixed up table numbers before each round. The previous approach was a list in the corridor. Its proposed replacement is individual numbered slips."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир · Объявление",
+        "kk": "Шахмат турнирі · Хабарландыру",
+        "en": "Chess tournament · Notice"
+      },
+      "body": {
+        "ru": "Игроки путали номера столов перед началом тура. Поэтому команда «Шахматный турнир» приглашает помощников. В субботу в 12:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (список в коридоре). Теперь проверяется новая идея — персональные талоны с номером. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Сол себепті «Шахмат турнирі» тобы көмекшілерді шақырады. Сенбі күні сағат 12:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (дәліздегі тізім). Енді жаңа ұсыныс сыналады. Ол — нөмірі бар жеке талондар. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Players mixed up table numbers before each round. That is why the team behind “Chess tournament” is inviting volunteers. On Saturday at 12:00 the coordinator will demonstrate the new approach. Last season the team used a list in the corridor. The new proposal is individual numbered slips. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-7-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». Какое действие прямо запрещено?",
+      "kk": "«Шахмат турнирі». Қай әрекетке тікелей тыйым салынған?",
+      "en": "«Chess tournament». What is explicitly forbidden?"
+    },
+    "options": [
+      {
+        "ru": "Прийти без записи",
+        "kk": "Тіркелмей келу",
+        "en": "Attending without registration"
+      },
+      {
+        "ru": "Снимать лица",
+        "kk": "Адамдардың жүзін түсіру",
+        "en": "Photographing faces"
+      },
+      {
+        "ru": "Пройти инструктаж",
+        "kk": "Кіріспе сабақтан өту",
+        "en": "Taking the briefing"
+      },
+      {
+        "ru": "Оставлять отзыв",
+        "kk": "Пікір қалдыру",
+        "en": "Giving feedback"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+      "kk": "Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+      "en": "Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир · Объявление",
+        "kk": "Шахмат турнирі · Хабарландыру",
+        "en": "Chess tournament · Notice"
+      },
+      "body": {
+        "ru": "Игроки путали номера столов перед началом тура. Поэтому команда «Шахматный турнир» приглашает помощников. В субботу в 12:00 координатор покажет, как работает новый способ. В прошлом сезоне применялся другой подход (список в коридоре). Теперь проверяется новая идея — персональные талоны с номером. Желающие могут присутствовать без регистрации, однако заполнять лист наблюдений смогут лишь те, кто прошёл вводный инструктаж. Фотографировать лица участников запрещено. После встречи можно оставить анонимный отзыв в коробке у выхода.",
+        "kk": "Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Сол себепті «Шахмат турнирі» тобы көмекшілерді шақырады. Сенбі күні сағат 12:00-де үйлестіруші жаңа тәсілдің қалай жұмыс істейтінін көрсетеді. Бұған дейін басқа амал қолданылды (дәліздегі тізім). Енді жаңа ұсыныс сыналады. Ол — нөмірі бар жеке талондар. Кездесуге алдын ала тіркелмей келуге болады. Алайда бақылау парағын тек кіріспе сабақтан өткен адам толтыра алады. Қатысушылардың жүзін суретке түсіруге тыйым салынады. Кездесу соңында шығаберістегі жәшікке аты-жөніңізді жазбай пікір қалдыра аласыз.",
+        "en": "Players mixed up table numbers before each round. That is why the team behind “Chess tournament” is inviting volunteers. On Saturday at 12:00 the coordinator will demonstrate the new approach. Last season the team used a list in the corridor. The new proposal is individual numbered slips. Anyone can attend without registering, but only people who complete the introductory briefing may fill in an observation sheet. Do not photograph participants’ faces. At the end you can leave anonymous feedback in the box by the exit."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-7-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». Что именно отмечали в журнале?",
+      "kk": "«Шахмат турнирі». Журналда нақты нені белгіледі?",
+      "en": "«Chess tournament». What did the team record?"
+    },
+    "options": [
+      {
+        "ru": "ошибки возврата инструмента",
+        "kk": "құралды қайтару қателері",
+        "en": "misplaced tools"
+      },
+      {
+        "ru": "повторные поливы",
+        "kk": "қайта суару",
+        "en": "duplicate watering rounds"
+      },
+      {
+        "ru": "ошибки рассадки",
+        "kk": "орынға қате отыру",
+        "en": "seating errors"
+      },
+      {
+        "ru": "расхождения в терминах",
+        "kk": "терминдердегі алшақтық",
+        "en": "terminology inconsistencies"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Для этого выделили строку «ошибки рассадки».",
+      "kk": "Оған «орынға қате отыру» деген жол бөлінді.",
+      "en": "The dedicated line was for “seating errors”."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир · Записи группы",
+        "kk": "Шахмат турнирі · Топ жазбалары",
+        "en": "Chess tournament · Team log"
+      },
+      "body": {
+        "ru": "Группа «Шахматный турнир» решила проверить впечатления с помощью журнала. Игроки путали номера столов перед началом тура. В журнале была отдельная строка «ошибки рассадки». Сначала действовал прежний способ (список в коридоре). В ста наблюдениях отметку в этой строке поставили 41 раз. Затем появился новый вариант (персональные талоны с номером). На следующую сотню наблюдений пришлось 10 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. В полуфинале в зале осталось вдвое меньше столов. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Шахмат турнирі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Журналда «орынға қате отыру» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (дәліздегі тізім). Алғашқы жүз бақылаудың ішінде осы жолға 41 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (нөмірі бар жеке талондар). Келесі жүз бақылауда 10 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жартылай финалда залдағы үстел саны екі есе азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Chess tournament” team checked its impressions against a log. Players mixed up table numbers before each round. The log had a separate line for “seating errors”. The first method was a list in the corridor. In a hundred observations that line was marked 41 times. The team then introduced individual numbered slips. In the next hundred observations there were 10 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The number of tables halved in the semi-final. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-7-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». Сколько отметок было после изменения?",
+      "kk": "«Шахмат турнирі». Өзгерістен кейін неше белгі болды?",
+      "en": "«Chess tournament». How many marks followed the change?"
+    },
+    "options": [
+      {
+        "ru": "51",
+        "kk": "51",
+        "en": "51"
+      },
+      {
+        "ru": "100",
+        "kk": "100",
+        "en": "100"
+      },
+      {
+        "ru": "10",
+        "kk": "10",
+        "en": "10"
+      },
+      {
+        "ru": "41",
+        "kk": "41",
+        "en": "41"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Вторая сотня дала 10 отметок, первая — 41.",
+      "kk": "Екінші жүздікте 10, алғашқы жүздікте 41 белгі болды.",
+      "en": "The second hundred yielded 10 marks compared with 41 in the first."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир · Записи группы",
+        "kk": "Шахмат турнирі · Топ жазбалары",
+        "en": "Chess tournament · Team log"
+      },
+      "body": {
+        "ru": "Группа «Шахматный турнир» решила проверить впечатления с помощью журнала. Игроки путали номера столов перед началом тура. В журнале была отдельная строка «ошибки рассадки». Сначала действовал прежний способ (список в коридоре). В ста наблюдениях отметку в этой строке поставили 41 раз. Затем появился новый вариант (персональные талоны с номером). На следующую сотню наблюдений пришлось 10 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. В полуфинале в зале осталось вдвое меньше столов. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Шахмат турнирі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Журналда «орынға қате отыру» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (дәліздегі тізім). Алғашқы жүз бақылаудың ішінде осы жолға 41 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (нөмірі бар жеке талондар). Келесі жүз бақылауда 10 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жартылай финалда залдағы үстел саны екі есе азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Chess tournament” team checked its impressions against a log. Players mixed up table numbers before each round. The log had a separate line for “seating errors”. The first method was a list in the corridor. In a hundred observations that line was marked 41 times. The team then introduced individual numbered slips. In the next hundred observations there were 10 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The number of tables halved in the semi-final. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-5-7-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». Что помешало доказать причину изменения?",
+      "kk": "«Шахмат турнирі». Өзгерістің себебін дәлелдеуге не кедергі болды?",
+      "en": "«Chess tournament». What prevented a causal conclusion?"
+    },
+    "options": [
+      {
+        "ru": "контроль преподавателя",
+        "kk": "мұғалім бақылауы",
+        "en": "teacher supervision"
+      },
+      {
+        "ru": "число смен",
+        "kk": "ауысым саны",
+        "en": "number of shifts"
+      },
+      {
+        "ru": "количество столов",
+        "kk": "үстел саны",
+        "en": "number of tables"
+      },
+      {
+        "ru": "число редакторов",
+        "kk": "редакторлар саны",
+        "en": "number of editors"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "В полуфинале в зале осталось вдвое меньше столов.",
+      "kk": "Жартылай финалда залдағы үстел саны екі есе азайды.",
+      "en": "The number of tables halved in the semi-final."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир · Записи группы",
+        "kk": "Шахмат турнирі · Топ жазбалары",
+        "en": "Chess tournament · Team log"
+      },
+      "body": {
+        "ru": "Группа «Шахматный турнир» решила проверить впечатления с помощью журнала. Игроки путали номера столов перед началом тура. В журнале была отдельная строка «ошибки рассадки». Сначала действовал прежний способ (список в коридоре). В ста наблюдениях отметку в этой строке поставили 41 раз. Затем появился новый вариант (персональные талоны с номером). На следующую сотню наблюдений пришлось 10 отметок. Один из участников предложил убрать записи первого дня, потому что тогда все ещё привыкали к правилам. Редактор возразил, что такое исключение следовало обсудить заранее. В итоге таблицу оставили без изменений. В подписи редактор попросил привести оба результата и указать размер каждой выборки. От громкого заголовка о доказанной пользе отказались. В полуфинале в зале осталось вдвое меньше столов. Отделить влияние этого обстоятельства по имеющимся записям оказалось невозможно. Для проверки решили повторить наблюдения.",
+        "kk": "«Шахмат турнирі» тобы өз әсерін журналдағы деректермен тексеруді ұйғарды. Ойыншылар тур басталарда үстел нөмірлерін шатастыратын. Журналда «орынға қате отыру» деген жеке жол болды. Әуелі бұрынғы әдіс қолданылды (дәліздегі тізім). Алғашқы жүз бақылаудың ішінде осы жолға 41 рет белгі қойылды. Кейін жаңа нұсқа енгізілді (нөмірі бар жеке талондар). Келесі жүз бақылауда 10 белгі тіркелді. Топ мүшелерінің бірі алғашқы күннің жазбаларын алып тастауды ұсынды, себебі ол кезде жұрт ережеге енді үйреніп жатқан еді. Редактор мұндай шешімді алдын ала талқылау керек екенін айтты. Ақырында кесте өзгеріссіз қалды. Кесте астына екі нәтижені де жазып, әр кезеңде қанша бақылау жүргізілгенін көрсетуді сұрады. Пайдасы толық дәлелденді деген тақырыптан бас тартты. Жартылай финалда залдағы үстел саны екі есе азайды. Қолдағы жазбалардан бұл жағдайдың жеке әсерін ажырату мүмкін болмады. Сондықтан топ бақылауды тағы бір рет қайталауға келісті.",
+        "en": "The “Chess tournament” team checked its impressions against a log. Players mixed up table numbers before each round. The log had a separate line for “seating errors”. The first method was a list in the corridor. In a hundred observations that line was marked 41 times. The team then introduced individual numbered slips. In the next hundred observations there were 10 marks. A volunteer wanted to drop the first day because people were still learning the rules. The editor argued that exclusions should have been agreed in advance. They kept the table unchanged. The caption had to include both results and the size of each sample. They rejected a headline claiming proven benefits. The number of tables halved in the semi-final. The records could not separate the effect of this circumstance. The team decided to repeat the observations."
+      }
+    }
+  }
+]

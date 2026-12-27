@@ -1,0 +1,247 @@
+[
+  {
+    "id": "practice-reading-12-7-q1",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Шахматный турнир · малый зал». Чьи слова приведены под снимком?",
+      "kk": "«Хат · Шахмат турнирі · кіші зал». Сурет астында кімнің сөзі берілген?",
+      "en": "«Letter · Chess tournament · small hall». Whose words appear below the picture?"
+    },
+    "options": [
+      {
+        "ru": "Амина",
+        "kk": "Әмина",
+        "en": "Amina"
+      },
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "В письме назван гость — Дана.",
+      "kk": "Хатта қонақтың есімі аталған — Дана.",
+      "en": "The letter credits guest Dana."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Шахматный турнир · малый зал",
+        "kk": "Хат · Шахмат турнирі · кіші зал",
+        "en": "Letter · Chess tournament · small hall"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Шахматный турнир». В подписи к снимку перепутаны роли. Автор фотографии — Амина. На переднем плане стоит Айша, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Дана. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Шахмат турнирі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Әмина. Алдыңғы қатарда Айша тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Дана есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Chess tournament”. The caption mixes up several roles. The photographer is Amina. The person in the foreground is Aisha, with a timetable on the board behind them. The words below the photograph are those of our guest Dana. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-7-q2",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Письмо · Шахматный турнир · малый зал». Кого указать как фотографа?",
+      "kk": "«Хат · Шахмат турнирі · кіші зал». Фотограф ретінде кімді көрсету керек?",
+      "en": "«Letter · Chess tournament · small hall». Who should receive photo credit?"
+    },
+    "options": [
+      {
+        "ru": "Дана",
+        "kk": "Дана",
+        "en": "Dana"
+      },
+      {
+        "ru": "Амина",
+        "kk": "Әмина",
+        "en": "Amina"
+      },
+      {
+        "ru": "Айша",
+        "kk": "Айша",
+        "en": "Aisha"
+      },
+      {
+        "ru": "Дамир",
+        "kk": "Дамир",
+        "en": "Damir"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Автор кадра — Амина.",
+      "kk": "Сурет авторы — Әмина.",
+      "en": "The picture was taken by Amina."
+    },
+    "context": {
+      "title": {
+        "ru": "Письмо · Шахматный турнир · малый зал",
+        "kk": "Хат · Шахмат турнирі · кіші зал",
+        "en": "Letter · Chess tournament · small hall"
+      },
+      "body": {
+        "ru": "Редакция, спасибо за заметку о проекте «Шахматный турнир». В подписи к снимку перепутаны роли. Автор фотографии — Амина. На переднем плане стоит Айша, дальше видна доска с расписанием. Слова под снимком принадлежат нашему гостю по имени Дана. Просим сохранить цитату, но исправить подпись до выхода бумажного номера. В электронном выпуске уже внесли исправление. Снимок тоже оставьте: другого общего кадра у нас нет.",
+        "kk": "Құрметті редакция, «Шахмат турнирі» жобасы туралы мақалаға рақмет. Суреттің астында адамдардың атқарған қызметі шатасып кеткен. Сурет авторы — Әмина. Алдыңғы қатарда Айша тұр, оның артында кесте ілінген тақта көрінеді. Сурет астындағы сөзді Дана есімді қонағымыз айтқан. Дәйексөзді сақтап, қағаз нұсқасы шыққанға дейін суреттің түсіндірмесін түзетуді сұраймыз. Электронды нұсқаға түзету енгізілді. Суретті де қалдырыңыздар, өйткені қолымызда топ түгел түскен басқа бірде-бір сурет жоқ.",
+        "en": "Dear editors, thank you for covering “Chess tournament”. The caption mixes up several roles. The photographer is Amina. The person in the foreground is Aisha, with a timetable on the board behind them. The words below the photograph are those of our guest Dana. Please keep the quote but correct the caption before the print edition goes out. The online edition is already correct. Keep the picture too, as we have no other group photograph."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-7-q3",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». Какой фрагмент теперь звучит первым?",
+      "kk": "«Шахмат турнирі». Енді қай үзінді бірінші естіледі?",
+      "en": "«Chess tournament». Which clip now plays first?"
+    },
+    "options": [
+      {
+        "ru": "Первое решение",
+        "kk": "Алғашқы шешім",
+        "en": "First solution"
+      },
+      {
+        "ru": "Второе решение",
+        "kk": "Екінші шешім",
+        "en": "Second solution"
+      },
+      {
+        "ru": "Проблема",
+        "kk": "Мәселе",
+        "en": "Problem"
+      },
+      {
+        "ru": "Изменение условий",
+        "kk": "Жағдайдың өзгеруі",
+        "en": "Change in conditions"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первоначальный выбор «Проблема» заменили на «Второе решение».",
+      "kk": "Алғашқы «Мәселе» жазбасын «Екінші шешім» алмастырды.",
+      "en": "The initial choice “Problem” was replaced by “Second solution”."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир",
+        "kk": "Шахмат турнирі",
+        "en": "Chess tournament"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Проблема».\nПроблема — Игроки путали номера столов перед началом тура.\nПервое решение — список в коридоре\nВторое решение — персональные талоны с номером\nИзменение условий — В полуфинале в зале осталось вдвое меньше столов.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Мәселе» берілетін.\nМәселе — Ойыншылар тур басталарда үстел нөмірлерін шатастыратын.\nАлғашқы шешім — дәліздегі тізім\nЕкінші шешім — нөмірі бар жеке талондар\nЖағдайдың өзгеруі — Жартылай финалда залдағы үстел саны екі есе азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “Problem” came first.\nProblem — Players mixed up table numbers before each round.\nFirst solution — a list in the corridor\nSecond solution — individual numbered slips\nChange in conditions — The number of tables halved in the semi-final.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-7-q4",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». Какой фрагмент относится к записи «Первое решение»?",
+      "kk": "«Шахмат турнирі». «Алғашқы шешім» жазбасына қай үзінді сәйкес келеді?",
+      "en": "«Chess tournament». Which detail belongs to “First solution”?"
+    },
+    "options": [
+      {
+        "ru": "персональные талоны с номером",
+        "kk": "нөмірі бар жеке талондар",
+        "en": "individual numbered slips"
+      },
+      {
+        "ru": "список в коридоре",
+        "kk": "дәліздегі тізім",
+        "en": "a list in the corridor"
+      },
+      {
+        "ru": "Игроки путали номера столов перед началом тура.",
+        "kk": "Ойыншылар тур басталарда үстел нөмірлерін шатастыратын.",
+        "en": "Players mixed up table numbers before each round."
+      },
+      {
+        "ru": "В полуфинале в зале осталось вдвое меньше столов.",
+        "kk": "Жартылай финалда залдағы үстел саны екі есе азайды.",
+        "en": "The number of tables halved in the semi-final."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Первое решение — список в коридоре",
+      "kk": "Алғашқы шешім — дәліздегі тізім",
+      "en": "First solution — a list in the corridor"
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир",
+        "kk": "Шахмат турнирі",
+        "en": "Chess tournament"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Проблема».\nПроблема — Игроки путали номера столов перед началом тура.\nПервое решение — список в коридоре\nВторое решение — персональные талоны с номером\nИзменение условий — В полуфинале в зале осталось вдвое меньше столов.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Мәселе» берілетін.\nМәселе — Ойыншылар тур басталарда үстел нөмірлерін шатастыратын.\nАлғашқы шешім — дәліздегі тізім\nЕкінші шешім — нөмірі бар жеке талондар\nЖағдайдың өзгеруі — Жартылай финалда залдағы үстел саны екі есе азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “Problem” came first.\nProblem — Players mixed up table numbers before each round.\nFirst solution — a list in the corridor\nSecond solution — individual numbered slips\nChange in conditions — The number of tables halved in the semi-final.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  },
+  {
+    "id": "practice-reading-12-7-q5",
+    "subject": "reading",
+    "prompt": {
+      "ru": "«Шахматный турнир». Для чего в тексте использован цвет?",
+      "kk": "«Шахмат турнирі». Мәтінде түс не үшін қолданылған?",
+      "en": "«Chess tournament». What does colour indicate in this edition?"
+    },
+    "options": [
+      {
+        "ru": "Важность записи",
+        "kk": "Жазба маңызын",
+        "en": "Importance"
+      },
+      {
+        "ru": "Читатели попросили разъяснить слова",
+        "kk": "Оқырмандар сөздерді түсіндіруді сұрады",
+        "en": "Readers asked for clarification"
+      },
+      {
+        "ru": "Хронологию событий",
+        "kk": "Оқиғалар ретін",
+        "en": "Chronology"
+      },
+      {
+        "ru": "Сомнение в точности",
+        "kk": "Дәлдігіне күмәнді",
+        "en": "Doubt about accuracy"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Редактор выделил слова по просьбе аудитории.",
+      "kk": "Редактор оқырман өтініші бойынша сөздерді белгіледі.",
+      "en": "Readers wanted the marked words explained."
+    },
+    "context": {
+      "title": {
+        "ru": "Шахматный турнир",
+        "kk": "Шахмат турнирі",
+        "en": "Chess tournament"
+      },
+      "body": {
+        "ru": "В школьной студии готовят аудиогид. Ведущий записал четыре фрагмента. Две дорожки случайно получили одинаковый номер. Звукорежиссёр восстановил подписи по рукописи. По просьбе слушателей выпуск откроет запись «Второе решение». Раньше первой шла запись «Проблема».\nПроблема — Игроки путали номера столов перед началом тура.\nПервое решение — список в коридоре\nВторое решение — персональные талоны с номером\nИзменение условий — В полуфинале в зале осталось вдвое меньше столов.\nРедактор сохранил исходные формулировки. Отдельный цвет получили слова, которые читатели просили пояснить. Цвет не означает, что запись важнее остальных. Полный список доступен в приложении. Прежде чем делать вывод, автор советует прочитать все четыре записи вместе.",
+        "kk": "Мектеп студиясында аудиогид әзірленіп жатыр. Жүргізуші төрт үзінді жазып алды. Екі үзіндіге байқаусызда бірдей нөмір берілген. Дыбыс режиссері қолжазбаға қарап атауларын қалпына келтірді. Тыңдаушылардың өтінішімен хабарды «Екінші шешім» жазбасы ашады. Бұрын алдымен «Мәселе» берілетін.\nМәселе — Ойыншылар тур басталарда үстел нөмірлерін шатастыратын.\nАлғашқы шешім — дәліздегі тізім\nЕкінші шешім — нөмірі бар жеке талондар\nЖағдайдың өзгеруі — Жартылай финалда залдағы үстел саны екі есе азайды.\nРедактор бастапқы сөздерді сақтады. Оқырман түсіндіруді сұраған сөздер басқа түспен берілді. Түс сол жазбаның өзгелерден маңызды екенін білдірмейді. Толық тізімді қосымшадан табуға болады. Автор қорытынды жасамас бұрын төрт жазбаны бірге оқып, олардың мазмұнын өзара салыстыруға кеңес береді.",
+        "en": "A school studio is making an audio guide. The presenter recorded four clips. Two files accidentally received the same number. The sound engineer restored their labels from the script. At listeners’ request “Second solution” will open the programme. Originally “Problem” came first.\nProblem — Players mixed up table numbers before each round.\nFirst solution — a list in the corridor\nSecond solution — individual numbered slips\nChange in conditions — The number of tables halved in the semi-final.\nThe editor retained the original wording. Colour marks words that readers wanted explained. It does not rank entries by importance. The full list is in the appendix. Before drawing a conclusion the author recommends reading all four entries together."
+      }
+    }
+  }
+]

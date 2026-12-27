@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source0-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке\nК какой позиции относится описание?\nГруппа обследовала местность и нанесла памятник на карту.",
+      "kk": "Сарыарқа экспедициясы\nСипаттама қай атауға сәйкес келеді?\nТоп жер бетін қарап, ескерткішті картаға түсірді.",
+      "en": "Saryarka expedition\nWhich entry fits the description?\nThe team mapped the site."
+    },
+    "options": [
+      {
+        "ru": "Разведка",
+        "kk": "Барлау",
+        "en": "Survey"
+      },
+      {
+        "ru": "Публикация",
+        "kk": "Жариялау",
+        "en": "Publication"
+      },
+      {
+        "ru": "Сопоставление",
+        "kk": "Салыстыру",
+        "en": "Comparison"
+      },
+      {
+        "ru": "Раскопки",
+        "kk": "Қазба",
+        "en": "Excavation"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Разведка — Группа обследовала местность и нанесла памятник на карту.",
+      "kk": "Барлау — Топ жер бетін қарап, ескерткішті картаға түсірді.",
+      "en": "Survey — The team mapped the site."
+    }
+  },
+  {
+    "id": "practice-history-source0-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке\nК какой позиции относится описание?\nСлои раскрыли, находки сняли на месте.",
+      "kk": "Сарыарқа экспедициясы\nСипаттама қай атауға сәйкес келеді?\nҚабаттарды ашып, заттарды орнында суретке түсірді.",
+      "en": "Saryarka expedition\nWhich entry fits the description?\nLayers were exposed and photographed."
+    },
+    "options": [
+      {
+        "ru": "Раскопки",
+        "kk": "Қазба",
+        "en": "Excavation"
+      },
+      {
+        "ru": "Разведка",
+        "kk": "Барлау",
+        "en": "Survey"
+      },
+      {
+        "ru": "Публикация",
+        "kk": "Жариялау",
+        "en": "Publication"
+      },
+      {
+        "ru": "Сопоставление",
+        "kk": "Салыстыру",
+        "en": "Comparison"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Раскопки — Слои раскрыли, находки сняли на месте.",
+      "kk": "Қазба — Қабаттарды ашып, заттарды орнында суретке түсірді.",
+      "en": "Excavation — Layers were exposed and photographed."
+    }
+  },
+  {
+    "id": "practice-history-source0-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке\nК какой позиции относится описание?\nУзор сосуда сопоставили с бегазы-дандыбаевскими образцами.",
+      "kk": "Сарыарқа экспедициясы\nСипаттама қай атауға сәйкес келеді?\nЫдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.",
+      "en": "Saryarka expedition\nWhich entry fits the description?\nPatterns were compared with Begazy-Dandybai examples."
+    },
+    "options": [
+      {
+        "ru": "Сопоставление",
+        "kk": "Салыстыру",
+        "en": "Comparison"
+      },
+      {
+        "ru": "Раскопки",
+        "kk": "Қазба",
+        "en": "Excavation"
+      },
+      {
+        "ru": "Разведка",
+        "kk": "Барлау",
+        "en": "Survey"
+      },
+      {
+        "ru": "Публикация",
+        "kk": "Жариялау",
+        "en": "Publication"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.",
+      "kk": "Салыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.",
+      "en": "Comparison — Patterns were compared with Begazy-Dandybai examples."
+    }
+  },
+  {
+    "id": "practice-history-source0-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке\nК какой позиции относится описание?\nВыводы и чертежи вошли в статью.",
+      "kk": "Сарыарқа экспедициясы\nСипаттама қай атауға сәйкес келеді?\nЗерттеу нәтижесі мен сызбалар мақалада берілді.",
+      "en": "Saryarka expedition\nWhich entry fits the description?\nFindings and drawings appeared in a paper."
+    },
+    "options": [
+      {
+        "ru": "Публикация",
+        "kk": "Жариялау",
+        "en": "Publication"
+      },
+      {
+        "ru": "Раскопки",
+        "kk": "Қазба",
+        "en": "Excavation"
+      },
+      {
+        "ru": "Сопоставление",
+        "kk": "Салыстыру",
+        "en": "Comparison"
+      },
+      {
+        "ru": "Разведка",
+        "kk": "Барлау",
+        "en": "Survey"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Публикация — Выводы и чертежи вошли в статью.",
+      "kk": "Жариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.",
+      "en": "Publication — Findings and drawings appeared in a paper."
+    }
+  },
+  {
+    "id": "practice-history-source0-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке\nУстановите соответствие.\n1. Разведка\n2. Сопоставление\n3. Раскопки\nA. Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\nB. Слои раскрыли, находки сняли на месте.\nC. Группа обследовала местность и нанесла памятник на карту.",
+      "kk": "Сарыарқа экспедициясы\nСәйкестікті анықтаңыз.\n1. Барлау\n2. Салыстыру\n3. Қазба\nA. Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\nB. Қабаттарды ашып, заттарды орнында суретке түсірді.\nC. Топ жер бетін қарап, ескерткішті картаға түсірді.",
+      "en": "Saryarka expedition\nMatch the two lists.\n1. Survey\n2. Comparison\n3. Excavation\nA. Patterns were compared with Begazy-Dandybai examples.\nB. Layers were exposed and photographed.\nC. The team mapped the site."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Разведка — Группа обследовала местность и нанесла памятник на карту.\nРаскопки — Слои раскрыли, находки сняли на месте.\nСопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.",
+      "kk": "Барлау — Топ жер бетін қарап, ескерткішті картаға түсірді.\nҚазба — Қабаттарды ашып, заттарды орнында суретке түсірді.\nСалыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.",
+      "en": "Survey — The team mapped the site.\nExcavation — Layers were exposed and photographed.\nComparison — Patterns were compared with Begazy-Dandybai examples."
+    }
+  },
+  {
+    "id": "practice-history-source0-2-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке\nУстановите соответствие.\n1. Раскопки\n2. Публикация\n3. Сопоставление\nA. Слои раскрыли, находки сняли на месте.\nB. Выводы и чертежи вошли в статью.\nC. Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.",
+      "kk": "Сарыарқа экспедициясы\nСәйкестікті анықтаңыз.\n1. Қазба\n2. Жариялау\n3. Салыстыру\nA. Қабаттарды ашып, заттарды орнында суретке түсірді.\nB. Зерттеу нәтижесі мен сызбалар мақалада берілді.\nC. Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.",
+      "en": "Saryarka expedition\nMatch the two lists.\n1. Excavation\n2. Publication\n3. Comparison\nA. Layers were exposed and photographed.\nB. Findings and drawings appeared in a paper.\nC. Patterns were compared with Begazy-Dandybai examples."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Раскопки — Слои раскрыли, находки сняли на месте.\nСопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\nПубликация — Выводы и чертежи вошли в статью.",
+      "kk": "Қазба — Қабаттарды ашып, заттарды орнында суретке түсірді.\nСалыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\nЖариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.",
+      "en": "Excavation — Layers were exposed and photographed.\nComparison — Patterns were compared with Begazy-Dandybai examples.\nPublication — Findings and drawings appeared in a paper."
+    }
+  },
+  {
+    "id": "practice-history-source0-2-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке\nУстановите соответствие.\n1. Сопоставление\n2. Разведка\n3. Публикация\nA. Выводы и чертежи вошли в статью.\nB. Группа обследовала местность и нанесла памятник на карту.\nC. Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.",
+      "kk": "Сарыарқа экспедициясы\nСәйкестікті анықтаңыз.\n1. Салыстыру\n2. Барлау\n3. Жариялау\nA. Зерттеу нәтижесі мен сызбалар мақалада берілді.\nB. Топ жер бетін қарап, ескерткішті картаға түсірді.\nC. Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.",
+      "en": "Saryarka expedition\nMatch the two lists.\n1. Comparison\n2. Survey\n3. Publication\nA. Findings and drawings appeared in a paper.\nB. The team mapped the site.\nC. Patterns were compared with Begazy-Dandybai examples."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Сопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\nПубликация — Выводы и чертежи вошли в статью.\nРазведка — Группа обследовала местность и нанесла памятник на карту.",
+      "kk": "Салыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\nЖариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.\nБарлау — Топ жер бетін қарап, ескерткішті картаға түсірді.",
+      "en": "Comparison — Patterns were compared with Begazy-Dandybai examples.\nPublication — Findings and drawings appeared in a paper.\nSurvey — The team mapped the site."
+    }
+  },
+  {
+    "id": "practice-history-source0-2-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке\nУстановите соответствие.\n1. Публикация\n2. Раскопки\n3. Разведка\nA. Слои раскрыли, находки сняли на месте.\nB. Выводы и чертежи вошли в статью.\nC. Группа обследовала местность и нанесла памятник на карту.",
+      "kk": "Сарыарқа экспедициясы\nСәйкестікті анықтаңыз.\n1. Жариялау\n2. Қазба\n3. Барлау\nA. Қабаттарды ашып, заттарды орнында суретке түсірді.\nB. Зерттеу нәтижесі мен сызбалар мақалада берілді.\nC. Топ жер бетін қарап, ескерткішті картаға түсірді.",
+      "en": "Saryarka expedition\nMatch the two lists.\n1. Publication\n2. Excavation\n3. Survey\nA. Layers were exposed and photographed.\nB. Findings and drawings appeared in a paper.\nC. The team mapped the site."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Публикация — Выводы и чертежи вошли в статью.\nРазведка — Группа обследовала местность и нанесла памятник на карту.\nРаскопки — Слои раскрыли, находки сняли на месте.",
+      "kk": "Жариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.\nБарлау — Топ жер бетін қарап, ескерткішті картаға түсірді.\nҚазба — Қабаттарды ашып, заттарды орнында суретке түсірді.",
+      "en": "Publication — Findings and drawings appeared in a paper.\nSurvey — The team mapped the site.\nExcavation — Layers were exposed and photographed."
+    }
+  },
+  {
+    "id": "practice-history-source0-2-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке\nВ какой строке нарушено соответствие?\n1. Публикация — Выводы и чертежи вошли в статью.\n2. Разведка — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\n3. Сопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\n4. Раскопки — Слои раскрыли, находки сняли на месте.",
+      "kk": "Сарыарқа экспедициясы\nҚай жолдағы сәйкестік қате?\n1. Жариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.\n2. Барлау — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\n3. Салыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\n4. Қазба — Қабаттарды ашып, заттарды орнында суретке түсірді.",
+      "en": "Saryarka expedition\nWhich entry is mismatched?\n1. Publication — Findings and drawings appeared in a paper.\n2. Survey — Patterns were compared with Begazy-Dandybai examples.\n3. Comparison — Patterns were compared with Begazy-Dandybai examples.\n4. Excavation — Layers were exposed and photographed."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Разведка — Группа обследовала местность и нанесла памятник на карту.\nСопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.",
+      "kk": "Барлау — Топ жер бетін қарап, ескерткішті картаға түсірді.\nСалыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.",
+      "en": "Survey — The team mapped the site.\nComparison — Patterns were compared with Begazy-Dandybai examples."
+    }
+  },
+  {
+    "id": "practice-history-source0-2-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке\nВ какой строке нарушено соответствие?\n1. Раскопки — Выводы и чертежи вошли в статью.\n2. Сопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\n3. Разведка — Группа обследовала местность и нанесла памятник на карту.\n4. Публикация — Выводы и чертежи вошли в статью.",
+      "kk": "Сарыарқа экспедициясы\nҚай жолдағы сәйкестік қате?\n1. Қазба — Зерттеу нәтижесі мен сызбалар мақалада берілді.\n2. Салыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\n3. Барлау — Топ жер бетін қарап, ескерткішті картаға түсірді.\n4. Жариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.",
+      "en": "Saryarka expedition\nWhich entry is mismatched?\n1. Excavation — Findings and drawings appeared in a paper.\n2. Comparison — Patterns were compared with Begazy-Dandybai examples.\n3. Survey — The team mapped the site.\n4. Publication — Findings and drawings appeared in a paper."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Раскопки — Слои раскрыли, находки сняли на месте.\nПубликация — Выводы и чертежи вошли в статью.",
+      "kk": "Қазба — Қабаттарды ашып, заттарды орнында суретке түсірді.\nЖариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.",
+      "en": "Excavation — Layers were exposed and photographed.\nPublication — Findings and drawings appeared in a paper."
+    }
+  },
+  {
+    "id": "practice-history-source0-2-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке\nВ какой строке нарушено соответствие?\n1. Разведка — Группа обследовала местность и нанесла памятник на карту.\n2. Раскопки — Слои раскрыли, находки сняли на месте.\n3. Сопоставление — Группа обследовала местность и нанесла памятник на карту.\n4. Публикация — Выводы и чертежи вошли в статью.",
+      "kk": "Сарыарқа экспедициясы\nҚай жолдағы сәйкестік қате?\n1. Барлау — Топ жер бетін қарап, ескерткішті картаға түсірді.\n2. Қазба — Қабаттарды ашып, заттарды орнында суретке түсірді.\n3. Салыстыру — Топ жер бетін қарап, ескерткішті картаға түсірді.\n4. Жариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.",
+      "en": "Saryarka expedition\nWhich entry is mismatched?\n1. Survey — The team mapped the site.\n2. Excavation — Layers were exposed and photographed.\n3. Comparison — The team mapped the site.\n4. Publication — Findings and drawings appeared in a paper."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Сопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\nРазведка — Группа обследовала местность и нанесла памятник на карту.",
+      "kk": "Салыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\nБарлау — Топ жер бетін қарап, ескерткішті картаға түсірді.",
+      "en": "Comparison — Patterns were compared with Begazy-Dandybai examples.\nSurvey — The team mapped the site."
+    }
+  },
+  {
+    "id": "practice-history-source0-2-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Экспедиция в Сарыарке\nВ какой строке нарушено соответствие?\n1. Публикация — Слои раскрыли, находки сняли на месте.\n2. Сопоставление — Узор сосуда сопоставили с бегазы-дандыбаевскими образцами.\n3. Разведка — Группа обследовала местность и нанесла памятник на карту.\n4. Раскопки — Слои раскрыли, находки сняли на месте.",
+      "kk": "Сарыарқа экспедициясы\nҚай жолдағы сәйкестік қате?\n1. Жариялау — Қабаттарды ашып, заттарды орнында суретке түсірді.\n2. Салыстыру — Ыдыс өрнегін Беғазы-Дәндібай үлгілерімен қатар қойды.\n3. Барлау — Топ жер бетін қарап, ескерткішті картаға түсірді.\n4. Қазба — Қабаттарды ашып, заттарды орнында суретке түсірді.",
+      "en": "Saryarka expedition\nWhich entry is mismatched?\n1. Publication — Layers were exposed and photographed.\n2. Comparison — Patterns were compared with Begazy-Dandybai examples.\n3. Survey — The team mapped the site.\n4. Excavation — Layers were exposed and photographed."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Публикация — Выводы и чертежи вошли в статью.\nРаскопки — Слои раскрыли, находки сняли на месте.",
+      "kk": "Жариялау — Зерттеу нәтижесі мен сызбалар мақалада берілді.\nҚазба — Қабаттарды ашып, заттарды орнында суретке түсірді.",
+      "en": "Publication — Findings and drawings appeared in a paper.\nExcavation — Layers were exposed and photographed."
+    }
+  }
+]

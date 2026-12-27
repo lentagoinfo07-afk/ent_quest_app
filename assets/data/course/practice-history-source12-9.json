@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source12-9-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Годовой цикл кочевания\nК какой позиции относится описание?\nПереходят при таянии снега и появлении травы.",
+      "kk": "Жылдық көш айналымы\nСипаттама қай атауға сәйкес келеді?\nҚар еріп, алғашқы шөп шыққанда көшеді.",
+      "en": "Annual pastoral cycle\nWhich entry fits the description?\nUsed at snowmelt and new growth."
+    },
+    "options": [
+      {
+        "ru": "Коктеу",
+        "kk": "Көктеу",
+        "en": "Kokteu"
+      },
+      {
+        "ru": "Кузеу",
+        "kk": "Күзеу",
+        "en": "Kuzeu"
+      },
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Kystau"
+      },
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Zhailau"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Коктеу — Переходят при таянии снега и появлении травы.",
+      "kk": "Көктеу — Қар еріп, алғашқы шөп шыққанда көшеді.",
+      "en": "Kokteu — Used at snowmelt and new growth."
+    }
+  },
+  {
+    "id": "practice-history-source12-9-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Годовой цикл кочевания\nК какой позиции относится описание?\nВ жару стада уводят в прохладу на сочную траву.",
+      "kk": "Жылдық көш айналымы\nСипаттама қай атауға сәйкес келеді?\nЖаздың ыстығында малды салқын әрі шүйгін жерге шығарады.",
+      "en": "Annual pastoral cycle\nWhich entry fits the description?\nCool pasture in summer heat."
+    },
+    "options": [
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Zhailau"
+      },
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Kystau"
+      },
+      {
+        "ru": "Коктеу",
+        "kk": "Көктеу",
+        "en": "Kokteu"
+      },
+      {
+        "ru": "Кузеу",
+        "kk": "Күзеу",
+        "en": "Kuzeu"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Жайлау — В жару стада уводят в прохладу на сочную траву.",
+      "kk": "Жайлау — Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.",
+      "en": "Zhailau — Cool pasture in summer heat."
+    }
+  },
+  {
+    "id": "practice-history-source12-9-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Годовой цикл кочевания\nК какой позиции относится описание?\nПосле лета приближаются к зимовке.",
+      "kk": "Жылдық көш айналымы\nСипаттама қай атауға сәйкес келеді?\nЖаз өткен соң қыстауға жақындайды.",
+      "en": "Annual pastoral cycle\nWhich entry fits the description?\nAfter summer herds approach winter shelter."
+    },
+    "options": [
+      {
+        "ru": "Кузеу",
+        "kk": "Күзеу",
+        "en": "Kuzeu"
+      },
+      {
+        "ru": "Коктеу",
+        "kk": "Көктеу",
+        "en": "Kokteu"
+      },
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Zhailau"
+      },
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Kystau"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Кузеу — После лета приближаются к зимовке.",
+      "kk": "Күзеу — Жаз өткен соң қыстауға жақындайды.",
+      "en": "Kuzeu — After summer herds approach winter shelter."
+    }
+  },
+  {
+    "id": "practice-history-source12-9-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Годовой цикл кочевания\nК какой позиции относится описание?\nВ холода держатся в укрытии от метелей.",
+      "kk": "Жылдық көш айналымы\nСипаттама қай атауға сәйкес келеді?\nСуықта бораннан қорғалған жерді пайдаланады.",
+      "en": "Annual pastoral cycle\nWhich entry fits the description?\nShelter from winter blizzards."
+    },
+    "options": [
+      {
+        "ru": "Жайлау",
+        "kk": "Жайлау",
+        "en": "Zhailau"
+      },
+      {
+        "ru": "Кузеу",
+        "kk": "Күзеу",
+        "en": "Kuzeu"
+      },
+      {
+        "ru": "Кыстау",
+        "kk": "Қыстау",
+        "en": "Kystau"
+      },
+      {
+        "ru": "Коктеу",
+        "kk": "Көктеу",
+        "en": "Kokteu"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Кыстау — В холода держатся в укрытии от метелей.",
+      "kk": "Қыстау — Суықта бораннан қорғалған жерді пайдаланады.",
+      "en": "Kystau — Shelter from winter blizzards."
+    }
+  },
+  {
+    "id": "practice-history-source12-9-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Годовой цикл кочевания\nУстановите соответствие.\n1. Коктеу\n2. Кузеу\n3. Жайлау\nA. В жару стада уводят в прохладу на сочную траву.\nB. Переходят при таянии снега и появлении травы.\nC. После лета приближаются к зимовке.",
+      "kk": "Жылдық көш айналымы\nСәйкестікті анықтаңыз.\n1. Көктеу\n2. Күзеу\n3. Жайлау\nA. Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.\nB. Қар еріп, алғашқы шөп шыққанда көшеді.\nC. Жаз өткен соң қыстауға жақындайды.",
+      "en": "Annual pastoral cycle\nMatch the two lists.\n1. Kokteu\n2. Kuzeu\n3. Zhailau\nA. Cool pasture in summer heat.\nB. Used at snowmelt and new growth.\nC. After summer herds approach winter shelter."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Коктеу — Переходят при таянии снега и появлении травы.\nЖайлау — В жару стада уводят в прохладу на сочную траву.\nКузеу — После лета приближаются к зимовке.",
+      "kk": "Көктеу — Қар еріп, алғашқы шөп шыққанда көшеді.\nЖайлау — Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.\nКүзеу — Жаз өткен соң қыстауға жақындайды.",
+      "en": "Kokteu — Used at snowmelt and new growth.\nZhailau — Cool pasture in summer heat.\nKuzeu — After summer herds approach winter shelter."
+    }
+  },
+  {
+    "id": "practice-history-source12-9-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Годовой цикл кочевания\nУстановите соответствие.\n1. Жайлау\n2. Кыстау\n3. Кузеу\nA. После лета приближаются к зимовке.\nB. В холода держатся в укрытии от метелей.\nC. В жару стада уводят в прохладу на сочную траву.",
+      "kk": "Жылдық көш айналымы\nСәйкестікті анықтаңыз.\n1. Жайлау\n2. Қыстау\n3. Күзеу\nA. Жаз өткен соң қыстауға жақындайды.\nB. Суықта бораннан қорғалған жерді пайдаланады.\nC. Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.",
+      "en": "Annual pastoral cycle\nMatch the two lists.\n1. Zhailau\n2. Kystau\n3. Kuzeu\nA. After summer herds approach winter shelter.\nB. Shelter from winter blizzards.\nC. Cool pasture in summer heat."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Жайлау — В жару стада уводят в прохладу на сочную траву.\nКузеу — После лета приближаются к зимовке.\nКыстау — В холода держатся в укрытии от метелей.",
+      "kk": "Жайлау — Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.\nКүзеу — Жаз өткен соң қыстауға жақындайды.\nҚыстау — Суықта бораннан қорғалған жерді пайдаланады.",
+      "en": "Zhailau — Cool pasture in summer heat.\nKuzeu — After summer herds approach winter shelter.\nKystau — Shelter from winter blizzards."
+    }
+  },
+  {
+    "id": "practice-history-source12-9-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Годовой цикл кочевания\nУстановите соответствие.\n1. Кузеу\n2. Коктеу\n3. Кыстау\nA. В холода держатся в укрытии от метелей.\nB. После лета приближаются к зимовке.\nC. Переходят при таянии снега и появлении травы.",
+      "kk": "Жылдық көш айналымы\nСәйкестікті анықтаңыз.\n1. Күзеу\n2. Көктеу\n3. Қыстау\nA. Суықта бораннан қорғалған жерді пайдаланады.\nB. Жаз өткен соң қыстауға жақындайды.\nC. Қар еріп, алғашқы шөп шыққанда көшеді.",
+      "en": "Annual pastoral cycle\nMatch the two lists.\n1. Kuzeu\n2. Kokteu\n3. Kystau\nA. Shelter from winter blizzards.\nB. After summer herds approach winter shelter.\nC. Used at snowmelt and new growth."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Кузеу — После лета приближаются к зимовке.\nКыстау — В холода держатся в укрытии от метелей.\nКоктеу — Переходят при таянии снега и появлении травы.",
+      "kk": "Күзеу — Жаз өткен соң қыстауға жақындайды.\nҚыстау — Суықта бораннан қорғалған жерді пайдаланады.\nКөктеу — Қар еріп, алғашқы шөп шыққанда көшеді.",
+      "en": "Kuzeu — After summer herds approach winter shelter.\nKystau — Shelter from winter blizzards.\nKokteu — Used at snowmelt and new growth."
+    }
+  },
+  {
+    "id": "practice-history-source12-9-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Годовой цикл кочевания\nУстановите соответствие.\n1. Кыстау\n2. Жайлау\n3. Коктеу\nA. Переходят при таянии снега и появлении травы.\nB. В жару стада уводят в прохладу на сочную траву.\nC. В холода держатся в укрытии от метелей.",
+      "kk": "Жылдық көш айналымы\nСәйкестікті анықтаңыз.\n1. Қыстау\n2. Жайлау\n3. Көктеу\nA. Қар еріп, алғашқы шөп шыққанда көшеді.\nB. Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.\nC. Суықта бораннан қорғалған жерді пайдаланады.",
+      "en": "Annual pastoral cycle\nMatch the two lists.\n1. Kystau\n2. Zhailau\n3. Kokteu\nA. Used at snowmelt and new growth.\nB. Cool pasture in summer heat.\nC. Shelter from winter blizzards."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Кыстау — В холода держатся в укрытии от метелей.\nКоктеу — Переходят при таянии снега и появлении травы.\nЖайлау — В жару стада уводят в прохладу на сочную траву.",
+      "kk": "Қыстау — Суықта бораннан қорғалған жерді пайдаланады.\nКөктеу — Қар еріп, алғашқы шөп шыққанда көшеді.\nЖайлау — Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.",
+      "en": "Kystau — Shelter from winter blizzards.\nKokteu — Used at snowmelt and new growth.\nZhailau — Cool pasture in summer heat."
+    }
+  },
+  {
+    "id": "practice-history-source12-9-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Годовой цикл кочевания\nВ какой строке нарушено соответствие?\n1. Кузеу — После лета приближаются к зимовке.\n2. Коктеу — После лета приближаются к зимовке.\n3. Кыстау — В холода держатся в укрытии от метелей.\n4. Жайлау — В жару стада уводят в прохладу на сочную траву.",
+      "kk": "Жылдық көш айналымы\nҚай жолдағы сәйкестік қате?\n1. Күзеу — Жаз өткен соң қыстауға жақындайды.\n2. Көктеу — Жаз өткен соң қыстауға жақындайды.\n3. Қыстау — Суықта бораннан қорғалған жерді пайдаланады.\n4. Жайлау — Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.",
+      "en": "Annual pastoral cycle\nWhich entry is mismatched?\n1. Kuzeu — After summer herds approach winter shelter.\n2. Kokteu — After summer herds approach winter shelter.\n3. Kystau — Shelter from winter blizzards.\n4. Zhailau — Cool pasture in summer heat."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Коктеу — Переходят при таянии снега и появлении травы.\nКузеу — После лета приближаются к зимовке.",
+      "kk": "Көктеу — Қар еріп, алғашқы шөп шыққанда көшеді.\nКүзеу — Жаз өткен соң қыстауға жақындайды.",
+      "en": "Kokteu — Used at snowmelt and new growth.\nKuzeu — After summer herds approach winter shelter."
+    }
+  },
+  {
+    "id": "practice-history-source12-9-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Годовой цикл кочевания\nВ какой строке нарушено соответствие?\n1. Жайлау — В холода держатся в укрытии от метелей.\n2. Коктеу — Переходят при таянии снега и появлении травы.\n3. Кузеу — После лета приближаются к зимовке.\n4. Кыстау — В холода держатся в укрытии от метелей.",
+      "kk": "Жылдық көш айналымы\nҚай жолдағы сәйкестік қате?\n1. Жайлау — Суықта бораннан қорғалған жерді пайдаланады.\n2. Көктеу — Қар еріп, алғашқы шөп шыққанда көшеді.\n3. Күзеу — Жаз өткен соң қыстауға жақындайды.\n4. Қыстау — Суықта бораннан қорғалған жерді пайдаланады.",
+      "en": "Annual pastoral cycle\nWhich entry is mismatched?\n1. Zhailau — Shelter from winter blizzards.\n2. Kokteu — Used at snowmelt and new growth.\n3. Kuzeu — After summer herds approach winter shelter.\n4. Kystau — Shelter from winter blizzards."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Жайлау — В жару стада уводят в прохладу на сочную траву.\nКыстау — В холода держатся в укрытии от метелей.",
+      "kk": "Жайлау — Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.\nҚыстау — Суықта бораннан қорғалған жерді пайдаланады.",
+      "en": "Zhailau — Cool pasture in summer heat.\nKystau — Shelter from winter blizzards."
+    }
+  },
+  {
+    "id": "practice-history-source12-9-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Годовой цикл кочевания\nВ какой строке нарушено соответствие?\n1. Коктеу — Переходят при таянии снега и появлении травы.\n2. Кузеу — Переходят при таянии снега и появлении травы.\n3. Жайлау — В жару стада уводят в прохладу на сочную траву.\n4. Кыстау — В холода держатся в укрытии от метелей.",
+      "kk": "Жылдық көш айналымы\nҚай жолдағы сәйкестік қате?\n1. Көктеу — Қар еріп, алғашқы шөп шыққанда көшеді.\n2. Күзеу — Қар еріп, алғашқы шөп шыққанда көшеді.\n3. Жайлау — Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.\n4. Қыстау — Суықта бораннан қорғалған жерді пайдаланады.",
+      "en": "Annual pastoral cycle\nWhich entry is mismatched?\n1. Kokteu — Used at snowmelt and new growth.\n2. Kuzeu — Used at snowmelt and new growth.\n3. Zhailau — Cool pasture in summer heat.\n4. Kystau — Shelter from winter blizzards."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Кузеу — После лета приближаются к зимовке.\nКоктеу — Переходят при таянии снега и появлении травы.",
+      "kk": "Күзеу — Жаз өткен соң қыстауға жақындайды.\nКөктеу — Қар еріп, алғашқы шөп шыққанда көшеді.",
+      "en": "Kuzeu — After summer herds approach winter shelter.\nKokteu — Used at snowmelt and new growth."
+    }
+  },
+  {
+    "id": "practice-history-source12-9-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Годовой цикл кочевания\nВ какой строке нарушено соответствие?\n1. Коктеу — Переходят при таянии снега и появлении травы.\n2. Жайлау — В жару стада уводят в прохладу на сочную траву.\n3. Кыстау — В жару стада уводят в прохладу на сочную траву.\n4. Кузеу — После лета приближаются к зимовке.",
+      "kk": "Жылдық көш айналымы\nҚай жолдағы сәйкестік қате?\n1. Көктеу — Қар еріп, алғашқы шөп шыққанда көшеді.\n2. Жайлау — Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.\n3. Қыстау — Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.\n4. Күзеу — Жаз өткен соң қыстауға жақындайды.",
+      "en": "Annual pastoral cycle\nWhich entry is mismatched?\n1. Kokteu — Used at snowmelt and new growth.\n2. Zhailau — Cool pasture in summer heat.\n3. Kystau — Cool pasture in summer heat.\n4. Kuzeu — After summer herds approach winter shelter."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Кыстау — В холода держатся в укрытии от метелей.\nЖайлау — В жару стада уводят в прохладу на сочную траву.",
+      "kk": "Қыстау — Суықта бораннан қорғалған жерді пайдаланады.\nЖайлау — Жаздың ыстығында малды салқын әрі шүйгін жерге шығарады.",
+      "en": "Kystau — Shelter from winter blizzards.\nZhailau — Cool pasture in summer heat."
+    }
+  }
+]

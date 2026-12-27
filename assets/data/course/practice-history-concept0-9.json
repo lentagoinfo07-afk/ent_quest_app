@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept0-9-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. 1643\n2. 1723\n3. 1916\nA. указ о привлечении населения к тыловым работам\nB. начало «Ақтабан шұбырынды»\nC. Орбулакская битва",
+      "kk": "Сәйкестікті анықтаңыз.\n1. 1643\n2. 1723\n3. 1916\nA. халықты тыл жұмысына алу туралы жарлық\nB. «Ақтабан шұбырындының» басталуы\nC. Орбұлақ шайқасы",
+      "en": "Match the two lists.\n1. 1643\n2. 1723\n3. 1916\nA. decree on recruitment for rear labour\nB. beginning of the Great Disaster\nC. Battle of Orbulak"
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1643 — Орбулакская битва\n1723 — начало «Ақтабан шұбырынды»\n1916 — указ о привлечении населения к тыловым работам",
+      "kk": "1643 — Орбұлақ шайқасы\n1723 — «Ақтабан шұбырындының» басталуы\n1916 — халықты тыл жұмысына алу туралы жарлық",
+      "en": "1643 — Battle of Orbulak\n1723 — beginning of the Great Disaster\n1916 — decree on recruitment for rear labour"
+    }
+  },
+  {
+    "id": "practice-history-concept0-9-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. 1723\n2. 1837\n3. 1917\nA. начало «Ақтабан шұбырынды»\nB. решение об автономии Алаш\nC. начало восстания Кенесары",
+      "kk": "Сәйкестікті анықтаңыз.\n1. 1723\n2. 1837\n3. 1917\nA. «Ақтабан шұбырындының» басталуы\nB. Алаш автономиясы туралы шешім\nC. Кенесары көтерілісінің басталуы",
+      "en": "Match the two lists.\n1. 1723\n2. 1837\n3. 1917\nA. beginning of the Great Disaster\nB. decision on Alash autonomy\nC. start of Kenesary’s uprising"
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1723 — начало «Ақтабан шұбырынды»\n1837 — начало восстания Кенесары\n1917 — решение об автономии Алаш",
+      "kk": "1723 — «Ақтабан шұбырындының» басталуы\n1837 — Кенесары көтерілісінің басталуы\n1917 — Алаш автономиясы туралы шешім",
+      "en": "1723 — beginning of the Great Disaster\n1837 — start of Kenesary’s uprising\n1917 — decision on Alash autonomy"
+    }
+  },
+  {
+    "id": "practice-history-concept0-9-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. 1837\n2. 1916\n3. 1643\nA. начало восстания Кенесары\nB. указ о привлечении населения к тыловым работам\nC. Орбулакская битва",
+      "kk": "Сәйкестікті анықтаңыз.\n1. 1837\n2. 1916\n3. 1643\nA. Кенесары көтерілісінің басталуы\nB. халықты тыл жұмысына алу туралы жарлық\nC. Орбұлақ шайқасы",
+      "en": "Match the two lists.\n1. 1837\n2. 1916\n3. 1643\nA. start of Kenesary’s uprising\nB. decree on recruitment for rear labour\nC. Battle of Orbulak"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1837 — начало восстания Кенесары\n1916 — указ о привлечении населения к тыловым работам\n1643 — Орбулакская битва",
+      "kk": "1837 — Кенесары көтерілісінің басталуы\n1916 — халықты тыл жұмысына алу туралы жарлық\n1643 — Орбұлақ шайқасы",
+      "en": "1837 — start of Kenesary’s uprising\n1916 — decree on recruitment for rear labour\n1643 — Battle of Orbulak"
+    }
+  },
+  {
+    "id": "practice-history-concept0-9-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. 1916\n2. 1917\n3. 1723\nA. начало «Ақтабан шұбырынды»\nB. решение об автономии Алаш\nC. указ о привлечении населения к тыловым работам",
+      "kk": "Сәйкестікті анықтаңыз.\n1. 1916\n2. 1917\n3. 1723\nA. «Ақтабан шұбырындының» басталуы\nB. Алаш автономиясы туралы шешім\nC. халықты тыл жұмысына алу туралы жарлық",
+      "en": "Match the two lists.\n1. 1916\n2. 1917\n3. 1723\nA. beginning of the Great Disaster\nB. decision on Alash autonomy\nC. decree on recruitment for rear labour"
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1916 — указ о привлечении населения к тыловым работам\n1917 — решение об автономии Алаш\n1723 — начало «Ақтабан шұбырынды»",
+      "kk": "1916 — халықты тыл жұмысына алу туралы жарлық\n1917 — Алаш автономиясы туралы шешім\n1723 — «Ақтабан шұбырындының» басталуы",
+      "en": "1916 — decree on recruitment for rear labour\n1917 — decision on Alash autonomy\n1723 — beginning of the Great Disaster"
+    }
+  },
+  {
+    "id": "practice-history-concept0-9-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Установите соответствие.\n1. 1917\n2. 1643\n3. 1837\nA. решение об автономии Алаш\nB. начало восстания Кенесары\nC. Орбулакская битва",
+      "kk": "Сәйкестікті анықтаңыз.\n1. 1917\n2. 1643\n3. 1837\nA. Алаш автономиясы туралы шешім\nB. Кенесары көтерілісінің басталуы\nC. Орбұлақ шайқасы",
+      "en": "Match the two lists.\n1. 1917\n2. 1643\n3. 1837\nA. decision on Alash autonomy\nB. start of Kenesary’s uprising\nC. Battle of Orbulak"
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1917 — решение об автономии Алаш\n1643 — Орбулакская битва\n1837 — начало восстания Кенесары",
+      "kk": "1917 — Алаш автономиясы туралы шешім\n1643 — Орбұлақ шайқасы\n1837 — Кенесары көтерілісінің басталуы",
+      "en": "1917 — decision on Alash autonomy\n1643 — Battle of Orbulak\n1837 — start of Kenesary’s uprising"
+    }
+  }
+]

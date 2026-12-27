@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time2-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nТрадиционная дата рождения аль-Фараби\nОткрытие казахского национального театра в Кызылорде",
+      "kk": "Осы екі оқиғаның арасында не болды?\nӘл-Фарабидің дәстүрлі туған жылы\nҚызылордада қазақ ұлттық театрының ашылуы",
+      "en": "Which event took place between these two?\nTraditional birth date of al-Farabi\nOpening of the Kazakh national theatre in Kyzylorda"
+    },
+    "options": [
+      {
+        "ru": "Первый Всемирный курултай казахов в Алматы",
+        "kk": "Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+        "en": "First World Congress of Kazakhs in Almaty"
+      },
+      {
+        "ru": "Проведение седьмых зимних Азиатских игр",
+        "kk": "Жетінші қысқы Азия ойындарының өтуі",
+        "en": "Hosting the seventh Asian Winter Games"
+      },
+      {
+        "ru": "Битва у Атлаха на Таласе",
+        "kk": "Талас бойындағы Атлах шайқасы",
+        "en": "Battle of Atlakh on the Talas"
+      },
+      {
+        "ru": "Устав о сибирских киргизах и реформа в Среднем жузе",
+        "kk": "Сібір қырғыздары туралы жарғы және Орта жүздегі реформа",
+        "en": "Siberian Kirghiz charter and reform in the Middle Zhuz"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби\n1822 — Устав о сибирских киргизах и реформа в Среднем жузе\n1926 — Открытие казахского национального театра в Кызылорде",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы\n1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа\n1926 — Қызылордада қазақ ұлттық театрының ашылуы",
+      "en": "870 — Traditional birth date of al-Farabi\n1822 — Siberian Kirghiz charter and reform in the Middle Zhuz\n1926 — Opening of the Kazakh national theatre in Kyzylorda"
+    }
+  },
+  {
+    "id": "practice-history-time2-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало государства Караханидов по школьной периодизации\nОткрытие первого высшего учебного заведения в Алма-Ате",
+      "kk": "Осы екі оқиғаның арасында не болды?\nМектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\nАлматыда алғашқы жоғары оқу орнының ашылуы",
+      "en": "Which event took place between these two?\nStart of the Karakhanid state in the school timeline\nOpening of the first higher education institution in Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "Перенос столицы из Кызылорды в Алма-Ату",
+        "kk": "Астананың Қызылордадан Алматыға көшуі",
+        "en": "Transfer of the capital from Kyzylorda to Alma-Ata"
+      },
+      {
+        "ru": "Традиционная дата рождения аль-Фараби",
+        "kk": "Әл-Фарабидің дәстүрлі туған жылы",
+        "en": "Traditional birth date of al-Farabi"
+      },
+      {
+        "ru": "Получение Казахстаном статуса союзной республики",
+        "kk": "Қазақстанның одақтас республика мәртебесін алуы",
+        "en": "Kazakhstan gaining Union republic status"
+      },
+      {
+        "ru": "Оренбургский устав и реформа в Младшем жузе",
+        "kk": "Орынбор жарғысы және Кіші жүздегі реформа",
+        "en": "Orenburg charter and reform in the Junior Zhuz"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "942 — Начало государства Караханидов по школьной периодизации\n1824 — Оренбургский устав и реформа в Младшем жузе\n1928 — Открытие первого высшего учебного заведения в Алма-Ате",
+      "kk": "942 — Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n1824 — Орынбор жарғысы және Кіші жүздегі реформа\n1928 — Алматыда алғашқы жоғары оқу орнының ашылуы",
+      "en": "942 — Start of the Karakhanid state in the school timeline\n1824 — Orenburg charter and reform in the Junior Zhuz\n1928 — Opening of the first higher education institution in Alma-Ata"
+    }
+  },
+  {
+    "id": "practice-history-time2-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nПринятие ислама как государственной религии Караханидами\nПеренос столицы из Кызылорды в Алма-Ату",
+      "kk": "Осы екі оқиғаның арасында не болды?\nҚарахан мемлекетінде исламның мемлекеттік дінге айналуы\nАстананың Қызылордадан Алматыға көшуі",
+      "en": "Which event took place between these two?\nAdoption of Islam as the Karakhanid state religion\nTransfer of the capital from Kyzylorda to Alma-Ata"
+    },
+    "options": [
+      {
+        "ru": "Разделение Тюркского каганата на западную и восточную части",
+        "kk": "Түрік қағанатының батыс және шығыс бөліктерге бөлінуі",
+        "en": "Division into the Western and Eastern Turkic khaganates"
+      },
+      {
+        "ru": "Выступления рабочих в Темиртау",
+        "kk": "Теміртаудағы жұмысшылар толқуы",
+        "en": "Workers’ unrest in Temirtau"
+      },
+      {
+        "ru": "Акмола становится столицей вместо Алматы",
+        "kk": "Алматының орнына Ақмоланың астана болуы",
+        "en": "Akmola replacing Almaty as capital"
+      },
+      {
+        "ru": "Рождение исследователя Шокана Уалиханова",
+        "kk": "Зерттеуші Шоқан Уәлихановтың дүниеге келуі",
+        "en": "Birth of the scholar Shokan Ualikhanov"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "960 — Принятие ислама как государственной религии Караханидами\n1835 — Рождение исследователя Шокана Уалиханова\n1929 — Перенос столицы из Кызылорды в Алма-Ату",
+      "kk": "960 — Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n1929 — Астананың Қызылордадан Алматыға көшуі",
+      "en": "960 — Adoption of Islam as the Karakhanid state religion\n1835 — Birth of the scholar Shokan Ualikhanov\n1929 — Transfer of the capital from Kyzylorda to Alma-Ata"
+    }
+  },
+  {
+    "id": "practice-history-time2-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nНачало правления Узбек-хана в Золотой Орде\nПолучение Казахстаном статуса союзной республики",
+      "kk": "Осы екі оқиғаның арасында не болды?\nАлтын Ордада Өзбек хан билігінің басталуы\nҚазақстанның одақтас республика мәртебесін алуы",
+      "en": "Which event took place between these two?\nStart of Uzbek Khan’s reign in the Golden Horde\nKazakhstan gaining Union republic status"
+    },
+    "options": [
+      {
+        "ru": "Декабрьские выступления молодёжи в Алма-Ате",
+        "kk": "Алматыдағы жастардың Желтоқсан көтерілісі",
+        "en": "December youth protests in Alma-Ata"
+      },
+      {
+        "ru": "Принятие последней Конституции Казахской ССР",
+        "kk": "Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+        "en": "Adoption of the final constitution of the Kazakh SSR"
+      },
+      {
+        "ru": "Председательство Казахстана в ОБСЕ",
+        "kk": "Қазақстанның ЕҚЫҰ-ға төрағалығы",
+        "en": "Kazakhstan chairing the OSCE"
+      },
+      {
+        "ru": "Начало восстания под руководством Кенесары",
+        "kk": "Кенесары бастаған көтерілістің басталуы",
+        "en": "Start of the revolt led by Kenesary"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1312 — Начало правления Узбек-хана в Золотой Орде\n1837 — Начало восстания под руководством Кенесары\n1936 — Получение Казахстаном статуса союзной республики",
+      "kk": "1312 — Алтын Ордада Өзбек хан билігінің басталуы\n1837 — Кенесары бастаған көтерілістің басталуы\n1936 — Қазақстанның одақтас республика мәртебесін алуы",
+      "en": "1312 — Start of Uzbek Khan’s reign in the Golden Horde\n1837 — Start of the revolt led by Kenesary\n1936 — Kazakhstan gaining Union republic status"
+    }
+  },
+  {
+    "id": "practice-history-time2-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие произошло между этими двумя?\nПоход Тохтамыша с захватом Москвы\nПервая Конституция Казахстана в статусе союзной республики",
+      "kk": "Осы екі оқиғаның арасында не болды?\nТоқтамыстың Мәскеуді басып алған жорығы\nҚазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+      "en": "Which event took place between these two?\nTokhtamysh’s capture of Moscow\nFirst constitution of Kazakhstan as a Union republic"
+    },
+    "options": [
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      },
+      {
+        "ru": "Выступления рабочих в Темиртау",
+        "kk": "Теміртаудағы жұмысшылар толқуы",
+        "en": "Workers’ unrest in Temirtau"
+      },
+      {
+        "ru": "Проведение седьмых зимних Азиатских игр",
+        "kk": "Жетінші қысқы Азия ойындарының өтуі",
+        "en": "Hosting the seventh Asian Winter Games"
+      },
+      {
+        "ru": "Рождение педагога Ибрая Алтынсарина",
+        "kk": "Ағартушы Ыбырай Алтынсариннің дүниеге келуі",
+        "en": "Birth of the educator Ybyrai Altynsarin"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1382 — Поход Тохтамыша с захватом Москвы\n1841 — Рождение педагога Ибрая Алтынсарина\n1937 — Первая Конституция Казахстана в статусе союзной республики",
+      "kk": "1382 — Тоқтамыстың Мәскеуді басып алған жорығы\n1841 — Ағартушы Ыбырай Алтынсариннің дүниеге келуі\n1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы",
+      "en": "1382 — Tokhtamysh’s capture of Moscow\n1841 — Birth of the educator Ybyrai Altynsarin\n1937 — First constitution of Kazakhstan as a Union republic"
+    }
+  }
+]

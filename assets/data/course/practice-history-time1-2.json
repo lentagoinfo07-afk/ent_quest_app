@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time1-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nТрадиционная дата рождения аль-Фараби\nИзбрание Абылая ханом в Туркестане",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nӘл-Фарабидің дәстүрлі туған жылы\nТүркістанда Абылайдың хан сайлануы",
+      "en": "Find the difference between the calendar years.\nTraditional birth date of al-Farabi\nElection of Abylai as khan in Turkestan"
+    },
+    "options": [
+      {
+        "ru": "900",
+        "kk": "900",
+        "en": "900"
+      },
+      {
+        "ru": "911",
+        "kk": "911",
+        "en": "911"
+      },
+      {
+        "ru": "902",
+        "kk": "902",
+        "en": "902"
+      },
+      {
+        "ru": "901",
+        "kk": "901",
+        "en": "901"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "870 — Традиционная дата рождения аль-Фараби\n1771 — Избрание Абылая ханом в Туркестане\n1771 − 870 = 901",
+      "kk": "870 — Әл-Фарабидің дәстүрлі туған жылы\n1771 — Түркістанда Абылайдың хан сайлануы\n1771 − 870 = 901",
+      "en": "870 — Traditional birth date of al-Farabi\n1771 — Election of Abylai as khan in Turkestan\n1771 − 870 = 901"
+    }
+  },
+  {
+    "id": "practice-history-time1-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nНачало государства Караханидов по школьной периодизации\nНачало движения Сырыма Датулы",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nМектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\nСырым Датұлы қозғалысының басталуы",
+      "en": "Find the difference between the calendar years.\nStart of the Karakhanid state in the school timeline\nOutbreak of Syrym Datuly’s uprising"
+    },
+    "options": [
+      {
+        "ru": "840",
+        "kk": "840",
+        "en": "840"
+      },
+      {
+        "ru": "851",
+        "kk": "851",
+        "en": "851"
+      },
+      {
+        "ru": "842",
+        "kk": "842",
+        "en": "842"
+      },
+      {
+        "ru": "841",
+        "kk": "841",
+        "en": "841"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "942 — Начало государства Караханидов по школьной периодизации\n1783 — Начало движения Сырыма Датулы\n1783 − 942 = 841",
+      "kk": "942 — Мектептік кезеңдеу бойынша Қарахан мемлекетінің құрылуы\n1783 — Сырым Датұлы қозғалысының басталуы\n1783 − 942 = 841",
+      "en": "942 — Start of the Karakhanid state in the school timeline\n1783 — Outbreak of Syrym Datuly’s uprising\n1783 − 942 = 841"
+    }
+  },
+  {
+    "id": "practice-history-time1-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nПринятие ислама как государственной религии Караханидами\nУстав о сибирских киргизах и реформа в Среднем жузе",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nҚарахан мемлекетінде исламның мемлекеттік дінге айналуы\nСібір қырғыздары туралы жарғы және Орта жүздегі реформа",
+      "en": "Find the difference between the calendar years.\nAdoption of Islam as the Karakhanid state religion\nSiberian Kirghiz charter and reform in the Middle Zhuz"
+    },
+    "options": [
+      {
+        "ru": "861",
+        "kk": "861",
+        "en": "861"
+      },
+      {
+        "ru": "872",
+        "kk": "872",
+        "en": "872"
+      },
+      {
+        "ru": "863",
+        "kk": "863",
+        "en": "863"
+      },
+      {
+        "ru": "862",
+        "kk": "862",
+        "en": "862"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "960 — Принятие ислама как государственной религии Караханидами\n1822 — Устав о сибирских киргизах и реформа в Среднем жузе\n1822 − 960 = 862",
+      "kk": "960 — Қарахан мемлекетінде исламның мемлекеттік дінге айналуы\n1822 — Сібір қырғыздары туралы жарғы және Орта жүздегі реформа\n1822 − 960 = 862",
+      "en": "960 — Adoption of Islam as the Karakhanid state religion\n1822 — Siberian Kirghiz charter and reform in the Middle Zhuz\n1822 − 960 = 862"
+    }
+  },
+  {
+    "id": "practice-history-time1-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nНачало правления Узбек-хана в Золотой Орде\nОренбургский устав и реформа в Младшем жузе",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nАлтын Ордада Өзбек хан билігінің басталуы\nОрынбор жарғысы және Кіші жүздегі реформа",
+      "en": "Find the difference between the calendar years.\nStart of Uzbek Khan’s reign in the Golden Horde\nOrenburg charter and reform in the Junior Zhuz"
+    },
+    "options": [
+      {
+        "ru": "511",
+        "kk": "511",
+        "en": "511"
+      },
+      {
+        "ru": "522",
+        "kk": "522",
+        "en": "522"
+      },
+      {
+        "ru": "513",
+        "kk": "513",
+        "en": "513"
+      },
+      {
+        "ru": "512",
+        "kk": "512",
+        "en": "512"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1312 — Начало правления Узбек-хана в Золотой Орде\n1824 — Оренбургский устав и реформа в Младшем жузе\n1824 − 1312 = 512",
+      "kk": "1312 — Алтын Ордада Өзбек хан билігінің басталуы\n1824 — Орынбор жарғысы және Кіші жүздегі реформа\n1824 − 1312 = 512",
+      "en": "1312 — Start of Uzbek Khan’s reign in the Golden Horde\n1824 — Orenburg charter and reform in the Junior Zhuz\n1824 − 1312 = 512"
+    }
+  },
+  {
+    "id": "practice-history-time1-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Укажите разницу между годами двух событий.\nПоход Тохтамыша с захватом Москвы\nРождение исследователя Шокана Уалиханова",
+      "kk": "Екі оқиғаның жыл айырмасын табыңыз.\nТоқтамыстың Мәскеуді басып алған жорығы\nЗерттеуші Шоқан Уәлихановтың дүниеге келуі",
+      "en": "Find the difference between the calendar years.\nTokhtamysh’s capture of Moscow\nBirth of the scholar Shokan Ualikhanov"
+    },
+    "options": [
+      {
+        "ru": "454",
+        "kk": "454",
+        "en": "454"
+      },
+      {
+        "ru": "452",
+        "kk": "452",
+        "en": "452"
+      },
+      {
+        "ru": "463",
+        "kk": "463",
+        "en": "463"
+      },
+      {
+        "ru": "453",
+        "kk": "453",
+        "en": "453"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1382 — Поход Тохтамыша с захватом Москвы\n1835 — Рождение исследователя Шокана Уалиханова\n1835 − 1382 = 453",
+      "kk": "1382 — Тоқтамыстың Мәскеуді басып алған жорығы\n1835 — Зерттеуші Шоқан Уәлихановтың дүниеге келуі\n1835 − 1382 = 453",
+      "en": "1382 — Tokhtamysh’s capture of Moscow\n1835 — Birth of the scholar Shokan Ualikhanov\n1835 − 1382 = 453"
+    }
+  }
+]

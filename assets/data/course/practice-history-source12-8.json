@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source12-8-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выбор пастбища. Четыре участка\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nК какой позиции относится описание?\nМного травы и родник, открыт ветру.",
+      "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nСипаттама қай атауға сәйкес келеді?\nШөбі мол, бұлағы бар, желден ашық.",
+      "en": "Choosing pasture\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nWhich entry fits the description?\nAbundant grass and spring, exposed."
+    },
+    "options": [
+      {
+        "ru": "Участок B",
+        "kk": "Алқап B",
+        "en": "Plot B"
+      },
+      {
+        "ru": "Участок D",
+        "kk": "Алқап D",
+        "en": "Plot D"
+      },
+      {
+        "ru": "Участок C",
+        "kk": "Алқап C",
+        "en": "Plot C"
+      },
+      {
+        "ru": "Участок A",
+        "kk": "Алқап A",
+        "en": "Plot A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Участок A — Много травы и родник, открыт ветру.",
+      "kk": "Алқап A — Шөбі мол, бұлағы бар, желден ашық.",
+      "en": "Plot A — Abundant grass and spring, exposed."
+    }
+  },
+  {
+    "id": "practice-history-source12-8-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выбор пастбища. Четыре участка\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nК какой позиции относится описание?\nТравы много, водоём пересох.",
+      "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nСипаттама қай атауға сәйкес келеді?\nШөбі мол, су көзі кеуіп қалған.",
+      "en": "Choosing pasture\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nWhich entry fits the description?\nMuch grass, dry pond."
+    },
+    "options": [
+      {
+        "ru": "Участок D",
+        "kk": "Алқап D",
+        "en": "Plot D"
+      },
+      {
+        "ru": "Участок A",
+        "kk": "Алқап A",
+        "en": "Plot A"
+      },
+      {
+        "ru": "Участок C",
+        "kk": "Алқап C",
+        "en": "Plot C"
+      },
+      {
+        "ru": "Участок B",
+        "kk": "Алқап B",
+        "en": "Plot B"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Участок B — Травы много, водоём пересох.",
+      "kk": "Алқап B — Шөбі мол, су көзі кеуіп қалған.",
+      "en": "Plot B — Much grass, dry pond."
+    }
+  },
+  {
+    "id": "practice-history-source12-8-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выбор пастбища. Четыре участка\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nК какой позиции относится описание?\nЕсть вода и укрытие, трава вытоптана.",
+      "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nСипаттама қай атауға сәйкес келеді?\nСуы бар, ықтасын, шөбі тапталған.",
+      "en": "Choosing pasture\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nWhich entry fits the description?\nWater and shelter, trampled grass."
+    },
+    "options": [
+      {
+        "ru": "Участок A",
+        "kk": "Алқап A",
+        "en": "Plot A"
+      },
+      {
+        "ru": "Участок B",
+        "kk": "Алқап B",
+        "en": "Plot B"
+      },
+      {
+        "ru": "Участок D",
+        "kk": "Алқап D",
+        "en": "Plot D"
+      },
+      {
+        "ru": "Участок C",
+        "kk": "Алқап C",
+        "en": "Plot C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Участок C — Есть вода и укрытие, трава вытоптана.",
+      "kk": "Алқап C — Суы бар, ықтасын, шөбі тапталған.",
+      "en": "Plot C — Water and shelter, trampled grass."
+    }
+  },
+  {
+    "id": "practice-history-source12-8-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выбор пастбища. Четыре участка\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nК какой позиции относится описание?\nМало воды и травы, закрыт от ветра.",
+      "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nСипаттама қай атауға сәйкес келеді?\nСуы да, шөбі де аз, желден қорғалған.",
+      "en": "Choosing pasture\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nWhich entry fits the description?\nLittle water and grass, sheltered."
+    },
+    "options": [
+      {
+        "ru": "Участок B",
+        "kk": "Алқап B",
+        "en": "Plot B"
+      },
+      {
+        "ru": "Участок C",
+        "kk": "Алқап C",
+        "en": "Plot C"
+      },
+      {
+        "ru": "Участок A",
+        "kk": "Алқап A",
+        "en": "Plot A"
+      },
+      {
+        "ru": "Участок D",
+        "kk": "Алқап D",
+        "en": "Plot D"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Участок D — Мало воды и травы, закрыт от ветра.",
+      "kk": "Алқап D — Суы да, шөбі де аз, желден қорғалған.",
+      "en": "Plot D — Little water and grass, sheltered."
+    }
+  },
+  {
+    "id": "practice-history-source12-8-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выбор пастбища. Четыре участка\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nУстановите соответствие.\n1. Участок A\n2. Участок C\n3. Участок B\nA. Травы много, водоём пересох.\nB. Есть вода и укрытие, трава вытоптана.\nC. Много травы и родник, открыт ветру.",
+      "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nСәйкестікті анықтаңыз.\n1. Алқап A\n2. Алқап C\n3. Алқап B\nA. Шөбі мол, су көзі кеуіп қалған.\nB. Суы бар, ықтасын, шөбі тапталған.\nC. Шөбі мол, бұлағы бар, желден ашық.",
+      "en": "Choosing pasture\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nMatch the two lists.\n1. Plot A\n2. Plot C\n3. Plot B\nA. Much grass, dry pond.\nB. Water and shelter, trampled grass.\nC. Abundant grass and spring, exposed."
+    },
+    "options": [
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Участок A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.",
+      "kk": "Алқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.",
+      "en": "Plot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass."
+    }
+  },
+  {
+    "id": "practice-history-source12-8-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выбор пастбища. Четыре участка\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nУстановите соответствие.\n1. Участок B\n2. Участок D\n3. Участок C\nA. Мало воды и травы, закрыт от ветра.\nB. Травы много, водоём пересох.\nC. Есть вода и укрытие, трава вытоптана.",
+      "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nСәйкестікті анықтаңыз.\n1. Алқап B\n2. Алқап D\n3. Алқап C\nA. Суы да, шөбі де аз, желден қорғалған.\nB. Шөбі мол, су көзі кеуіп қалған.\nC. Суы бар, ықтасын, шөбі тапталған.",
+      "en": "Choosing pasture\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nMatch the two lists.\n1. Plot B\n2. Plot D\n3. Plot C\nA. Little water and grass, sheltered.\nB. Much grass, dry pond.\nC. Water and shelter, trampled grass."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Участок B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.",
+      "kk": "Алқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.",
+      "en": "Plot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered."
+    }
+  },
+  {
+    "id": "practice-history-source12-8-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выбор пастбища. Четыре участка\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nУстановите соответствие.\n1. Участок C\n2. Участок A\n3. Участок D\nA. Мало воды и травы, закрыт от ветра.\nB. Много травы и родник, открыт ветру.\nC. Есть вода и укрытие, трава вытоптана.",
+      "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nСәйкестікті анықтаңыз.\n1. Алқап C\n2. Алқап A\n3. Алқап D\nA. Суы да, шөбі де аз, желден қорғалған.\nB. Шөбі мол, бұлағы бар, желден ашық.\nC. Суы бар, ықтасын, шөбі тапталған.",
+      "en": "Choosing pasture\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nMatch the two lists.\n1. Plot C\n2. Plot A\n3. Plot D\nA. Little water and grass, sheltered.\nB. Abundant grass and spring, exposed.\nC. Water and shelter, trampled grass."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Участок C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nУчасток A — Много травы и родник, открыт ветру.",
+      "kk": "Алқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.",
+      "en": "Plot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nPlot A — Abundant grass and spring, exposed."
+    }
+  },
+  {
+    "id": "practice-history-source12-8-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выбор пастбища. Четыре участка\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nУстановите соответствие.\n1. Участок D\n2. Участок B\n3. Участок A\nA. Мало воды и травы, закрыт от ветра.\nB. Травы много, водоём пересох.\nC. Много травы и родник, открыт ветру.",
+      "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nСәйкестікті анықтаңыз.\n1. Алқап D\n2. Алқап B\n3. Алқап A\nA. Суы да, шөбі де аз, желден қорғалған.\nB. Шөбі мол, су көзі кеуіп қалған.\nC. Шөбі мол, бұлағы бар, желден ашық.",
+      "en": "Choosing pasture\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nMatch the two lists.\n1. Plot D\n2. Plot B\n3. Plot A\nA. Little water and grass, sheltered.\nB. Much grass, dry pond.\nC. Abundant grass and spring, exposed."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Участок D — Мало воды и травы, закрыт от ветра.\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.",
+      "kk": "Алқап D — Суы да, шөбі де аз, желден қорғалған.\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.",
+      "en": "Plot D — Little water and grass, sheltered.\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond."
+    }
+  },
+  {
+    "id": "practice-history-source12-8-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выбор пастбища. Четыре участка\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nВ какой строке нарушено соответствие?\n1. Участок C — Есть вода и укрытие, трава вытоптана.\n2. Участок B — Травы много, водоём пересох.\n3. Участок A — Есть вода и укрытие, трава вытоптана.\n4. Участок D — Мало воды и травы, закрыт от ветра.",
+      "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nҚай жолдағы сәйкестік қате?\n1. Алқап C — Суы бар, ықтасын, шөбі тапталған.\n2. Алқап B — Шөбі мол, су көзі кеуіп қалған.\n3. Алқап A — Суы бар, ықтасын, шөбі тапталған.\n4. Алқап D — Суы да, шөбі де аз, желден қорғалған.",
+      "en": "Choosing pasture\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nWhich entry is mismatched?\n1. Plot C — Water and shelter, trampled grass.\n2. Plot B — Much grass, dry pond.\n3. Plot A — Water and shelter, trampled grass.\n4. Plot D — Little water and grass, sheltered."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Участок A — Много травы и родник, открыт ветру.\nУчасток C — Есть вода и укрытие, трава вытоптана.",
+      "kk": "Алқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.",
+      "en": "Plot A — Abundant grass and spring, exposed.\nPlot C — Water and shelter, trampled grass."
+    }
+  },
+  {
+    "id": "practice-history-source12-8-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выбор пастбища. Четыре участка\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nВ какой строке нарушено соответствие?\n1. Участок C — Есть вода и укрытие, трава вытоптана.\n2. Участок D — Мало воды и травы, закрыт от ветра.\n3. Участок A — Много травы и родник, открыт ветру.\n4. Участок B — Мало воды и травы, закрыт от ветра.",
+      "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nҚай жолдағы сәйкестік қате?\n1. Алқап C — Суы бар, ықтасын, шөбі тапталған.\n2. Алқап D — Суы да, шөбі де аз, желден қорғалған.\n3. Алқап A — Шөбі мол, бұлағы бар, желден ашық.\n4. Алқап B — Суы да, шөбі де аз, желден қорғалған.",
+      "en": "Choosing pasture\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nWhich entry is mismatched?\n1. Plot C — Water and shelter, trampled grass.\n2. Plot D — Little water and grass, sheltered.\n3. Plot A — Abundant grass and spring, exposed.\n4. Plot B — Little water and grass, sheltered."
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "Участок B — Травы много, водоём пересох.\nУчасток D — Мало воды и травы, закрыт от ветра.",
+      "kk": "Алқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.",
+      "en": "Plot B — Much grass, dry pond.\nPlot D — Little water and grass, sheltered."
+    }
+  },
+  {
+    "id": "practice-history-source12-8-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выбор пастбища. Четыре участка\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nВ какой строке нарушено соответствие?\n1. Участок B — Травы много, водоём пересох.\n2. Участок A — Много травы и родник, открыт ветру.\n3. Участок C — Много травы и родник, открыт ветру.\n4. Участок D — Мало воды и травы, закрыт от ветра.",
+      "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nҚай жолдағы сәйкестік қате?\n1. Алқап B — Шөбі мол, су көзі кеуіп қалған.\n2. Алқап A — Шөбі мол, бұлағы бар, желден ашық.\n3. Алқап C — Шөбі мол, бұлағы бар, желден ашық.\n4. Алқап D — Суы да, шөбі де аз, желден қорғалған.",
+      "en": "Choosing pasture\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nWhich entry is mismatched?\n1. Plot B — Much grass, dry pond.\n2. Plot A — Abundant grass and spring, exposed.\n3. Plot C — Abundant grass and spring, exposed.\n4. Plot D — Little water and grass, sheltered."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Участок C — Есть вода и укрытие, трава вытоптана.\nУчасток A — Много травы и родник, открыт ветру.",
+      "kk": "Алқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.",
+      "en": "Plot C — Water and shelter, trampled grass.\nPlot A — Abundant grass and spring, exposed."
+    }
+  },
+  {
+    "id": "practice-history-source12-8-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Выбор пастбища. Четыре участка\nУчасток A — Много травы и родник, открыт ветру.\nУчасток B — Травы много, водоём пересох.\nУчасток C — Есть вода и укрытие, трава вытоптана.\nУчасток D — Мало воды и травы, закрыт от ветра.\nВ какой строке нарушено соответствие?\n1. Участок D — Травы много, водоём пересох.\n2. Участок C — Есть вода и укрытие, трава вытоптана.\n3. Участок A — Много травы и родник, открыт ветру.\n4. Участок B — Травы много, водоём пересох.",
+      "kk": "Жайылым таңдау. Төрт алқаптың сипаттамасы\nАлқап A — Шөбі мол, бұлағы бар, желден ашық.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.\nАлқап C — Суы бар, ықтасын, шөбі тапталған.\nАлқап D — Суы да, шөбі де аз, желден қорғалған.\nҚай жолдағы сәйкестік қате?\n1. Алқап D — Шөбі мол, су көзі кеуіп қалған.\n2. Алқап C — Суы бар, ықтасын, шөбі тапталған.\n3. Алқап A — Шөбі мол, бұлағы бар, желден ашық.\n4. Алқап B — Шөбі мол, су көзі кеуіп қалған.",
+      "en": "Choosing pasture\nPlot A — Abundant grass and spring, exposed.\nPlot B — Much grass, dry pond.\nPlot C — Water and shelter, trampled grass.\nPlot D — Little water and grass, sheltered.\nWhich entry is mismatched?\n1. Plot D — Much grass, dry pond.\n2. Plot C — Water and shelter, trampled grass.\n3. Plot A — Abundant grass and spring, exposed.\n4. Plot B — Much grass, dry pond."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Участок D — Мало воды и травы, закрыт от ветра.\nУчасток B — Травы много, водоём пересох.",
+      "kk": "Алқап D — Суы да, шөбі де аз, желден қорғалған.\nАлқап B — Шөбі мол, су көзі кеуіп қалған.",
+      "en": "Plot D — Little water and grass, sheltered.\nPlot B — Much grass, dry pond."
+    }
+  }
+]

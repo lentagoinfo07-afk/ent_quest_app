@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept2-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Бронзовый век — эпоха после энеолита до железного века\n2. Мезолит — средний каменный век\n3. Палеолит — медно-каменный век\n4. Неолит — новый каменный век",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Қола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең\n2. Мезолит — орта тас ғасыры\n3. Палеолит — мыс-тас ғасыры\n4. Неолит — жаңа тас ғасыры",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Bronze Age — period between the Copper Stone Age and Iron Age\n2. Mesolithic — Middle Stone Age\n3. Palaeolithic — Copper Stone Age\n4. Neolithic — New Stone Age"
+    },
+    "options": [
+      {
+        "ru": "медно-каменный век",
+        "kk": "мыс-тас ғасыры",
+        "en": "Copper Stone Age"
+      },
+      {
+        "ru": "эпоха после энеолита до железного века",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "новый каменный век",
+        "kk": "жаңа тас ғасыры",
+        "en": "New Stone Age"
+      },
+      {
+        "ru": "средний каменный век",
+        "kk": "орта тас ғасыры",
+        "en": "Middle Stone Age"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Палеолит — древний каменный век\nЭнеолит — медно-каменный век",
+      "kk": "Палеолит — ежелгі тас ғасыры\nЭнеолит — мыс-тас ғасыры",
+      "en": "Palaeolithic — Old Stone Age\nEneolithic — Copper Stone Age"
+    }
+  },
+  {
+    "id": "practice-history-concept2-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Палеолит — древний каменный век\n2. Неолит — новый каменный век\n3. Энеолит — медно-каменный век\n4. Мезолит — эпоха после энеолита до железного века",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Палеолит — ежелгі тас ғасыры\n2. Неолит — жаңа тас ғасыры\n3. Энеолит — мыс-тас ғасыры\n4. Мезолит — энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Palaeolithic — Old Stone Age\n2. Neolithic — New Stone Age\n3. Eneolithic — Copper Stone Age\n4. Mesolithic — period between the Copper Stone Age and Iron Age"
+    },
+    "options": [
+      {
+        "ru": "эпоха после энеолита до железного века",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "древний каменный век",
+        "kk": "ежелгі тас ғасыры",
+        "en": "Old Stone Age"
+      },
+      {
+        "ru": "медно-каменный век",
+        "kk": "мыс-тас ғасыры",
+        "en": "Copper Stone Age"
+      },
+      {
+        "ru": "новый каменный век",
+        "kk": "жаңа тас ғасыры",
+        "en": "New Stone Age"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Мезолит — средний каменный век\nБронзовый век — эпоха после энеолита до железного века",
+      "kk": "Мезолит — орта тас ғасыры\nҚола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+      "en": "Mesolithic — Middle Stone Age\nBronze Age — period between the Copper Stone Age and Iron Age"
+    }
+  },
+  {
+    "id": "practice-history-concept2-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Энеолит — медно-каменный век\n2. Мезолит — средний каменный век\n3. Неолит — древний каменный век\n4. Бронзовый век — эпоха после энеолита до железного века",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Энеолит — мыс-тас ғасыры\n2. Мезолит — орта тас ғасыры\n3. Неолит — ежелгі тас ғасыры\n4. Қола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Eneolithic — Copper Stone Age\n2. Mesolithic — Middle Stone Age\n3. Neolithic — Old Stone Age\n4. Bronze Age — period between the Copper Stone Age and Iron Age"
+    },
+    "options": [
+      {
+        "ru": "древний каменный век",
+        "kk": "ежелгі тас ғасыры",
+        "en": "Old Stone Age"
+      },
+      {
+        "ru": "средний каменный век",
+        "kk": "орта тас ғасыры",
+        "en": "Middle Stone Age"
+      },
+      {
+        "ru": "эпоха после энеолита до железного века",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "period between the Copper Stone Age and Iron Age"
+      },
+      {
+        "ru": "медно-каменный век",
+        "kk": "мыс-тас ғасыры",
+        "en": "Copper Stone Age"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Неолит — новый каменный век\nПалеолит — древний каменный век",
+      "kk": "Неолит — жаңа тас ғасыры\nПалеолит — ежелгі тас ғасыры",
+      "en": "Neolithic — New Stone Age\nPalaeolithic — Old Stone Age"
+    }
+  },
+  {
+    "id": "practice-history-concept2-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Бронзовый век — эпоха после энеолита до железного века\n2. Энеолит — средний каменный век\n3. Палеолит — древний каменный век\n4. Неолит — новый каменный век",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Қола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең\n2. Энеолит — орта тас ғасыры\n3. Палеолит — ежелгі тас ғасыры\n4. Неолит — жаңа тас ғасыры",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Bronze Age — period between the Copper Stone Age and Iron Age\n2. Eneolithic — Middle Stone Age\n3. Palaeolithic — Old Stone Age\n4. Neolithic — New Stone Age"
+    },
+    "options": [
+      {
+        "ru": "средний каменный век",
+        "kk": "орта тас ғасыры",
+        "en": "Middle Stone Age"
+      },
+      {
+        "ru": "древний каменный век",
+        "kk": "ежелгі тас ғасыры",
+        "en": "Old Stone Age"
+      },
+      {
+        "ru": "новый каменный век",
+        "kk": "жаңа тас ғасыры",
+        "en": "New Stone Age"
+      },
+      {
+        "ru": "эпоха после энеолита до железного века",
+        "kk": "энеолиттен кейінгі, темір дәуіріне дейінгі кезең",
+        "en": "period between the Copper Stone Age and Iron Age"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Энеолит — медно-каменный век\nМезолит — средний каменный век",
+      "kk": "Энеолит — мыс-тас ғасыры\nМезолит — орта тас ғасыры",
+      "en": "Eneolithic — Copper Stone Age\nMesolithic — Middle Stone Age"
+    }
+  },
+  {
+    "id": "practice-history-concept2-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какую подпись надо заменить, чтобы сохранить заголовок?\n1. Бронзовый век — новый каменный век\n2. Энеолит — медно-каменный век\n3. Мезолит — средний каменный век\n4. Палеолит — древний каменный век",
+      "kk": "Атауды сақтап, қай сипаттаманы түзету керек?\n1. Қола дәуірі — жаңа тас ғасыры\n2. Энеолит — мыс-тас ғасыры\n3. Мезолит — орта тас ғасыры\n4. Палеолит — ежелгі тас ғасыры",
+      "en": "Which caption needs correction if headings stay fixed?\n1. Bronze Age — New Stone Age\n2. Eneolithic — Copper Stone Age\n3. Mesolithic — Middle Stone Age\n4. Palaeolithic — Old Stone Age"
+    },
+    "options": [
+      {
+        "ru": "средний каменный век",
+        "kk": "орта тас ғасыры",
+        "en": "Middle Stone Age"
+      },
+      {
+        "ru": "новый каменный век",
+        "kk": "жаңа тас ғасыры",
+        "en": "New Stone Age"
+      },
+      {
+        "ru": "медно-каменный век",
+        "kk": "мыс-тас ғасыры",
+        "en": "Copper Stone Age"
+      },
+      {
+        "ru": "древний каменный век",
+        "kk": "ежелгі тас ғасыры",
+        "en": "Old Stone Age"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Бронзовый век — эпоха после энеолита до железного века\nНеолит — новый каменный век",
+      "kk": "Қола дәуірі — энеолиттен кейінгі, темір дәуіріне дейінгі кезең\nНеолит — жаңа тас ғасыры",
+      "en": "Bronze Age — period between the Copper Stone Age and Iron Age\nNeolithic — New Stone Age"
+    }
+  }
+]

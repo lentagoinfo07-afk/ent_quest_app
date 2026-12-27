@@ -1,0 +1,446 @@
+[
+  {
+    "id": "practice-history-source36-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сведения об Орбулакской битве\nК какой позиции относится описание?\nГод сражения.",
+      "kk": "Орбұлақ шайқасының деректері\nСипаттама қай атауға сәйкес келеді?\nШайқас өткен жыл.",
+      "en": "Battle of Orbulak\nWhich entry fits the description?\nBattle year."
+    },
+    "options": [
+      {
+        "ru": "1643",
+        "kk": "1643",
+        "en": "1643"
+      },
+      {
+        "ru": "Жалантос батыр",
+        "kk": "Жалаңтөс баһадүр",
+        "en": "Zhalantos"
+      },
+      {
+        "ru": "Жангир-хан",
+        "kk": "Жәңгір хан",
+        "en": "Zhangir Khan"
+      },
+      {
+        "ru": "Джунгары",
+        "kk": "Жоңғарлар",
+        "en": "Dzungars"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1643 — Год сражения.",
+      "kk": "1643 — Шайқас өткен жыл.",
+      "en": "1643 — Battle year."
+    }
+  },
+  {
+    "id": "practice-history-source36-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сведения об Орбулакской битве\nК какой позиции относится описание?\nВозглавлял шестьсот воинов.",
+      "kk": "Орбұлақ шайқасының деректері\nСипаттама қай атауға сәйкес келеді?\nАлты жүз сарбазды басқарды.",
+      "en": "Battle of Orbulak\nWhich entry fits the description?\nCommanded six hundred men."
+    },
+    "options": [
+      {
+        "ru": "Жангир-хан",
+        "kk": "Жәңгір хан",
+        "en": "Zhangir Khan"
+      },
+      {
+        "ru": "Джунгары",
+        "kk": "Жоңғарлар",
+        "en": "Dzungars"
+      },
+      {
+        "ru": "Жалантос батыр",
+        "kk": "Жалаңтөс баһадүр",
+        "en": "Zhalantos"
+      },
+      {
+        "ru": "1643",
+        "kk": "1643",
+        "en": "1643"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Жангир-хан — Возглавлял шестьсот воинов.",
+      "kk": "Жәңгір хан — Алты жүз сарбазды басқарды.",
+      "en": "Zhangir Khan — Commanded six hundred men."
+    }
+  },
+  {
+    "id": "practice-history-source36-2-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сведения об Орбулакской битве\nК какой позиции относится описание?\nПришёл на помощь с двадцатитысячным войском.",
+      "kk": "Орбұлақ шайқасының деректері\nСипаттама қай атауға сәйкес келеді?\nЖиырма мыңдық қолмен көмекке келді.",
+      "en": "Battle of Orbulak\nWhich entry fits the description?\nBrought twenty thousand reinforcements."
+    },
+    "options": [
+      {
+        "ru": "1643",
+        "kk": "1643",
+        "en": "1643"
+      },
+      {
+        "ru": "Джунгары",
+        "kk": "Жоңғарлар",
+        "en": "Dzungars"
+      },
+      {
+        "ru": "Жалантос батыр",
+        "kk": "Жалаңтөс баһадүр",
+        "en": "Zhalantos"
+      },
+      {
+        "ru": "Жангир-хан",
+        "kk": "Жәңгір хан",
+        "en": "Zhangir Khan"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Жалантос батыр — Пришёл на помощь с двадцатитысячным войском.",
+      "kk": "Жалаңтөс баһадүр — Жиырма мыңдық қолмен көмекке келді.",
+      "en": "Zhalantos — Brought twenty thousand reinforcements."
+    }
+  },
+  {
+    "id": "practice-history-source36-2-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сведения об Орбулакской битве\nК какой позиции относится описание?\nПротивостояли казахским отрядам.",
+      "kk": "Орбұлақ шайқасының деректері\nСипаттама қай атауға сәйкес келеді?\nҚазақ жасақтарына қарсы тұрған күш.",
+      "en": "Battle of Orbulak\nWhich entry fits the description?\nOpposed the Kazakh troops."
+    },
+    "options": [
+      {
+        "ru": "Жангир-хан",
+        "kk": "Жәңгір хан",
+        "en": "Zhangir Khan"
+      },
+      {
+        "ru": "1643",
+        "kk": "1643",
+        "en": "1643"
+      },
+      {
+        "ru": "Джунгары",
+        "kk": "Жоңғарлар",
+        "en": "Dzungars"
+      },
+      {
+        "ru": "Жалантос батыр",
+        "kk": "Жалаңтөс баһадүр",
+        "en": "Zhalantos"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Джунгары — Противостояли казахским отрядам.",
+      "kk": "Жоңғарлар — Қазақ жасақтарына қарсы тұрған күш.",
+      "en": "Dzungars — Opposed the Kazakh troops."
+    }
+  },
+  {
+    "id": "practice-history-source36-2-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сведения об Орбулакской битве\nУстановите соответствие.\n1. 1643\n2. Жалантос батыр\n3. Жангир-хан\nA. Возглавлял шестьсот воинов.\nB. Пришёл на помощь с двадцатитысячным войском.\nC. Год сражения.",
+      "kk": "Орбұлақ шайқасының деректері\nСәйкестікті анықтаңыз.\n1. 1643\n2. Жалаңтөс баһадүр\n3. Жәңгір хан\nA. Алты жүз сарбазды басқарды.\nB. Жиырма мыңдық қолмен көмекке келді.\nC. Шайқас өткен жыл.",
+      "en": "Battle of Orbulak\nMatch the two lists.\n1. 1643\n2. Zhalantos\n3. Zhangir Khan\nA. Commanded six hundred men.\nB. Brought twenty thousand reinforcements.\nC. Battle year."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1643 — Год сражения.\nЖангир-хан — Возглавлял шестьсот воинов.\nЖалантос батыр — Пришёл на помощь с двадцатитысячным войском.",
+      "kk": "1643 — Шайқас өткен жыл.\nЖәңгір хан — Алты жүз сарбазды басқарды.\nЖалаңтөс баһадүр — Жиырма мыңдық қолмен көмекке келді.",
+      "en": "1643 — Battle year.\nZhangir Khan — Commanded six hundred men.\nZhalantos — Brought twenty thousand reinforcements."
+    }
+  },
+  {
+    "id": "practice-history-source36-2-q6",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сведения об Орбулакской битве\nУстановите соответствие.\n1. Жангир-хан\n2. Джунгары\n3. Жалантос батыр\nA. Возглавлял шестьсот воинов.\nB. Пришёл на помощь с двадцатитысячным войском.\nC. Противостояли казахским отрядам.",
+      "kk": "Орбұлақ шайқасының деректері\nСәйкестікті анықтаңыз.\n1. Жәңгір хан\n2. Жоңғарлар\n3. Жалаңтөс баһадүр\nA. Алты жүз сарбазды басқарды.\nB. Жиырма мыңдық қолмен көмекке келді.\nC. Қазақ жасақтарына қарсы тұрған күш.",
+      "en": "Battle of Orbulak\nMatch the two lists.\n1. Zhangir Khan\n2. Dzungars\n3. Zhalantos\nA. Commanded six hundred men.\nB. Brought twenty thousand reinforcements.\nC. Opposed the Kazakh troops."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Жангир-хан — Возглавлял шестьсот воинов.\nЖалантос батыр — Пришёл на помощь с двадцатитысячным войском.\nДжунгары — Противостояли казахским отрядам.",
+      "kk": "Жәңгір хан — Алты жүз сарбазды басқарды.\nЖалаңтөс баһадүр — Жиырма мыңдық қолмен көмекке келді.\nЖоңғарлар — Қазақ жасақтарына қарсы тұрған күш.",
+      "en": "Zhangir Khan — Commanded six hundred men.\nZhalantos — Brought twenty thousand reinforcements.\nDzungars — Opposed the Kazakh troops."
+    }
+  },
+  {
+    "id": "practice-history-source36-2-q7",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сведения об Орбулакской битве\nУстановите соответствие.\n1. Жалантос батыр\n2. 1643\n3. Джунгары\nA. Год сражения.\nB. Противостояли казахским отрядам.\nC. Пришёл на помощь с двадцатитысячным войском.",
+      "kk": "Орбұлақ шайқасының деректері\nСәйкестікті анықтаңыз.\n1. Жалаңтөс баһадүр\n2. 1643\n3. Жоңғарлар\nA. Шайқас өткен жыл.\nB. Қазақ жасақтарына қарсы тұрған күш.\nC. Жиырма мыңдық қолмен көмекке келді.",
+      "en": "Battle of Orbulak\nMatch the two lists.\n1. Zhalantos\n2. 1643\n3. Dzungars\nA. Battle year.\nB. Opposed the Kazakh troops.\nC. Brought twenty thousand reinforcements."
+    },
+    "options": [
+      {
+        "ru": "1–B, 2–C, 3–A",
+        "kk": "1–B, 2–C, 3–A",
+        "en": "1–B, 2–C, 3–A"
+      },
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      },
+      {
+        "ru": "1–C, 2–B, 3–A",
+        "kk": "1–C, 2–B, 3–A",
+        "en": "1–C, 2–B, 3–A"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Жалантос батыр — Пришёл на помощь с двадцатитысячным войском.\nДжунгары — Противостояли казахским отрядам.\n1643 — Год сражения.",
+      "kk": "Жалаңтөс баһадүр — Жиырма мыңдық қолмен көмекке келді.\nЖоңғарлар — Қазақ жасақтарына қарсы тұрған күш.\n1643 — Шайқас өткен жыл.",
+      "en": "Zhalantos — Brought twenty thousand reinforcements.\nDzungars — Opposed the Kazakh troops.\n1643 — Battle year."
+    }
+  },
+  {
+    "id": "practice-history-source36-2-q8",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сведения об Орбулакской битве\nУстановите соответствие.\n1. Джунгары\n2. Жангир-хан\n3. 1643\nA. Противостояли казахским отрядам.\nB. Возглавлял шестьсот воинов.\nC. Год сражения.",
+      "kk": "Орбұлақ шайқасының деректері\nСәйкестікті анықтаңыз.\n1. Жоңғарлар\n2. Жәңгір хан\n3. 1643\nA. Қазақ жасақтарына қарсы тұрған күш.\nB. Алты жүз сарбазды басқарды.\nC. Шайқас өткен жыл.",
+      "en": "Battle of Orbulak\nMatch the two lists.\n1. Dzungars\n2. Zhangir Khan\n3. 1643\nA. Opposed the Kazakh troops.\nB. Commanded six hundred men.\nC. Battle year."
+    },
+    "options": [
+      {
+        "ru": "1–C, 2–A, 3–B",
+        "kk": "1–C, 2–A, 3–B",
+        "en": "1–C, 2–A, 3–B"
+      },
+      {
+        "ru": "1–A, 2–B, 3–C",
+        "kk": "1–A, 2–B, 3–C",
+        "en": "1–A, 2–B, 3–C"
+      },
+      {
+        "ru": "1–B, 2–A, 3–C",
+        "kk": "1–B, 2–A, 3–C",
+        "en": "1–B, 2–A, 3–C"
+      },
+      {
+        "ru": "1–A, 2–C, 3–B",
+        "kk": "1–A, 2–C, 3–B",
+        "en": "1–A, 2–C, 3–B"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Джунгары — Противостояли казахским отрядам.\n1643 — Год сражения.\nЖангир-хан — Возглавлял шестьсот воинов.",
+      "kk": "Жоңғарлар — Қазақ жасақтарына қарсы тұрған күш.\n1643 — Шайқас өткен жыл.\nЖәңгір хан — Алты жүз сарбазды басқарды.",
+      "en": "Dzungars — Opposed the Kazakh troops.\n1643 — Battle year.\nZhangir Khan — Commanded six hundred men."
+    }
+  },
+  {
+    "id": "practice-history-source36-2-q9",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сведения об Орбулакской битве\nВ какой строке нарушено соответствие?\n1. Жангир-хан — Возглавлял шестьсот воинов.\n2. Жалантос батыр — Пришёл на помощь с двадцатитысячным войском.\n3. 1643 — Пришёл на помощь с двадцатитысячным войском.\n4. Джунгары — Противостояли казахским отрядам.",
+      "kk": "Орбұлақ шайқасының деректері\nҚай жолдағы сәйкестік қате?\n1. Жәңгір хан — Алты жүз сарбазды басқарды.\n2. Жалаңтөс баһадүр — Жиырма мыңдық қолмен көмекке келді.\n3. 1643 — Жиырма мыңдық қолмен көмекке келді.\n4. Жоңғарлар — Қазақ жасақтарына қарсы тұрған күш.",
+      "en": "Battle of Orbulak\nWhich entry is mismatched?\n1. Zhangir Khan — Commanded six hundred men.\n2. Zhalantos — Brought twenty thousand reinforcements.\n3. 1643 — Brought twenty thousand reinforcements.\n4. Dzungars — Opposed the Kazakh troops."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1643 — Год сражения.\nЖалантос батыр — Пришёл на помощь с двадцатитысячным войском.",
+      "kk": "1643 — Шайқас өткен жыл.\nЖалаңтөс баһадүр — Жиырма мыңдық қолмен көмекке келді.",
+      "en": "1643 — Battle year.\nZhalantos — Brought twenty thousand reinforcements."
+    }
+  },
+  {
+    "id": "practice-history-source36-2-q10",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сведения об Орбулакской битве\nВ какой строке нарушено соответствие?\n1. Джунгары — Противостояли казахским отрядам.\n2. 1643 — Год сражения.\n3. Жалантос батыр — Пришёл на помощь с двадцатитысячным войском.\n4. Жангир-хан — Противостояли казахским отрядам.",
+      "kk": "Орбұлақ шайқасының деректері\nҚай жолдағы сәйкестік қате?\n1. Жоңғарлар — Қазақ жасақтарына қарсы тұрған күш.\n2. 1643 — Шайқас өткен жыл.\n3. Жалаңтөс баһадүр — Жиырма мыңдық қолмен көмекке келді.\n4. Жәңгір хан — Қазақ жасақтарына қарсы тұрған күш.",
+      "en": "Battle of Orbulak\nWhich entry is mismatched?\n1. Dzungars — Opposed the Kazakh troops.\n2. 1643 — Battle year.\n3. Zhalantos — Brought twenty thousand reinforcements.\n4. Zhangir Khan — Opposed the Kazakh troops."
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Жангир-хан — Возглавлял шестьсот воинов.\nДжунгары — Противостояли казахским отрядам.",
+      "kk": "Жәңгір хан — Алты жүз сарбазды басқарды.\nЖоңғарлар — Қазақ жасақтарына қарсы тұрған күш.",
+      "en": "Zhangir Khan — Commanded six hundred men.\nDzungars — Opposed the Kazakh troops."
+    }
+  },
+  {
+    "id": "practice-history-source36-2-q11",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сведения об Орбулакской битве\nВ какой строке нарушено соответствие?\n1. Джунгары — Противостояли казахским отрядам.\n2. 1643 — Год сражения.\n3. Жалантос батыр — Год сражения.\n4. Жангир-хан — Возглавлял шестьсот воинов.",
+      "kk": "Орбұлақ шайқасының деректері\nҚай жолдағы сәйкестік қате?\n1. Жоңғарлар — Қазақ жасақтарына қарсы тұрған күш.\n2. 1643 — Шайқас өткен жыл.\n3. Жалаңтөс баһадүр — Шайқас өткен жыл.\n4. Жәңгір хан — Алты жүз сарбазды басқарды.",
+      "en": "Battle of Orbulak\nWhich entry is mismatched?\n1. Dzungars — Opposed the Kazakh troops.\n2. 1643 — Battle year.\n3. Zhalantos — Battle year.\n4. Zhangir Khan — Commanded six hundred men."
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Жалантос батыр — Пришёл на помощь с двадцатитысячным войском.\n1643 — Год сражения.",
+      "kk": "Жалаңтөс баһадүр — Жиырма мыңдық қолмен көмекке келді.\n1643 — Шайқас өткен жыл.",
+      "en": "Zhalantos — Brought twenty thousand reinforcements.\n1643 — Battle year."
+    }
+  },
+  {
+    "id": "practice-history-source36-2-q12",
+    "subject": "history",
+    "prompt": {
+      "ru": "Сведения об Орбулакской битве\nВ какой строке нарушено соответствие?\n1. Жалантос батыр — Пришёл на помощь с двадцатитысячным войском.\n2. Жангир-хан — Возглавлял шестьсот воинов.\n3. 1643 — Год сражения.\n4. Джунгары — Возглавлял шестьсот воинов.",
+      "kk": "Орбұлақ шайқасының деректері\nҚай жолдағы сәйкестік қате?\n1. Жалаңтөс баһадүр — Жиырма мыңдық қолмен көмекке келді.\n2. Жәңгір хан — Алты жүз сарбазды басқарды.\n3. 1643 — Шайқас өткен жыл.\n4. Жоңғарлар — Алты жүз сарбазды басқарды.",
+      "en": "Battle of Orbulak\nWhich entry is mismatched?\n1. Zhalantos — Brought twenty thousand reinforcements.\n2. Zhangir Khan — Commanded six hundred men.\n3. 1643 — Battle year.\n4. Dzungars — Commanded six hundred men."
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Джунгары — Противостояли казахским отрядам.\nЖангир-хан — Возглавлял шестьсот воинов.",
+      "kk": "Жоңғарлар — Қазақ жасақтарына қарсы тұрған күш.\nЖәңгір хан — Алты жүз сарбазды басқарды.",
+      "en": "Dzungars — Opposed the Kazakh troops.\nZhangir Khan — Commanded six hundred men."
+    }
+  }
+]

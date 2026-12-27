@@ -1,0 +1,100 @@
+[
+  {
+    "id": "practice-history-10-2-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи. Выберите две позиции в порядке описаний.\n1. Распределяет воду на одном поле.\n2. Отсюда берут воду для полей.",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі. Сипаттамалар ретімен екі атауды таңдаңыз.\n1. Бір танапқа су таратады.\n2. Егістікке су осы жерден алынады.",
+      "en": "Syr Darya irrigation model. Select the two labels in the order described.\n1. Distributes water within one field.\n2. Provides water."
+    },
+    "options": [
+      {
+        "ru": "Река / Арык",
+        "kk": "Өзен / Арық",
+        "en": "River / Ditch"
+      },
+      {
+        "ru": "Арык / Магистральный канал",
+        "kk": "Арық / Бас канал",
+        "en": "Ditch / Main canal"
+      },
+      {
+        "ru": "Арык / Река",
+        "kk": "Арық / Өзен",
+        "en": "Ditch / River"
+      },
+      {
+        "ru": "Пастбище / Река",
+        "kk": "Жайылым / Өзен",
+        "en": "Pasture / River"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Арык — Распределяет воду на одном поле.\nРека — Отсюда берут воду для полей.",
+      "kk": "Арық — Бір танапқа су таратады.\nӨзен — Егістікке су осы жерден алынады.",
+      "en": "Ditch — Distributes water within one field.\nRiver — Provides water."
+    },
+    "context": {
+      "title": {
+        "kk": "Сырдария бойындағы су жүйесінің үлгісі",
+        "ru": "Модель орошения у Сырдарьи",
+        "en": "Syr Darya irrigation model"
+      },
+      "body": {
+        "kk": "Өзен — Егістікке су осы жерден алынады.\nБас канал — Су көзінен бірнеше танапқа қарай созылады.\nАрық — Бір танапқа су таратады.\nЖайылым — Арналардан тыс далада мал жайылады.",
+        "ru": "Река — Отсюда берут воду для полей.\nМагистральный канал — Идёт от источника к нескольким полям.\nАрык — Распределяет воду на одном поле.\nПастбище — В степи за пределами каналов пасут стада.",
+        "en": "River — Provides water.\nMain canal — Carries water towards several fields.\nDitch — Distributes water within one field.\nPasture — Livestock graze beyond the canals."
+      }
+    }
+  },
+  {
+    "id": "practice-history-10-2-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Модель орошения у Сырдарьи. Выберите описания в порядке указанных позиций.\n1. Магистральный канал\n2. Пастбище",
+      "kk": "Сырдария бойындағы су жүйесінің үлгісі. Берілген ретке сай сипаттамаларды таңдаңыз.\n1. Бас канал\n2. Жайылым",
+      "en": "Syr Darya irrigation model. Match the descriptions in the given order.\n1. Main canal\n2. Pasture"
+    },
+    "options": [
+      {
+        "ru": "В степи за пределами каналов пасут стада. / Идёт от источника к нескольким полям.",
+        "kk": "Арналардан тыс далада мал жайылады. / Су көзінен бірнеше танапқа қарай созылады.",
+        "en": "Livestock graze beyond the canals. / Carries water towards several fields."
+      },
+      {
+        "ru": "Идёт от источника к нескольким полям. / В степи за пределами каналов пасут стада.",
+        "kk": "Су көзінен бірнеше танапқа қарай созылады. / Арналардан тыс далада мал жайылады.",
+        "en": "Carries water towards several fields. / Livestock graze beyond the canals."
+      },
+      {
+        "ru": "Идёт от источника к нескольким полям. / Распределяет воду на одном поле.",
+        "kk": "Су көзінен бірнеше танапқа қарай созылады. / Бір танапқа су таратады.",
+        "en": "Carries water towards several fields. / Distributes water within one field."
+      },
+      {
+        "ru": "Отсюда берут воду для полей. / В степи за пределами каналов пасут стада.",
+        "kk": "Егістікке су осы жерден алынады. / Арналардан тыс далада мал жайылады.",
+        "en": "Provides water. / Livestock graze beyond the canals."
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Магистральный канал — Идёт от источника к нескольким полям.\nПастбище — В степи за пределами каналов пасут стада.",
+      "kk": "Бас канал — Су көзінен бірнеше танапқа қарай созылады.\nЖайылым — Арналардан тыс далада мал жайылады.",
+      "en": "Main canal — Carries water towards several fields.\nPasture — Livestock graze beyond the canals."
+    },
+    "context": {
+      "title": {
+        "kk": "Сырдария бойындағы су жүйесінің үлгісі",
+        "ru": "Модель орошения у Сырдарьи",
+        "en": "Syr Darya irrigation model"
+      },
+      "body": {
+        "kk": "Өзен — Егістікке су осы жерден алынады.\nБас канал — Су көзінен бірнеше танапқа қарай созылады.\nАрық — Бір танапқа су таратады.\nЖайылым — Арналардан тыс далада мал жайылады.",
+        "ru": "Река — Отсюда берут воду для полей.\nМагистральный канал — Идёт от источника к нескольким полям.\nАрык — Распределяет воду на одном поле.\nПастбище — В степи за пределами каналов пасут стада.",
+        "en": "River — Provides water.\nMain canal — Carries water towards several fields.\nDitch — Distributes water within one field.\nPasture — Livestock graze beyond the canals."
+      }
+    }
+  }
+]

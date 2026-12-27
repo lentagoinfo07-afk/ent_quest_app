@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time5-10-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nПервый Всемирный курултай казахов в Алматы",
+      "kk": "Оқиға қай ғасырға жатады?\nАлматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі",
+      "en": "Which century does the event belong to?\nFirst World Congress of Kazakhs in Almaty"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1992 — Первый Всемирный курултай казахов в Алматы\n1901–2000 → 20",
+      "kk": "1992 — Алматыда қазақтардың тұңғыш дүниежүзілік құрылтайының өтуі\n1901–2000 → 20",
+      "en": "1992 — First World Congress of Kazakhs in Almaty\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-10-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nАкмола становится столицей вместо Алматы",
+      "kk": "Оқиға қай ғасырға жатады?\nАлматының орнына Ақмоланың астана болуы",
+      "en": "Which century does the event belong to?\nAkmola replacing Almaty as capital"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1997 — Акмола становится столицей вместо Алматы\n1901–2000 → 20",
+      "kk": "1997 — Алматының орнына Ақмоланың астана болуы\n1901–2000 → 20",
+      "en": "1997 — Akmola replacing Almaty as capital\n1901–2000 → 20"
+    }
+  },
+  {
+    "id": "practice-history-time5-10-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nПредседательство Казахстана в ОБСЕ",
+      "kk": "Оқиға қай ғасырға жатады?\nҚазақстанның ЕҚЫҰ-ға төрағалығы",
+      "en": "Which century does the event belong to?\nKazakhstan chairing the OSCE"
+    },
+    "options": [
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "22",
+        "kk": "22",
+        "en": "22"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "2010 — Председательство Казахстана в ОБСЕ\n2001–2100 → 21",
+      "kk": "2010 — Қазақстанның ЕҚЫҰ-ға төрағалығы\n2001–2100 → 21",
+      "en": "2010 — Kazakhstan chairing the OSCE\n2001–2100 → 21"
+    }
+  },
+  {
+    "id": "practice-history-time5-10-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nПроведение седьмых зимних Азиатских игр",
+      "kk": "Оқиға қай ғасырға жатады?\nЖетінші қысқы Азия ойындарының өтуі",
+      "en": "Which century does the event belong to?\nHosting the seventh Asian Winter Games"
+    },
+    "options": [
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "22",
+        "kk": "22",
+        "en": "22"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "2011 — Проведение седьмых зимних Азиатских игр\n2001–2100 → 21",
+      "kk": "2011 — Жетінші қысқы Азия ойындарының өтуі\n2001–2100 → 21",
+      "en": "2011 — Hosting the seventh Asian Winter Games\n2001–2100 → 21"
+    }
+  },
+  {
+    "id": "practice-history-time5-10-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nМеждународная выставка ЭКСПО в Астане",
+      "kk": "Оқиға қай ғасырға жатады?\nАстанадағы халықаралық ЭКСПО көрмесі",
+      "en": "Which century does the event belong to?\nInternational EXPO in Astana"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "21",
+        "kk": "21",
+        "en": "21"
+      },
+      {
+        "ru": "20",
+        "kk": "20",
+        "en": "20"
+      },
+      {
+        "ru": "22",
+        "kk": "22",
+        "en": "22"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "2017 — Международная выставка ЭКСПО в Астане\n2001–2100 → 21",
+      "kk": "2017 — Астанадағы халықаралық ЭКСПО көрмесі\n2001–2100 → 21",
+      "en": "2017 — International EXPO in Astana\n2001–2100 → 21"
+    }
+  }
+]

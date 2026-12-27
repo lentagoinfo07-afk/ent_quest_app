@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time5-3-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nНачало правления Абулхаира в Восточном Дешт-и-Кыпчаке",
+      "kk": "Оқиға қай ғасырға жатады?\nШығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы",
+      "en": "Which century does the event belong to?\nStart of Abulkhair’s rule in eastern Dasht-i Qipchaq"
+    },
+    "options": [
+      {
+        "ru": "13",
+        "kk": "13",
+        "en": "13"
+      },
+      {
+        "ru": "15",
+        "kk": "15",
+        "en": "15"
+      },
+      {
+        "ru": "16",
+        "kk": "16",
+        "en": "16"
+      },
+      {
+        "ru": "14",
+        "kk": "14",
+        "en": "14"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1428 — Начало правления Абулхаира в Восточном Дешт-и-Кыпчаке\n1401–1500 → 15",
+      "kk": "1428 — Шығыс Дешті Қыпшақта Әбілқайыр билігінің басталуы\n1401–1500 → 15",
+      "en": "1428 — Start of Abulkhair’s rule in eastern Dasht-i Qipchaq\n1401–1500 → 15"
+    }
+  },
+  {
+    "id": "practice-history-time5-3-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nНачало ханствования Хакназара",
+      "kk": "Оқиға қай ғасырға жатады?\nХақназар хан билігінің басталуы",
+      "en": "Which century does the event belong to?\nBeginning of Haqnazar Khan’s rule"
+    },
+    "options": [
+      {
+        "ru": "14",
+        "kk": "14",
+        "en": "14"
+      },
+      {
+        "ru": "16",
+        "kk": "16",
+        "en": "16"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      },
+      {
+        "ru": "15",
+        "kk": "15",
+        "en": "15"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1538 — Начало ханствования Хакназара\n1501–1600 → 16",
+      "kk": "1538 — Хақназар хан билігінің басталуы\n1501–1600 → 16",
+      "en": "1538 — Beginning of Haqnazar Khan’s rule\n1501–1600 → 16"
+    }
+  },
+  {
+    "id": "practice-history-time5-3-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nСражение Жангира с джунгарами у Орбулака",
+      "kk": "Оқиға қай ғасырға жатады?\nЖәңгірдің Орбұлақта жоңғарлармен шайқасы",
+      "en": "Which century does the event belong to?\nZhangir’s battle against the Dzungars at Orbulak"
+    },
+    "options": [
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "15",
+        "kk": "15",
+        "en": "15"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      },
+      {
+        "ru": "16",
+        "kk": "16",
+        "en": "16"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1643 — Сражение Жангира с джунгарами у Орбулака\n1601–1700 → 17",
+      "kk": "1643 — Жәңгірдің Орбұлақта жоңғарлармен шайқасы\n1601–1700 → 17",
+      "en": "1643 — Zhangir’s battle against the Dzungars at Orbulak\n1601–1700 → 17"
+    }
+  },
+  {
+    "id": "practice-history-time5-3-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nВступление Тауке на ханский престол",
+      "kk": "Оқиға қай ғасырға жатады?\nТәукенің хан тағына отыруы",
+      "en": "Which century does the event belong to?\nAccession of Tauke Khan"
+    },
+    "options": [
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "15",
+        "kk": "15",
+        "en": "15"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      },
+      {
+        "ru": "16",
+        "kk": "16",
+        "en": "16"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1680 — Вступление Тауке на ханский престол\n1601–1700 → 17",
+      "kk": "1680 — Тәукенің хан тағына отыруы\n1601–1700 → 17",
+      "en": "1680 — Accession of Tauke Khan\n1601–1700 → 17"
+    }
+  },
+  {
+    "id": "practice-history-time5-3-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "К какому веку относится событие?\nНачало бедствия «Ақтабан шұбырынды»",
+      "kk": "Оқиға қай ғасырға жатады?\n«Ақтабан шұбырынды» апатының басталуы",
+      "en": "Which century does the event belong to?\nOnset of the Great Disaster"
+    },
+    "options": [
+      {
+        "ru": "19",
+        "kk": "19",
+        "en": "19"
+      },
+      {
+        "ru": "16",
+        "kk": "16",
+        "en": "16"
+      },
+      {
+        "ru": "18",
+        "kk": "18",
+        "en": "18"
+      },
+      {
+        "ru": "17",
+        "kk": "17",
+        "en": "17"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1723 — Начало бедствия «Ақтабан шұбырынды»\n1701–1800 → 18",
+      "kk": "1723 — «Ақтабан шұбырынды» апатының басталуы\n1701–1800 → 18",
+      "en": "1723 — Onset of the Great Disaster\n1701–1800 → 18"
+    }
+  }
+]

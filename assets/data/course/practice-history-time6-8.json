@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-time6-8-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Первая Конституция Казахстана в статусе союзной республики\n2. Первое испытание атомной бомбы на Семипалатинском полигоне\n3. Создание республиканской Академии наук\n4. Получение Казахстаном статуса союзной республики",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n2. Семей полигонындағы алғашқы атом бомбасының сынағы\n3. Республикалық Ғылым академиясының құрылуы\n4. Қазақстанның одақтас республика мәртебесін алуы",
+      "en": "Which is second in chronological order?\n1. First constitution of Kazakhstan as a Union republic\n2. First atomic bomb test at Semipalatinsk\n3. Founding of the republic’s Academy of Sciences\n4. Kazakhstan gaining Union republic status"
+    },
+    "options": [
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1936 — Получение Казахстаном статуса союзной республики\n1937 — Первая Конституция Казахстана в статусе союзной республики\n1946 — Создание республиканской Академии наук\n1949 — Первое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "1936 — Қазақстанның одақтас республика мәртебесін алуы\n1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n1946 — Республикалық Ғылым академиясының құрылуы\n1949 — Семей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "1936 — Kazakhstan gaining Union republic status\n1937 — First constitution of Kazakhstan as a Union republic\n1946 — Founding of the republic’s Academy of Sciences\n1949 — First atomic bomb test at Semipalatinsk"
+    }
+  },
+  {
+    "id": "practice-history-time6-8-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие было предпоследним?\n1. Начало массового освоения целины\n2. Первая Конституция Казахстана в статусе союзной республики\n3. Первое испытание атомной бомбы на Семипалатинском полигоне\n4. Создание республиканской Академии наук",
+      "kk": "Соңғысының алдында қай оқиға болды?\n1. Тың игерудің жаппай басталуы\n2. Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n3. Семей полигонындағы алғашқы атом бомбасының сынағы\n4. Республикалық Ғылым академиясының құрылуы",
+      "en": "Which event was next to last?\n1. Start of the mass Virgin Lands campaign\n2. First constitution of Kazakhstan as a Union republic\n3. First atomic bomb test at Semipalatinsk\n4. Founding of the republic’s Academy of Sciences"
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1937 — Первая Конституция Казахстана в статусе союзной республики\n1946 — Создание республиканской Академии наук\n1949 — Первое испытание атомной бомбы на Семипалатинском полигоне\n1954 — Начало массового освоения целины",
+      "kk": "1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n1946 — Республикалық Ғылым академиясының құрылуы\n1949 — Семей полигонындағы алғашқы атом бомбасының сынағы\n1954 — Тың игерудің жаппай басталуы",
+      "en": "1937 — First constitution of Kazakhstan as a Union republic\n1946 — Founding of the republic’s Academy of Sciences\n1949 — First atomic bomb test at Semipalatinsk\n1954 — Start of the mass Virgin Lands campaign"
+    }
+  },
+  {
+    "id": "practice-history-time6-8-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Получение Казахстаном статуса союзной республики\n2. Создание республиканской Академии наук\n3. Начало массового освоения целины\n4. Первое испытание атомной бомбы на Семипалатинском полигоне",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Қазақстанның одақтас республика мәртебесін алуы\n2. Республикалық Ғылым академиясының құрылуы\n3. Тың игерудің жаппай басталуы\n4. Семей полигонындағы алғашқы атом бомбасының сынағы",
+      "en": "Which is second in chronological order?\n1. Kazakhstan gaining Union republic status\n2. Founding of the republic’s Academy of Sciences\n3. Start of the mass Virgin Lands campaign\n4. First atomic bomb test at Semipalatinsk"
+    },
+    "options": [
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1936 — Получение Казахстаном статуса союзной республики\n1946 — Создание республиканской Академии наук\n1949 — Первое испытание атомной бомбы на Семипалатинском полигоне\n1954 — Начало массового освоения целины",
+      "kk": "1936 — Қазақстанның одақтас республика мәртебесін алуы\n1946 — Республикалық Ғылым академиясының құрылуы\n1949 — Семей полигонындағы алғашқы атом бомбасының сынағы\n1954 — Тың игерудің жаппай басталуы",
+      "en": "1936 — Kazakhstan gaining Union republic status\n1946 — Founding of the republic’s Academy of Sciences\n1949 — First atomic bomb test at Semipalatinsk\n1954 — Start of the mass Virgin Lands campaign"
+    }
+  },
+  {
+    "id": "practice-history-time6-8-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие было предпоследним?\n1. Первая Конституция Казахстана в статусе союзной республики\n2. Получение Казахстаном статуса союзной республики\n3. Первое испытание атомной бомбы на Семипалатинском полигоне\n4. Начало массового освоения целины",
+      "kk": "Соңғысының алдында қай оқиға болды?\n1. Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n2. Қазақстанның одақтас республика мәртебесін алуы\n3. Семей полигонындағы алғашқы атом бомбасының сынағы\n4. Тың игерудің жаппай басталуы",
+      "en": "Which event was next to last?\n1. First constitution of Kazakhstan as a Union republic\n2. Kazakhstan gaining Union republic status\n3. First atomic bomb test at Semipalatinsk\n4. Start of the mass Virgin Lands campaign"
+    },
+    "options": [
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      },
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "ru": "1936 — Получение Казахстаном статуса союзной республики\n1937 — Первая Конституция Казахстана в статусе союзной республики\n1949 — Первое испытание атомной бомбы на Семипалатинском полигоне\n1954 — Начало массового освоения целины",
+      "kk": "1936 — Қазақстанның одақтас республика мәртебесін алуы\n1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n1949 — Семей полигонындағы алғашқы атом бомбасының сынағы\n1954 — Тың игерудің жаппай басталуы",
+      "en": "1936 — Kazakhstan gaining Union republic status\n1937 — First constitution of Kazakhstan as a Union republic\n1949 — First atomic bomb test at Semipalatinsk\n1954 — Start of the mass Virgin Lands campaign"
+    }
+  },
+  {
+    "id": "practice-history-time6-8-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какое событие второе по времени от самого раннего?\n1. Начало массового освоения целины\n2. Первая Конституция Казахстана в статусе союзной республики\n3. Создание республиканской Академии наук\n4. Получение Казахстаном статуса союзной республики",
+      "kk": "Ең ертесінен бастап санағанда екінші оқиға қайсы?\n1. Тың игерудің жаппай басталуы\n2. Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n3. Республикалық Ғылым академиясының құрылуы\n4. Қазақстанның одақтас республика мәртебесін алуы",
+      "en": "Which is second in chronological order?\n1. Start of the mass Virgin Lands campaign\n2. First constitution of Kazakhstan as a Union republic\n3. Founding of the republic’s Academy of Sciences\n4. Kazakhstan gaining Union republic status"
+    },
+    "options": [
+      {
+        "ru": "3",
+        "kk": "3",
+        "en": "3"
+      },
+      {
+        "ru": "1",
+        "kk": "1",
+        "en": "1"
+      },
+      {
+        "ru": "2",
+        "kk": "2",
+        "en": "2"
+      },
+      {
+        "ru": "4",
+        "kk": "4",
+        "en": "4"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1936 — Получение Казахстаном статуса союзной республики\n1937 — Первая Конституция Казахстана в статусе союзной республики\n1946 — Создание республиканской Академии наук\n1954 — Начало массового освоения целины",
+      "kk": "1936 — Қазақстанның одақтас республика мәртебесін алуы\n1937 — Қазақстанның одақтас республика ретіндегі тұңғыш Конституциясы\n1946 — Республикалық Ғылым академиясының құрылуы\n1954 — Тың игерудің жаппай басталуы",
+      "en": "1936 — Kazakhstan gaining Union republic status\n1937 — First constitution of Kazakhstan as a Union republic\n1946 — Founding of the republic’s Academy of Sciences\n1954 — Start of the mass Virgin Lands campaign"
+    }
+  }
+]

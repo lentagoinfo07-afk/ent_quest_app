@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-5-9-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Выступления рабочих в Темиртау",
+      "kk": "Бұл оқиға қай жылы болды? Теміртаудағы жұмысшылар толқуы",
+      "en": "In which year did this happen? Workers’ unrest in Temirtau"
+    },
+    "options": [
+      {
+        "ru": "1978",
+        "kk": "1978",
+        "en": "1978"
+      },
+      {
+        "ru": "1979",
+        "kk": "1979",
+        "en": "1979"
+      },
+      {
+        "ru": "1959",
+        "kk": "1959",
+        "en": "1959"
+      },
+      {
+        "ru": "1989",
+        "kk": "1989",
+        "en": "1989"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "1959 — Выступления рабочих в Темиртау.",
+      "kk": "1959 — Теміртаудағы жұмысшылар толқуы.",
+      "en": "1959 — Workers’ unrest in Temirtau."
+    }
+  },
+  {
+    "id": "practice-history-5-9-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1978 году?",
+      "kk": "1978 жылы қандай оқиға болды?",
+      "en": "What happened in 1978?"
+    },
+    "options": [
+      {
+        "ru": "Выступления в Целинограде против проекта немецкой автономии",
+        "kk": "Целиноградтағы неміс автономиясы жобасына қарсылық",
+        "en": "Protests in Tselinograd against proposed German autonomy"
+      },
+      {
+        "ru": "Принятие последней Конституции Казахской ССР",
+        "kk": "Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+        "en": "Adoption of the final constitution of the Kazakh SSR"
+      },
+      {
+        "ru": "Выступления рабочих в Темиртау",
+        "kk": "Теміртаудағы жұмысшылар толқуы",
+        "en": "Workers’ unrest in Temirtau"
+      },
+      {
+        "ru": "Декабрьские выступления молодёжи в Алма-Ате",
+        "kk": "Алматыдағы жастардың Желтоқсан көтерілісі",
+        "en": "December youth protests in Alma-Ata"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1978 — Принятие последней Конституции Казахской ССР.",
+      "kk": "1978 — Қазақ КСР-інің соңғы Конституциясының қабылдануы.",
+      "en": "1978 — Adoption of the final constitution of the Kazakh SSR."
+    }
+  },
+  {
+    "id": "practice-history-5-9-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Выступления в Целинограде против проекта немецкой автономии",
+      "kk": "Бұл оқиға қай жылы болды? Целиноградтағы неміс автономиясы жобасына қарсылық",
+      "en": "In which year did this happen? Protests in Tselinograd against proposed German autonomy"
+    },
+    "options": [
+      {
+        "ru": "1989",
+        "kk": "1989",
+        "en": "1989"
+      },
+      {
+        "ru": "1979",
+        "kk": "1979",
+        "en": "1979"
+      },
+      {
+        "ru": "1986",
+        "kk": "1986",
+        "en": "1986"
+      },
+      {
+        "ru": "1978",
+        "kk": "1978",
+        "en": "1978"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "1979 — Выступления в Целинограде против проекта немецкой автономии.",
+      "kk": "1979 — Целиноградтағы неміс автономиясы жобасына қарсылық.",
+      "en": "1979 — Protests in Tselinograd against proposed German autonomy."
+    }
+  },
+  {
+    "id": "practice-history-5-9-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Что произошло в 1986 году?",
+      "kk": "1986 жылы қандай оқиға болды?",
+      "en": "What happened in 1986?"
+    },
+    "options": [
+      {
+        "ru": "Декабрьские выступления молодёжи в Алма-Ате",
+        "kk": "Алматыдағы жастардың Желтоқсан көтерілісі",
+        "en": "December youth protests in Alma-Ata"
+      },
+      {
+        "ru": "Принятие последней Конституции Казахской ССР",
+        "kk": "Қазақ КСР-інің соңғы Конституциясының қабылдануы",
+        "en": "Adoption of the final constitution of the Kazakh SSR"
+      },
+      {
+        "ru": "Признание казахского языка государственным по закону о языках Казахской ССР",
+        "kk": "Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+        "en": "Recognition of Kazakh as the state language under the Kazakh SSR language law"
+      },
+      {
+        "ru": "Выступления рабочих в Темиртау",
+        "kk": "Теміртаудағы жұмысшылар толқуы",
+        "en": "Workers’ unrest in Temirtau"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1986 — Декабрьские выступления молодёжи в Алма-Ате.",
+      "kk": "1986 — Алматыдағы жастардың Желтоқсан көтерілісі.",
+      "en": "1986 — December youth protests in Alma-Ata."
+    }
+  },
+  {
+    "id": "practice-history-5-9-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "В каком году это произошло? Признание казахского языка государственным по закону о языках Казахской ССР",
+      "kk": "Бұл оқиға қай жылы болды? Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі",
+      "en": "In which year did this happen? Recognition of Kazakh as the state language under the Kazakh SSR language law"
+    },
+    "options": [
+      {
+        "ru": "1989",
+        "kk": "1989",
+        "en": "1989"
+      },
+      {
+        "ru": "1978",
+        "kk": "1978",
+        "en": "1978"
+      },
+      {
+        "ru": "1979",
+        "kk": "1979",
+        "en": "1979"
+      },
+      {
+        "ru": "1959",
+        "kk": "1959",
+        "en": "1959"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "1989 — Признание казахского языка государственным по закону о языках Казахской ССР.",
+      "kk": "1989 — Қазақ КСР-інің тіл туралы заңы бойынша қазақ тіліне мемлекеттік мәртебе берілуі.",
+      "en": "1989 — Recognition of Kazakh as the state language under the Kazakh SSR language law."
+    }
+  }
+]

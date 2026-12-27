@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept4-6-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Усуни\n2. Сарматы",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Үйсіндер\n2. Сарматтар",
+      "en": "Which descriptions match these entries in order?\n1. Wusun\n2. Sarmatians"
+    },
+    "options": [
+      {
+        "ru": "объединение в Жетысу в долине Или / группа саков в остроконечных головных уборах",
+        "kk": "Жетісудағы Іле аңғарындағы бірлестік / шошақ бөрік киген сақтар тобы",
+        "en": "union in the Ili valley of Zhetysu / Saka group known for pointed caps"
+      },
+      {
+        "ru": "племена западного Казахстана, известные античным авторам / объединение в Жетысу в долине Или",
+        "kk": "антикалық авторлар жазған Батыс Қазақстан тайпалары / Жетісудағы Іле аңғарындағы бірлестік",
+        "en": "tribes of western Kazakhstan described by classical authors / union in the Ili valley of Zhetysu"
+      },
+      {
+        "ru": "объединение в Жетысу в долине Или / племена западного Казахстана, известные античным авторам",
+        "kk": "Жетісудағы Іле аңғарындағы бірлестік / антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "union in the Ili valley of Zhetysu / tribes of western Kazakhstan described by classical authors"
+      },
+      {
+        "ru": "государство на среднем течении Сырдарьи / племена западного Казахстана, известные античным авторам",
+        "kk": "Сырдарияның орта ағысындағы мемлекет / антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "state on the middle Syr Darya / tribes of western Kazakhstan described by classical authors"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Усуни — объединение в Жетысу в долине Или\nСарматы — племена западного Казахстана, известные античным авторам",
+      "kk": "Үйсіндер — Жетісудағы Іле аңғарындағы бірлестік\nСарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары",
+      "en": "Wusun — union in the Ili valley of Zhetysu\nSarmatians — tribes of western Kazakhstan described by classical authors"
+    }
+  },
+  {
+    "id": "practice-history-concept4-6-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Кангюи\n2. Хунну",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Қаңлылар\n2. Ғұндар",
+      "en": "Which descriptions match these entries in order?\n1. Kangju\n2. Xiongnu"
+    },
+    "options": [
+      {
+        "ru": "государство на среднем течении Сырдарьи / объединение в Жетысу в долине Или",
+        "kk": "Сырдарияның орта ағысындағы мемлекет / Жетісудағы Іле аңғарындағы бірлестік",
+        "en": "state on the middle Syr Darya / union in the Ili valley of Zhetysu"
+      },
+      {
+        "ru": "держава во главе с шаньюем Модэ / государство на среднем течении Сырдарьи",
+        "kk": "Мөде шаньюй басқарған держава / Сырдарияның орта ағысындағы мемлекет",
+        "en": "empire ruled by Modu Chanyu / state on the middle Syr Darya"
+      },
+      {
+        "ru": "государство на среднем течении Сырдарьи / держава во главе с шаньюем Модэ",
+        "kk": "Сырдарияның орта ағысындағы мемлекет / Мөде шаньюй басқарған держава",
+        "en": "state on the middle Syr Darya / empire ruled by Modu Chanyu"
+      },
+      {
+        "ru": "племена западного Казахстана, известные античным авторам / держава во главе с шаньюем Модэ",
+        "kk": "антикалық авторлар жазған Батыс Қазақстан тайпалары / Мөде шаньюй басқарған держава",
+        "en": "tribes of western Kazakhstan described by classical authors / empire ruled by Modu Chanyu"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Кангюи — государство на среднем течении Сырдарьи\nХунну — держава во главе с шаньюем Модэ",
+      "kk": "Қаңлылар — Сырдарияның орта ағысындағы мемлекет\nҒұндар — Мөде шаньюй басқарған держава",
+      "en": "Kangju — state on the middle Syr Darya\nXiongnu — empire ruled by Modu Chanyu"
+    }
+  },
+  {
+    "id": "practice-history-concept4-6-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Сарматы\n2. Тиграхауда",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Сарматтар\n2. Тиграхауда",
+      "en": "Which descriptions match these entries in order?\n1. Sarmatians\n2. Tigraxauda"
+    },
+    "options": [
+      {
+        "ru": "группа саков в остроконечных головных уборах / племена западного Казахстана, известные античным авторам",
+        "kk": "шошақ бөрік киген сақтар тобы / антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "Saka group known for pointed caps / tribes of western Kazakhstan described by classical authors"
+      },
+      {
+        "ru": "племена западного Казахстана, известные античным авторам / государство на среднем течении Сырдарьи",
+        "kk": "антикалық авторлар жазған Батыс Қазақстан тайпалары / Сырдарияның орта ағысындағы мемлекет",
+        "en": "tribes of western Kazakhstan described by classical authors / state on the middle Syr Darya"
+      },
+      {
+        "ru": "племена западного Казахстана, известные античным авторам / группа саков в остроконечных головных уборах",
+        "kk": "антикалық авторлар жазған Батыс Қазақстан тайпалары / шошақ бөрік киген сақтар тобы",
+        "en": "tribes of western Kazakhstan described by classical authors / Saka group known for pointed caps"
+      },
+      {
+        "ru": "держава во главе с шаньюем Модэ / группа саков в остроконечных головных уборах",
+        "kk": "Мөде шаньюй басқарған держава / шошақ бөрік киген сақтар тобы",
+        "en": "empire ruled by Modu Chanyu / Saka group known for pointed caps"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Сарматы — племена западного Казахстана, известные античным авторам\nТиграхауда — группа саков в остроконечных головных уборах",
+      "kk": "Сарматтар — антикалық авторлар жазған Батыс Қазақстан тайпалары\nТиграхауда — шошақ бөрік киген сақтар тобы",
+      "en": "Sarmatians — tribes of western Kazakhstan described by classical authors\nTigraxauda — Saka group known for pointed caps"
+    }
+  },
+  {
+    "id": "practice-history-concept4-6-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Хунну\n2. Усуни",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Ғұндар\n2. Үйсіндер",
+      "en": "Which descriptions match these entries in order?\n1. Xiongnu\n2. Wusun"
+    },
+    "options": [
+      {
+        "ru": "объединение в Жетысу в долине Или / держава во главе с шаньюем Модэ",
+        "kk": "Жетісудағы Іле аңғарындағы бірлестік / Мөде шаньюй басқарған держава",
+        "en": "union in the Ili valley of Zhetysu / empire ruled by Modu Chanyu"
+      },
+      {
+        "ru": "держава во главе с шаньюем Модэ / племена западного Казахстана, известные античным авторам",
+        "kk": "Мөде шаньюй басқарған держава / антикалық авторлар жазған Батыс Қазақстан тайпалары",
+        "en": "empire ruled by Modu Chanyu / tribes of western Kazakhstan described by classical authors"
+      },
+      {
+        "ru": "держава во главе с шаньюем Модэ / объединение в Жетысу в долине Или",
+        "kk": "Мөде шаньюй басқарған держава / Жетісудағы Іле аңғарындағы бірлестік",
+        "en": "empire ruled by Modu Chanyu / union in the Ili valley of Zhetysu"
+      },
+      {
+        "ru": "группа саков в остроконечных головных уборах / объединение в Жетысу в долине Или",
+        "kk": "шошақ бөрік киген сақтар тобы / Жетісудағы Іле аңғарындағы бірлестік",
+        "en": "Saka group known for pointed caps / union in the Ili valley of Zhetysu"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Хунну — держава во главе с шаньюем Модэ\nУсуни — объединение в Жетысу в долине Или",
+      "kk": "Ғұндар — Мөде шаньюй басқарған держава\nҮйсіндер — Жетісудағы Іле аңғарындағы бірлестік",
+      "en": "Xiongnu — empire ruled by Modu Chanyu\nWusun — union in the Ili valley of Zhetysu"
+    }
+  },
+  {
+    "id": "practice-history-concept4-6-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какие описания подходят к этим двум записям по порядку?\n1. Тиграхауда\n2. Кангюи",
+      "kk": "Екі атауға ретімен қандай сипаттамалар сәйкес келеді?\n1. Тиграхауда\n2. Қаңлылар",
+      "en": "Which descriptions match these entries in order?\n1. Tigraxauda\n2. Kangju"
+    },
+    "options": [
+      {
+        "ru": "группа саков в остроконечных головных уборах / государство на среднем течении Сырдарьи",
+        "kk": "шошақ бөрік киген сақтар тобы / Сырдарияның орта ағысындағы мемлекет",
+        "en": "Saka group known for pointed caps / state on the middle Syr Darya"
+      },
+      {
+        "ru": "группа саков в остроконечных головных уборах / держава во главе с шаньюем Модэ",
+        "kk": "шошақ бөрік киген сақтар тобы / Мөде шаньюй басқарған держава",
+        "en": "Saka group known for pointed caps / empire ruled by Modu Chanyu"
+      },
+      {
+        "ru": "государство на среднем течении Сырдарьи / группа саков в остроконечных головных уборах",
+        "kk": "Сырдарияның орта ағысындағы мемлекет / шошақ бөрік киген сақтар тобы",
+        "en": "state on the middle Syr Darya / Saka group known for pointed caps"
+      },
+      {
+        "ru": "объединение в Жетысу в долине Или / государство на среднем течении Сырдарьи",
+        "kk": "Жетісудағы Іле аңғарындағы бірлестік / Сырдарияның орта ағысындағы мемлекет",
+        "en": "union in the Ili valley of Zhetysu / state on the middle Syr Darya"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Тиграхауда — группа саков в остроконечных головных уборах\nКангюи — государство на среднем течении Сырдарьи",
+      "kk": "Тиграхауда — шошақ бөрік киген сақтар тобы\nҚаңлылар — Сырдарияның орта ағысындағы мемлекет",
+      "en": "Tigraxauda — Saka group known for pointed caps\nKangju — state on the middle Syr Darya"
+    }
+  }
+]

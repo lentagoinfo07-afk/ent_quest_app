@@ -1,0 +1,187 @@
+[
+  {
+    "id": "practice-history-concept1-7-q1",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nСыма Цянь — греческий автор рассказа о походе Кира против массагетов",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nСыма Цянь — Кирдің массагеттерге жорығын жазған грек авторы",
+      "en": "Which replacement heading corrects this entry?\nSima Qian — Greek author who recounted the campaign against the Massagetae"
+    },
+    "options": [
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      },
+      {
+        "ru": "Кир II",
+        "kk": "II Кир",
+        "en": "Cyrus II"
+      },
+      {
+        "ru": "Алькей Маргулан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      },
+      {
+        "ru": "Томирис",
+        "kk": "Тұмар",
+        "en": "Tomyris"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Геродот — греческий автор рассказа о походе Кира против массагетов\nСыма Цянь — китайский историк, писавший о хунну",
+      "kk": "Геродот — Кирдің массагеттерге жорығын жазған грек авторы\nСыма Цянь — ғұндар туралы жазған қытай тарихшысы",
+      "en": "Herodotus — Greek author who recounted the campaign against the Massagetae\nSima Qian — Chinese historian who wrote about the Xiongnu"
+    }
+  },
+  {
+    "id": "practice-history-concept1-7-q2",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nТомирис — китайский историк, писавший о хунну",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nТұмар — ғұндар туралы жазған қытай тарихшысы",
+      "en": "Which replacement heading corrects this entry?\nTomyris — Chinese historian who wrote about the Xiongnu"
+    },
+    "options": [
+      {
+        "ru": "Сыма Цянь",
+        "kk": "Сыма Цянь",
+        "en": "Sima Qian"
+      },
+      {
+        "ru": "Алькей Маргулан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      },
+      {
+        "ru": "Кир II",
+        "kk": "II Кир",
+        "en": "Cyrus II"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Сыма Цянь — китайский историк, писавший о хунну\nТомирис — царица массагетов в античном рассказе",
+      "kk": "Сыма Цянь — ғұндар туралы жазған қытай тарихшысы\nТұмар — антикалық әңгімедегі массагет патшайымы",
+      "en": "Sima Qian — Chinese historian who wrote about the Xiongnu\nTomyris — queen of the Massagetae in the classical account"
+    }
+  },
+  {
+    "id": "practice-history-concept1-7-q3",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nКир II — царица массагетов в античном рассказе",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nII Кир — антикалық әңгімедегі массагет патшайымы",
+      "en": "Which replacement heading corrects this entry?\nCyrus II — queen of the Massagetae in the classical account"
+    },
+    "options": [
+      {
+        "ru": "Томирис",
+        "kk": "Тұмар",
+        "en": "Tomyris"
+      },
+      {
+        "ru": "Сыма Цянь",
+        "kk": "Сыма Цянь",
+        "en": "Sima Qian"
+      },
+      {
+        "ru": "Алькей Маргулан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "ru": "Томирис — царица массагетов в античном рассказе\nКир II — персидский царь, выступивший против массагетов",
+      "kk": "Тұмар — антикалық әңгімедегі массагет патшайымы\nII Кир — массагеттерге қарсы жорық жасаған парсы патшасы",
+      "en": "Tomyris — queen of the Massagetae in the classical account\nCyrus II — Persian king who marched against the Massagetae"
+    }
+  },
+  {
+    "id": "practice-history-concept1-7-q4",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nАлькей Маргулан — персидский царь, выступивший против массагетов",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nӘлкей Марғұлан — массагеттерге қарсы жорық жасаған парсы патшасы",
+      "en": "Which replacement heading corrects this entry?\nAlkey Margulan — Persian king who marched against the Massagetae"
+    },
+    "options": [
+      {
+        "ru": "Томирис",
+        "kk": "Тұмар",
+        "en": "Tomyris"
+      },
+      {
+        "ru": "Кир II",
+        "kk": "II Кир",
+        "en": "Cyrus II"
+      },
+      {
+        "ru": "Геродот",
+        "kk": "Геродот",
+        "en": "Herodotus"
+      },
+      {
+        "ru": "Сыма Цянь",
+        "kk": "Сыма Цянь",
+        "en": "Sima Qian"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "ru": "Кир II — персидский царь, выступивший против массагетов\nАлькей Маргулан — казахстанский исследователь бронзового века Сарыарки",
+      "kk": "II Кир — массагеттерге қарсы жорық жасаған парсы патшасы\nӘлкей Марғұлан — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым",
+      "en": "Cyrus II — Persian king who marched against the Massagetae\nAlkey Margulan — Kazakh scholar of Bronze Age Saryarka"
+    }
+  },
+  {
+    "id": "practice-history-concept1-7-q5",
+    "subject": "history",
+    "prompt": {
+      "ru": "Какой заголовок вместо указанного исправит ошибку?\nГеродот — казахстанский исследователь бронзового века Сарыарки",
+      "kk": "Қате атаудың орнына қай атауды қойса, жазба дұрыс болады?\nГеродот — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым",
+      "en": "Which replacement heading corrects this entry?\nHerodotus — Kazakh scholar of Bronze Age Saryarka"
+    },
+    "options": [
+      {
+        "ru": "Сыма Цянь",
+        "kk": "Сыма Цянь",
+        "en": "Sima Qian"
+      },
+      {
+        "ru": "Кир II",
+        "kk": "II Кир",
+        "en": "Cyrus II"
+      },
+      {
+        "ru": "Алькей Маргулан",
+        "kk": "Әлкей Марғұлан",
+        "en": "Alkey Margulan"
+      },
+      {
+        "ru": "Томирис",
+        "kk": "Тұмар",
+        "en": "Tomyris"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "ru": "Алькей Маргулан — казахстанский исследователь бронзового века Сарыарки\nГеродот — греческий автор рассказа о походе Кира против массагетов",
+      "kk": "Әлкей Марғұлан — Сарыарқаның қола дәуірін зерттеген қазақстандық ғалым\nГеродот — Кирдің массагеттерге жорығын жазған грек авторы",
+      "en": "Alkey Margulan — Kazakh scholar of Bronze Age Saryarka\nHerodotus — Greek author who recounted the campaign against the Massagetae"
+    }
+  }
+]
