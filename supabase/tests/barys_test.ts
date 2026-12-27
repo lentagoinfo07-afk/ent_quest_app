@@ -64,9 +64,13 @@ function call(
       );
       const body = JSON.parse(String(init.body));
       assert(
-        !body.store && body.max_output_tokens <= 250 &&
+        !body.store && body.max_output_tokens <= (body.text.format.name === "general_answer" ? 900 : 250) &&
           body.text.format.strict && !String(init.body).includes("mock-id"),
       );
+      if (body.text.format.name === "general_answer") {
+        assert(body.input === "Python деген не?");
+        assert(!body.tools && !body.previous_response_id);
+      }
       if (body.text.format.name.endsWith("hint")) {
         const input = JSON.parse(body.input);
         assert(
@@ -221,6 +225,24 @@ Deno.test("No user, oversized request, unrelated topic or prompt injection reach
   }
   assert(!calls.some((c) => c.includes("openai.com")));
 });
+Deno.test("General questions use no course data and keep auth, quota and exam gates", async () => {
+  const query = { action: "general", message: "Python деген не?", lang: "kk", subject: "history" };
+  assert(validQuery(query));
+  for (const extra of [{ contextId: "his-1" }, { picked: "A" }, { message: " " }, { history: [] }]) {
+    assert(!validQuery({ ...query, ...extra }));
+  }
+  const selection = { text: "Python — бағдарламалау тілі.", source: "fake" };
+  const result = await (await call({ selection }).request(query)).json();
+  assert(result.general && !result.blocked && result.text === selection.text && !result.source);
+  assert((await call({ anonymous: true }).request(query)).status === 401);
+  assert((await call({ quota: "limited" }).request(query)).status === 429);
+  assert((await call({ selection: { text: "" } }).request(query)).status === 503);
+  for (const state of [{ quota: "locked" }, { lock: true }]) {
+    const response = await (await call({ ...state, selection }).request(query)).json();
+    assert(response.blocked && response.text !== selection.text);
+  }
+});
+
 Deno.test("Quota and mock lock apply before generation, lock is rechecked after", async () => {
   for (const quota of ["limited", "locked"]) {
     const { request, calls } = call({ quota });

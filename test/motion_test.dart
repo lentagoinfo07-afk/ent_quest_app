@@ -22,6 +22,33 @@ void main() {
     expect(pose(BarysMood.greeting), findsWidgets);
     await t.pumpWidget(const SizedBox());
   });
+  testWidgets('Greeting waves and respects reduced motion', (t) async {
+    const mascot = BarysMascot(mood: BarysMood.greeting, size: 96);
+    await t.pumpWidget(host(mascot));
+    final layers = find.descendant(
+      of: find.byType(BarysMascot),
+      matching: find.byType(ClipPath),
+    );
+    expect(layers, findsNWidgets(4));
+    final start = t.getTopLeft(layers.at(1));
+    await t.pump(const Duration(milliseconds: 430));
+    expect((t.getTopLeft(layers.at(1)) - start).distance, greaterThan(5));
+    await t.pumpWidget(
+      host(
+        const MediaQuery(
+          data: MediaQueryData(disableAnimations: true),
+          child: mascot,
+        ),
+      ),
+    );
+    await t.pumpAndSettle();
+    expect(layers, findsNothing);
+    expect(
+      find.image(AssetImage(BarysMascot.assetFor(BarysMood.greeting))),
+      findsOneWidget,
+    );
+    await t.pumpWidget(const SizedBox());
+  });
   testWidgets('Loss splits heart and unlock ends on play', (t) async {
     Widget state(int n) => host(
       Row(

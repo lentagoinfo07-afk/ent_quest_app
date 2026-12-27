@@ -69,7 +69,7 @@ class _Greeting extends StatelessWidget {
                         Flexible(
                           child: Text(
                             online
-                                ? (kk ? 'Онлайн көмек' : 'Онлайн-помощь')
+                                ? (kk ? 'Жалпы чат' : 'Общий чат')
                                 : (kk ? 'Qadam сабақтары' : 'Уроки Qadam'),
                             style: const TextStyle(
                               color: Color(0xffd5f6e7),

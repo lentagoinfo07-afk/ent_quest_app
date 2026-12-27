@@ -220,6 +220,7 @@ class _ChatState extends State<_Chat> {
         action: action,
         question: question,
         message: text,
+        freeChat: !contextual && focusId == null,
         contextId: focusId,
         picked: picked,
         variation: variation,
@@ -376,6 +377,19 @@ class _ChatState extends State<_Chat> {
             ),
             if (empty) const SizedBox(height: 8),
           ],
+          if (!empty &&
+              !keyboard &&
+              !contextual &&
+              focusId != null &&
+              c.supabase.tutorAvailable)
+            Align(
+              alignment: Alignment.centerRight,
+              child: TextButton.icon(
+                icon: const Icon(Icons.forum_outlined, size: 18),
+                onPressed: ready ? () => start() : null,
+                label: Text(kk ? 'Жалпы чатқа өту' : 'Перейти в общий чат'),
+              ),
+            ),
           if (!empty && !keyboard)
             _TopicRow(
               label: topicLabel ?? (kk ? 'Тақырыпты таңда' : 'Выбрать тему'),
@@ -475,7 +489,12 @@ class _ChatState extends State<_Chat> {
                 filled: true,
                 fillColor: qc.surface,
                 counterText: '',
-                hintText: kk ? 'Сұрағыңды жаз…' : 'Напиши свой вопрос…',
+                hintText:
+                    !contextual && focusId == null && c.supabase.tutorAvailable
+                    ? (kk
+                          ? 'Кез келген сұрағыңды қой…'
+                          : 'Спроси о чём угодно…')
+                    : (kk ? 'Сұрағыңды жаз…' : 'Напиши свой вопрос…'),
                 hintStyle: TextStyle(color: qc.inkMuted),
                 contentPadding: const EdgeInsets.symmetric(
                   horizontal: 16,

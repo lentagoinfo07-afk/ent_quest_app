@@ -3,6 +3,7 @@ import {
   blocked,
   candidates,
   type Evidence,
+  generalRequest,
   modelRequest,
   prohibited,
   render,
@@ -95,11 +96,12 @@ export function createHandler(
       if (!user?.id || user.is_anonymous === true) {
         return json({ error: "auth" }, 401);
       }
-      if (prohibited(q.message) || prohibited(q.picked ?? "")) {
+      const general = q.action === "general";
+      if (!general && (prohibited(q.message) || prohibited(q.picked ?? ""))) {
         return json(blocked(q, "refuse"));
       }
-      const matches = candidates(q, rows);
-      if (!matches.length) return json(blocked(q, "missing"));
+      const matches = general ? [] : candidates(q, rows);
+      if (!general && !matches.length) return json(blocked(q, "missing"));
       const denied = await gate("reserve");
       if (denied) return denied;
       const infer = async (payload: unknown) => {
@@ -125,6 +127,16 @@ export function createHandler(
         }
         return JSON.parse(content[0].text);
       };
+      if (general) {
+        const answer = await infer(generalRequest(q, config.model));
+        const locked = await gate("check");
+        if (locked) return locked;
+        if (typeof answer?.text !== "string" || !answer.text.trim() ||
+          answer.text.length > 6000) {
+          return json({ error: "unavailable" }, 503);
+        }
+        return json({ text: answer.text.trim(), blocked: false, general: true });
+      }
       if (q.action === "hint") {
         const row = matches.find((e) => e.id === q.contextId);
         const skip = () => json({ blocked: true, contextId: q.contextId });

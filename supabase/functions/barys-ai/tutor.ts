@@ -18,7 +18,7 @@ export interface Evidence {
 export interface Query {
   lang: Lang;
   subject: Subject;
-  action: "hint" | "explain" | "example" | "summary" | "mistake";
+  action: "general" | "hint" | "explain" | "example" | "summary" | "mistake";
   message: string;
   contextId?: string | null;
   picked?: string | null;
@@ -27,6 +27,14 @@ export interface Query {
 export function validQuery(q: unknown): q is Query {
   if (!q || typeof q !== "object" || Array.isArray(q)) return false;
   const v = q as Record<string, unknown>;
+  if (v.action === "general") {
+    return Object.keys(v).every((k) =>
+      ["action", "subject", "message", "lang"].includes(k)
+    ) && (v.lang === "kk" || v.lang === "ru") &&
+      (v.subject === "history" || v.subject === "math" || v.subject === "reading") &&
+      typeof v.message === "string" && v.message.trim().length > 0 &&
+      v.message.length <= 1000;
+  }
   return Object.keys(v).every((k) =>
     ["lang", "subject", "action", "message", "contextId", "picked"].includes(k)
   ) &&
@@ -115,6 +123,38 @@ export function candidates(q: Query, all: Evidence[]): Evidence[] {
     return { e, score };
   }).filter((x) => x.score > 0).sort((a, b) => b.score - a.score);
   return ranked.slice(0, 4).map((v) => v.e);
+}
+
+// Only free-form chat generates prose. No course keys, profile or history.
+export function generalRequest(q: Query, model: string) {
+  return {
+    model,
+    store: false,
+    max_output_tokens: 900,
+    instructions: [
+      "You are Barys, a friendly assistant for school students in Kazakhstan.",
+      "Answer general questions on any topic, including science, languages, everyday life and programming.",
+      "Give clear, age-appropriate explanations with examples. Use plain text.",
+      "Do not ask for private details. Decline dangerous instructions and help with cheating on live exams.",
+      "Do not claim live access, invent sources, or imply answers come from Qadam. Admit uncertainty.",
+      q.lang === "kk" ? "Reply in Kazakh unless another language is requested." :
+        "Reply in Russian unless another language is requested.",
+    ].join(" "),
+    input: q.message,
+    text: {
+      format: {
+        type: "json_schema",
+        name: "general_answer",
+        strict: true,
+        schema: {
+          type: "object",
+          additionalProperties: false,
+          properties: { text: { type: "string" } },
+          required: ["text"],
+        },
+      },
+    },
+  };
 }
 
 // The model can rank evidence and choose a teaching aid, but no arbitrary

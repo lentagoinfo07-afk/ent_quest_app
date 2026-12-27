@@ -122,7 +122,7 @@ void main() {
     },
   );
 
-  testWidgets('Center tab refuses unrelated tasks and checks a math answer', (
+  testWidgets('Offline chat explains its limits and checks a math answer', (
     t,
   ) async {
     final c = await _setup(t);
@@ -140,7 +140,7 @@ void main() {
     expect(c.tutorHistory.turns(c.tutorOwner).single.reply.blocked, isTrue);
     expect(
       t.widget<SelectableText>(find.byType(SelectableText)).data,
-      contains('Мен тек Қазақстан тарихы'),
+      contains('Бұл сұраққа жауап беру үшін онлайн чат қажет'),
     );
 
     await _tap(t, find.byIcon(Icons.calculate_rounded));

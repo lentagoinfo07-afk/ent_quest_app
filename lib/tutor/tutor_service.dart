@@ -16,6 +16,7 @@ class TutorService {
     required TutorAction action,
     required String question,
     String message = '',
+    bool freeChat = false,
     String? contextId,
     String? picked,
     int variation = 0,
@@ -25,6 +26,47 @@ class TutorService {
         !controller.mockExamActive && controller.tutorOwner == owner;
     if (!allowed() || !const {'history', 'math', 'reading'}.contains(subject)) {
       return null;
+    }
+    final general =
+        freeChat &&
+        message.trim().isNotEmpty &&
+        message.length <= 1000 &&
+        round == null &&
+        picked == null &&
+        action == TutorAction.explain &&
+        controller.supabase.tutorAvailable;
+    if (general) {
+      try {
+        final data = await controller.supabase.askBarys({
+          'action': 'general',
+          'lang': lang,
+          'subject': subject,
+          'message': message,
+        });
+        if (!allowed()) return null;
+        final text = data?['text'];
+        if (text is String &&
+            text.trim().isNotEmpty &&
+            text.length <= 6000 &&
+            (data?['general'] == true && data?['blocked'] == false ||
+                data?['blocked'] == true)) {
+          return TutorTurn(
+            thread: thread,
+            subject: subject,
+            lang: lang,
+            question: question,
+            action: action,
+            online: true,
+            reply: TutorReply(
+              text: text.trim(),
+              blocked: data?['blocked'] == true,
+            ),
+          );
+        }
+      } on Exception {
+        // Try the offline lesson library without making another online request.
+      }
+      if (!allowed()) return null;
     }
     action = TutorEngine.intentFor(action, message);
     var reply = await _engine.answer(
@@ -39,10 +81,11 @@ class TutorService {
     );
     if (!allowed()) return null;
     var online = false;
-    // Never send chat history, learner scores or out-of-scope requests.
+    // Keep study actions grounded in the catalog.
     final id = reply.contextId;
     final customMath = subject == 'math' && RegExp(r'\d').hasMatch(message);
-    if (controller.supabase.tutorAvailable &&
+    if (!general &&
+        controller.supabase.tutorAvailable &&
         !customMath &&
         !reply.blocked &&
         reply.quiz == null &&
