@@ -1,3 +1,4 @@
+import { hintRequest, safeHint } from "./hint.ts";
 import {
   blocked,
   candidates,
@@ -101,27 +102,42 @@ export function createHandler(
       if (!matches.length) return json(blocked(q, "missing"));
       const denied = await gate("reserve");
       if (denied) return denied;
-      const response = await send("https://api.openai.com/v1/responses", {
-        method: "POST",
-        headers: {
-          authorization: "Bearer " + config.apiKey,
-          "content-type": "application/json",
-        },
-        body: JSON.stringify(modelRequest(q, matches, config.model)),
-        signal,
-      });
-      if (!response.ok) return json({ error: "provider unavailable" }, 502);
-      const result = await response.json();
-      if (result?.status !== "completed" || !Array.isArray(result.output)) {
-        return json({ error: "incomplete" }, 502);
+      const infer = async (payload: unknown) => {
+        const response = await send("https://api.openai.com/v1/responses", {
+          method: "POST",
+          headers: {
+            authorization: "Bearer " + config.apiKey,
+            "content-type": "application/json",
+          },
+          body: JSON.stringify(payload),
+          signal,
+        });
+        if (!response.ok) throw Error("provider");
+        const result = await response.json();
+        if (result?.status !== "completed" || !Array.isArray(result.output)) {
+          throw Error("provider");
+        }
+        const content = result.output.flatMap((
+          m: { type: string; content?: unknown[] },
+        ) => m.type === "message" ? m.content ?? [] : []);
+        if (content.length !== 1 || content[0]?.type !== "output_text") {
+          return null;
+        }
+        return JSON.parse(content[0].text);
+      };
+      if (q.action === "hint") {
+        const row = matches.find((e) => e.id === q.contextId);
+        const skip = () => json({ blocked: true, contextId: q.contextId });
+        if (!row?.options) return skip();
+        const candidate = (await infer(hintRequest(row, config.model)))?.hint;
+        if (!safeHint(row, candidate)) return skip();
+        const review = await infer(hintRequest(row, config.model, candidate));
+        if (review?.safe !== true) return skip();
+        return (await gate("check")) ??
+          json({ hint: candidate, contextId: row.id, blocked: false });
       }
-      const content = result.output.flatMap((
-        m: { type: string; content?: unknown[] },
-      ) => m.type === "message" ? m.content ?? [] : []);
-      if (content.length !== 1 || content[0]?.type !== "output_text") {
-        return json(blocked(q, "refuse"));
-      }
-      const selection = JSON.parse(content[0].text);
+      const selection = await infer(modelRequest(q, matches, config.model));
+      if (!selection) return json(blocked(q, "refuse"));
       // A mock may have started on a second device during inference.
       const locked = await gate("check");
       return locked ?? json(render(q, matches, selection));

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "math-topic-4-q1",
+    "subject": "math",
+    "lessonId": "math-topic-4",
+    "lessonTitle": {
+      "kk": "Ықтималдық",
+      "ru": "Вероятность",
+      "en": "Probability"
+    },
+    "tags": [
+      "Ықтималдық",
+      "Вероятность",
+      "Probability"
+    ],
+    "prompt": {
+      "kk": "Қорапта 4 көк, 6 ақ шар бар. Кездейсоқ алған шардың көк болу ықтималдығы қандай?",
+      "ru": "В коробке 4 синих и 6 белых шаров. Вероятность достать синий наугад?",
+      "en": "A box holds 4 blue and 6 white balls. Probability of drawing a blue ball at random?"
+    },
+    "options": [
+      {
+        "kk": "1/4",
+        "ru": "1/4",
+        "en": "1/4"
+      },
+      {
+        "kk": "2/3",
+        "ru": "2/3",
+        "en": "2/3"
+      },
+      {
+        "kk": "2/5",
+        "ru": "2/5",
+        "en": "2/5"
+      },
+      {
+        "kk": "3/5",
+        "ru": "3/5",
+        "en": "3/5"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "4 ÷ (4 + 6) = 4/10 = 2/5",
+      "ru": "4 ÷ (4 + 6) = 4/10 = 2/5",
+      "en": "4 ÷ (4 + 6) = 4/10 = 2/5"
+    }
+  },
+  {
+    "id": "math-topic-4-q2",
+    "subject": "math",
+    "lessonId": "math-topic-4",
+    "lessonTitle": {
+      "kk": "Ықтималдық",
+      "ru": "Вероятность",
+      "en": "Probability"
+    },
+    "tags": [
+      "Ықтималдық",
+      "Вероятность",
+      "Probability"
+    ],
+    "prompt": {
+      "kk": "Ойын сүйегін лақтырғанда 6 түспеу ықтималдығы қандай?",
+      "ru": "Какова вероятность не получить 6 на честном шестигранном кубике?",
+      "en": "What is the probability of not rolling a 6 on a fair six-sided die?"
+    },
+    "options": [
+      {
+        "kk": "5/6",
+        "ru": "5/6",
+        "en": "5/6"
+      },
+      {
+        "kk": "1/6",
+        "ru": "1/6",
+        "en": "1/6"
+      },
+      {
+        "kk": "1/2",
+        "ru": "1/2",
+        "en": "1/2"
+      },
+      {
+        "kk": "2/3",
+        "ru": "2/3",
+        "en": "2/3"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "1 − 1/6 = 5/6",
+      "ru": "1 − 1/6 = 5/6",
+      "en": "1 − 1/6 = 5/6"
+    }
+  }
+]

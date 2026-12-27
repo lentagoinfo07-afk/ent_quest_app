@@ -147,7 +147,12 @@ void main() {
     expect(find.text('Дұрыс!'), findsOneWidget);
     expect(find.text(quiz.explanation), findsOneWidget);
     final ids = {turn.reply.contextId};
-    for (var i = 1; i < 3; i++) {
+    final lesson = c.content!.byQuestion[turn.reply.contextId]!;
+    final count = lesson.ids.take(3).length;
+    expect(count, greaterThanOrEqualTo(2));
+    expect(quiz.round!.ids, hasLength(count));
+    expect(lesson.ids, containsAll(quiz.round!.ids));
+    for (var i = 1; i < count; i++) {
       await _tap(t, find.widgetWithText(TextButton, 'Келесі сұрақ'));
       final next = c.tutorHistory.turns(c.tutorOwner).last;
       expect(next.subject, 'math');
@@ -158,7 +163,7 @@ void main() {
           (item.correctIndex + (i == 1 ? 1 : 0)) % item.options.length;
       await _tap(t, find.text(item.options[choice]).last);
     }
-    expect(find.text('Нәтиже · 2 / 3'), findsOneWidget);
+    expect(find.text('Нәтиже · ${count - 1} / $count'), findsOneWidget);
     expect(find.widgetWithText(TextButton, 'Келесі сұрақ'), findsNothing);
     expect(c.answeredToday, 0);
 
@@ -199,11 +204,33 @@ void main() {
       expect(reply.blocked, isFalse);
       expect(reply.contextId, startsWith('h5:1'));
       expect(reply.source, contains('§ 1'));
+      expect(find.text(reply.topic!), findsOneWidget);
+      expect(find.text(reply.source!), findsNothing);
+      await _tap(t, find.text('Дереккөз'));
+      expect(find.text(reply.source!), findsOneWidget);
+      await _tap(t, find.text('Тағы'));
+      expect(find.text('Қысқаша конспект'), findsOneWidget);
+      await _tap(t, find.text('Қысқаша конспект'));
       expect(
-        t.widget<SelectableText>(find.byType(SelectableText)).data,
-        reply.text,
+        c.tutorHistory.turns(c.tutorOwner).last.reply.contextId,
+        startsWith('h5:1'),
       );
       await t.pumpWidget(const SizedBox());
     },
   );
+  testWidgets('Topic picker opens before the first explanation', (t) async {
+    final c = await _setup(t);
+    c.tabIndex = 2;
+    await t.pumpWidget(QadamApp(controller: c));
+    await t.pump();
+    await _tap(t, find.text('Түсіндір'));
+    expect(c.tutorHistory.turns(c.tutorOwner), isEmpty);
+    await _tap(t, find.byType(ListTile).first);
+    final reply = c.tutorHistory.turns(c.tutorOwner).single.reply;
+    expect(
+      t.widget<SelectableText>(find.byType(SelectableText)).data,
+      reply.text,
+    );
+    await t.pumpWidget(const SizedBox());
+  });
 }

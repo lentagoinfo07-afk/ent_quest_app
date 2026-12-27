@@ -41,9 +41,9 @@ class TutorTheme extends StatelessWidget {
   }
 
   QadamColors _palette(QadamColors base, bool dark) => QadamColors(
-    canvas: Color(dark ? 0xFF101716 : 0xFFF8F8F3),
+    canvas: Color(dark ? 0xFF101716 : 0xFFF3F6FA),
     surface: Color(dark ? 0xFF17201F : 0xFFFFFFFF),
-    surfaceSoft: Color(dark ? 0xFF202E2B : 0xFFEEF0E9),
+    surfaceSoft: Color(dark ? 0xFF202E2B : 0xFFE6EDF2),
     border: Color(dark ? 0xFF2A3936 : 0xFFDEE3DA),
     borderStrong: Color(dark ? 0xFF455B55 : 0xFFBBC9BD),
     ink: Color(dark ? 0xFFF2F6F3 : 0xFF192D29),

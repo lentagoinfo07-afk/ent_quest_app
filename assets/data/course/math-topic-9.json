@@ -1,0 +1,98 @@
+[
+  {
+    "id": "math-topic-9-q1",
+    "subject": "math",
+    "lessonId": "math-topic-9",
+    "lessonTitle": {
+      "kk": "Кері пропорция",
+      "ru": "Обратная пропорция",
+      "en": "Inverse proportion"
+    },
+    "tags": [
+      "Кері пропорция",
+      "Обратная пропорция",
+      "Inverse proportion"
+    ],
+    "prompt": {
+      "kk": "6 адам жұмысты 4 күнде бітіреді. Сол қарқынмен 3 адамға неше күн керек?",
+      "ru": "6 человек выполняют работу за 4 дня. Сколько дней нужно троим при той же производительности?",
+      "en": "Six people finish a job in 4 days. At the same rate, how many days for three people?"
+    },
+    "options": [
+      {
+        "kk": "12",
+        "ru": "12",
+        "en": "12"
+      },
+      {
+        "kk": "8",
+        "ru": "8",
+        "en": "8"
+      },
+      {
+        "kk": "2",
+        "ru": "2",
+        "en": "2"
+      },
+      {
+        "kk": "6",
+        "ru": "6",
+        "en": "6"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "6 × 4 ÷ 3 = 8",
+      "ru": "6 × 4 ÷ 3 = 8",
+      "en": "6 × 4 ÷ 3 = 8"
+    }
+  },
+  {
+    "id": "math-topic-9-q2",
+    "subject": "math",
+    "lessonId": "math-topic-9",
+    "lessonTitle": {
+      "kk": "Кері пропорция",
+      "ru": "Обратная пропорция",
+      "en": "Inverse proportion"
+    },
+    "tags": [
+      "Кері пропорция",
+      "Обратная пропорция",
+      "Inverse proportion"
+    ],
+    "prompt": {
+      "kk": "2 бірдей сорғы бассейнді 9 сағатта толтырады. 6 сорғыға неше сағат керек?",
+      "ru": "2 одинаковых насоса заполняют бассейн за 9 часов. За сколько часов справятся 6 насосов?",
+      "en": "Two identical pumps fill a pool in 9 hours. How many hours for six pumps?"
+    },
+    "options": [
+      {
+        "kk": "6",
+        "ru": "6",
+        "en": "6"
+      },
+      {
+        "kk": "12",
+        "ru": "12",
+        "en": "12"
+      },
+      {
+        "kk": "27",
+        "ru": "27",
+        "en": "27"
+      },
+      {
+        "kk": "3",
+        "ru": "3",
+        "en": "3"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "2 × 9 ÷ 6 = 3",
+      "ru": "2 × 9 ÷ 6 = 3",
+      "en": "2 × 9 ÷ 6 = 3"
+    }
+  }
+]

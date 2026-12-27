@@ -1,9 +1,5 @@
 class LocalizedText {
-  const LocalizedText({
-    required this.kk,
-    required this.ru,
-    required this.en,
-  });
+  const LocalizedText({required this.kk, required this.ru, required this.en});
 
   final String kk;
   final String ru;
@@ -39,7 +35,9 @@ class SubjectMeta {
     id: json['id'] as String,
     entPoints: json['entPoints'] as int,
     title: LocalizedText.fromJson(json['title'] as Map<String, dynamic>),
-    shortTitle: LocalizedText.fromJson(json['shortTitle'] as Map<String, dynamic>),
+    shortTitle: LocalizedText.fromJson(
+      json['shortTitle'] as Map<String, dynamic>,
+    ),
   );
 }
 
@@ -61,7 +59,9 @@ class TermHint {
 
   factory TermHint.fromJson(Map<String, dynamic> json) => TermHint(
     word: LocalizedText.fromJson(json['word'] as Map<String, dynamic>),
-    definition: LocalizedText.fromJson(json['definition'] as Map<String, dynamic>),
+    definition: LocalizedText.fromJson(
+      json['definition'] as Map<String, dynamic>,
+    ),
   );
 }
 
@@ -94,7 +94,9 @@ class QuestionItem {
         .map((e) => LocalizedText.fromJson(e as Map<String, dynamic>))
         .toList(),
     correctIndex: json['correctIndex'] as int,
-    explanation: LocalizedText.fromJson(json['explanation'] as Map<String, dynamic>),
+    explanation: LocalizedText.fromJson(
+      json['explanation'] as Map<String, dynamic>,
+    ),
     context: json['context'] == null
         ? null
         : ContextExcerpt.fromJson(json['context'] as Map<String, dynamic>),
@@ -118,6 +120,18 @@ class LessonItem {
   final int lessonNumber;
   final LocalizedText title;
   final List<QuestionItem> questions;
+
+  Set<String> notes(String lang) {
+    final notes = <String>{};
+    for (final q in questions) {
+      if (q.context != null) notes.add(q.context!.body.of(lang));
+      if (subject == 'math') notes.add(q.prompt.of(lang));
+      if (subject != 'reading' || q.context == null) {
+        notes.add(q.explanation.of(lang));
+      }
+    }
+    return notes;
+  }
 
   factory LessonItem.fromJson(Map<String, dynamic> json) => LessonItem(
     id: json['id'] as String,
@@ -172,6 +186,8 @@ class ExamResult {
     required this.secondsSpent,
     required this.dateIso,
     required this.wrongIds,
+    this.subjectTotals = const {},
+    this.subjectSkipped = const {},
   });
 
   final int totalCorrect;
@@ -182,6 +198,16 @@ class ExamResult {
   final int secondsSpent;
   final String dateIso;
   final List<String> wrongIds;
+  final Map<String, int> subjectTotals, subjectSkipped;
+  int correctFor(String id) => switch (id) {
+    'history' => historyCorrect,
+    'math' => mathCorrect,
+    'reading' => readingCorrect,
+    _ => 0,
+  };
+  int incorrectFor(String id) =>
+      (subjectTotals[id] ?? 0) - correctFor(id) - (subjectSkipped[id] ?? 0);
+  int get skipped => subjectSkipped.values.fold(0, (a, b) => a + b);
 
   Map<String, dynamic> toJson() => {
     'totalCorrect': totalCorrect,
@@ -192,6 +218,8 @@ class ExamResult {
     'secondsSpent': secondsSpent,
     'dateIso': dateIso,
     'wrongIds': wrongIds,
+    'subjectTotals': subjectTotals,
+    'subjectSkipped': subjectSkipped,
   };
 
   factory ExamResult.fromJson(Map<String, dynamic> json) => ExamResult(
@@ -202,6 +230,8 @@ class ExamResult {
     readingCorrect: (json['readingCorrect'] as num?)?.toInt() ?? 0,
     secondsSpent: (json['secondsSpent'] as num?)?.toInt() ?? 0,
     dateIso: json['dateIso'] as String? ?? '',
+    subjectTotals: Map<String, int>.from(json['subjectTotals'] ?? {}),
+    subjectSkipped: Map<String, int>.from(json['subjectSkipped'] ?? {}),
     wrongIds: (json['wrongIds'] as List<dynamic>? ?? []).cast<String>(),
   );
 }

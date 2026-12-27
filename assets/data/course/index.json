@@ -152,11 +152,263 @@
     },
     {
       "subject": "math",
+      "id": "math-skills-0",
+      "title": {
+        "kk": "Сандар мен қатынастар",
+        "ru": "Числа и отношения",
+        "en": "Numbers and ratios"
+      },
+      "lessons": [
+        {
+          "id": "math-topic-1",
+          "title": {
+            "kk": "Пайыздық өзгеріс",
+            "ru": "Изменение в процентах",
+            "en": "Percentage change"
+          },
+          "ids": [
+            "math-topic-1-q1",
+            "math-topic-1-q2"
+          ],
+          "media": {
+            "kk": {
+              "description": "Ереже\nБаға 10% төмендесе, оны 0,9-ға көбейтеміз. Келесі өзгерісті жаңа бағадан есептейміз.\n\nМысал\n5 000 ₸ алдымен 10% арзандап, кейін 10% қымбаттаса, 5 000 × 0,9 × 1,1 = 4 950 ₸ болады."
+            },
+            "ru": {
+              "description": "Правило\nПосле скидки 10% цену умножают на 0,9. Следующее изменение считают от новой цены.\n\nПример\nЕсли товар за 5 000 ₸ подешевел на 10%, а затем подорожал на 10%, он стоит 5 000 × 0,9 × 1,1 = 4 950 ₸."
+            },
+            "en": {
+              "description": "Rule\nApply each change to the new price.\n\nExample\nA 10% discount followed by a 10% increase gives 5,000 × 0.9 × 1.1 = 4,950."
+            }
+          }
+        },
+        {
+          "id": "math-topic-2",
+          "title": {
+            "kk": "Қатынас және үлес",
+            "ru": "Отношения и доли",
+            "en": "Ratios and shares"
+          },
+          "ids": [
+            "math-topic-2-q1",
+            "math-topic-2-q2"
+          ],
+          "media": {
+            "kk": {
+              "description": "Ереже\n3 : 2 қатынасында барлығы 5 үлес бар.\n\nМысал\n20 литр қоспаның бір үлесі 4 литр, сондықтан құрамдас бөліктері 12 және 8 литр."
+            },
+            "ru": {
+              "description": "Правило\nВ отношении 3 : 2 всего пять частей. Для смеси объёмом 20 л одна часть равна 4 л.\n\nПример\nПолучаем 12 и 8 л."
+            },
+            "en": {
+              "description": "Rule\nA 3 : 2 mix has five parts.\n\nExample\nFor 20 litres, each part is 4 litres, giving 12 and 8 litres."
+            }
+          }
+        },
+        {
+          "id": "math-topic-3",
+          "title": {
+            "kk": "Қуып жету есептері",
+            "ru": "Движение вдогонку",
+            "en": "Catching up"
+          },
+          "ids": [
+            "math-topic-3-q1",
+            "math-topic-3-q2"
+          ],
+          "media": {
+            "kk": {
+              "description": "Ереже\nБір бағытта жүргенде бастапқы арақашықтықты жылдамдықтар айырмасына бөлеміз.\n\nМысал\nАралары 30 км, жылдамдықтары 70 және 60 км/сағ болса, жылдам көлік алдыңғысын 3 сағатта қуып жетеді."
+            },
+            "ru": {
+              "description": "Правило\nРаздели начальный отрыв на разность скоростей.\n\nПример\nПри отрыве 30 км и скоростях 70 и 60 км/ч быстрая машина догонит медленную за 3 часа."
+            },
+            "en": {
+              "description": "Rule\nDivide the initial gap by the speed difference.\n\nExample\nAt 70 and 60 km/h, a 30 km gap closes in 3 hours."
+            }
+          }
+        },
+        {
+          "id": "math-topic-4",
+          "title": {
+            "kk": "Ықтималдық",
+            "ru": "Вероятность",
+            "en": "Probability"
+          },
+          "ids": [
+            "math-topic-4-q1",
+            "math-topic-4-q2"
+          ],
+          "media": {
+            "kk": {
+              "description": "Ереже\nНәтижелердің мүмкіндігі тең болса, қолайлы нәтижелер санын барлық нәтиже санына бөлеміз.\n\nМысал\n8 шардың 3-еуі ақ болса, ақ емес шарды алу ықтималдығы 5/8."
+            },
+            "ru": {
+              "description": "Правило\nЕсли исходы равновероятны, раздели число подходящих исходов на общее число исходов. Из 8 шаров 3 белых.\n\nПример\nВероятность достать небелый шар равна 5/8."
+            },
+            "en": {
+              "description": "Rule\nCount favourable outcomes among equally likely outcomes.\n\nExample\nIf 3 of 8 balls are white, the probability of drawing a non-white ball is 5/8."
+            }
+          }
+        },
+        {
+          "id": "math-topic-5",
+          "title": {
+            "kk": "Арифметикалық орта",
+            "ru": "Среднее арифметическое",
+            "en": "Arithmetic mean"
+          },
+          "ids": [
+            "math-topic-5-q1",
+            "math-topic-5-q2"
+          ],
+          "media": {
+            "kk": {
+              "description": "Ереже\nОрташа мәнді табу үшін қосындыны сандардың санына бөл. Қосындыны табу үшін орташа мәнді сандардың санына көбейт.\n\nМысал\nҮш бағаның орташа мәні 8 болуы үшін қосындысы 24 болуы керек. Алғашқы екеуі 7 және 9 болса, үшіншісі 24 − 16 = 8."
+            },
+            "ru": {
+              "description": "Правило\nЧтобы найти среднее, раздели сумму на количество чисел. Чтобы найти сумму, умножь среднее на количество чисел.\n\nПример\nДля среднего 8 по трём работам нужна сумма 24. Если первые оценки 7 и 9, последняя должна быть 24 − 16 = 8."
+            },
+            "en": {
+              "description": "Rule\nDivide the sum by the count for the mean. Multiply the mean by the count for the sum.\n\nExample\nThree scores averaging 8 total 24. After 7 and 9, the last score must be 8."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "subject": "math",
+      "id": "math-skills-5",
+      "title": {
+        "kk": "Өлшемдер және есептеу",
+        "ru": "Измерения и расчёты",
+        "en": "Measurement and calculation"
+      },
+      "lessons": [
+        {
+          "id": "math-topic-6",
+          "title": {
+            "kk": "Периметр мен аудан",
+            "ru": "Периметр и площадь",
+            "en": "Perimeter and area"
+          },
+          "ids": [
+            "math-topic-6-q1",
+            "math-topic-6-q2"
+          ],
+          "media": {
+            "kk": {
+              "description": "Ереже\nТіктөртбұрыштың периметрі P = 2(a + b), ауданы S = a × b.\n\nМысал\nҚабырғалары 4 см және 7 см болса, P = 22 см, S = 28 см²."
+            },
+            "ru": {
+              "description": "Правило\nДля прямоугольника P = 2(a + b), S = a × b.\n\nПример\nПри сторонах 4 и 7 см периметр равен 22 см, площадь — 28 см²."
+            },
+            "en": {
+              "description": "Rule\nFor a rectangle, P = 2(a + b) and A = a × b.\n\nExample\nSides of 4 and 7 cm give 22 cm and 28 cm²."
+            }
+          }
+        },
+        {
+          "id": "math-topic-7",
+          "title": {
+            "kk": "Тура пропорция",
+            "ru": "Прямая пропорция",
+            "en": "Direct proportion"
+          },
+          "ids": [
+            "math-topic-7-q1",
+            "math-topic-7-q2"
+          ],
+          "media": {
+            "kk": {
+              "description": "Ереже\nАлдымен бір бірлікке кететін мөлшерді тап.\n\nМысал\n100 км-ге 6 л жанармай жұмсалса, 150 км-ге 6 × 150 / 100 = 9 л қажет."
+            },
+            "ru": {
+              "description": "Правило\nНайди расход на единицу.\n\nПример\nЕсли на 100 км уходит 6 л топлива, на 150 км понадобится 6 × 150 / 100 = 9 л."
+            },
+            "en": {
+              "description": "Rule\nCalculate the rate per unit first.\n\nExample\nAt 6 litres per 100 km, a 150 km trip needs 6 × 150 / 100 = 9 litres."
+            }
+          }
+        },
+        {
+          "id": "math-topic-8",
+          "title": {
+            "kk": "Медиана",
+            "ru": "Медиана",
+            "en": "Median"
+          },
+          "ids": [
+            "math-topic-8-q1",
+            "math-topic-8-q2"
+          ],
+          "media": {
+            "kk": {
+              "description": "Ереже\nСандарды өсу ретімен жаз. Саны тақ болса, ортадағы санды ал. Саны жұп болса, екі ортаңғы санның орташа мәнін тап.\n\nМысал\n2, 4, 8, 10 қатарының медианасы 6."
+            },
+            "ru": {
+              "description": "Правило\nУпорядочь числа. При нечётном количестве возьми центральное число, при чётном — среднее двух центральных.\n\nПример\nДля ряда 2, 4, 8, 10 медиана равна 6."
+            },
+            "en": {
+              "description": "Rule\nSort the numbers. Take the middle value or average the two middle values.\n\nExample\nThe median of 2, 4, 8, 10 is 6."
+            }
+          }
+        },
+        {
+          "id": "math-topic-9",
+          "title": {
+            "kk": "Кері пропорция",
+            "ru": "Обратная пропорция",
+            "en": "Inverse proportion"
+          },
+          "ids": [
+            "math-topic-9-q1",
+            "math-topic-9-q2"
+          ],
+          "media": {
+            "kk": {
+              "description": "Ереже\nЖұмыс көлемі мен әр адамның өнімділігі тұрақты болса, адам саны мен уақыттың көбейтіндісі өзгермейді.\n\nМысал\n4 адам 3 сағатта атқаратын жұмысты 6 адам 2 сағатта бітіреді."
+            },
+            "ru": {
+              "description": "Правило\nПри одинаковой производительности число работников, умноженное на время, постоянно для данной работы.\n\nПример\nЧетверо выполнят её за 3 часа, а шестеро — за 2."
+            },
+            "en": {
+              "description": "Rule\nFor a fixed job at a constant rate per worker, workers × time stays constant.\n\nExample\nFour workers need 3 hours, so six need 2."
+            }
+          }
+        },
+        {
+          "id": "math-topic-10",
+          "title": {
+            "kk": "Сатып алу және қайтарым",
+            "ru": "Покупки и сдача",
+            "en": "Shopping and change"
+          },
+          "ids": [
+            "math-topic-10-q1",
+            "math-topic-10-q2"
+          ],
+          "media": {
+            "kk": {
+              "description": "Ереже\nӘр тауардың бағасын санына көбейт. Барлық шығынды қосып, төленген ақшадан шегер.\n\nМысал\n1 000 ₸ беріп, 150 ₸ тұратын екі дәптер алсаң, 700 ₸ қайтарылады."
+            },
+            "ru": {
+              "description": "Правило\nУмножь цену каждого товара на количество. Вычти сумму покупки из внесённых денег.\n\nПример\nС 1 000 ₸ за две тетради по 150 ₸ сдача составит 700 ₸."
+            },
+            "en": {
+              "description": "Rule\nMultiply each price by quantity and subtract the total from the payment.\n\nExample\nPaying 1,000 for two notebooks at 150 leaves 700."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "subject": "math",
       "id": "applied",
       "title": {
-        "ru": "Прикладная математика",
-        "kk": "Қолданбалы математика",
-        "en": "Applied maths"
+        "kk": "Қайталау есептері",
+        "ru": "Задачи для повторения",
+        "en": "Review problems"
       },
       "lessons": [
         {
@@ -164,7 +416,7 @@
           "title": {
             "kk": "Пайыздар, қатынас және ықтималдық",
             "ru": "Проценты, отношения и вероятность",
-            "en": "Percentages, Ratios & Probability"
+            "en": "Percentages, ratios and probability"
           },
           "ids": [
             "math-1",
@@ -172,14 +424,25 @@
             "math-3",
             "math-4",
             "math-5"
-          ]
+          ],
+          "media": {
+            "kk": {
+              "description": "Пайыздық өзгеріс\nБаға 10% төмендесе, оны 0,9-ға көбейтеміз. Келесі өзгерісті жаңа бағадан есептейміз. Мысалы, 5 000 ₸ алдымен 10% арзандап, кейін 10% қымбаттаса, 5 000 × 0,9 × 1,1 = 4 950 ₸ болады.\n\nҚатынас\n3 : 2 қатынасында барлығы 5 үлес бар. 20 литр қоспаның бір үлесі 4 литр, сондықтан құрамдас бөліктері 12 және 8 литр.\n\nҚуып жету уақыты\nБір бағытта жүргенде бастапқы арақашықтықты жылдамдықтар айырмасына бөлеміз. Аралары 30 км, жылдамдықтары 70 және 60 км/сағ болса, жылдам көлік алдыңғысын 3 сағатта қуып жетеді.\n\nЫқтималдық\nНәтижелердің мүмкіндігі тең болса, қолайлы нәтижелер санын барлық нәтиже санына бөлеміз. 8 шардың 3-еуі ақ болса, ақ емес шарды алу ықтималдығы 5/8.\n\nОрташа мән\nҚажетті қосындыны табу үшін орташа мәнді нәтиже санына көбейтеміз. Үш бағаның орташа мәні 8 болуы үшін қосындысы 24 болуы керек. Алғашқы екеуі 7 және 9 болса, үшіншісі 24 − 16 = 8."
+            },
+            "ru": {
+              "description": "Изменение в процентах\nПосле скидки 10% цену умножают на 0,9. Следующее изменение считают от новой цены. Если товар за 5 000 ₸ подешевел на 10%, а затем подорожал на 10%, он стоит 5 000 × 0,9 × 1,1 = 4 950 ₸.\n\nОтношение\nВ отношении 3 : 2 всего пять частей. Для смеси объёмом 20 л одна часть равна 4 л. Получаем 12 и 8 л.\n\nДвижение вдогонку\nРаздели начальный отрыв на разность скоростей. При отрыве 30 км и скоростях 70 и 60 км/ч быстрая машина догонит медленную за 3 часа.\n\nВероятность\nЕсли исходы равновероятны, раздели число подходящих исходов на общее число исходов. Из 8 шаров 3 белых. Вероятность достать небелый шар равна 5/8.\n\nСреднее значение\nУмножь среднее на число оценок. Для среднего 8 по трём работам нужна сумма 24. Если первые оценки 7 и 9, последняя должна быть 24 − 16 = 8."
+            },
+            "en": {
+              "description": "Percentage change\nApply each change to the new price. A 10% discount followed by a 10% increase gives 5,000 × 0.9 × 1.1 = 4,950.\n\nRatios\nA 3 : 2 mix has five parts. For 20 litres, each part is 4 litres, giving 12 and 8 litres.\n\nCatching up\nDivide the initial gap by the speed difference. At 70 and 60 km/h, a 30 km gap closes in 3 hours.\n\nProbability\nCount favourable outcomes among equally likely outcomes. If 3 of 8 balls are white, the probability of drawing a non-white ball is 5/8.\n\nMean\nMultiply the target mean by the count. Three scores averaging 8 total 24. After 7 and 9, the last score must be 8."
+            }
+          }
         },
         {
           "id": "math-lesson-2",
           "title": {
-            "ru": "Расчёты и статистика",
-            "kk": "Есептеу және статистика",
-            "en": "Calculations and statistics"
+            "kk": "Өлшемдер мен күнделікті есептер",
+            "ru": "Измерения и бытовые расчёты",
+            "en": "Measurement and everyday calculations"
           },
           "ids": [
             "math-6",
@@ -187,7 +450,118 @@
             "math-8",
             "math-9",
             "math-10"
-          ]
+          ],
+          "media": {
+            "kk": {
+              "description": "Периметр мен аудан\nТіктөртбұрыштың периметрі P = 2(a + b), ауданы S = a × b. Қабырғалары 4 см және 7 см болса, P = 22 см, S = 28 см².\n\nТура пропорция\nАлдымен бір бірлікке кететін мөлшерді тап. 100 км-ге 6 л жанармай жұмсалса, 150 км-ге 6 × 150 / 100 = 9 л қажет.\n\nМедиана\nСандарды өсу ретімен жаз. Саны тақ болса, ортадағы санды ал. Саны жұп болса, екі ортаңғы санның орташа мәнін тап. 2, 4, 8, 10 қатарының медианасы 6.\n\nКері пропорция\nЖұмыс көлемі мен әр адамның өнімділігі тұрақты болса, адам саны мен уақыттың көбейтіндісі өзгермейді. 4 адам 3 сағатта атқаратын жұмысты 6 адам 2 сағатта бітіреді.\n\nСатып алу\nӘр тауардың бағасын санына көбейт. Барлық шығынды қосып, төленген ақшадан шегер. 1 000 ₸ беріп, 150 ₸ тұратын екі дәптер алсаң, 700 ₸ қайтарылады."
+            },
+            "ru": {
+              "description": "Периметр и площадь\nДля прямоугольника P = 2(a + b), S = a × b. При сторонах 4 и 7 см периметр равен 22 см, площадь — 28 см².\n\nПрямая пропорция\nНайди расход на единицу. Если на 100 км уходит 6 л топлива, на 150 км понадобится 6 × 150 / 100 = 9 л.\n\nМедиана\nУпорядочь числа. При нечётном количестве возьми центральное число, при чётном — среднее двух центральных. Для ряда 2, 4, 8, 10 медиана равна 6.\n\nОбратная пропорция\nПри одинаковой производительности число работников, умноженное на время, постоянно для данной работы. Четверо выполнят её за 3 часа, а шестеро — за 2.\n\nСтоимость покупки\nУмножь цену каждого товара на количество. Вычти сумму покупки из внесённых денег. С 1 000 ₸ за две тетради по 150 ₸ сдача составит 700 ₸."
+            },
+            "en": {
+              "description": "Perimeter and area\nFor a rectangle, P = 2(a + b) and A = a × b. Sides of 4 and 7 cm give 22 cm and 28 cm².\n\nDirect proportion\nAt 6 litres per 100 km, a 150 km trip needs 6 × 150 / 100 = 9 litres.\n\nMedian\nSort the numbers. Take the middle value or average the two middle values. The median of 2, 4, 8, 10 is 6.\n\nInverse proportion\nFor a fixed job at a constant rate per worker, workers × time stays constant. Four workers need 3 hours, so six need 2.\n\nShopping\nMultiply each price by quantity and subtract the total from the payment. Paying 1,000 for two notebooks at 150 leaves 700."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "subject": "reading",
+      "id": "reading-skills-0",
+      "title": {
+        "kk": "Мәтінді түсіну",
+        "ru": "Понимание текста",
+        "en": "Understanding a text"
+      },
+      "lessons": [
+        {
+          "id": "reading-topic-1",
+          "title": {
+            "kk": "Негізгі ой",
+            "ru": "Главная мысль",
+            "en": "Main idea"
+          },
+          "ids": [
+            "reading-topic-1-q1",
+            "reading-topic-1-q2"
+          ],
+          "media": {}
+        },
+        {
+          "id": "reading-topic-2",
+          "title": {
+            "kk": "Нақты ақпаратты табу",
+            "ru": "Поиск фактов",
+            "en": "Finding facts"
+          },
+          "ids": [
+            "reading-topic-2-q1",
+            "reading-topic-2-q2"
+          ],
+          "media": {}
+        },
+        {
+          "id": "reading-topic-3",
+          "title": {
+            "kk": "Оқиғалар реті",
+            "ru": "Порядок событий",
+            "en": "Sequence"
+          },
+          "ids": [
+            "reading-topic-3-q1",
+            "reading-topic-3-q2"
+          ],
+          "media": {}
+        }
+      ]
+    },
+    {
+      "subject": "reading",
+      "id": "reading-skills-3",
+      "title": {
+        "kk": "Мәтінді талдау",
+        "ru": "Анализ текста",
+        "en": "Text analysis"
+      },
+      "lessons": [
+        {
+          "id": "reading-topic-4",
+          "title": {
+            "kk": "Себеп пен салдар",
+            "ru": "Причина и следствие",
+            "en": "Cause and effect"
+          },
+          "ids": [
+            "reading-topic-4-q1",
+            "reading-topic-4-q2"
+          ],
+          "media": {}
+        },
+        {
+          "id": "reading-topic-5",
+          "title": {
+            "kk": "Дерек пен пікір",
+            "ru": "Факт и мнение",
+            "en": "Fact and opinion"
+          },
+          "ids": [
+            "reading-topic-5-q1",
+            "reading-topic-5-q2"
+          ],
+          "media": {}
+        },
+        {
+          "id": "reading-topic-6",
+          "title": {
+            "kk": "Астарлы ойды түсіну",
+            "ru": "Скрытый смысл",
+            "en": "Drawing inferences"
+          },
+          "ids": [
+            "reading-topic-6-q1",
+            "reading-topic-6-q2"
+          ],
+          "media": {}
         }
       ]
     },
@@ -195,17 +569,17 @@
       "subject": "reading",
       "id": "texts",
       "title": {
-        "ru": "Анализ текста",
-        "kk": "Мәтінді талдау",
-        "en": "Text analysis"
+        "kk": "Оқылым практикумы",
+        "ru": "Практика чтения",
+        "en": "Reading practice"
       },
       "lessons": [
         {
           "id": "reading-lesson-1",
           "title": {
-            "kk": "Негізгі ой, дерек және қорытынды",
-            "ru": "Главная мысль, факты и выводы",
-            "en": "Main Idea, Evidence & Inference"
+            "kk": "Арал теңізі және қала табиғаты",
+            "ru": "Аральское море и городская зелень",
+            "en": "The Aral Sea and urban greenery"
           },
           "ids": [
             "read-1",
@@ -218,9 +592,9 @@
         {
           "id": "reading-lesson-2",
           "title": {
-            "ru": "Энергия и технологии",
-            "kk": "Энергия және технологиялар",
-            "en": "Energy and technology"
+            "kk": "Жасыл энергия және цифрлық оқу",
+            "ru": "Зелёная энергия и чтение с экрана",
+            "en": "Clean energy and reading on screen"
           },
           "ids": [
             "read-6",

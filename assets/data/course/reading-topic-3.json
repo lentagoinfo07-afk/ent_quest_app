@@ -1,0 +1,122 @@
+[
+  {
+    "id": "reading-topic-3-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-3",
+    "lessonTitle": {
+      "kk": "Оқиғалар реті",
+      "ru": "Порядок событий",
+      "en": "Sequence"
+    },
+    "tags": [
+      "Оқиғалар реті",
+      "Порядок событий",
+      "Sequence"
+    ],
+    "prompt": {
+      "kk": "Айша карта сызғаннан кейін бірден не істеді?",
+      "ru": "Что Айша сделала сразу после того, как нарисовала карту?",
+      "en": "What did Aisha do immediately after drawing the map?"
+    },
+    "context": {
+      "title": {
+        "kk": "Оқиғалар реті",
+        "ru": "Порядок событий",
+        "en": "Sequence"
+      },
+      "body": {
+        "kk": "Айша алдымен жол картасын сызды. Содан кейін аялдамаларды белгіледі. Досы картаны тексеріп, бір көшенің аты өзгергенін айтты. Айша атауды түзетіп, картаны сыныпқа ілді.",
+        "ru": "Сначала Айша нарисовала карту маршрута. Затем отметила остановки. Друг проверил карту и заметил, что улицу переименовали. Айша исправила название и повесила карту в классе.",
+        "en": "Aisha drew a route map, then marked the stops. A friend checked it and pointed out a renamed street. Aisha corrected the name and put the map up in class."
+      }
+    },
+    "options": [
+      {
+        "kk": "Картаны ілді",
+        "ru": "Повесила карту",
+        "en": "Hung the map"
+      },
+      {
+        "kk": "Атауды түзетті",
+        "ru": "Исправила название",
+        "en": "Corrected a name"
+      },
+      {
+        "kk": "Үйге кетті",
+        "ru": "Ушла домой",
+        "en": "Went home"
+      },
+      {
+        "kk": "Аялдамаларды белгіледі",
+        "ru": "Отметила остановки",
+        "en": "Marked stops"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Мәтіндегі дәлел: Содан кейін аялдамаларды белгіледі.",
+      "ru": "Подсказка в тексте: Затем отметила остановки.",
+      "en": "Evidence: A friend checked it and pointed out a renamed street."
+    }
+  },
+  {
+    "id": "reading-topic-3-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-3",
+    "lessonTitle": {
+      "kk": "Оқиғалар реті",
+      "ru": "Порядок событий",
+      "en": "Sequence"
+    },
+    "tags": [
+      "Оқиғалар реті",
+      "Порядок событий",
+      "Sequence"
+    ],
+    "prompt": {
+      "kk": "Соңғы әрекет қандай?",
+      "ru": "Какое действие было последним?",
+      "en": "What happened last?"
+    },
+    "context": {
+      "title": {
+        "kk": "Оқиғалар реті",
+        "ru": "Порядок событий",
+        "en": "Sequence"
+      },
+      "body": {
+        "kk": "Айша алдымен жол картасын сызды. Содан кейін аялдамаларды белгіледі. Досы картаны тексеріп, бір көшенің аты өзгергенін айтты. Айша атауды түзетіп, картаны сыныпқа ілді.",
+        "ru": "Сначала Айша нарисовала карту маршрута. Затем отметила остановки. Друг проверил карту и заметил, что улицу переименовали. Айша исправила название и повесила карту в классе.",
+        "en": "Aisha drew a route map, then marked the stops. A friend checked it and pointed out a renamed street. Aisha corrected the name and put the map up in class."
+      }
+    },
+    "options": [
+      {
+        "kk": "Аялдаманы белгіледі",
+        "ru": "Отметила остановку",
+        "en": "Marked a stop"
+      },
+      {
+        "kk": "Картаны ілді",
+        "ru": "Повесила карту",
+        "en": "Hung the map"
+      },
+      {
+        "kk": "Картаны сызды",
+        "ru": "Нарисовала карту",
+        "en": "Drew the map"
+      },
+      {
+        "kk": "Көшені атады",
+        "ru": "Назвала улицу",
+        "en": "Named a street"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Мәтіндегі дәлел: Айша атауды түзетіп, картаны сыныпқа ілді.",
+      "ru": "Подсказка в тексте: Айша исправила название и повесила карту в классе.",
+      "en": "Evidence: Aisha drew a route map, then marked the stops. A friend checked it and pointed out a renamed street. Aisha corrected the name and put the map up in class."
+    }
+  }
+]

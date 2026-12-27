@@ -1,0 +1,122 @@
+[
+  {
+    "id": "reading-topic-5-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-5",
+    "lessonTitle": {
+      "kk": "Дерек пен пікір",
+      "ru": "Факт и мнение",
+      "en": "Fact and opinion"
+    },
+    "tags": [
+      "Дерек пен пікір",
+      "Факт и мнение",
+      "Fact and opinion"
+    ],
+    "prompt": {
+      "kk": "Қай тұжырым жеке пікірді білдіреді?",
+      "ru": "Что выражает личное мнение?",
+      "en": "Which statement expresses an opinion?"
+    },
+    "context": {
+      "title": {
+        "kk": "Дерек пен пікір",
+        "ru": "Факт и мнение",
+        "en": "Fact and opinion"
+      },
+      "body": {
+        "kk": "Мұражайдың жаңа залында 24 сурет бар. Зал дүйсенбі күні ашылды. «Меніңше, ең әсерлі туынды — таудағы таңның суреті», — деді Арман. Көрме бір айға созылады.",
+        "ru": "В новом зале музея 24 картины. Зал открылся в понедельник. «По-моему, самая впечатляющая работа — рассвет в горах», — сказал Арман. Выставка продлится месяц.",
+        "en": "The new museum hall contains 24 paintings. It opened on Monday. “I think the mountain sunrise is the most striking work,” said Arman. The exhibition lasts a month."
+      }
+    },
+    "options": [
+      {
+        "kk": "Көрме бір айға созылады",
+        "ru": "Выставка длится месяц",
+        "en": "It lasts a month"
+      },
+      {
+        "kk": "Таң суреті ең әсерлі",
+        "ru": "Рассвет впечатляет больше всего",
+        "en": "Sunrise is the most striking"
+      },
+      {
+        "kk": "Залда 24 сурет бар",
+        "ru": "В зале 24 картины",
+        "en": "There are 24 paintings"
+      },
+      {
+        "kk": "Зал дүйсенбіде ашылды",
+        "ru": "Зал открылся в понедельник",
+        "en": "It opened on Monday"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Мәтіндегі дәлел: «Меніңше, ең әсерлі туынды — таудағы таңның суреті», — деді Арман.",
+      "ru": "Подсказка в тексте: «По-моему, самая впечатляющая работа — рассвет в горах», — сказал Арман.",
+      "en": "Evidence: “I think the mountain sunrise is the most striking work,” said Arman."
+    }
+  },
+  {
+    "id": "reading-topic-5-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-5",
+    "lessonTitle": {
+      "kk": "Дерек пен пікір",
+      "ru": "Факт и мнение",
+      "en": "Fact and opinion"
+    },
+    "tags": [
+      "Дерек пен пікір",
+      "Факт и мнение",
+      "Fact and opinion"
+    ],
+    "prompt": {
+      "kk": "Пікірді кім айтты?",
+      "ru": "Кто высказал мнение?",
+      "en": "Who expressed the opinion?"
+    },
+    "context": {
+      "title": {
+        "kk": "Дерек пен пікір",
+        "ru": "Факт и мнение",
+        "en": "Fact and opinion"
+      },
+      "body": {
+        "kk": "Мұражайдың жаңа залында 24 сурет бар. Зал дүйсенбі күні ашылды. «Меніңше, ең әсерлі туынды — таудағы таңның суреті», — деді Арман. Көрме бір айға созылады.",
+        "ru": "В новом зале музея 24 картины. Зал открылся в понедельник. «По-моему, самая впечатляющая работа — рассвет в горах», — сказал Арман. Выставка продлится месяц.",
+        "en": "The new museum hall contains 24 paintings. It opened on Monday. “I think the mountain sunrise is the most striking work,” said Arman. The exhibition lasts a month."
+      }
+    },
+    "options": [
+      {
+        "kk": "Суретші",
+        "ru": "Художник",
+        "en": "Painter"
+      },
+      {
+        "kk": "Директор",
+        "ru": "Директор",
+        "en": "Director"
+      },
+      {
+        "kk": "Мұғалім",
+        "ru": "Учитель",
+        "en": "Teacher"
+      },
+      {
+        "kk": "Арман",
+        "ru": "Арман",
+        "en": "Arman"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Мәтіндегі дәлел: «Меніңше, ең әсерлі туынды — таудағы таңның суреті», — деді Арман.",
+      "ru": "Подсказка в тексте: «По-моему, самая впечатляющая работа — рассвет в горах», — сказал Арман.",
+      "en": "Evidence: “I think the mountain sunrise is the most striking work,” said Arman."
+    }
+  }
+]

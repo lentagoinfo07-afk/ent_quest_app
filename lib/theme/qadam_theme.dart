@@ -95,19 +95,19 @@ class QadamColors extends ThemeExtension<QadamColors> {
   };
 
   static const light = QadamColors(
-    canvas: Color(0xFFF7F6F2),
+    canvas: Color(0xFFF3F6FA),
     surface: Color(0xFFFFFFFF),
-    surfaceSoft: Color(0xFFEFECE4),
-    border: Color(0xFFDFDBD0),
-    borderStrong: Color(0xFFC7C1B2),
-    ink: Color(0xFF1F2421),
-    inkMuted: Color(0xFF5A625E),
+    surfaceSoft: Color(0xFFEAF0F6),
+    border: Color(0xFFDBE4EF),
+    borderStrong: Color(0xFFBCCBDC),
+    ink: Color(0xFF142741),
+    inkMuted: Color(0xFF4D6077),
     inkSubtle: Color(0xFF78807B),
-    accent: Color(0xFF2F9E44),
-    accentLip: Color(0xFF237A34),
-    accentSoft: Color(0xFFE8F6EB),
-    accentInk: Color(0xFF1D642A),
-    history: Color(0xFFC2592B),
+    accent: Color(0xFF007966),
+    accentLip: Color(0xFF005648),
+    accentSoft: Color(0xFFDCF7F0),
+    accentInk: Color(0xFF06594E),
+    history: Color(0xFFAE4925),
     historyLip: Color(0xFF99431F),
     historySoft: Color(0xFFFBEDE6),
     math: Color(0xFF235EC4),
@@ -122,6 +122,36 @@ class QadamColors extends ThemeExtension<QadamColors> {
     amber: Color(0xFFD9820B),
     amberLip: Color(0xFFAA6507),
     amberSoft: Color(0xFFFEF4E3),
+  );
+
+  QadamColors get home => QadamColors(
+    canvas: canvas,
+    surface: surface,
+    surfaceSoft: surfaceSoft,
+    border: border,
+    borderStrong: borderStrong,
+    ink: ink,
+    inkMuted: inkMuted,
+    inkSubtle: inkSubtle,
+    accent: const Color(0xFFC2592B),
+    accentLip: historyLip,
+    accentSoft: historySoft,
+    accentInk: historyLip,
+    history: history,
+    historyLip: historyLip,
+    historySoft: historySoft,
+    math: math,
+    mathLip: mathLip,
+    mathSoft: mathSoft,
+    reading: reading,
+    readingLip: readingLip,
+    readingSoft: readingSoft,
+    danger: danger,
+    dangerLip: dangerLip,
+    dangerSoft: dangerSoft,
+    amber: amber,
+    amberLip: amberLip,
+    amberSoft: amberSoft,
   );
 
   static const dark = QadamColors(
@@ -158,7 +188,10 @@ class QadamColors extends ThemeExtension<QadamColors> {
   ThemeExtension<QadamColors> copyWith() => this;
 
   @override
-  ThemeExtension<QadamColors> lerp(covariant ThemeExtension<QadamColors>? other, double t) {
+  ThemeExtension<QadamColors> lerp(
+    covariant ThemeExtension<QadamColors>? other,
+    double t,
+  ) {
     if (other is! QadamColors) return this;
     return QadamColors(
       canvas: Color.lerp(canvas, other.canvas, t)!,
@@ -199,12 +232,19 @@ extension QadamThemeContext on BuildContext {
 ThemeData buildQadamTheme(Brightness brightness) {
   final isDark = brightness == Brightness.dark;
   final palette = isDark ? QadamColors.dark : QadamColors.light;
-  final baseText = isDark ? ThemeData.dark().textTheme : ThemeData.light().textTheme;
+  final baseText = isDark
+      ? ThemeData.dark().textTheme
+      : ThemeData.light().textTheme;
 
   return ThemeData(
-    pageTransitionsTheme: kIsWeb ? PageTransitionsTheme(
-      builders: {for (final platform in TargetPlatform.values) platform: const FadeForwardsPageTransitionsBuilder()},
-    ) : null,
+    pageTransitionsTheme: kIsWeb
+        ? PageTransitionsTheme(
+            builders: {
+              for (final platform in TargetPlatform.values)
+                platform: const FadeForwardsPageTransitionsBuilder(),
+            },
+          )
+        : null,
     useMaterial3: true,
     brightness: brightness,
     scaffoldBackgroundColor: palette.canvas,
@@ -214,10 +254,9 @@ ThemeData buildQadamTheme(Brightness brightness) {
       surface: palette.surface,
       error: palette.danger,
     ),
-    textTheme: GoogleFonts.rubikTextTheme(baseText).apply(
-      bodyColor: palette.ink,
-      displayColor: palette.ink,
-    ),
+    textTheme: GoogleFonts.rubikTextTheme(
+      baseText,
+    ).apply(bodyColor: palette.ink, displayColor: palette.ink),
     dividerColor: palette.border,
     extensions: [palette],
   );
@@ -233,5 +272,5 @@ TextStyle monoStyle({
     fontWeight: weight,
     color: color,
     fontFeatures: const [FontFeature.tabularFigures()],
-  );
+  ).copyWith(fontFamilyFallback: [GoogleFonts.rubik().fontFamily!]);
 }

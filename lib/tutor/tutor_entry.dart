@@ -1,3 +1,5 @@
+import '../data/models.dart';
+import 'quiz_hint.dart';
 import 'package:flutter/material.dart';
 import '../state/qadam_controller.dart';
 import '../theme/qadam_theme.dart';
@@ -12,12 +14,16 @@ class AskBarysButton extends StatelessWidget {
     required this.contextId,
     this.picked,
     this.mistake = false,
+    this.inQuiz = false,
+    this.hintQuestion,
   });
 
   final QadamController controller;
   final String subject, contextId;
   final String? picked;
-  final bool mistake;
+  final bool mistake, inQuiz;
+  final QuestionItem? hintQuestion;
+  bool get hintOnly => hintQuestion != null;
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
@@ -44,6 +50,14 @@ class AskBarysButton extends StatelessWidget {
         label: Text(
           locked
               ? (kk ? 'ҰБТ-дан кейін' : 'После пробного ЕНТ')
+              : hintOnly
+              ? (kk ? 'Барыс AI · Кеңес' : 'Барыс AI · Подсказка')
+              : inQuiz
+              ? (mistake
+                    ? (kk
+                          ? 'Барыс AI · Қатені талдау'
+                          : 'Барыс AI · Разобрать ошибку')
+                    : (kk ? 'Барыс AI · Түсіндіру' : 'Барыс AI · Объяснить'))
               : (kk ? 'Барыстан сұра' : 'Спросить Барыса'),
           style: const TextStyle(fontWeight: FontWeight.w700),
         ),
@@ -51,6 +65,10 @@ class AskBarysButton extends StatelessWidget {
             ? null
             : () {
                 if (controller.mockExamActive) return;
+                if (hintOnly) {
+                  showQuizHint(context, controller, hintQuestion!, kk);
+                  return;
+                }
                 Navigator.of(context).push(
                   MaterialPageRoute<void>(
                     builder: (context) => Scaffold(

@@ -59,11 +59,6 @@ Future<(String, String)?> _pickTopic(
                   color: context.qc.subjectColor(subject),
                 ),
                 title: Text(topic.$2),
-                subtitle:
-                    topic.$1.startsWith('h5:') &&
-                        (i == 0 || !topics[i - 1].$1.startsWith('h5:'))
-                    ? Text(kk ? '5-сынып' : '5 класс')
-                    : null,
                 trailing: const Icon(Icons.chevron_right_rounded),
                 onTap: () => Navigator.pop(sheet, topic),
               );

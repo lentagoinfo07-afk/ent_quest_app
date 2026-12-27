@@ -1,3 +1,6 @@
+import '../widgets/score_hero.dart';
+import '../widgets/question_card.dart';
+import '../widgets/option_button.dart';
 import '../widgets/barys_mascot.dart';
 import 'history5_screen.dart';
 import 'dart:async';
@@ -8,7 +11,6 @@ import '../state/qadam_controller.dart';
 import '../theme/qadam_theme.dart';
 import '../tutor/tutor_entry.dart';
 import '../widgets/tactile_widgets.dart';
-import '../widgets/tutor_button.dart';
 
 /// Full 40-question mandatory ENT Mock Exam (20 History + 10 Math + 10 Reading)
 /// with countdown timer, question navigator, subject breakdown, and error review.
@@ -32,6 +34,7 @@ class _ExamBody extends StatefulWidget {
 enum _Mode { mock, quick, topic, section, mistakes }
 
 class _ExamScreenState extends State<_ExamBody> {
+  final selectedSubjects = {'history', 'math', 'reading'};
   int _durationSeconds = 45 * 60;
   List<QuestionItem> questions = [];
   bool _loading = false;
@@ -65,7 +68,7 @@ class _ExamScreenState extends State<_ExamBody> {
     if (_loading || _running || c.mockExamActive) return;
     final bundle = c.content!;
     final ids = switch (mode) {
-      _Mode.mock => bundle.mock(c.seen),
+      _Mode.mock => bundle.mock(c.seen, selectedSubjects),
       _Mode.quick => bundle.sample(bundle.byQuestion.keys, 5, c.seen),
       _Mode.topic => bundle.sample(
         bundle.subjectIds(c.activeSubject),
@@ -114,7 +117,9 @@ class _ExamScreenState extends State<_ExamBody> {
     if (!mounted) return;
     _loading = false;
     _mode = mode;
-    _durationSeconds = mode == _Mode.mock ? 2700 : questions.length * 75;
+    _durationSeconds = mode == _Mode.mock
+        ? (questions.length * 45 / 40).ceil() * 60
+        : questions.length * 75;
     _timer?.cancel();
     setState(() {
       _running = true;
@@ -279,9 +284,14 @@ class _ExamScreenState extends State<_ExamBody> {
     var math = 0;
     var read = 0;
     final wrongIds = <String>[];
+    final totals = <String, int>{}, skips = <String, int>{};
 
     for (final q in questions) {
       final picked = _answers[q.id];
+      totals.update(q.subject, (n) => n + 1, ifAbsent: () => 1);
+      if (picked == null) {
+        skips.update(q.subject, (n) => n + 1, ifAbsent: () => 1);
+      }
       final ok = picked == q.correctIndex;
       if (ok) {
         if (q.subject == 'history') {
@@ -305,6 +315,8 @@ class _ExamScreenState extends State<_ExamBody> {
       secondsSpent: _durationSeconds - _remainingSeconds,
       dateIso: DateTime.now().toIso8601String(),
       wrongIds: wrongIds,
+      subjectTotals: totals,
+      subjectSkipped: skips,
     );
 
     setState(() {
@@ -341,20 +353,36 @@ class _ExamScreenState extends State<_ExamBody> {
     if (!_running && _currentResult == null) {
       return Column(
         children: [
-          QadamTopBar(lang: c.lang, streak: c.streak, xp: c.xp, hearts: c.hearts),
+          QadamTopBar(
+            lang: c.lang,
+            streak: c.streak,
+            xp: c.xp,
+            hearts: c.hearts,
+          ),
           Expanded(
             child: SingleChildScrollView(
               padding: const EdgeInsets.all(16),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  _MockBanner(controller: c, onStart: _startExam),
+                  _MockBanner(
+                    controller: c,
+                    onStart: _startExam,
+                    selected: selectedSubjects,
+                    toggle: (id) => setState(() {
+                      if (!selectedSubjects.contains(id)) {
+                        selectedSubjects.add(id);
+                      } else if (selectedSubjects.length > 1) {
+                        selectedSubjects.remove(id);
+                      }
+                    }),
+                  ),
                   const SizedBox(height: 18),
                   _PracticeRow(
                     title: tr(
-                      '5-сынып · Қазақстан тарихы',
-                      '5 класс · История Казахстана',
-                      'Grade 5 · History (RU)',
+                      'Қазақстан тарихы тақырыптары',
+                      'Темы по истории Казахстана',
+                      'Kazakhstan history topics',
                     ),
                     icon: Icons.menu_book_rounded,
                     color: qc.history,
@@ -362,9 +390,8 @@ class _ExamScreenState extends State<_ExamBody> {
                     onTap: () => Navigator.push(
                       context,
                       MaterialPageRoute<void>(
-                        builder: (_) => FlatControls(
-                          child: History5Screen(controller: c),
-                        ),
+                        builder: (_) =>
+                            FlatControls(child: History5Screen(controller: c)),
                       ),
                     ),
                   ),
@@ -640,36 +667,73 @@ class _ExamScreenState extends State<_ExamBody> {
 
       return Column(
         children: [
-          QadamTopBar(lang: c.lang, streak: c.streak, xp: c.xp, hearts: c.hearts),
+          QadamTopBar(
+            lang: c.lang,
+            streak: c.streak,
+            xp: c.xp,
+            hearts: c.hearts,
+          ),
           Expanded(
             child: SingleChildScrollView(
               padding: const EdgeInsets.all(16),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  _ScorePanel(
-                    result: res,
-                    lang: lang,
-                    skipped: questions.length - _answers.length,
-                  ),
-                  const SizedBox(height: 20),
-                  if (res.totalQuestions == 40) ...[
-                    for (final subject in c.content!.subjects)
-                      Padding(
-                        padding: const EdgeInsets.only(bottom: 10),
-                        child: _BlockRow(
-                          color: qc.subjectColor(subject.id),
-                          label: AppCopy.subjectFull(lang, subject.id),
-                          value:
-                              '${switch (subject.id) {
-                                'history' => res.historyCorrect,
-                                'math' => res.mathCorrect,
-                                _ => res.readingCorrect,
-                              }} / ${subject.entPoints}',
+                  Row(
+                    children: [
+                      Expanded(
+                        child: Text(
+                          tr(
+                            'Тест нәтижесі',
+                            'Результат теста',
+                            'Quiz results',
+                          ),
+                          style: const TextStyle(
+                            fontSize: 22,
+                            fontWeight: FontWeight.w700,
+                          ),
                         ),
                       ),
-                    const SizedBox(height: 6),
-                  ],
+                      CloseButton(
+                        onPressed: () => setState(() => _currentResult = null),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 8),
+                  ScoreHero(
+                    lang: lang,
+                    label: _mode == _Mode.mock
+                        ? tr('ҰБТ сынағы', 'Пробный ЕНТ', 'UNT practice exam')
+                        : tr('Жаттығу', 'Тренировка', 'Practice'),
+                    title:
+                        "${tr('Уақыт', 'Время', 'Time')} · ${_fmtTimer(res.secondsSpent)}",
+                    correct: res.totalCorrect,
+                    total: res.totalQuestions,
+                    color: QadamColors.light.math,
+                    deep: QadamColors.light.mathLip,
+                  ),
+                  const SizedBox(height: 12),
+                  _ExamStats(lang: lang, result: res),
+                  const SizedBox(height: 20),
+                  Text(
+                    tr('Пәндер бойынша', 'По предметам', 'By subject'),
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w700,
+                      fontSize: 19,
+                    ),
+                  ),
+                  for (final subject in c.content!.subjects.where(
+                    (s) => res.subjectTotals.containsKey(s.id),
+                  ))
+                    Padding(
+                      padding: const EdgeInsets.only(top: 10),
+                      child: _ExamStats(
+                        lang: lang,
+                        result: res,
+                        subject: subject.id,
+                      ),
+                    ),
+                  const SizedBox(height: 18),
                   TactileButton(
                     backgroundColor: qc.accent,
                     lipColor: qc.accentLip,
@@ -831,7 +895,6 @@ class _ExamScreenState extends State<_ExamBody> {
 
     // Active mock exam or practice.
     final q = questions[_index];
-    final subColor = qc.subjectColor(q.subject);
     final answeredCount = _answers.length;
     final picked = _answers[q.id];
 
@@ -976,24 +1039,6 @@ class _ExamScreenState extends State<_ExamBody> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Container(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 10,
-                    vertical: 4,
-                  ),
-                  decoration: BoxDecoration(
-                    color: qc.subjectSoft(q.subject),
-                    borderRadius: BorderRadius.circular(999),
-                  ),
-                  child: Text(
-                    AppCopy.subjectFull(lang, q.subject),
-                    style: TextStyle(
-                      fontSize: 12,
-                      fontWeight: FontWeight.w700,
-                      color: subColor,
-                    ),
-                  ),
-                ),
                 if (q.context != null) ...[
                   const SizedBox(height: 10),
                   Container(
@@ -1009,47 +1054,33 @@ class _ExamScreenState extends State<_ExamBody> {
                     ),
                   ),
                 ],
-                const SizedBox(height: 14),
-                Text(
-                  q.prompt.of(lang),
-                  style: const TextStyle(
-                    fontSize: 18.5,
-                    fontWeight: FontWeight.w700,
-                    height: 1.28,
-                  ),
+                if (q.context != null) const SizedBox(height: 14),
+                QuestionCard(
+                  subject: q.subject,
+                  title: AppCopy.subjectFull(lang, q.subject),
+                  prompt: q.prompt.of(lang),
                 ),
-                const SizedBox(height: 14),
-                for (var i = 0; i < q.options.length; i++) ...[
-                  TactileButton(
-                    height: 54,
-                    backgroundColor: picked == i ? qc.mathSoft : qc.surface,
-                    lipColor: picked == i ? qc.mathLip : qc.borderStrong,
-                    borderColor: picked == i ? qc.math : qc.border,
-                    padding: const EdgeInsets.symmetric(horizontal: 13),
-                    onPressed: () => setState(() => _answers[q.id] = i),
-                    child: Row(
-                      children: [
-                        Text(
-                          '${i + 1}',
-                          style: monoStyle(
-                            size: 12,
-                            color: picked == i ? qc.math : qc.inkMuted,
-                          ),
-                        ),
-                        const SizedBox(width: 12),
-                        Expanded(
-                          child: Text(
-                            q.options[i].of(lang),
-                            style: const TextStyle(
-                              fontSize: 14.5,
-                              fontWeight: FontWeight.w500,
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
+                if (_mode != _Mode.mock) ...[
+                  const SizedBox(height: 10),
+                  AskBarysButton(
+                    controller: c,
+                    subject: q.subject,
+                    contextId: q.id,
+                    inQuiz: true,
+                    hintQuestion: q,
                   ),
-                  const SizedBox(height: 9),
+                ],
+                const SizedBox(height: 16),
+                for (var i = 0; i < q.options.length; i++) ...[
+                  OptionButton(
+                    index: i,
+                    label: q.options[i].of(lang),
+                    selected: picked == i,
+                    isCorrectAnswer: false,
+                    isWrongPicked: false,
+                    onTap: () => setState(() => _answers[q.id] = i),
+                  ),
+                  const SizedBox(height: 10),
                 ],
               ],
             ),
@@ -1061,9 +1092,7 @@ class _ExamScreenState extends State<_ExamBody> {
             color: qc.canvas,
             border: Border(top: BorderSide(color: qc.border)),
           ),
-          child: mock
-              ? controls
-              : TutorButton.course(c, q).beside(controls, iconOnly: true),
+          child: controls,
         ),
       ],
     );
@@ -1150,7 +1179,13 @@ class _ResultSummaryCard extends StatelessWidget {
             style: monoStyle(size: 30, color: qc.accentInk),
           ),
           const SizedBox(height: 12),
-          if (result.totalQuestions == 40) ...[
+          if (result.subjectTotals.isNotEmpty) ...[
+            for (final id in result.subjectTotals.keys)
+              Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child: _ExamStats(lang: lang, result: result, subject: id),
+              ),
+          ] else if (result.totalQuestions == 40) ...[
             _BlockRow(
               color: qc.history,
               label: AppCopy.subjectShort(lang, 'history'),
@@ -1176,7 +1211,14 @@ class _ResultSummaryCard extends StatelessWidget {
 }
 
 class _MockBanner extends StatelessWidget {
-  const _MockBanner({required this.controller, required this.onStart});
+  final Set<String> selected;
+  final ValueChanged<String> toggle;
+  const _MockBanner({
+    required this.selected,
+    required this.toggle,
+    required this.controller,
+    required this.onStart,
+  });
   final QadamController controller;
   final VoidCallback onStart;
 
@@ -1186,11 +1228,18 @@ class _MockBanner extends StatelessWidget {
     String tr(String kk, String ru, String en) =>
         AppCopy.tr(lang, kk: kk, ru: ru, en: en);
     final subjects = controller.content!.subjects;
-    final total = subjects.fold<int>(0, (sum, s) => sum + s.entPoints);
+    int quota(String id, int maximum) =>
+        controller.content!.subjectIds(id).length.clamp(0, maximum);
+    final total = subjects
+        .where((s) => selected.contains(s.id))
+        .fold<int>(0, (sum, s) => sum + quota(s.id, s.entPoints));
     return Container(
       padding: const EdgeInsets.all(15),
       decoration: BoxDecoration(
-        color: QadamColors.light.math,
+        gradient: const LinearGradient(
+          colors: [Color(0xff132948), Color(0xff315ac7)],
+          end: Alignment.bottomRight,
+        ),
         borderRadius: BorderRadius.circular(22),
       ),
       child: Column(
@@ -1218,9 +1267,9 @@ class _MockBanner extends StatelessWidget {
                     const SizedBox(height: 10),
                     Text(
                       tr(
-                        '$total сұрақ  ·  45 мин',
-                        '$total вопросов  ·  45 мин',
-                        '$total questions  ·  45 min',
+                        '$total сұрақ  ·  ${(total * 45 / 40).ceil()} мин',
+                        '$total вопросов  ·  ${(total * 45 / 40).ceil()} мин',
+                        '$total questions  ·  ${(total * 45 / 40).ceil()} min',
                       ),
                       style: const TextStyle(
                         fontSize: 14,
@@ -1235,43 +1284,59 @@ class _MockBanner extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 8),
-          Row(
-            children: [
-              for (final subject in subjects) ...[
-                if (subject != subjects.first) const SizedBox(width: 6),
-                Expanded(
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(
-                      vertical: 8,
-                      horizontal: 5,
-                    ),
-                    decoration: BoxDecoration(
-                      color: Colors.white.withValues(alpha: .15),
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: Column(
-                      children: [
-                        Text(
-                          '${subject.entPoints}',
-                          style: monoStyle(size: 16, color: Colors.white),
-                        ),
-                        FittedBox(
-                          child: Text(
-                            AppCopy.subjectShort(lang, subject.id),
-                            style: const TextStyle(
-                              fontSize: 12,
-                              color: Colors.white,
-                              fontWeight: FontWeight.w600,
-                            ),
+          Text(
+            tr(
+              '1–3 пәнді таңдаңыз. Барыс AI тесттен кейін ашылады.',
+              'Выберите от 1 до 3 предметов. Барыс AI доступен после теста.',
+              'Choose 1–3 subjects. Barys AI is available after the test.',
+            ),
+            style: const TextStyle(color: Colors.white70),
+          ),
+          const SizedBox(height: 10),
+          for (final s in subjects)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 7),
+              child: InkWell(
+                borderRadius: BorderRadius.circular(14),
+                onTap: () => toggle(s.id),
+                child: AnimatedContainer(
+                  duration: const Duration(milliseconds: 180),
+                  padding: const EdgeInsets.all(13),
+                  decoration: BoxDecoration(
+                    color: selected.contains(s.id)
+                        ? Colors.white24
+                        : Colors.black12,
+                    borderRadius: BorderRadius.circular(14),
+                  ),
+                  child: Row(
+                    children: [
+                      Icon(
+                        selected.contains(s.id)
+                            ? Icons.check_circle
+                            : Icons.circle_outlined,
+                        color: selected.contains(s.id)
+                            ? const Color(0xff89f4da)
+                            : Colors.white60,
+                      ),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Text(
+                          AppCopy.subjectShort(lang, s.id),
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontWeight: FontWeight.bold,
                           ),
                         ),
-                      ],
-                    ),
+                      ),
+                      Text(
+                        quota(s.id, s.entPoints).toString(),
+                        style: monoStyle(size: 15, color: Colors.white),
+                      ),
+                    ],
                   ),
                 ),
-              ],
-            ],
-          ),
+              ),
+            ),
           const SizedBox(height: 14),
           TactileButton(
             backgroundColor: Colors.white,
@@ -1359,168 +1424,148 @@ class _PracticeRow extends StatelessWidget {
   }
 }
 
-class _ScorePanel extends StatelessWidget {
-  const _ScorePanel({
-    required this.result,
-    required this.lang,
-    required this.skipped,
-  });
-  final ExamResult result;
+class _ExamStats extends StatelessWidget {
+  const _ExamStats({required this.lang, required this.result, this.subject});
   final String lang;
-  final int skipped;
+  final ExamResult result;
+  final String? subject;
   @override
   Widget build(BuildContext context) {
-    final qc = context.qc;
-    final total = result.totalQuestions;
-    final score = result.totalCorrect;
-    final time = Duration(seconds: result.secondsSpent);
+    final qc = context.qc, id = subject;
+    final total = id == null
+        ? result.totalQuestions
+        : result.subjectTotals[id]!;
+    final correct = id == null ? result.totalCorrect : result.correctFor(id);
+    final skipped = id == null
+        ? result.skipped
+        : result.subjectSkipped[id] ?? 0;
+    final wrong = id == null
+        ? total - correct - skipped
+        : result.incorrectFor(id);
     String tr(String kk, String ru, String en) =>
         AppCopy.tr(lang, kk: kk, ru: ru, en: en);
-    return Column(
-      children: [
-        Container(
-          padding: const EdgeInsets.all(16),
-          decoration: BoxDecoration(
-            color: QadamColors.light.math,
-            borderRadius: BorderRadius.circular(22),
-          ),
-          child: Column(
-            children: [
-              Row(
-                children: [
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          tr('Тест нәтижесі', 'Результат теста', 'Test result'),
-                          style: const TextStyle(
-                            color: Colors.white,
-                            fontSize: 17,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                        const SizedBox(height: 6),
-                        FittedBox(
-                          child: Text(
-                            '$score / $total',
-                            style: monoStyle(size: 35, color: Colors.white),
-                          ),
-                        ),
-                        const SizedBox(height: 8),
-                        Row(
-                          children: [
-                            const Icon(
-                              Icons.timer_outlined,
-                              size: 17,
-                              color: Colors.white,
-                            ),
-                            const SizedBox(width: 5),
-                            Text(
-                              '${time.inMinutes}:${(time.inSeconds % 60).toString().padLeft(2, "0")}',
-                              style: monoStyle(size: 13, color: Colors.white),
-                            ),
-                          ],
-                        ),
-                      ],
+    final stats = [
+      (
+        tr('Дұрыс', 'Верно', 'Correct'),
+        correct,
+        qc.accent,
+        Icons.check_circle_rounded,
+      ),
+      (tr('Қате', 'Ошибки', 'Wrong'), wrong, qc.danger, Icons.cancel_rounded),
+      (
+        tr('Жауапсыз', 'Без ответа', 'Skipped'),
+        skipped,
+        qc.inkMuted,
+        Icons.remove_circle_rounded,
+      ),
+    ];
+    return Container(
+      padding: const EdgeInsets.fromLTRB(12, 14, 12, 12),
+      decoration: BoxDecoration(
+        color: qc.surface,
+        borderRadius: BorderRadius.circular(20),
+        border: Border.all(color: qc.border),
+      ),
+      child: Column(
+        children: [
+          if (id != null) ...[
+            Row(
+              children: [
+                Container(
+                  padding: const EdgeInsets.all(8),
+                  decoration: BoxDecoration(
+                    color: qc.subjectSoft(id),
+                    borderRadius: BorderRadius.circular(11),
+                  ),
+                  child: Icon(
+                    switch (id) {
+                      'history' => Icons.account_balance_rounded,
+                      'math' => Icons.calculate_rounded,
+                      _ => Icons.menu_book_rounded,
+                    },
+                    color: qc.subjectColor(id),
+                    size: 19,
+                  ),
+                ),
+                const SizedBox(width: 9),
+                Expanded(
+                  child: Text(
+                    AppCopy.subjectFull(lang, id),
+                    style: TextStyle(
+                      fontSize: 15,
+                      height: 1.22,
+                      fontWeight: FontWeight.w700,
+                      color: qc.ink,
                     ),
                   ),
-                  BarysMascot(
-                    size: 108,
-                    mood: score == total
-                        ? BarysMood.celebrating
-                        : BarysMood.greeting,
-                  ),
+                ),
+                const SizedBox(width: 6),
+                Text(
+                  '$correct / $total',
+                  style: monoStyle(size: 14, color: qc.subjectColor(id)),
+                ),
+              ],
+            ),
+            const SizedBox(height: 12),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(8),
+              child: Row(
+                children: [
+                  for (final item in stats)
+                    if (item.$2 > 0)
+                      Expanded(
+                        flex: item.$2,
+                        child: Container(
+                          height: 7,
+                          color: item.$4 == Icons.remove_circle_rounded
+                              ? qc.borderStrong
+                              : item.$3,
+                        ),
+                      ),
                 ],
               ),
-              const SizedBox(height: 14),
-              TweenAnimationBuilder<double>(
-                duration: MediaQuery.disableAnimationsOf(context)
-                    ? Duration.zero
-                    : const Duration(milliseconds: 550),
-                curve: Curves.easeOutCubic,
-                tween: Tween(begin: 0, end: score / total),
-                builder: (_, value, child) => LinearProgressIndicator(
-                  value: value,
-                  color: Colors.white,
-                  backgroundColor: Colors.white24,
-                  minHeight: 8,
-                  borderRadius: BorderRadius.circular(8),
-                ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: 18),
-        Row(
-          children: [
-            for (final item in [
-              (
-                tr('Дұрыс', 'Верно', 'Correct'),
-                score,
-                qc.accentInk,
-                qc.accentSoft,
-                Icons.check_circle_rounded,
-              ),
-              (
-                tr('Қате', 'Ошибки', 'Wrong'),
-                total - score - skipped,
-                qc.danger,
-                qc.dangerSoft,
-                Icons.cancel_rounded,
-              ),
-              (
-                tr('Жауапсыз', 'Без ответа', 'Skipped'),
-                skipped,
-                qc.inkMuted,
-                qc.surfaceSoft,
-                Icons.remove_circle_rounded,
-              ),
-            ]) ...[
-              if (item.$5 != Icons.check_circle_rounded)
-                const SizedBox(width: 8),
-              Expanded(
-                child: Container(
-                  padding: const EdgeInsets.symmetric(
-                    vertical: 12,
-                    horizontal: 5,
+            ),
+            const SizedBox(height: 12),
+          ],
+          Row(
+            children: [
+              for (final (i, item) in stats.indexed) ...[
+                if (i > 0)
+                  SizedBox(
+                    height: 32,
+                    child: VerticalDivider(width: 1, color: qc.border),
                   ),
-                  decoration: BoxDecoration(
-                    color: item.$4,
-                    borderRadius: BorderRadius.circular(15),
-                  ),
+                Expanded(
                   child: Column(
                     children: [
                       Row(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          Icon(item.$5, color: item.$3, size: 18),
-                          const SizedBox(width: 5),
+                          Icon(item.$4, size: 17, color: item.$3),
+                          const SizedBox(width: 4),
                           Text(
-                            '${item.$2}',
-                            style: monoStyle(size: 19, color: item.$3),
+                            item.$2.toString(),
+                            style: TextStyle(
+                              fontSize: id == null ? 21 : 17,
+                              fontWeight: FontWeight.w700,
+                              color: qc.ink,
+                            ),
                           ),
                         ],
                       ),
-                      const SizedBox(height: 4),
-                      FittedBox(
-                        child: Text(
-                          item.$1,
-                          style: TextStyle(
-                            color: item.$3,
-                            fontSize: 13,
-                            fontWeight: FontWeight.w700,
-                          ),
-                        ),
+                      Text(
+                        item.$1,
+                        textAlign: TextAlign.center,
+                        style: TextStyle(fontSize: 12, color: qc.inkMuted),
                       ),
                     ],
                   ),
                 ),
-              ),
+              ],
             ],
-          ],
-        ),
-      ],
+          ),
+        ],
+      ),
     );
   }
 }

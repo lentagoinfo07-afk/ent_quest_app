@@ -1,3 +1,4 @@
+import 'package:url_launcher/url_launcher.dart';
 import 'package:flutter/material.dart';
 import '../data/i18n.dart';
 import '../state/qadam_controller.dart';
@@ -8,18 +9,6 @@ import '../widgets/tactile_widgets.dart';
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key, required this.controller});
   final QadamController controller;
-
-  void _openAuthSheet(BuildContext context) {
-    showModalBottomSheet<void>(
-      context: context,
-      isScrollControlled: true,
-      backgroundColor: context.qc.surface,
-      shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
-      ),
-      builder: (_) => _AuthSheet(controller: controller),
-    );
-  }
 
   Future<void> _confirmResetOrDelete(BuildContext context) async {
     final c = controller;
@@ -646,18 +635,17 @@ class ProfileScreen extends StatelessWidget {
               panel(
                 Column(
                   children: [
-                    row(
-                      isSignedIn ? Icons.logout_rounded : Icons.login_rounded,
-                      qc.accentInk,
-                      qc.accentSoft,
-                      isSignedIn
-                          ? tr('Шығу', 'Выйти', 'Sign out')
-                          : tr('Кіру', 'Войти', 'Sign in'),
-                      isSignedIn
-                          ? () => c.supabase.signOut()
-                          : () => _openAuthSheet(context),
-                    ),
-                    divider,
+                    if (isSignedIn)
+                      row(
+                        isSignedIn ? Icons.logout_rounded : Icons.login_rounded,
+                        qc.accentInk,
+                        qc.accentSoft,
+                        isSignedIn
+                            ? tr('Шығу', 'Выйти', 'Sign out')
+                            : tr('Кіру', 'Войти', 'Sign in'),
+                        () => c.supabase.signOut(),
+                      ),
+                    if (isSignedIn) divider,
                     row(
                       isSignedIn
                           ? Icons.delete_outline_rounded
@@ -680,235 +668,62 @@ class ProfileScreen extends StatelessWidget {
                   ],
                 ),
               ),
+              const SizedBox(height: 18),
+              Builder(
+                builder: (context) {
+                  const url = String.fromEnvironment('GO_LENTA_URL');
+                  final uri = Uri.tryParse(url);
+                  final live =
+                      uri != null &&
+                      uri.scheme == 'https' &&
+                      uri.host == 'apps.apple.com';
+                  return Container(
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(22),
+                      gradient: const LinearGradient(
+                        colors: [Color(0xff152940), Color(0xff443880)],
+                      ),
+                    ),
+                    child: ListTile(
+                      contentPadding: const EdgeInsets.all(14),
+                      leading: const CircleAvatar(
+                        backgroundColor: Color(0xffa6ffe1),
+                        child: Icon(
+                          Icons.bolt_rounded,
+                          color: Color(0xff152940),
+                        ),
+                      ),
+                      title: const Text(
+                        'Go Lenta',
+                        style: TextStyle(
+                          color: Colors.white,
+                          fontSize: 19,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                      subtitle: Text(
+                        live
+                            ? 'App Store'
+                            : tr(
+                                'Жақында App Store-да',
+                                'Скоро в App Store',
+                                'Coming to the App Store',
+                              ),
+                        style: const TextStyle(color: Colors.white70),
+                      ),
+                      trailing: Icon(
+                        live ? Icons.north_east : Icons.apple,
+                        color: Colors.white,
+                      ),
+                      onTap: live ? () => launchUrl(uri) : null,
+                    ),
+                  );
+                },
+              ),
             ],
           ),
         ),
       ],
-    );
-  }
-}
-
-class _AuthSheet extends StatefulWidget {
-  const _AuthSheet({required this.controller});
-  final QadamController controller;
-
-  @override
-  State<_AuthSheet> createState() => _AuthSheetState();
-}
-
-class _AuthSheetState extends State<_AuthSheet> {
-  bool _isSignUp = false;
-  bool _busy = false;
-  String? _error;
-  final _nameCtrl = TextEditingController();
-  final _emailCtrl = TextEditingController();
-  final _passCtrl = TextEditingController();
-
-  @override
-  void dispose() {
-    _nameCtrl.dispose();
-    _emailCtrl.dispose();
-    _passCtrl.dispose();
-    super.dispose();
-  }
-
-  Future<void> _submitEmail() async {
-    setState(() {
-      _busy = true;
-      _error = null;
-    });
-    try {
-      if (_isSignUp) {
-        await widget.controller.supabase.signUpWithEmail(
-          _emailCtrl.text,
-          _passCtrl.text,
-          _nameCtrl.text,
-        );
-      } else {
-        await widget.controller.supabase.signInWithEmail(
-          _emailCtrl.text,
-          _passCtrl.text,
-        );
-      }
-      if (mounted) Navigator.of(context).pop();
-    } catch (e) {
-      setState(() => _error = e.toString());
-    } finally {
-      if (mounted) setState(() => _busy = false);
-    }
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final qc = context.qc;
-    final lang = widget.controller.lang;
-    final configured = widget.controller.supabase.isConfigured;
-
-    return Padding(
-      padding: EdgeInsets.fromLTRB(
-        20,
-        20,
-        20,
-        MediaQuery.of(context).viewInsets.bottom + 24,
-      ),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(
-            _isSignUp
-                ? AppCopy.tr(
-                    lang,
-                    kk: 'Тіркелу',
-                    ru: 'Регистрация',
-                    en: 'Create account',
-                  )
-                : AppCopy.tr(lang, kk: 'Кіру', ru: 'Вход', en: 'Sign in'),
-            style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w700),
-          ),
-          const SizedBox(height: 8),
-          if (!configured) ...[
-            Container(
-              padding: const EdgeInsets.all(12),
-              decoration: BoxDecoration(
-                color: qc.amberSoft,
-                borderRadius: BorderRadius.circular(14),
-                border: Border.all(color: qc.amber.withValues(alpha: 0.45)),
-              ),
-              child: Text(
-                AppCopy.tr(
-                  lang,
-                  kk: 'Supabase кілттері қосылмаған. Живой кіру үшін SUPABASE_URL және SUPABASE_ANON_KEY параметрін беріңіз.',
-                  ru: 'Ключи Supabase не заданы. Для живого входа передайте SUPABASE_URL и SUPABASE_ANON_KEY через --dart-define.',
-                  en: 'Supabase keys are not configured. Pass SUPABASE_URL and SUPABASE_ANON_KEY via --dart-define to enable live sign-in.',
-                ),
-                style: TextStyle(fontSize: 13, color: qc.ink),
-              ),
-            ),
-            const SizedBox(height: 12),
-          ],
-          if (_isSignUp) ...[
-            TextField(
-              controller: _nameCtrl,
-              decoration: InputDecoration(
-                labelText: AppCopy.tr(
-                  lang,
-                  kk: 'Аты-жөні',
-                  ru: 'Имя',
-                  en: 'Name',
-                ),
-                border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(12),
-                ),
-              ),
-            ),
-            const SizedBox(height: 10),
-          ],
-          TextField(
-            controller: _emailCtrl,
-            keyboardType: TextInputType.emailAddress,
-            decoration: InputDecoration(
-              labelText: 'Email',
-              border: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(12),
-              ),
-            ),
-          ),
-          const SizedBox(height: 10),
-          TextField(
-            controller: _passCtrl,
-            obscureText: true,
-            decoration: InputDecoration(
-              labelText: AppCopy.tr(
-                lang,
-                kk: 'Құпия сөз',
-                ru: 'Пароль',
-                en: 'Password',
-              ),
-              border: OutlineInputBorder(
-                borderRadius: BorderRadius.circular(12),
-              ),
-            ),
-          ),
-          if (_error != null) ...[
-            const SizedBox(height: 8),
-            Text(_error!, style: TextStyle(color: qc.danger, fontSize: 12.5)),
-          ],
-          const SizedBox(height: 14),
-          TactileButton(
-            backgroundColor: qc.accent,
-            lipColor: qc.accentLip,
-            onPressed: !configured || _busy ? null : _submitEmail,
-            child: Text(
-              _isSignUp
-                  ? AppCopy.tr(
-                      lang,
-                      kk: 'Аккаунт ашу',
-                      ru: 'Создать аккаунт',
-                      en: 'Create account',
-                    )
-                  : AppCopy.tr(
-                      lang,
-                      kk: 'Email арқылы кіру',
-                      ru: 'Войти по email',
-                      en: 'Sign in with email',
-                    ),
-              style: TextStyle(
-                color: configured ? Colors.white : qc.inkSubtle,
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-          ),
-          const SizedBox(height: 10),
-          TactileButton(
-            backgroundColor: qc.surface,
-            lipColor: qc.borderStrong,
-            borderColor: qc.border,
-            onPressed: !configured || _busy
-                ? null
-                : () async {
-                    final nav = Navigator.of(context);
-                    try {
-                      await widget.controller.supabase.signInWithGoogle();
-                      if (mounted) nav.pop();
-                    } catch (e) {
-                      setState(() => _error = e.toString());
-                    }
-                  },
-            child: Text(
-              AppCopy.tr(
-                lang,
-                kk: 'Google арқылы жалғастыру',
-                ru: 'Продолжить через Google',
-                en: 'Continue with Google',
-              ),
-              style: TextStyle(
-                color: configured ? qc.ink : qc.inkSubtle,
-                fontWeight: FontWeight.w700,
-              ),
-            ),
-          ),
-          const SizedBox(height: 8),
-          TextButton(
-            onPressed: () => setState(() => _isSignUp = !_isSignUp),
-            child: Text(
-              _isSignUp
-                  ? AppCopy.tr(
-                      lang,
-                      kk: 'Аккаунтыңыз бар ма? Кіру',
-                      ru: 'Уже есть аккаунт? Войти',
-                      en: 'Already have an account? Sign in',
-                    )
-                  : AppCopy.tr(
-                      lang,
-                      kk: 'Аккаунт жоқ па? Тіркелу',
-                      ru: 'Нет аккаунта? Регистрация',
-                      en: 'No account yet? Sign up',
-                    ),
-            ),
-          ),
-        ],
-      ),
     );
   }
 }

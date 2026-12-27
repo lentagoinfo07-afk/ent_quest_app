@@ -47,8 +47,8 @@ class TutorEngine {
     final missing = TutorReply(
       text: subject == 'history'
           ? (kk
-                ? 'Qadam материалдарында бұл сұраққа нақты жауап табылмады. Тақырып атауын немесе 5-сынып параграфының нөмірін нақтылай аласың ба?'
-                : 'В материалах Qadam не нашёл точного ответа. Уточни тему или номер параграфа за 5 класс.')
+                ? 'Qadam материалдарында бұл сұраққа нақты жауап табылмады. Тақырып атауын немесе параграфтың нөмірін нақтылай аласың ба?'
+                : 'В материалах Qadam не нашёл точного ответа. Уточни тему или номер параграфа.')
           : (kk
                 ? 'Qadam материалдарында бұл сұраққа нақты жауап табылмады. Пәннен тақырып таңдап көр.'
                 : 'В материалах Qadam не нашёл точного ответа. Выбери тему из списка по этому предмету.'),
@@ -60,7 +60,7 @@ class TutorEngine {
     }
     if (controller.content == null) return missing;
     final language = kk ? 'kk' : 'ru';
-    final key = '$subject/$language';
+    final key = '$subject/$language/${controller.catalogRevision}';
     final List<_Entry> entries;
     try {
       entries = await _catalogs.putIfAbsent(
@@ -136,7 +136,7 @@ class TutorEngine {
       TutorAction.explain =>
         search.calculation ??
             (entry.isParagraph
-                ? '${entry.title}\n\n${entry.note}\n\n${q.prompt}\n$correct'
+                ? entry.note.replaceFirst('\n', '\n\n')
                 : '${entry.note}\n\n$explanation${entry.hint}'),
       TutorAction.summary =>
         entry.isParagraph
@@ -193,6 +193,7 @@ class TutorEngine {
       text: reply,
       quiz: exercise,
       source: entry.source,
+      topic: entry.title,
       contextId: entry.id,
     );
   }

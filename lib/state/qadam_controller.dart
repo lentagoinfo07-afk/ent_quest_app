@@ -1,3 +1,4 @@
+import '../data/publications.dart';
 import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/material.dart';
@@ -12,7 +13,10 @@ import '../tutor/tutor_history.dart';
 class QadamController extends ChangeNotifier {
   QadamController({required this.supabase});
 
-  static const _storageKey = 'qadam_flutter_state_v1';
+  late final _owner = supabase.currentUser?.id;
+  late final _storageKey = _owner == null
+      ? 'qadam_flutter_state_v1'
+      : 'qadam_flutter_state_v1_$_owner';
 
   final SupabaseService supabase;
 
@@ -75,22 +79,66 @@ class QadamController extends ChangeNotifier {
     }
   }
 
-  StreamSubscription<dynamic>? _authSub;
+  Json historyMedia = {};
+  String notice = '';
+  int catalogRevision = 0;
+  String _snapshot = '{}';
+  bool refreshing = false;
+  Future<void> refreshCatalog({bool initial = false}) async {
+    if (refreshing ||
+        _disposed ||
+        mockExamActive ||
+        (!supabase.isSignedIn && !Publications.demo)) {
+      return;
+    }
+    refreshing = true;
+    try {
+      Json data;
+      try {
+        data = await Publications.read();
+      } catch (_) {
+        if (!initial) return;
+        data = await Publications.read(cached: true);
+      }
+      final hash = jsonEncode(data);
+      if (hash == _snapshot) return;
+      final next = await Publications.bundle(data);
+      if (_disposed || mockExamActive) return;
+      content = next;
+      historyMedia = {
+        for (final e in data.entries)
+          if (e.key.startsWith('history-media-')) e.key: e.value,
+      };
+      notice = data['notice']?['text'] ?? '';
+      _snapshot = hash;
+      catalogRevision++;
+      if (!initial) notifyListeners();
+      if (!Publications.local) {
+        await SharedPreferencesAsync().setString(Publications.cache, hash);
+      }
+    } catch (_) {
+      /* Keep the last usable course offline. */
+    } finally {
+      refreshing = false;
+    }
+  }
 
   Future<void> init() async {
+    final owner = _owner;
     content = await ContentRepository.load();
+    if (_disposed || owner != supabase.currentUser?.id) return;
     await _loadLocal();
+    if (supabase.isSignedIn ||
+        const bool.fromEnvironment("QADAM_DEMO") &&
+            const bool.fromEnvironment("dart.library.js_interop")) {
+      await refreshCatalog(initial: true);
+    }
     if (supabase.isConfigured) {
-      _authSub = supabase.authChanges?.listen((_) async {
-        if (supabase.isSignedIn) {
-          await _syncFromCloud();
-        }
-        notifyListeners();
-      });
       if (supabase.isSignedIn) {
         await _syncFromCloud();
       }
     }
+    if (_disposed) return;
     ready = true;
     notifyListeners();
   }
@@ -98,7 +146,7 @@ class QadamController extends ChangeNotifier {
   @override
   void dispose() {
     _disposed = true;
-    _authSub?.cancel();
+
     tutorHistory.dispose();
     super.dispose();
   }
@@ -463,7 +511,9 @@ class QadamController extends ChangeNotifier {
   Future<void> _persist() async {
     final prefs = await SharedPreferences.getInstance();
     await prefs.setString(_storageKey, jsonEncode(_toLocalMap()));
-    if (supabase.isSignedIn) {
+    if (supabase.isSignedIn &&
+        supabase.currentUser?.id == _owner &&
+        !_disposed) {
       unawaited(
         supabase
             .pushProgress({

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "reading-topic-6-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-6",
+    "lessonTitle": {
+      "kk": "Астарлы ойды түсіну",
+      "ru": "Скрытый смысл",
+      "en": "Drawing inferences"
+    },
+    "tags": [
+      "Астарлы ойды түсіну",
+      "Скрытый смысл",
+      "Drawing inferences"
+    ],
+    "prompt": {
+      "kk": "Данияр бастапқыда қандай күйде болды?",
+      "ru": "Как Данияр чувствовал себя вначале?",
+      "en": "How did Daniyar probably feel at first?"
+    },
+    "context": {
+      "title": {
+        "kk": "Астарлы ойды түсіну",
+        "ru": "Скрытый смысл",
+        "en": "Drawing inferences"
+      },
+      "body": {
+        "kk": "Данияр сахнаға шығар алдында қағазын қайта-қайта бүктеді. Алғашқы сөздерін ақырын айтты. Алдыңғы қатарда отырған әпкесі күлімдеп, басын изеді. Данияр иығын тіктеп, даусын көтерді.",
+        "ru": "Перед выходом на сцену Данияр то и дело складывал листок. Первые слова он произнёс тихо. Сестра в первом ряду улыбнулась и кивнула. Данияр расправил плечи и заговорил громче.",
+        "en": "Before going on stage Daniyar kept folding his paper. His first words were quiet. His sister smiled and nodded from the front row. Daniyar straightened his shoulders and spoke up."
+      }
+    },
+    "options": [
+      {
+        "kk": "Толқыды",
+        "ru": "Волновался",
+        "en": "Nervous"
+      },
+      {
+        "kk": "Ашуланды",
+        "ru": "Злился",
+        "en": "Angry"
+      },
+      {
+        "kk": "Зерікті",
+        "ru": "Скучал",
+        "en": "Bored"
+      },
+      {
+        "kk": "Ұйықтап кетті",
+        "ru": "Заснул",
+        "en": "Asleep"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Мәтіндегі дәлел: Данияр сахнаға шығар алдында қағазын қайта-қайта бүктеді.",
+      "ru": "Подсказка в тексте: Перед выходом на сцену Данияр то и дело складывал листок.",
+      "en": "Evidence: Before going on stage Daniyar kept folding his paper."
+    }
+  },
+  {
+    "id": "reading-topic-6-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-6",
+    "lessonTitle": {
+      "kk": "Астарлы ойды түсіну",
+      "ru": "Скрытый смысл",
+      "en": "Drawing inferences"
+    },
+    "tags": [
+      "Астарлы ойды түсіну",
+      "Скрытый смысл",
+      "Drawing inferences"
+    ],
+    "prompt": {
+      "kk": "Әпкесінің ишарасы қалай әсер етті?",
+      "ru": "Как повлиял жест сестры?",
+      "en": "What effect did the gesture have?"
+    },
+    "context": {
+      "title": {
+        "kk": "Астарлы ойды түсіну",
+        "ru": "Скрытый смысл",
+        "en": "Drawing inferences"
+      },
+      "body": {
+        "kk": "Данияр сахнаға шығар алдында қағазын қайта-қайта бүктеді. Алғашқы сөздерін ақырын айтты. Алдыңғы қатарда отырған әпкесі күлімдеп, басын изеді. Данияр иығын тіктеп, даусын көтерді.",
+        "ru": "Перед выходом на сцену Данияр то и дело складывал листок. Первые слова он произнёс тихо. Сестра в первом ряду улыбнулась и кивнула. Данияр расправил плечи и заговорил громче.",
+        "en": "Before going on stage Daniyar kept folding his paper. His first words were quiet. His sister smiled and nodded from the front row. Daniyar straightened his shoulders and spoke up."
+      }
+    },
+    "options": [
+      {
+        "kk": "Көңілін түсірді",
+        "ru": "Огорчил",
+        "en": "Upset him"
+      },
+      {
+        "kk": "Сахнадан кетірді",
+        "ru": "Заставил уйти",
+        "en": "Made him leave"
+      },
+      {
+        "kk": "Сенімін арттырды",
+        "ru": "Придал уверенности",
+        "en": "Boosted confidence"
+      },
+      {
+        "kk": "Сөзін үзді",
+        "ru": "Прервал речь",
+        "en": "Interrupted him"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Мәтіндегі дәлел: Данияр иығын тіктеп, даусын көтерді.",
+      "ru": "Подсказка в тексте: Данияр расправил плечи и заговорил громче.",
+      "en": "Evidence: Daniyar straightened his shoulders and spoke up."
+    }
+  }
+]
