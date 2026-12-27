@@ -118,5 +118,185 @@
       "ru": "Подсказка в тексте: Первое лето они по очереди поливали саженцы.",
       "en": "Evidence: Years later, children spent breaks in the shade of those trees."
     }
+  },
+  {
+    "id": "reading-topic-1-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-1",
+    "lessonTitle": {
+      "kk": "Негізгі ой",
+      "ru": "Главная мысль",
+      "en": "Main idea"
+    },
+    "tags": [
+      "Негізгі ой",
+      "Главная мысль",
+      "Main idea"
+    ],
+    "prompt": {
+      "kk": "Мәтінде қандай мәселенің шешімі айтылған?",
+      "ru": "Какая проблема решена в тексте?",
+      "en": "Which problem does the text address?"
+    },
+    "options": [
+      {
+        "kk": "Кітап сату",
+        "ru": "Продажа книг",
+        "en": "Book sales"
+      },
+      {
+        "kk": "Жол жөндеу",
+        "ru": "Ремонт дорог",
+        "en": "Road repairs"
+      },
+      {
+        "kk": "Ауылда кітапқа қол жеткізу",
+        "ru": "Доступ к книгам в селе",
+        "en": "Access to books in the village"
+      },
+      {
+        "kk": "Мектеп салу",
+        "ru": "Строительство школы",
+        "en": "Building a school"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Автобус кітапхана қызметін атқарады.",
+      "ru": "Автобус выполняет роль библиотеки.",
+      "en": "The bus serves as a library."
+    },
+    "context": {
+      "title": {
+        "kk": "Көшпелі кітапхана",
+        "ru": "Библиотека на колёсах",
+        "en": "A mobile library"
+      },
+      "body": {
+        "kk": "Ауылда кітапхана жоқ еді. Енді әр жұмада ауданнан кітап тиелген автобус келеді. Тұрғындар келесі аптаға қажет кітаптарын алдын ала сұрата алады.",
+        "ru": "В селе не было библиотеки. Теперь каждую пятницу из района приезжает автобус с книгами. Жители могут заранее заказать книги на следующую неделю.",
+        "en": "The village had no library. Now a bus brings books from the district every Friday. Residents can request titles for the following week."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-1-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-1",
+    "lessonTitle": {
+      "kk": "Негізгі ой",
+      "ru": "Главная мысль",
+      "en": "Main idea"
+    },
+    "tags": [
+      "Негізгі ой",
+      "Главная мысль",
+      "Main idea"
+    ],
+    "prompt": {
+      "kk": "Бақтағы тәжірибенің басты нәтижесі қандай?",
+      "ru": "Каков главный итог опыта в саду?",
+      "en": "What was the main outcome of the garden trial?"
+    },
+    "options": [
+      {
+        "kk": "Бақтың кеңеюі",
+        "ru": "Расширение сада",
+        "en": "A larger garden"
+      },
+      {
+        "kk": "Тұқым жинау",
+        "ru": "Сбор семян",
+        "en": "Seed collection"
+      },
+      {
+        "kk": "Ерте өнім алу",
+        "ru": "Ранний урожай",
+        "en": "An early harvest"
+      },
+      {
+        "kk": "Суды үнемдеу",
+        "ru": "Экономия воды",
+        "en": "Saving water"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Ылғал сақталып, суару жиілігі азайды.",
+      "ru": "Влага сохранялась, поэтому полив требовался реже.",
+      "en": "Moisture lasted longer, reducing the need for watering."
+    },
+    "context": {
+      "title": {
+        "kk": "Су үнемдеу",
+        "ru": "Экономия воды",
+        "en": "Saving water"
+      },
+      "body": {
+        "kk": "Мектеп бағында су тез буланатын. Балалар топырақты сабанмен жапты. Бір аптадан соң жабылған жердің ылғалы ұзақ сақталатынын байқады. Енді бақты сирек суарады.",
+        "ru": "В школьном саду вода быстро испарялась. Дети укрыли почву соломой. Через неделю они заметили, что под ней влага сохраняется дольше. Теперь сад поливают реже.",
+        "en": "Water evaporated quickly in the school garden. Children covered the soil with straw. A week later they noticed that moisture lasted longer under it. They now water less often."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-1-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-1",
+    "lessonTitle": {
+      "kk": "Негізгі ой",
+      "ru": "Главная мысль",
+      "en": "Main idea"
+    },
+    "tags": [
+      "Негізгі ой",
+      "Главная мысль",
+      "Main idea"
+    ],
+    "prompt": {
+      "kk": "Қай тақырып мәтінге сай?",
+      "ru": "Какой заголовок подходит тексту?",
+      "en": "Which headline fits the text?"
+    },
+    "options": [
+      {
+        "kk": "Дананың сүйікті кітабы",
+        "ru": "Любимая книга Даны",
+        "en": "Dana’s favourite book"
+      },
+      {
+        "kk": "Спорт жарысы",
+        "ru": "Спортивный турнир",
+        "en": "Sports tournament"
+      },
+      {
+        "kk": "Оқушылар ашқан оқу бөлмесі",
+        "ru": "Читальный зал своими силами",
+        "en": "Students create a reading space"
+      },
+      {
+        "kk": "Мектеп кестесі",
+        "ru": "Школьное расписание",
+        "en": "School timetable"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Мәтін оқу орнын құру туралы.",
+      "ru": "Речь идёт о создании места для чтения.",
+      "en": "The passage describes creating a reading space."
+    },
+    "context": {
+      "title": {
+        "kk": "Тыныш бөлме",
+        "ru": "Тихая комната",
+        "en": "A quiet room"
+      },
+      "body": {
+        "kk": "Мектепте үзіліс кезінде кітап оқуға тыныш орын табу қиын еді. Оқушылар бос кабинетті оқу бөлмесіне айналдырды. Бір айда оған 80 оқушы келді. Дана оны мектептегі ең жайлы орын деп санайды.",
+        "ru": "На переменах в школе было трудно найти тихое место для чтения. Ученики превратили свободный кабинет в читальный зал. За месяц туда пришли 80 учеников. Дана считает его самым уютным местом в школе.",
+        "en": "It was hard to find a quiet place to read during breaks. Students turned an empty classroom into a reading room. In one month 80 students visited. Dana considers it the cosiest place in school."
+      }
+    }
   }
 ]

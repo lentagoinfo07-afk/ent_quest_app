@@ -41,14 +41,14 @@ void main() {
     );
     final prompts = <String>{};
     for (final item in book['items']) {
-      expect(item['quiz'], hasLength(2));
+      expect(item['quiz'], hasLength(3));
       for (final q in item['quiz']) {
         expect(prompts.add(q['prompt']), isTrue);
         expect((q['options'] as List).toSet(), hasLength(4));
         expect(q['options'], contains(q['correct']));
       }
     }
-    expect(prompts, hasLength(68));
+    expect(prompts, hasLength(102));
   });
 
   test(
@@ -159,10 +159,13 @@ void main() {
       final first = c.section;
       final seen = first.lessons.first.ids.toSet();
       expect(
-        bundle.sample(first.ids, 5, seen).toSet(),
+        bundle.sample(first.ids, first.lessons.last.ids.length, seen).toSet(),
         first.lessons.last.ids.toSet(),
       );
-      expect(bundle.sample(first.ids, 20, seen).toSet(), first.ids.toSet());
+      expect(
+        bundle.sample(first.ids, first.ids.length, seen).toSet(),
+        first.ids.toSet(),
+      );
       for (final lesson in first.lessons) {
         c.finishLesson(lessonId: lesson.id, correctCount: 4, totalQuestions: 5);
       }
@@ -183,13 +186,19 @@ void main() {
       final bundle = await ContentRepository.load();
 
       expect(bundle.subjects.length, 3);
-      expect(bundle.lessons.where((l) => l.subject == 'math'), hasLength(12));
-      expect(bundle.lessons.where((l) => l.subject == 'reading'), hasLength(8));
-      expect(bundle.byQuestion, hasLength(72));
-      for (final lesson in bundle.lessons) {
+      expect(bundle.lessons.where((l) => l.subject == 'math'), hasLength(24));
+      expect(
+        bundle.lessons.where((l) => l.subject == 'reading'),
+        hasLength(16),
+      );
+      expect(bundle.byQuestion, hasLength(488));
+      for (final lesson in bundle.questionSources) {
         final loaded = await lesson.load();
         expect(loaded.questions.map((q) => q.id), lesson.ids);
-        expect(loaded.questions.length, lesson.id.contains('-topic-') ? 2 : 5);
+        expect(
+          loaded.questions.length,
+          lesson.subject == 'history' ? lesson.ids.length : 5,
+        );
         for (final q in loaded.questions) {
           for (final lang in ['kk', 'ru', 'en']) {
             expect(q.options.map((o) => o.of(lang)).toSet(), hasLength(4));
@@ -198,7 +207,10 @@ void main() {
         }
       }
 
-      final examQuestions = await bundle.questions(bundle.mock({}));
+      final firstMock = bundle.mock({});
+      final secondMock = bundle.mock(firstMock.toSet());
+      expect({...firstMock, ...secondMock}, hasLength(80));
+      final examQuestions = await bundle.questions(firstMock);
       expect(examQuestions.length, 40);
       final ids = examQuestions.map((q) => q.id).toSet();
       expect(ids.length, 40);

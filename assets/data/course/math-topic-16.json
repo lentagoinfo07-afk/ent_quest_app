@@ -1,0 +1,242 @@
+[
+  {
+    "id": "math-topic-16-q1",
+    "subject": "math",
+    "lessonId": "math-topic-16",
+    "lessonTitle": {
+      "kk": "Таңдау және орналастыру",
+      "ru": "Выбор и порядок",
+      "en": "Counting arrangements"
+    },
+    "tags": [
+      "Таңдау және орналастыру",
+      "Выбор и порядок",
+      "Counting arrangements"
+    ],
+    "prompt": {
+      "kk": "4 жейде мен 3 шалбардан бір жейде мен бір шалбарды неше тәсілмен таңдауға болады?",
+      "ru": "Сколькими способами можно выбрать одну рубашку и одни брюки из 4 рубашек и 3 брюк?",
+      "en": "How many outfits can you make from four shirts and three pairs of trousers?"
+    },
+    "options": [
+      {
+        "kk": "9",
+        "ru": "9",
+        "en": "9"
+      },
+      {
+        "kk": "7",
+        "ru": "7",
+        "en": "7"
+      },
+      {
+        "kk": "24",
+        "ru": "24",
+        "en": "24"
+      },
+      {
+        "kk": "12",
+        "ru": "12",
+        "en": "12"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "4 × 3 = 12",
+      "ru": "4 × 3 = 12",
+      "en": "4 × 3 = 12"
+    }
+  },
+  {
+    "id": "math-topic-16-q2",
+    "subject": "math",
+    "lessonId": "math-topic-16",
+    "lessonTitle": {
+      "kk": "Таңдау және орналастыру",
+      "ru": "Выбор и порядок",
+      "en": "Counting arrangements"
+    },
+    "tags": [
+      "Таңдау және орналастыру",
+      "Выбор и порядок",
+      "Counting arrangements"
+    ],
+    "prompt": {
+      "kk": "Үш түрлі кітапты сөреге қатар неше тәсілмен қоюға болады?",
+      "ru": "Сколькими способами можно расставить три разные книги в ряд?",
+      "en": "How many ways can three distinct books be placed in a row?"
+    },
+    "options": [
+      {
+        "kk": "9",
+        "ru": "9",
+        "en": "9"
+      },
+      {
+        "kk": "6",
+        "ru": "6",
+        "en": "6"
+      },
+      {
+        "kk": "3",
+        "ru": "3",
+        "en": "3"
+      },
+      {
+        "kk": "8",
+        "ru": "8",
+        "en": "8"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "3 × 2 × 1 = 6",
+      "ru": "3 × 2 × 1 = 6",
+      "en": "3 × 2 × 1 = 6"
+    }
+  },
+  {
+    "id": "math-topic-16-q3",
+    "subject": "math",
+    "lessonId": "math-topic-16",
+    "lessonTitle": {
+      "kk": "Таңдау және орналастыру",
+      "ru": "Выбор и порядок",
+      "en": "Counting arrangements"
+    },
+    "tags": [
+      "Таңдау және орналастыру",
+      "Выбор и порядок",
+      "Counting arrangements"
+    ],
+    "prompt": {
+      "kk": "Бес оқушының ішінен капитан мен оның орынбасарын неше тәсілмен таңдауға болады? Бір адам екі рөл атқармайды.",
+      "ru": "Сколькими способами из пяти учеников выбрать капитана и его заместителя без совмещения ролей?",
+      "en": "How many ways can five students choose a captain and a different deputy?"
+    },
+    "options": [
+      {
+        "kk": "10",
+        "ru": "10",
+        "en": "10"
+      },
+      {
+        "kk": "15",
+        "ru": "15",
+        "en": "15"
+      },
+      {
+        "kk": "20",
+        "ru": "20",
+        "en": "20"
+      },
+      {
+        "kk": "25",
+        "ru": "25",
+        "en": "25"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "5 × 4 = 20",
+      "ru": "5 × 4 = 20",
+      "en": "5 × 4 = 20"
+    }
+  },
+  {
+    "id": "math-topic-16-q4",
+    "subject": "math",
+    "lessonId": "math-topic-16",
+    "lessonTitle": {
+      "kk": "Таңдау және орналастыру",
+      "ru": "Выбор и порядок",
+      "en": "Counting arrangements"
+    },
+    "tags": [
+      "Таңдау және орналастыру",
+      "Выбор и порядок",
+      "Counting arrangements"
+    ],
+    "prompt": {
+      "kk": "Алты команда бір-бірімен бір реттен ойнайды. Неше кездесу өтеді?",
+      "ru": "Шесть команд играют друг с другом по одному разу. Сколько матчей состоится?",
+      "en": "Six teams play each other once. How many matches take place?"
+    },
+    "options": [
+      {
+        "kk": "30",
+        "ru": "30",
+        "en": "30"
+      },
+      {
+        "kk": "36",
+        "ru": "36",
+        "en": "36"
+      },
+      {
+        "kk": "15",
+        "ru": "15",
+        "en": "15"
+      },
+      {
+        "kk": "12",
+        "ru": "12",
+        "en": "12"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "6 × 5 ÷ 2 = 15",
+      "ru": "6 × 5 ÷ 2 = 15",
+      "en": "6 × 5 ÷ 2 = 15"
+    }
+  },
+  {
+    "id": "math-topic-16-q5",
+    "subject": "math",
+    "lessonId": "math-topic-16",
+    "lessonTitle": {
+      "kk": "Таңдау және орналастыру",
+      "ru": "Выбор и порядок",
+      "en": "Counting arrangements"
+    },
+    "tags": [
+      "Таңдау және орналастыру",
+      "Выбор и порядок",
+      "Counting arrangements"
+    ],
+    "prompt": {
+      "kk": "0, 1, 2, 3 цифрларынан цифрлары қайталанбайтын неше үш таңбалы жұп сан жасауға болады?",
+      "ru": "Сколько трёхзначных чётных чисел без повторов можно составить из цифр 0, 1, 2, 3?",
+      "en": "How many even three-digit numbers can use distinct digits from 0, 1, 2, 3?"
+    },
+    "options": [
+      {
+        "kk": "8",
+        "ru": "8",
+        "en": "8"
+      },
+      {
+        "kk": "18",
+        "ru": "18",
+        "en": "18"
+      },
+      {
+        "kk": "10",
+        "ru": "10",
+        "en": "10"
+      },
+      {
+        "kk": "12",
+        "ru": "12",
+        "en": "12"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "…0 → 3 × 2 = 6. …2 → 2 × 2 = 4. 6 + 4 = 10",
+      "ru": "…0 → 3 × 2 = 6. …2 → 2 × 2 = 4. 6 + 4 = 10",
+      "en": "…0 → 3 × 2 = 6. …2 → 2 × 2 = 4. 6 + 4 = 10"
+    }
+  }
+]

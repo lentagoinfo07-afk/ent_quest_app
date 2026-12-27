@@ -83,6 +83,25 @@ for (const lang of ["kk", "ru"] as const) {
     }
   }
 }
+for (const row of await read("history_cases.json")) {
+  for (const q of row.questions as CourseQuestion[]) {
+    if (q.subject !== "history") throw Error("Wrong case " + q.id);
+    for (const lang of ["kk", "ru"] as const) {
+      items.push({
+        lang,
+        subject: q.subject,
+        id: q.id,
+        topic: row.title[lang],
+        source: "Qadam · " + row.title[lang],
+        prompt: q.prompt[lang],
+        explanation: q.explanation[lang],
+        answer: q.options[q.correctIndex][lang],
+        options: q.options.map((o) => o[lang]),
+        passage: row.passage[lang],
+      });
+    }
+  }
+}
 const keys = new Set<string>();
 for (const e of items) {
   const key = e.lang + "/" + e.id;

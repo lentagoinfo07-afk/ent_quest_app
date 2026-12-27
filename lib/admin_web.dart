@@ -94,8 +94,8 @@ class _StudioState extends State<_Studio> {
 
   Future<void> editHistory() async {
     final books = await Future.wait([
-      historyBook(catalog.lessons, true),
-      historyBook(catalog.lessons, false),
+      historyBook(catalog, true),
+      historyBook(catalog, false),
     ]);
     if (!mounted) return;
     final topics = (books.last['items'] as List).cast<Json>();

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "reading-topic-8-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-8",
+    "lessonTitle": {
+      "kk": "Екі бағыт",
+      "ru": "Два маршрута",
+      "en": "Two routes"
+    },
+    "tags": [
+      "Екі бағыт",
+      "Два маршрута",
+      "Two routes"
+    ],
+    "prompt": {
+      "kk": "Көше жолы қайда апарады?",
+      "ru": "Куда ведёт путь по улице?",
+      "en": "Where does the street route end?"
+    },
+    "options": [
+      {
+        "kk": "Саябақ баспалдағына",
+        "ru": "К лестнице парка",
+        "en": "Park steps"
+      },
+      {
+        "kk": "Негізгі кіреберіске",
+        "ru": "К главному входу",
+        "en": "Main entrance"
+      },
+      {
+        "kk": "Артқы есікке",
+        "ru": "К задней двери",
+        "en": "Rear door"
+      },
+      {
+        "kk": "Жерасты өткеліне",
+        "ru": "К подземному переходу",
+        "en": "Underpass"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Көше бағытының соңы екінші абзацта аталған.",
+      "ru": "Конец уличного маршрута указан во втором абзаце.",
+      "en": "Paragraph two identifies the main entrance."
+    },
+    "context": {
+      "title": {
+        "kk": "Екі бағыт",
+        "ru": "Два маршрута",
+        "en": "Two routes"
+      },
+      "body": {
+        "kk": "Қаладағы мектеп оқушылары аялдамадан кітапханаға дейінгі жолды көрсететін шағын карта жасады. Бірінші нұсқада бір ғана бағыт болды. Ол саябақ арқылы өтіп, кітапхананың артқы есігіне апаратын. Балалар бұл жолды бірнеше рет жүріп өтіп, орташа есеппен жеті минут жұмсады. Көше бойымен жүрсе, сапар тағы үш минутқа созылатын еді. Сондықтан картаға ең қысқа жолды ғана түсіру жеткілікті деп ойлады.\n\nКартаны сынауға келген Данияр кітапханаға арбамен кітап жеткізетін. Ол саябақтың соңындағы баспалдақтан түсе алмай, кері қайтты. Екінші күні жаңбырдан кейін топ саябаққа тағы барды. Жолдың төменгі бөлігіне су жиналып қалыпты. Ал көше бойындағы жол ұзағырақ болғанымен, онда баспалдақ та, шалшық та жоқ еді. Сол жол кітапхананың негізгі кіреберісіне шығатын.\n\nЖаңа картада екі бағыт та қалды. Әр сызықтың қасына жүру уақыты, жолдың жабыны және баспалдақ туралы мәлімет жазылды. Карта авторлары бір бағытты «ең жақсы» деп атаудан бас тартты. Енді жолаушы өзіне не маңызды екенін өзі шешеді. Кітапханашы келесі қыста жолдарды қайта тексеруді ұсынды. Өйткені жазда жиналған мәлімет қар түскеннен кейін өзгеруі ықтимал.",
+        "ru": "Школьники составили небольшую карту пути от остановки до городской библиотеки. В первой версии был только один маршрут. Он пересекал парк и выводил к задней двери библиотеки. Ребята несколько раз прошли этим путём и потратили в среднем семь минут. Дорога вдоль улицы занимала ещё три минуты. Поэтому им казалось, что достаточно нанести на карту самый короткий путь.\n\nПроверить карту пришёл Данияр, который доставлял книги на тележке. У выхода из парка он не смог спуститься по лестнице и повернул назад. На следующий день после дождя группа снова пришла в парк. В низкой части дорожки скопилась вода. Путь по улице был длиннее, зато на нём не оказалось ни ступеней, ни луж. Он вёл прямо к главному входу библиотеки.\n\nНа новой карте оставили оба маршрута. Возле каждой линии указали время в пути, тип покрытия и наличие ступеней. Авторы отказались называть один путь лучшим. Теперь каждый пешеход может сам решить, что ему важнее. Библиотекарь предложила ещё раз проверить дороги зимой. Ведь сведения, собранные летом, могут измениться, когда выпадет снег.",
+        "en": "Students drew a map showing how to reach the city library from a bus stop. The first version offered just one route. It crossed a park and ended at the library’s rear door. The students walked it several times and took seven minutes on average. Walking along the street took another three minutes. They thought the shortest route was all the map needed.\n\nDaniyar, who delivered books on a trolley, came to test the map. He could not get down the steps at the park exit and turned back. The next day the group returned after rain. Water had collected on the lower part of the path. The street route was longer, but it had neither steps nor puddles. It led to the library’s main entrance.\n\nThe revised map kept both routes. Beside each line the students marked the walking time, surface and presence of steps. They decided against labelling either route the best. Travellers could now decide what mattered most to them. The librarian suggested another check in winter because the conditions recorded in summer might change after snow."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-8-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-8",
+    "lessonTitle": {
+      "kk": "Екі бағыт",
+      "ru": "Два маршрута",
+      "en": "Two routes"
+    },
+    "tags": [
+      "Екі бағыт",
+      "Два маршрута",
+      "Two routes"
+    ],
+    "prompt": {
+      "kk": "Алғашқы картада не басым болды?",
+      "ru": "Какой критерий был главным сначала?",
+      "en": "What was the initial priority?"
+    },
+    "options": [
+      {
+        "kk": "Жүк тасу",
+        "ru": "Перевозка грузов",
+        "en": "Freight"
+      },
+      {
+        "kk": "Жолға кететін уақыт",
+        "ru": "Время в пути",
+        "en": "Travel time"
+      },
+      {
+        "kk": "Жолдың жабыны",
+        "ru": "Покрытие",
+        "en": "Surface"
+      },
+      {
+        "kk": "Қысқы жағдай",
+        "ru": "Зимние условия",
+        "en": "Winter conditions"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Жеті минуттық бағыт қысқалығы үшін таңдалды.",
+      "ru": "Семиминутный путь выбрали из-за экономии времени.",
+      "en": "They chose the seven-minute route to save time."
+    },
+    "context": {
+      "title": {
+        "kk": "Екі бағыт",
+        "ru": "Два маршрута",
+        "en": "Two routes"
+      },
+      "body": {
+        "kk": "Қаладағы мектеп оқушылары аялдамадан кітапханаға дейінгі жолды көрсететін шағын карта жасады. Бірінші нұсқада бір ғана бағыт болды. Ол саябақ арқылы өтіп, кітапхананың артқы есігіне апаратын. Балалар бұл жолды бірнеше рет жүріп өтіп, орташа есеппен жеті минут жұмсады. Көше бойымен жүрсе, сапар тағы үш минутқа созылатын еді. Сондықтан картаға ең қысқа жолды ғана түсіру жеткілікті деп ойлады.\n\nКартаны сынауға келген Данияр кітапханаға арбамен кітап жеткізетін. Ол саябақтың соңындағы баспалдақтан түсе алмай, кері қайтты. Екінші күні жаңбырдан кейін топ саябаққа тағы барды. Жолдың төменгі бөлігіне су жиналып қалыпты. Ал көше бойындағы жол ұзағырақ болғанымен, онда баспалдақ та, шалшық та жоқ еді. Сол жол кітапхананың негізгі кіреберісіне шығатын.\n\nЖаңа картада екі бағыт та қалды. Әр сызықтың қасына жүру уақыты, жолдың жабыны және баспалдақ туралы мәлімет жазылды. Карта авторлары бір бағытты «ең жақсы» деп атаудан бас тартты. Енді жолаушы өзіне не маңызды екенін өзі шешеді. Кітапханашы келесі қыста жолдарды қайта тексеруді ұсынды. Өйткені жазда жиналған мәлімет қар түскеннен кейін өзгеруі ықтимал.",
+        "ru": "Школьники составили небольшую карту пути от остановки до городской библиотеки. В первой версии был только один маршрут. Он пересекал парк и выводил к задней двери библиотеки. Ребята несколько раз прошли этим путём и потратили в среднем семь минут. Дорога вдоль улицы занимала ещё три минуты. Поэтому им казалось, что достаточно нанести на карту самый короткий путь.\n\nПроверить карту пришёл Данияр, который доставлял книги на тележке. У выхода из парка он не смог спуститься по лестнице и повернул назад. На следующий день после дождя группа снова пришла в парк. В низкой части дорожки скопилась вода. Путь по улице был длиннее, зато на нём не оказалось ни ступеней, ни луж. Он вёл прямо к главному входу библиотеки.\n\nНа новой карте оставили оба маршрута. Возле каждой линии указали время в пути, тип покрытия и наличие ступеней. Авторы отказались называть один путь лучшим. Теперь каждый пешеход может сам решить, что ему важнее. Библиотекарь предложила ещё раз проверить дороги зимой. Ведь сведения, собранные летом, могут измениться, когда выпадет снег.",
+        "en": "Students drew a map showing how to reach the city library from a bus stop. The first version offered just one route. It crossed a park and ended at the library’s rear door. The students walked it several times and took seven minutes on average. Walking along the street took another three minutes. They thought the shortest route was all the map needed.\n\nDaniyar, who delivered books on a trolley, came to test the map. He could not get down the steps at the park exit and turned back. The next day the group returned after rain. Water had collected on the lower part of the path. The street route was longer, but it had neither steps nor puddles. It led to the library’s main entrance.\n\nThe revised map kept both routes. Beside each line the students marked the walking time, surface and presence of steps. They decided against labelling either route the best. Travellers could now decide what mattered most to them. The librarian suggested another check in winter because the conditions recorded in summer might change after snow."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-8-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-8",
+    "lessonTitle": {
+      "kk": "Екі бағыт",
+      "ru": "Два маршрута",
+      "en": "Two routes"
+    },
+    "tags": [
+      "Екі бағыт",
+      "Два маршрута",
+      "Two routes"
+    ],
+    "prompt": {
+      "kk": "Даниярдың сынағы нені өзгертті?",
+      "ru": "Что изменил опыт Данияра?",
+      "en": "What did Daniyar’s test change?"
+    },
+    "options": [
+      {
+        "kk": "Өтуге кедергілер де ескерілді",
+        "ru": "Стали учитывать препятствия",
+        "en": "Obstacles began to matter"
+      },
+      {
+        "kk": "Жүру уақытын алып тастады",
+        "ru": "Убрали время в пути",
+        "en": "Travel times were removed"
+      },
+      {
+        "kk": "Кітапхана көшті",
+        "ru": "Библиотека переехала",
+        "en": "The library moved"
+      },
+      {
+        "kk": "Парк жабылды",
+        "ru": "Парк закрыли",
+        "en": "The park closed"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Арба баспалдақтан өте алмаған соң кедергі картаға енгізілді.",
+      "ru": "Лестница остановила тележку, поэтому ступени отметили.",
+      "en": "The trolley could not pass the steps, which were then marked."
+    },
+    "context": {
+      "title": {
+        "kk": "Екі бағыт",
+        "ru": "Два маршрута",
+        "en": "Two routes"
+      },
+      "body": {
+        "kk": "Қаладағы мектеп оқушылары аялдамадан кітапханаға дейінгі жолды көрсететін шағын карта жасады. Бірінші нұсқада бір ғана бағыт болды. Ол саябақ арқылы өтіп, кітапхананың артқы есігіне апаратын. Балалар бұл жолды бірнеше рет жүріп өтіп, орташа есеппен жеті минут жұмсады. Көше бойымен жүрсе, сапар тағы үш минутқа созылатын еді. Сондықтан картаға ең қысқа жолды ғана түсіру жеткілікті деп ойлады.\n\nКартаны сынауға келген Данияр кітапханаға арбамен кітап жеткізетін. Ол саябақтың соңындағы баспалдақтан түсе алмай, кері қайтты. Екінші күні жаңбырдан кейін топ саябаққа тағы барды. Жолдың төменгі бөлігіне су жиналып қалыпты. Ал көше бойындағы жол ұзағырақ болғанымен, онда баспалдақ та, шалшық та жоқ еді. Сол жол кітапхананың негізгі кіреберісіне шығатын.\n\nЖаңа картада екі бағыт та қалды. Әр сызықтың қасына жүру уақыты, жолдың жабыны және баспалдақ туралы мәлімет жазылды. Карта авторлары бір бағытты «ең жақсы» деп атаудан бас тартты. Енді жолаушы өзіне не маңызды екенін өзі шешеді. Кітапханашы келесі қыста жолдарды қайта тексеруді ұсынды. Өйткені жазда жиналған мәлімет қар түскеннен кейін өзгеруі ықтимал.",
+        "ru": "Школьники составили небольшую карту пути от остановки до городской библиотеки. В первой версии был только один маршрут. Он пересекал парк и выводил к задней двери библиотеки. Ребята несколько раз прошли этим путём и потратили в среднем семь минут. Дорога вдоль улицы занимала ещё три минуты. Поэтому им казалось, что достаточно нанести на карту самый короткий путь.\n\nПроверить карту пришёл Данияр, который доставлял книги на тележке. У выхода из парка он не смог спуститься по лестнице и повернул назад. На следующий день после дождя группа снова пришла в парк. В низкой части дорожки скопилась вода. Путь по улице был длиннее, зато на нём не оказалось ни ступеней, ни луж. Он вёл прямо к главному входу библиотеки.\n\nНа новой карте оставили оба маршрута. Возле каждой линии указали время в пути, тип покрытия и наличие ступеней. Авторы отказались называть один путь лучшим. Теперь каждый пешеход может сам решить, что ему важнее. Библиотекарь предложила ещё раз проверить дороги зимой. Ведь сведения, собранные летом, могут измениться, когда выпадет снег.",
+        "en": "Students drew a map showing how to reach the city library from a bus stop. The first version offered just one route. It crossed a park and ended at the library’s rear door. The students walked it several times and took seven minutes on average. Walking along the street took another three minutes. They thought the shortest route was all the map needed.\n\nDaniyar, who delivered books on a trolley, came to test the map. He could not get down the steps at the park exit and turned back. The next day the group returned after rain. Water had collected on the lower part of the path. The street route was longer, but it had neither steps nor puddles. It led to the library’s main entrance.\n\nThe revised map kept both routes. Beside each line the students marked the walking time, surface and presence of steps. They decided against labelling either route the best. Travellers could now decide what mattered most to them. The librarian suggested another check in winter because the conditions recorded in summer might change after snow."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-8-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-8",
+    "lessonTitle": {
+      "kk": "Екі бағыт",
+      "ru": "Два маршрута",
+      "en": "Two routes"
+    },
+    "tags": [
+      "Екі бағыт",
+      "Два маршрута",
+      "Two routes"
+    ],
+    "prompt": {
+      "kk": "Қай тұжырымға мәтінде дәлел жетіспейді?",
+      "ru": "Для какого вывода недостаточно данных?",
+      "en": "Which claim lacks evidence?"
+    },
+    "options": [
+      {
+        "kk": "Жаңбырдан соң саябақта су жиналды",
+        "ru": "В парке стояла вода после дождя",
+        "en": "Rain left water in the park"
+      },
+      {
+        "kk": "Сынаққа арба қолданылды",
+        "ru": "При проверке была тележка",
+        "en": "A trolley was used"
+      },
+      {
+        "kk": "Қыста көше жолы әрдайым ашық",
+        "ru": "Зимой улица всегда проходима",
+        "en": "The street is always passable in winter"
+      },
+      {
+        "kk": "Картада екі бағыт бар",
+        "ru": "На карте два маршрута",
+        "en": "The map shows two routes"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Қыста тексеру әлі ұсыныс күйінде.",
+      "ru": "Зимняя проверка пока только предложена.",
+      "en": "Winter testing is only proposed."
+    },
+    "context": {
+      "title": {
+        "kk": "Екі бағыт",
+        "ru": "Два маршрута",
+        "en": "Two routes"
+      },
+      "body": {
+        "kk": "Қаладағы мектеп оқушылары аялдамадан кітапханаға дейінгі жолды көрсететін шағын карта жасады. Бірінші нұсқада бір ғана бағыт болды. Ол саябақ арқылы өтіп, кітапхананың артқы есігіне апаратын. Балалар бұл жолды бірнеше рет жүріп өтіп, орташа есеппен жеті минут жұмсады. Көше бойымен жүрсе, сапар тағы үш минутқа созылатын еді. Сондықтан картаға ең қысқа жолды ғана түсіру жеткілікті деп ойлады.\n\nКартаны сынауға келген Данияр кітапханаға арбамен кітап жеткізетін. Ол саябақтың соңындағы баспалдақтан түсе алмай, кері қайтты. Екінші күні жаңбырдан кейін топ саябаққа тағы барды. Жолдың төменгі бөлігіне су жиналып қалыпты. Ал көше бойындағы жол ұзағырақ болғанымен, онда баспалдақ та, шалшық та жоқ еді. Сол жол кітапхананың негізгі кіреберісіне шығатын.\n\nЖаңа картада екі бағыт та қалды. Әр сызықтың қасына жүру уақыты, жолдың жабыны және баспалдақ туралы мәлімет жазылды. Карта авторлары бір бағытты «ең жақсы» деп атаудан бас тартты. Енді жолаушы өзіне не маңызды екенін өзі шешеді. Кітапханашы келесі қыста жолдарды қайта тексеруді ұсынды. Өйткені жазда жиналған мәлімет қар түскеннен кейін өзгеруі ықтимал.",
+        "ru": "Школьники составили небольшую карту пути от остановки до городской библиотеки. В первой версии был только один маршрут. Он пересекал парк и выводил к задней двери библиотеки. Ребята несколько раз прошли этим путём и потратили в среднем семь минут. Дорога вдоль улицы занимала ещё три минуты. Поэтому им казалось, что достаточно нанести на карту самый короткий путь.\n\nПроверить карту пришёл Данияр, который доставлял книги на тележке. У выхода из парка он не смог спуститься по лестнице и повернул назад. На следующий день после дождя группа снова пришла в парк. В низкой части дорожки скопилась вода. Путь по улице был длиннее, зато на нём не оказалось ни ступеней, ни луж. Он вёл прямо к главному входу библиотеки.\n\nНа новой карте оставили оба маршрута. Возле каждой линии указали время в пути, тип покрытия и наличие ступеней. Авторы отказались называть один путь лучшим. Теперь каждый пешеход может сам решить, что ему важнее. Библиотекарь предложила ещё раз проверить дороги зимой. Ведь сведения, собранные летом, могут измениться, когда выпадет снег.",
+        "en": "Students drew a map showing how to reach the city library from a bus stop. The first version offered just one route. It crossed a park and ended at the library’s rear door. The students walked it several times and took seven minutes on average. Walking along the street took another three minutes. They thought the shortest route was all the map needed.\n\nDaniyar, who delivered books on a trolley, came to test the map. He could not get down the steps at the park exit and turned back. The next day the group returned after rain. Water had collected on the lower part of the path. The street route was longer, but it had neither steps nor puddles. It led to the library’s main entrance.\n\nThe revised map kept both routes. Beside each line the students marked the walking time, surface and presence of steps. They decided against labelling either route the best. Travellers could now decide what mattered most to them. The librarian suggested another check in winter because the conditions recorded in summer might change after snow."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-8-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-8",
+    "lessonTitle": {
+      "kk": "Екі бағыт",
+      "ru": "Два маршрута",
+      "en": "Two routes"
+    },
+    "tags": [
+      "Екі бағыт",
+      "Два маршрута",
+      "Two routes"
+    ],
+    "prompt": {
+      "kk": "Авторлардың шешіміне қай қағида сай?",
+      "ru": "Какой принцип отражает итоговое решение?",
+      "en": "What principle underlies the final map?"
+    },
+    "options": [
+      {
+        "kk": "Таңдауға қажет деректі көрсету",
+        "ru": "Предоставить данные для выбора",
+        "en": "Provide information for choice"
+      },
+      {
+        "kk": "Барлығына бірдей жол ұсыну",
+        "ru": "Предписать один путь всем",
+        "en": "Prescribe one route"
+      },
+      {
+        "kk": "Уақытты жалғыз өлшем ету",
+        "ru": "Учитывать только скорость",
+        "en": "Use speed alone"
+      },
+      {
+        "kk": "Кедергісі бар жолды өшіру",
+        "ru": "Скрыть маршрут с препятствием",
+        "en": "Hide imperfect routes"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Екі бағыт сақталып, артықшылығын бағалау оқырманға қалды.",
+      "ru": "Оба пути сохранены, оценку оставили читателю.",
+      "en": "Both routes remain for the reader to evaluate."
+    },
+    "context": {
+      "title": {
+        "kk": "Екі бағыт",
+        "ru": "Два маршрута",
+        "en": "Two routes"
+      },
+      "body": {
+        "kk": "Қаладағы мектеп оқушылары аялдамадан кітапханаға дейінгі жолды көрсететін шағын карта жасады. Бірінші нұсқада бір ғана бағыт болды. Ол саябақ арқылы өтіп, кітапхананың артқы есігіне апаратын. Балалар бұл жолды бірнеше рет жүріп өтіп, орташа есеппен жеті минут жұмсады. Көше бойымен жүрсе, сапар тағы үш минутқа созылатын еді. Сондықтан картаға ең қысқа жолды ғана түсіру жеткілікті деп ойлады.\n\nКартаны сынауға келген Данияр кітапханаға арбамен кітап жеткізетін. Ол саябақтың соңындағы баспалдақтан түсе алмай, кері қайтты. Екінші күні жаңбырдан кейін топ саябаққа тағы барды. Жолдың төменгі бөлігіне су жиналып қалыпты. Ал көше бойындағы жол ұзағырақ болғанымен, онда баспалдақ та, шалшық та жоқ еді. Сол жол кітапхананың негізгі кіреберісіне шығатын.\n\nЖаңа картада екі бағыт та қалды. Әр сызықтың қасына жүру уақыты, жолдың жабыны және баспалдақ туралы мәлімет жазылды. Карта авторлары бір бағытты «ең жақсы» деп атаудан бас тартты. Енді жолаушы өзіне не маңызды екенін өзі шешеді. Кітапханашы келесі қыста жолдарды қайта тексеруді ұсынды. Өйткені жазда жиналған мәлімет қар түскеннен кейін өзгеруі ықтимал.",
+        "ru": "Школьники составили небольшую карту пути от остановки до городской библиотеки. В первой версии был только один маршрут. Он пересекал парк и выводил к задней двери библиотеки. Ребята несколько раз прошли этим путём и потратили в среднем семь минут. Дорога вдоль улицы занимала ещё три минуты. Поэтому им казалось, что достаточно нанести на карту самый короткий путь.\n\nПроверить карту пришёл Данияр, который доставлял книги на тележке. У выхода из парка он не смог спуститься по лестнице и повернул назад. На следующий день после дождя группа снова пришла в парк. В низкой части дорожки скопилась вода. Путь по улице был длиннее, зато на нём не оказалось ни ступеней, ни луж. Он вёл прямо к главному входу библиотеки.\n\nНа новой карте оставили оба маршрута. Возле каждой линии указали время в пути, тип покрытия и наличие ступеней. Авторы отказались называть один путь лучшим. Теперь каждый пешеход может сам решить, что ему важнее. Библиотекарь предложила ещё раз проверить дороги зимой. Ведь сведения, собранные летом, могут измениться, когда выпадет снег.",
+        "en": "Students drew a map showing how to reach the city library from a bus stop. The first version offered just one route. It crossed a park and ended at the library’s rear door. The students walked it several times and took seven minutes on average. Walking along the street took another three minutes. They thought the shortest route was all the map needed.\n\nDaniyar, who delivered books on a trolley, came to test the map. He could not get down the steps at the park exit and turned back. The next day the group returned after rain. Water had collected on the lower part of the path. The street route was longer, but it had neither steps nor puddles. It led to the library’s main entrance.\n\nThe revised map kept both routes. Beside each line the students marked the walking time, surface and presence of steps. They decided against labelling either route the best. Travellers could now decide what mattered most to them. The librarian suggested another check in winter because the conditions recorded in summer might change after snow."
+      }
+    }
+  }
+]

@@ -183,5 +183,306 @@
       "ru": "Крупнейшее восстание 1837–1847 гг. возглавил Кенесары Касымулы. Для сравнения: Сырым Датулы — 1783–1797 гг., Исатай и Махамбет — 1836–1838 гг.",
       "en": "Kenesary Kasymuly led the 1837–1847 uprising. Syrym Datuly led in 1783–1797, and Isatai Taimanuly in 1836–1838."
     }
+  },
+  {
+    "id": "his-25",
+    "subject": "history",
+    "lessonId": "history-lesson-2",
+    "tags": [
+      "От Иссыка до Кенесары",
+      "Есіктен Кенесарыға дейін",
+      "From Issyk to Kenesary"
+    ],
+    "prompt": {
+      "kk": "Қасым ханның билігі қай жылы басталды?",
+      "ru": "Когда началось правление Касым-хана?",
+      "en": "When did Kasym Khan’s reign begin?"
+    },
+    "options": [
+      {
+        "kk": "1643",
+        "ru": "1643",
+        "en": "1643"
+      },
+      {
+        "kk": "1723",
+        "ru": "1723",
+        "en": "1723"
+      },
+      {
+        "kk": "1511",
+        "ru": "1511",
+        "en": "1511"
+      },
+      {
+        "kk": "1465",
+        "ru": "1465",
+        "en": "1465"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Қасым хан 1511–1518 жылдары билік етіп, XVI ғасырдың басында «Қасым ханның қасқа жолы» атты заңдар жинағын енгізді.",
+      "ru": "Касым хан правил в 1511–1518 гг. и в начале XVI века ввёл свод законов «Қасым ханның қасқа жолы».",
+      "en": "Kasym Khan ruled from 1511 to 1518 and introduced his legal code in the early 16th century."
+    }
+  },
+  {
+    "id": "his-27",
+    "subject": "history",
+    "lessonId": "history-lesson-2",
+    "tags": [
+      "От Иссыка до Кенесары",
+      "Есіктен Кенесарыға дейін",
+      "From Issyk to Kenesary"
+    ],
+    "prompt": {
+      "kk": "Орбұлақта Жәңгір ханның бастапқы жасағында қанша сарбаз болды?",
+      "ru": "Сколько воинов первоначально было у Жангира в Орбулакской битве?",
+      "en": "How many soldiers did Zhangir initially have at Orbulak?"
+    },
+    "options": [
+      {
+        "kk": "20000",
+        "ru": "20000",
+        "en": "20000"
+      },
+      {
+        "kk": "6000",
+        "ru": "6000",
+        "en": "6000"
+      },
+      {
+        "kk": "600",
+        "ru": "600",
+        "en": "600"
+      },
+      {
+        "kk": "2000",
+        "ru": "2000",
+        "en": "2000"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Орбұлақ шайқасы 1643 жылы өтті. Онда Жәңгір ханның 600 сарбазына Жалаңтөс баһадүрдің 20 мыңдық қосыны көмекке келді.",
+      "ru": "Орбулакская битва произошла в 1643 году. Отряд Жангир хана из 600 воинов поддержал Жалантос батыр с 20-тысячным войском.",
+      "en": "The Battle of Orbulak took place in 1643, when Zhalantos Batyr reinforced Zhangir Khan’s 600 defenders with 20,000 troops."
+    }
+  },
+  {
+    "id": "his-28",
+    "subject": "history",
+    "lessonId": "history-lesson-2",
+    "tags": [
+      "От Иссыка до Кенесары",
+      "Есіктен Кенесарыға дейін",
+      "From Issyk to Kenesary"
+    ],
+    "prompt": {
+      "kk": "Орбұлақта Жәңгір ханға көмекке келген қолды кім басқарды?",
+      "ru": "Кто возглавил подкрепление Жангиру при Орбулаке?",
+      "en": "Who led reinforcements for Zhangir at Orbulak?"
+    },
+    "options": [
+      {
+        "kk": "Сырым Датұлы",
+        "ru": "Сырым Датулы",
+        "en": "Syrym Datuly"
+      },
+      {
+        "kk": "Қасым хан",
+        "ru": "Касым-хан",
+        "en": "Kasym Khan"
+      },
+      {
+        "kk": "Жалаңтөс баһадүр",
+        "ru": "Жалантос батыр",
+        "en": "Zhalantos Bahadur"
+      },
+      {
+        "kk": "Кенесары хан",
+        "ru": "Кенесары-хан",
+        "en": "Kenesary Khan"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Орбұлақ шайқасы 1643 жылы өтті. Онда Жәңгір ханның 600 сарбазына Жалаңтөс баһадүрдің 20 мыңдық қосыны көмекке келді.",
+      "ru": "Орбулакская битва произошла в 1643 году. Отряд Жангир хана из 600 воинов поддержал Жалантос батыр с 20-тысячным войском.",
+      "en": "The Battle of Orbulak took place in 1643, when Zhalantos Batyr reinforced Zhangir Khan’s 600 defenders with 20,000 troops."
+    }
+  },
+  {
+    "id": "his-29",
+    "subject": "history",
+    "lessonId": "history-lesson-2",
+    "tags": [
+      "От Иссыка до Кенесары",
+      "Есіктен Кенесарыға дейін",
+      "From Issyk to Kenesary"
+    ],
+    "prompt": {
+      "kk": "«Ақтабан шұбырынды» қай ғасырда болды?",
+      "ru": "В каком веке произошли годы великого бедствия?",
+      "en": "In which century did the Great Disaster occur?"
+    },
+    "options": [
+      {
+        "kk": "XVIII",
+        "ru": "XVIII",
+        "en": "XVIII"
+      },
+      {
+        "kk": "XIX",
+        "ru": "XIX",
+        "en": "XIX"
+      },
+      {
+        "kk": "XVII",
+        "ru": "XVII",
+        "en": "XVII"
+      },
+      {
+        "kk": "XVI",
+        "ru": "XVI",
+        "en": "XVI"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "1723–1727 жылдар XVIII ғасырға жатады (1701–1800).",
+      "ru": "1723–1727 годы входят в XVIII век (1701–1800).",
+      "en": "1723–1727 falls in the 18th century (1701–1800)."
+    }
+  },
+  {
+    "id": "his-30",
+    "subject": "history",
+    "lessonId": "history-lesson-2",
+    "tags": [
+      "От Иссыка до Кенесары",
+      "Есіктен Кенесарыға дейін",
+      "From Issyk to Kenesary"
+    ],
+    "prompt": {
+      "kk": "«Ақтабан шұбырынды» кезеңі қай жылы басталды?",
+      "ru": "В каком году началось великое бедствие «Ақтабан шұбырынды»?",
+      "en": "When did the Great Disaster begin?"
+    },
+    "options": [
+      {
+        "kk": "1643",
+        "ru": "1643",
+        "en": "1643"
+      },
+      {
+        "kk": "1727",
+        "ru": "1727",
+        "en": "1727"
+      },
+      {
+        "kk": "1723",
+        "ru": "1723",
+        "en": "1723"
+      },
+      {
+        "kk": "1837",
+        "ru": "1837",
+        "en": "1837"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "1723–1727 жылдардағы ауыр босқыншылық кезеңі тарихта «Ақтабан шұбырынды, Алқакөл сұлама» («Ұлы апат жылдары») деп аталады.",
+      "ru": "Тяжёлый период бедствий 1723–1727 гг. известен как «Актабан шубырынды, Алкаколь сулама» («Годы Великого бедствия»).",
+      "en": "The catastrophic 1723–1727 displacement is remembered as Aktaban Shubyryndy, Alkakol Sulama (the Years of Great Disaster)."
+    }
+  },
+  {
+    "id": "his-31",
+    "subject": "history",
+    "lessonId": "history-lesson-2",
+    "tags": [
+      "От Иссыка до Кенесары",
+      "Есіктен Кенесарыға дейін",
+      "From Issyk to Kenesary"
+    ],
+    "prompt": {
+      "kk": "Кенесары көтерілісі қай жылы аяқталды?",
+      "ru": "В каком году завершилось восстание Кенесары?",
+      "en": "When did Kenesary’s uprising end?"
+    },
+    "options": [
+      {
+        "kk": "1837",
+        "ru": "1837",
+        "en": "1837"
+      },
+      {
+        "kk": "1838",
+        "ru": "1838",
+        "en": "1838"
+      },
+      {
+        "kk": "1797",
+        "ru": "1797",
+        "en": "1797"
+      },
+      {
+        "kk": "1847",
+        "ru": "1847",
+        "en": "1847"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "1837–1847 жылдардағы ең ірі көтерілісті Кенесары Қасымұлы басқарды. Сырым Датұлы — 1783–1797, Исатай мен Махамбет — 1836–1838 жж.",
+      "ru": "Крупнейшее восстание 1837–1847 гг. возглавил Кенесары Касымулы. Для сравнения: Сырым Датулы — 1783–1797 гг., Исатай и Махамбет — 1836–1838 гг.",
+      "en": "Kenesary Kasymuly led the 1837–1847 uprising. Syrym Datuly led in 1783–1797, and Isatai Taimanuly in 1836–1838."
+    }
+  },
+  {
+    "id": "his-32",
+    "subject": "history",
+    "lessonId": "history-lesson-2",
+    "tags": [
+      "От Иссыка до Кенесары",
+      "Есіктен Кенесарыға дейін",
+      "From Issyk to Kenesary"
+    ],
+    "prompt": {
+      "kk": "Кенесары көтерілісінің басталуы мен аяқталуының арасы неше жыл?",
+      "ru": "Сколько лет между началом и концом восстания Кенесары?",
+      "en": "How many years separate the start and end of Kenesary’s uprising?"
+    },
+    "options": [
+      {
+        "kk": "10",
+        "ru": "10",
+        "en": "10"
+      },
+      {
+        "kk": "15",
+        "ru": "15",
+        "en": "15"
+      },
+      {
+        "kk": "7",
+        "ru": "7",
+        "en": "7"
+      },
+      {
+        "kk": "12",
+        "ru": "12",
+        "en": "12"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "1847 − 1837 = 10 жыл.",
+      "ru": "1847 − 1837 = 10 лет.",
+      "en": "1847 − 1837 = 10 years."
+    }
   }
 ]

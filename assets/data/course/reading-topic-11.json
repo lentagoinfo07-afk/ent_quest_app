@@ -1,0 +1,302 @@
+[
+  {
+    "id": "reading-topic-11-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-11",
+    "lessonTitle": {
+      "kk": "Ауладағы сағат · Сахна сыртындағы жұмыс",
+      "ru": "Часы во дворе · Работа за сценой",
+      "en": "The courtyard clock · Behind the stage"
+    },
+    "tags": [
+      "Ауладағы сағат · Сахна сыртындағы жұмыс",
+      "Часы во дворе · Работа за сценой",
+      "The courtyard clock · Behind the stage"
+    ],
+    "prompt": {
+      "kk": "Пікірлер қайда жазылды?",
+      "ru": "Где оставляли мнения?",
+      "en": "Where did residents leave comments?"
+    },
+    "options": [
+      {
+        "kk": "Допқа",
+        "ru": "На мяче",
+        "en": "On a ball"
+      },
+      {
+        "kk": "Телефонға",
+        "ru": "В телефоне",
+        "en": "On phones"
+      },
+      {
+        "kk": "Кіреберістегі тақтаға",
+        "ru": "На доске у подъезда",
+        "en": "On the entrance board"
+      },
+      {
+        "kk": "Сағаттың бетіне",
+        "ru": "На циферблате",
+        "en": "On the clock face"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Тұрғындар бір апта бойы тақтаға жазды.",
+      "ru": "Записи неделю собирали на доске.",
+      "en": "The board collected comments for a week."
+    },
+    "context": {
+      "title": {
+        "kk": "Ауладағы сағат",
+        "ru": "Часы во дворе",
+        "en": "The courtyard clock"
+      },
+      "body": {
+        "kk": "Көпқабатты үйдің ауласындағы үлкен сағат бір күні тоқтап қалды. Көршілер оны бірден жөндетпеді. Олар алдымен сағаттың кімге қажет екенін білгісі келді. Бір апта бойы кіреберістегі тақтаға тұрғындар өз пікірлерін жазды. Балалар доп ойнағанда үйге қайтатын уақытын осы сағатпен анықтайтынын айтты. Бір қария серуенге шыққанда телефонын үйде қалдыратынын жазды. Соңында тұрғындар сағатты жөндетіп, оның төменгі жағына балалар да анық көретін үлкен сандар орнатты.",
+        "ru": "Однажды большие часы во дворе многоэтажного дома остановились. Соседи не сразу вызвали мастера. Сначала они решили выяснить, кому нужны эти часы. Целую неделю жильцы оставляли свои мнения на доске у подъезда. Дети рассказали, что во время игры в мяч по часам узнают, когда пора домой. Один пожилой сосед написал, что оставляет телефон дома, выходя на прогулку. В итоге часы отремонтировали и в нижней части циферблата установили крупные цифры, хорошо видимые детям.",
+        "en": "One day the large clock in the courtyard of an apartment building stopped. The neighbours did not call a repairer immediately. First they wanted to find out who needed the clock. For a week residents left comments on a board by the entrance. Children playing ball checked the clock to know when to go home. An elderly neighbour left his phone at home during walks. The clock was repaired and larger numbers were fitted at the bottom of the dial for children to see."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-11-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-11",
+    "lessonTitle": {
+      "kk": "Ауладағы сағат · Сахна сыртындағы жұмыс",
+      "ru": "Часы во дворе · Работа за сценой",
+      "en": "The courtyard clock · Behind the stage"
+    },
+    "tags": [
+      "Ауладағы сағат · Сахна сыртындағы жұмыс",
+      "Часы во дворе · Работа за сценой",
+      "The courtyard clock · Behind the stage"
+    ],
+    "prompt": {
+      "kk": "Сандар не үшін үлкейтілді?",
+      "ru": "Зачем увеличили цифры?",
+      "en": "Why enlarge the numbers?"
+    },
+    "options": [
+      {
+        "kk": "Телефонды жөндеу үшін",
+        "ru": "Чтобы починить телефон",
+        "en": "To repair a phone"
+      },
+      {
+        "kk": "Уақытты өзгерту үшін",
+        "ru": "Чтобы изменить время",
+        "en": "To change the time"
+      },
+      {
+        "kk": "Пікір санын көрсету үшін",
+        "ru": "Для подсчёта отзывов",
+        "en": "To display comment totals"
+      },
+      {
+        "kk": "Балалар жақсы көруі үшін",
+        "ru": "Для удобства детей",
+        "en": "So children could see"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Соңғы сөйлемде балаларға көрінуі маңызды болғаны айтылған.",
+      "ru": "В конце объясняется, что детям стало лучше видно.",
+      "en": "The final sentence explains the visibility change."
+    },
+    "context": {
+      "title": {
+        "kk": "Ауладағы сағат",
+        "ru": "Часы во дворе",
+        "en": "The courtyard clock"
+      },
+      "body": {
+        "kk": "Көпқабатты үйдің ауласындағы үлкен сағат бір күні тоқтап қалды. Көршілер оны бірден жөндетпеді. Олар алдымен сағаттың кімге қажет екенін білгісі келді. Бір апта бойы кіреберістегі тақтаға тұрғындар өз пікірлерін жазды. Балалар доп ойнағанда үйге қайтатын уақытын осы сағатпен анықтайтынын айтты. Бір қария серуенге шыққанда телефонын үйде қалдыратынын жазды. Соңында тұрғындар сағатты жөндетіп, оның төменгі жағына балалар да анық көретін үлкен сандар орнатты.",
+        "ru": "Однажды большие часы во дворе многоэтажного дома остановились. Соседи не сразу вызвали мастера. Сначала они решили выяснить, кому нужны эти часы. Целую неделю жильцы оставляли свои мнения на доске у подъезда. Дети рассказали, что во время игры в мяч по часам узнают, когда пора домой. Один пожилой сосед написал, что оставляет телефон дома, выходя на прогулку. В итоге часы отремонтировали и в нижней части циферблата установили крупные цифры, хорошо видимые детям.",
+        "en": "One day the large clock in the courtyard of an apartment building stopped. The neighbours did not call a repairer immediately. First they wanted to find out who needed the clock. For a week residents left comments on a board by the entrance. Children playing ball checked the clock to know when to go home. An elderly neighbour left his phone at home during walks. The clock was repaired and larger numbers were fitted at the bottom of the dial for children to see."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-11-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-11",
+    "lessonTitle": {
+      "kk": "Ауладағы сағат · Сахна сыртындағы жұмыс",
+      "ru": "Часы во дворе · Работа за сценой",
+      "en": "The courtyard clock · Behind the stage"
+    },
+    "tags": [
+      "Ауладағы сағат · Сахна сыртындағы жұмыс",
+      "Часы во дворе · Работа за сценой",
+      "The courtyard clock · Behind the stage"
+    ],
+    "prompt": {
+      "kk": "Жаңбыр дыбысы қалай жасалды?",
+      "ru": "Как создавался шум дождя?",
+      "en": "How was rain simulated?"
+    },
+    "options": [
+      {
+        "kk": "Терезені қағумен",
+        "ru": "Стуком в окно",
+        "en": "Tapping a window"
+      },
+      {
+        "kk": "Күріш салынған қораппен",
+        "ru": "Коробкой с рисом",
+        "en": "A box of rice"
+      },
+      {
+        "kk": "Стансыдағы жазбамен",
+        "ru": "Записью со станции",
+        "en": "Station recording"
+      },
+      {
+        "kk": "Екі аяқкиіммен",
+        "ru": "Парой ботинок",
+        "en": "Two shoes"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Қорапты ақырын шайқағанда жаңбыр үні шықты.",
+      "ru": "Шум создавали, встряхивая коробку.",
+      "en": "Shaking the box produced the effect."
+    },
+    "context": {
+      "title": {
+        "kk": "Сахна сыртындағы жұмыс",
+        "ru": "Работа за сценой",
+        "en": "Behind the stage"
+      },
+      "body": {
+        "kk": "Мектеп театрындағы алғашқы қойылымда Айдос сахнаға бір рет те шықпады. Ол перденің ар жағында отырып, жаңбырдың, аяқ дыбысының және алыстағы пойыздың үнін беріп отырды. Жаңбыр үшін күріш салынған қорапты ақырын шайқады. Ал аяқ дыбысын шығару үшін екі ескі аяқкиімді ағаш тақтайға кезекпен тигізді. Пойыздың даусын алдын ала стансыда жазып алған еді. Алғашқы дайындықта ол дыбыстарды сағатына қарап қосатын. Бірақ әртістер кейде сөзін сәл ерте немесе кеш аяқтайтындықтан, дыбыс оқиғамен сәйкес келмеді. Кейін Айдос әр дыбыс шығатын тұстың алдындағы соңғы сөзді жазып алды. Енді ол сағатқа қарамай, сахнадағы әңгімені мұқият тыңдайды. Қойылым соңында көрермендердің бірі жаңбырдың дәл кейіпкер терезені ашқанда басталғанын ерекше атап өтті.",
+        "ru": "Во время первого спектакля школьного театра Айдос ни разу не появился на сцене. Он сидел за занавесом и создавал звуки дождя, шагов и далёкого поезда. Для дождя он тихонько встряхивал коробку с рисом. Чтобы изобразить шаги, поочерёдно касался деревянной доски двумя старыми ботинками. Шум поезда он заранее записал на станции. На первой репетиции Айдос включал звуки по часам. Но актёры иногда заканчивали фразу чуть раньше или позже, и звук не совпадал с действием. Тогда Айдос записал последнее слово перед каждым звуковым эффектом. Теперь он внимательно слушает разговор на сцене. После спектакля один зритель особенно отметил, что дождь начался именно в тот момент, когда герой открыл окно.",
+        "en": "Aidos never appeared on stage during his school theatre’s first performance. He sat behind the curtain producing the sounds of rain, footsteps and a distant train. For rain he gently shook a box of rice. For footsteps he tapped two old shoes alternately on a wooden board. He had recorded the train at the station in advance. During the first rehearsal Aidos timed his effects by the clock. But actors sometimes finished their lines a little early or late, so the sounds missed the action. Aidos wrote down the last word before each effect instead. He now listens closely to the dialogue. One audience member noticed that it started raining exactly when the character opened the window."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-11-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-11",
+    "lessonTitle": {
+      "kk": "Ауладағы сағат · Сахна сыртындағы жұмыс",
+      "ru": "Часы во дворе · Работа за сценой",
+      "en": "The courtyard clock · Behind the stage"
+    },
+    "tags": [
+      "Ауладағы сағат · Сахна сыртындағы жұмыс",
+      "Часы во дворе · Работа за сценой",
+      "The courtyard clock · Behind the stage"
+    ],
+    "prompt": {
+      "kk": "Қай дыбыс алдын ала жазылған?",
+      "ru": "Какой звук записали заранее?",
+      "en": "Which sound was prerecorded?"
+    },
+    "options": [
+      {
+        "kk": "Қадам",
+        "ru": "Шаги",
+        "en": "Steps"
+      },
+      {
+        "kk": "Қол шапалақтау",
+        "ru": "Аплодисменты",
+        "en": "Applause"
+      },
+      {
+        "kk": "Жаңбыр",
+        "ru": "Дождь",
+        "en": "Rain"
+      },
+      {
+        "kk": "Пойыз",
+        "ru": "Поезд",
+        "en": "Train"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Айдос стансыға пойыз үнін жазуға барды.",
+      "ru": "На станции записали поезд.",
+      "en": "The station recording captured the train."
+    },
+    "context": {
+      "title": {
+        "kk": "Сахна сыртындағы жұмыс",
+        "ru": "Работа за сценой",
+        "en": "Behind the stage"
+      },
+      "body": {
+        "kk": "Мектеп театрындағы алғашқы қойылымда Айдос сахнаға бір рет те шықпады. Ол перденің ар жағында отырып, жаңбырдың, аяқ дыбысының және алыстағы пойыздың үнін беріп отырды. Жаңбыр үшін күріш салынған қорапты ақырын шайқады. Ал аяқ дыбысын шығару үшін екі ескі аяқкиімді ағаш тақтайға кезекпен тигізді. Пойыздың даусын алдын ала стансыда жазып алған еді. Алғашқы дайындықта ол дыбыстарды сағатына қарап қосатын. Бірақ әртістер кейде сөзін сәл ерте немесе кеш аяқтайтындықтан, дыбыс оқиғамен сәйкес келмеді. Кейін Айдос әр дыбыс шығатын тұстың алдындағы соңғы сөзді жазып алды. Енді ол сағатқа қарамай, сахнадағы әңгімені мұқият тыңдайды. Қойылым соңында көрермендердің бірі жаңбырдың дәл кейіпкер терезені ашқанда басталғанын ерекше атап өтті.",
+        "ru": "Во время первого спектакля школьного театра Айдос ни разу не появился на сцене. Он сидел за занавесом и создавал звуки дождя, шагов и далёкого поезда. Для дождя он тихонько встряхивал коробку с рисом. Чтобы изобразить шаги, поочерёдно касался деревянной доски двумя старыми ботинками. Шум поезда он заранее записал на станции. На первой репетиции Айдос включал звуки по часам. Но актёры иногда заканчивали фразу чуть раньше или позже, и звук не совпадал с действием. Тогда Айдос записал последнее слово перед каждым звуковым эффектом. Теперь он внимательно слушает разговор на сцене. После спектакля один зритель особенно отметил, что дождь начался именно в тот момент, когда герой открыл окно.",
+        "en": "Aidos never appeared on stage during his school theatre’s first performance. He sat behind the curtain producing the sounds of rain, footsteps and a distant train. For rain he gently shook a box of rice. For footsteps he tapped two old shoes alternately on a wooden board. He had recorded the train at the station in advance. During the first rehearsal Aidos timed his effects by the clock. But actors sometimes finished their lines a little early or late, so the sounds missed the action. Aidos wrote down the last word before each effect instead. He now listens closely to the dialogue. One audience member noticed that it started raining exactly when the character opened the window."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-11-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-11",
+    "lessonTitle": {
+      "kk": "Ауладағы сағат · Сахна сыртындағы жұмыс",
+      "ru": "Часы во дворе · Работа за сценой",
+      "en": "The courtyard clock · Behind the stage"
+    },
+    "tags": [
+      "Ауладағы сағат · Сахна сыртындағы жұмыс",
+      "Часы во дворе · Работа за сценой",
+      "The courtyard clock · Behind the stage"
+    ],
+    "prompt": {
+      "kk": "Соңғы сөйлем қандай өзгерістің сәтті болғанын көрсетеді?",
+      "ru": "Какое изменение подтверждает отзыв зрителя?",
+      "en": "Which change did the comment validate?"
+    },
+    "options": [
+      {
+        "kk": "Сағатты ауыстыру",
+        "ru": "Замена часов",
+        "en": "Replacing the clock"
+      },
+      {
+        "kk": "Мәтінді қысқарту",
+        "ru": "Сокращение пьесы",
+        "en": "Shortening the play"
+      },
+      {
+        "kk": "Әртістерді ауыстыру",
+        "ru": "Смена актёров",
+        "en": "Changing actors"
+      },
+      {
+        "kk": "Дыбысты сөзге қарай беру",
+        "ru": "Ориентация на реплики",
+        "en": "Using dialogue cues"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Сөзді тыңдау дыбыс пен әрекетті сәйкестендірді.",
+      "ru": "Реплики помогли синхронизировать звук и действие.",
+      "en": "Dialogue cues aligned effects with action."
+    },
+    "context": {
+      "title": {
+        "kk": "Сахна сыртындағы жұмыс",
+        "ru": "Работа за сценой",
+        "en": "Behind the stage"
+      },
+      "body": {
+        "kk": "Мектеп театрындағы алғашқы қойылымда Айдос сахнаға бір рет те шықпады. Ол перденің ар жағында отырып, жаңбырдың, аяқ дыбысының және алыстағы пойыздың үнін беріп отырды. Жаңбыр үшін күріш салынған қорапты ақырын шайқады. Ал аяқ дыбысын шығару үшін екі ескі аяқкиімді ағаш тақтайға кезекпен тигізді. Пойыздың даусын алдын ала стансыда жазып алған еді. Алғашқы дайындықта ол дыбыстарды сағатына қарап қосатын. Бірақ әртістер кейде сөзін сәл ерте немесе кеш аяқтайтындықтан, дыбыс оқиғамен сәйкес келмеді. Кейін Айдос әр дыбыс шығатын тұстың алдындағы соңғы сөзді жазып алды. Енді ол сағатқа қарамай, сахнадағы әңгімені мұқият тыңдайды. Қойылым соңында көрермендердің бірі жаңбырдың дәл кейіпкер терезені ашқанда басталғанын ерекше атап өтті.",
+        "ru": "Во время первого спектакля школьного театра Айдос ни разу не появился на сцене. Он сидел за занавесом и создавал звуки дождя, шагов и далёкого поезда. Для дождя он тихонько встряхивал коробку с рисом. Чтобы изобразить шаги, поочерёдно касался деревянной доски двумя старыми ботинками. Шум поезда он заранее записал на станции. На первой репетиции Айдос включал звуки по часам. Но актёры иногда заканчивали фразу чуть раньше или позже, и звук не совпадал с действием. Тогда Айдос записал последнее слово перед каждым звуковым эффектом. Теперь он внимательно слушает разговор на сцене. После спектакля один зритель особенно отметил, что дождь начался именно в тот момент, когда герой открыл окно.",
+        "en": "Aidos never appeared on stage during his school theatre’s first performance. He sat behind the curtain producing the sounds of rain, footsteps and a distant train. For rain he gently shook a box of rice. For footsteps he tapped two old shoes alternately on a wooden board. He had recorded the train at the station in advance. During the first rehearsal Aidos timed his effects by the clock. But actors sometimes finished their lines a little early or late, so the sounds missed the action. Aidos wrote down the last word before each effect instead. He now listens closely to the dialogue. One audience member noticed that it started raining exactly when the character opened the window."
+      }
+    }
+  }
+]

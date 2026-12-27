@@ -118,5 +118,185 @@
       "ru": "Подсказка в тексте: Айша исправила название и повесила карту в классе.",
       "en": "Evidence: Aisha drew a route map, then marked the stops. A friend checked it and pointed out a renamed street. Aisha corrected the name and put the map up in class."
     }
+  },
+  {
+    "id": "reading-topic-3-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-3",
+    "lessonTitle": {
+      "kk": "Оқиғалар реті",
+      "ru": "Порядок событий",
+      "en": "Sequence"
+    },
+    "tags": [
+      "Оқиғалар реті",
+      "Порядок событий",
+      "Sequence"
+    ],
+    "prompt": {
+      "kk": "Ылғалдың сақталғанын байқағанға дейін балалар не істеді?",
+      "ru": "Что сделали дети до наблюдения за сохранением влаги?",
+      "en": "What did the children do before observing moisture retention?"
+    },
+    "options": [
+      {
+        "kk": "Сабан төкті",
+        "ru": "Укрыли землю соломой",
+        "en": "Spread straw"
+      },
+      {
+        "kk": "Ағаш кесті",
+        "ru": "Спилили деревья",
+        "en": "Cut down trees"
+      },
+      {
+        "kk": "Өнім жинады",
+        "ru": "Собрали урожай",
+        "en": "Harvested crops"
+      },
+      {
+        "kk": "Суаруды тоқтатты",
+        "ru": "Прекратили полив",
+        "en": "Stopped watering"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Алдымен жерді жауып, бір аптадан кейін нәтижесін көрді.",
+      "ru": "Почву укрыли за неделю до наблюдения.",
+      "en": "They covered the soil a week before the observation."
+    },
+    "context": {
+      "title": {
+        "kk": "Су үнемдеу",
+        "ru": "Экономия воды",
+        "en": "Saving water"
+      },
+      "body": {
+        "kk": "Мектеп бағында су тез буланатын. Балалар топырақты сабанмен жапты. Бір аптадан соң жабылған жердің ылғалы ұзақ сақталатынын байқады. Енді бақты сирек суарады.",
+        "ru": "В школьном саду вода быстро испарялась. Дети укрыли почву соломой. Через неделю они заметили, что под ней влага сохраняется дольше. Теперь сад поливают реже.",
+        "en": "Water evaporated quickly in the school garden. Children covered the soil with straw. A week later they noticed that moisture lasted longer under it. They now water less often."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-3-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-3",
+    "lessonTitle": {
+      "kk": "Оқиғалар реті",
+      "ru": "Порядок событий",
+      "en": "Sequence"
+    },
+    "tags": [
+      "Оқиғалар реті",
+      "Порядок событий",
+      "Sequence"
+    ],
+    "prompt": {
+      "kk": "Келушілер алдымен нені көрді?",
+      "ru": "Что посетители увидели сначала?",
+      "en": "What did visitors see first?"
+    },
+    "options": [
+      {
+        "kk": "Фильмді",
+        "ru": "Фильм",
+        "en": "A film"
+      },
+      {
+        "kk": "Қала макетін",
+        "ru": "Макет города",
+        "en": "A model city"
+      },
+      {
+        "kk": "Ескі қаланы",
+        "ru": "Старый город",
+        "en": "The old city"
+      },
+      {
+        "kk": "Қазіргі көшелерді",
+        "ru": "Современные улицы",
+        "en": "Modern streets"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Қазіргі суреттер кейін көрсетілді.",
+      "ru": "Современные снимки показали позже.",
+      "en": "Modern photos were shown later."
+    },
+    "context": {
+      "title": {
+        "kk": "Көрме",
+        "ru": "Выставка",
+        "en": "Exhibition"
+      },
+      "body": {
+        "kk": "Мұражайда отыз фотосурет қойылды. Алдымен келушілер ескі қаланың суреттерін көрді, кейін сол көшелердің бүгінгі көріністерімен танысты. «Маған кешкі көріністер ерекше ұнады», — деді Әлия.",
+        "ru": "В музее выставили тридцать фотографий. Сначала посетители увидели старый город, затем современные виды тех же улиц. «Мне особенно понравились вечерние виды», — сказала Алия.",
+        "en": "The museum displayed thirty photographs. Visitors first saw the old city, then modern views of the same streets. “I especially liked the evening views,” said Aliya."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-3-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-3",
+    "lessonTitle": {
+      "kk": "Оқиғалар реті",
+      "ru": "Порядок событий",
+      "en": "Sequence"
+    },
+    "tags": [
+      "Оқиғалар реті",
+      "Порядок событий",
+      "Sequence"
+    ],
+    "prompt": {
+      "kk": "Дәптерге жазған соң Айбек не істеді?",
+      "ru": "Что Айбек сделал после записи признаков?",
+      "en": "What did Aibek do after taking notes?"
+    },
+    "options": [
+      {
+        "kk": "Дүрбімен бақылады",
+        "ru": "Наблюдал в бинокль",
+        "en": "Used binoculars"
+      },
+      {
+        "kk": "Көлге келді",
+        "ru": "Пришёл к озеру",
+        "en": "Reached the lake"
+      },
+      {
+        "kk": "Құстарға жем берді",
+        "ru": "Покормил птиц",
+        "en": "Fed birds"
+      },
+      {
+        "kk": "Анықтамалықпен салыстырды",
+        "ru": "Сверился со справочником",
+        "en": "Checked a guide"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Салыстыру үйге келгенде болды.",
+      "ru": "Сравнение произошло уже дома.",
+      "en": "He compared notes at home."
+    },
+    "context": {
+      "title": {
+        "kk": "Құстарды бақылау",
+        "ru": "Наблюдение за птицами",
+        "en": "Watching birds"
+      },
+      "body": {
+        "kk": "Айбек таңғы жетіде көлге келді. Ол құстарды дүрбімен бақылап, содан кейін дәптеріне белгілерін жазды. Үйінде анықтамалықты ашып, жазбаларымен салыстырды.",
+        "ru": "Айбек пришёл к озеру в семь утра. Он наблюдал за птицами в бинокль, затем записал их признаки в блокнот. Дома он открыл справочник и сравнил его со своими записями.",
+        "en": "Aibek reached the lake at seven in the morning. He watched birds through binoculars, then wrote down their features. At home he compared his notes with a field guide."
+      }
+    }
   }
 ]

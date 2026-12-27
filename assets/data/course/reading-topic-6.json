@@ -118,5 +118,185 @@
       "ru": "Подсказка в тексте: Данияр расправил плечи и заговорил громче.",
       "en": "Evidence: Daniyar straightened his shoulders and spoke up."
     }
+  },
+  {
+    "id": "reading-topic-6-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-6",
+    "lessonTitle": {
+      "kk": "Астарлы ойды түсіну",
+      "ru": "Скрытый смысл",
+      "en": "Drawing inferences"
+    },
+    "tags": [
+      "Астарлы ойды түсіну",
+      "Скрытый смысл",
+      "Drawing inferences"
+    ],
+    "prompt": {
+      "kk": "Келесі сапарға кітап таңдағанда нені ескеруге болады?",
+      "ru": "Что можно учесть при отборе книг для следующей поездки?",
+      "en": "What can guide the selection for the next visit?"
+    },
+    "options": [
+      {
+        "kk": "Билет бағасын",
+        "ru": "Цену билета",
+        "en": "Ticket price"
+      },
+      {
+        "kk": "Автобус түсін",
+        "ru": "Цвет автобуса",
+        "en": "Bus colour"
+      },
+      {
+        "kk": "Оқырман сұранысын",
+        "ru": "Запросы читателей",
+        "en": "Reader requests"
+      },
+      {
+        "kk": "Жол ұзындығын",
+        "ru": "Длину пути",
+        "en": "Trip distance"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Алдын ала тапсырыс оқырманға не қажет екенін көрсетеді.",
+      "ru": "Предзаказы показывают интересы читателей.",
+      "en": "Advance requests reveal readers’ interests."
+    },
+    "context": {
+      "title": {
+        "kk": "Көшпелі кітапхана",
+        "ru": "Библиотека на колёсах",
+        "en": "A mobile library"
+      },
+      "body": {
+        "kk": "Ауылда кітапхана жоқ еді. Енді әр жұмада ауданнан кітап тиелген автобус келеді. Тұрғындар келесі аптаға қажет кітаптарын алдын ала сұрата алады.",
+        "ru": "В селе не было библиотеки. Теперь каждую пятницу из района приезжает автобус с книгами. Жители могут заранее заказать книги на следующую неделю.",
+        "en": "The village had no library. Now a bus brings books from the district every Friday. Residents can request titles for the following week."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-6-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-6",
+    "lessonTitle": {
+      "kk": "Астарлы ойды түсіну",
+      "ru": "Скрытый смысл",
+      "en": "Drawing inferences"
+    },
+    "tags": [
+      "Астарлы ойды түсіну",
+      "Скрытый смысл",
+      "Drawing inferences"
+    ],
+    "prompt": {
+      "kk": "Айбектің ықтимал мақсаты қандай?",
+      "ru": "Какова вероятная цель Айбека?",
+      "en": "What was Aibek most likely trying to do?"
+    },
+    "options": [
+      {
+        "kk": "Көл картасын сызу",
+        "ru": "Начертить карту озера",
+        "en": "Map the lake"
+      },
+      {
+        "kk": "Ауа райын болжау",
+        "ru": "Предсказать погоду",
+        "en": "Predict weather"
+      },
+      {
+        "kk": "Су тереңдігін өлшеу",
+        "ru": "Измерить глубину",
+        "en": "Measure depth"
+      },
+      {
+        "kk": "Құс түрін анықтау",
+        "ru": "Определить виды птиц",
+        "en": "Identify bird species"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Белгілерді анықтамалықпен салыстыру түрін тануға көмектеседі.",
+      "ru": "Сопоставление признаков со справочником помогает узнать вид.",
+      "en": "Comparing features with a guide helps identify species."
+    },
+    "context": {
+      "title": {
+        "kk": "Құстарды бақылау",
+        "ru": "Наблюдение за птицами",
+        "en": "Watching birds"
+      },
+      "body": {
+        "kk": "Айбек таңғы жетіде көлге келді. Ол құстарды дүрбімен бақылап, содан кейін дәптеріне белгілерін жазды. Үйінде анықтамалықты ашып, жазбаларымен салыстырды.",
+        "ru": "Айбек пришёл к озеру в семь утра. Он наблюдал за птицами в бинокль, затем записал их признаки в блокнот. Дома он открыл справочник и сравнил его со своими записями.",
+        "en": "Aibek reached the lake at seven in the morning. He watched birds through binoculars, then wrote down their features. At home he compared his notes with a field guide."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-6-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-6",
+    "lessonTitle": {
+      "kk": "Астарлы ойды түсіну",
+      "ru": "Скрытый смысл",
+      "en": "Drawing inferences"
+    },
+    "tags": [
+      "Астарлы ойды түсіну",
+      "Скрытый смысл",
+      "Drawing inferences"
+    ],
+    "prompt": {
+      "kk": "Екінші тұрақ орнатылса, не өзгеруі ықтимал?",
+      "ru": "Что вероятнее всего изменится после установки второй стойки?",
+      "en": "What is most likely to change after the new rack is installed?"
+    },
+    "options": [
+      {
+        "kk": "Кітап саны өседі",
+        "ru": "Станет больше книг",
+        "en": "More books will arrive"
+      },
+      {
+        "kk": "Жол кеңейеді",
+        "ru": "Дорога расширится",
+        "en": "The road will widen"
+      },
+      {
+        "kk": "Жұмыс күні қысқарады",
+        "ru": "Рабочий день сократится",
+        "en": "Hours will be shorter"
+      },
+      {
+        "kk": "Көбірек адам велосипедін қоя алады",
+        "ru": "Больше людей смогут оставить велосипед",
+        "en": "More people can park bikes"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Қосымша тұрақ орын санын арттырады.",
+      "ru": "Новая стойка добавит места.",
+      "en": "A new rack adds parking spaces."
+    },
+    "context": {
+      "title": {
+        "kk": "Велотұрақ",
+        "ru": "Велопарковка",
+        "en": "Bike parking"
+      },
+      "body": {
+        "kk": "Кітапхана алдына он велосипедке арналған тұрақ орнатылды. Екі апта бойы түске қарай бос орын қалмады. Сондықтан кітапхана тағы бір тұраққа тапсырыс берді. Ермек бұл шешімді тамаша деп бағалады.",
+        "ru": "У библиотеки установили стойку для десяти велосипедов. Две недели подряд к полудню свободных мест не оставалось. Поэтому библиотека заказала ещё одну стойку. Ермек назвал решение отличным.",
+        "en": "A rack for ten bicycles was installed outside the library. For two weeks it was full by noon every day. The library therefore ordered another rack. Yermek called the decision excellent."
+      }
+    }
   }
 ]

@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'package:ent_quest_app/main.dart';
 import 'package:ent_quest_app/screens/home_screen.dart';
 import 'package:ent_quest_app/services/supabase_service.dart';
@@ -24,8 +25,14 @@ Future<QadamController> _setup(WidgetTester t) async {
   final files = <String, ByteData>{};
   await t.runAsync(() async {
     await c.init();
+    // Compact the same JSON so Flutter decodes it without a background
+    // isolate while the widget test runs on a fake clock.
+    const book = 'assets/data/history5_kk.json';
+    const codec = StringCodec();
+    files[book] = codec.encodeMessage(
+      jsonEncode(jsonDecode(await rootBundle.loadString(book, cache: false))),
+    )!;
     for (final path in [
-      'assets/data/history5_kk.json',
       for (final ref in c.content!.lessons) 'assets/data/course/${ref.id}.json',
     ]) {
       files[path] = await rootBundle.load(path);

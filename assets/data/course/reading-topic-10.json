@@ -1,0 +1,302 @@
+[
+  {
+    "id": "reading-topic-10-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-10",
+    "lessonTitle": {
+      "kk": "Түнгі жарық",
+      "ru": "Вечерний свет",
+      "en": "Evening light"
+    },
+    "tags": [
+      "Түнгі жарық",
+      "Вечерний свет",
+      "Evening light"
+    ],
+    "prompt": {
+      "kk": "Алғашқы кеште әр шамды неше минут бақылады?",
+      "ru": "Сколько минут наблюдали за каждым фонарём в первый вечер?",
+      "en": "Minutes per lamp on the first evening?"
+    },
+    "options": [
+      {
+        "kk": "30",
+        "ru": "30",
+        "en": "30"
+      },
+      {
+        "kk": "60",
+        "ru": "60",
+        "en": "60"
+      },
+      {
+        "kk": "20",
+        "ru": "20",
+        "en": "20"
+      },
+      {
+        "kk": "10",
+        "ru": "10",
+        "en": "10"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Әр шамға он минут бөлінді.",
+      "ru": "На каждый фонарь отвели десять минут.",
+      "en": "Each lamp was observed for ten minutes."
+    },
+    "context": {
+      "title": {
+        "kk": "Түнгі жарық",
+        "ru": "Вечерний свет",
+        "en": "Evening light"
+      },
+      "body": {
+        "kk": "Жас зерттеушілер қала көшелеріндегі жарық пен түнде ұшатын жәндіктер арасындағы байланысты бақылағысы келді. Олар алаңның екі шетінде орналасқан екі шамды таңдады. Бір шам ақ жарық, екіншісі сарғыш жарық беретін. Оқушылар бірінші кеште әр шамның маңын он минут бойы бақылап, ақ шам тұсында көбірек жәндік санады. Бір оқушы осы нәтижеге сүйеніп, жәндіктер ақ жарықты жақсы көреді деген тақырып ұсынды.\n\nТоптағы Аружан екі шамның айналасы бірдей емес екенін еске салды. Ақ шамның жанында гүлзар бар, ал екінші шам тас төселген жолдың бойында тұр. Оның үстіне бірінші шамды күн батқан бойда, екіншісін жарты сағаттан кейін бақылаған еді. Жәндік санына жарықтан басқа да жағдайлар әсер етуі мүмкін болатын.\n\nКелесі аптада балалар бір бақтағы екі бірдей шамды пайдаланды. Оларға әр түсті жарық сүзгісін орнатты. Екі бақылаушы бір мезгілде санақ жүргізді. Келесі кеште сүзгілердің орнын ауыстырды. Кей күндері айырма аз болды, бір күні тіпті сарғыш шамның маңында жәндік көбірек кездесті. Топ алғашқы тақырыпты қолданбады. Мектеп көрмесіне олар бақылау кестесін және келесі тәжірибеде ескерілетін ауа райы туралы сұрақтарын ұсынды.",
+        "ru": "Юные исследователи решили изучить связь между уличным освещением и ночными насекомыми. Они выбрали два фонаря на противоположных концах площади. Один светил белым светом, другой желтоватым. В первый вечер школьники наблюдали за каждым фонарём по десять минут и насчитали больше насекомых возле белого. Один ученик предложил заголовок о том, что насекомые предпочитают белый свет.\n\nАружан напомнила, что фонари стоят в разных условиях. Возле белого росли цветы, а второй находился у мощёной дорожки. К тому же за первым фонарём наблюдали сразу после заката, а за вторым на полчаса позже. На количество насекомых мог влиять не только свет.\n\nНа следующей неделе группа выбрала два одинаковых фонаря в одном саду. На них установили светофильтры разных цветов. Два наблюдателя одновременно начали подсчёт. На следующий вечер фильтры поменяли местами. Иногда разница была небольшой, а однажды у желтоватого фонаря оказалось даже больше насекомых. Группа отказалась от первого заголовка. Для школьной выставки ребята подготовили таблицу наблюдений и список вопросов о погоде, которую они собирались учитывать в следующем опыте.",
+        "en": "Young researchers wanted to study street lighting and insects that fly at night. They selected two lamps at opposite ends of a square. One gave white light and the other yellowish light. On the first evening the students watched each lamp for ten minutes and counted more insects near the white one. One student proposed a headline saying that insects preferred white light.\n\nAruzhan pointed out that the surroundings were different. There were flowers near the white lamp, while the other stood beside a paved path. The group had also watched the first lamp just after sunset and the second half an hour later. More than light could affect insect counts.\n\nThe following week they used two identical lamps in one garden, fitted with different colour filters. Two observers counted simultaneously. The next evening they swapped the filters. On some nights the difference was small, and once more insects appeared by the yellowish light. The group dropped the original headline. For the school exhibition they presented their records and questions about weather conditions to consider in a future experiment."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-10-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-10",
+    "lessonTitle": {
+      "kk": "Түнгі жарық",
+      "ru": "Вечерний свет",
+      "en": "Evening light"
+    },
+    "tags": [
+      "Түнгі жарық",
+      "Вечерний свет",
+      "Evening light"
+    ],
+    "prompt": {
+      "kk": "Аружан байқаған екі айырмашылықты тап.",
+      "ru": "Какие два различия заметила Аружан?",
+      "en": "Which two differences did Aruzhan note?"
+    },
+    "options": [
+      {
+        "kk": "Ауа райы мен маусым",
+        "ru": "Погода и сезон",
+        "en": "Weather and season"
+      },
+      {
+        "kk": "Санақ ұзақтығы мен құрал",
+        "ru": "Длительность и прибор",
+        "en": "Duration and device"
+      },
+      {
+        "kk": "Орын мен уақыт",
+        "ru": "Окружение и время",
+        "en": "Surroundings and time"
+      },
+      {
+        "kk": "Баға мен биіктік",
+        "ru": "Цена и высота",
+        "en": "Price and height"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Гүлзар мен жол әртүрлі, санақ та әр мезгілде басталды.",
+      "ru": "Различались и места, и моменты начала подсчёта.",
+      "en": "Locations and start times differed."
+    },
+    "context": {
+      "title": {
+        "kk": "Түнгі жарық",
+        "ru": "Вечерний свет",
+        "en": "Evening light"
+      },
+      "body": {
+        "kk": "Жас зерттеушілер қала көшелеріндегі жарық пен түнде ұшатын жәндіктер арасындағы байланысты бақылағысы келді. Олар алаңның екі шетінде орналасқан екі шамды таңдады. Бір шам ақ жарық, екіншісі сарғыш жарық беретін. Оқушылар бірінші кеште әр шамның маңын он минут бойы бақылап, ақ шам тұсында көбірек жәндік санады. Бір оқушы осы нәтижеге сүйеніп, жәндіктер ақ жарықты жақсы көреді деген тақырып ұсынды.\n\nТоптағы Аружан екі шамның айналасы бірдей емес екенін еске салды. Ақ шамның жанында гүлзар бар, ал екінші шам тас төселген жолдың бойында тұр. Оның үстіне бірінші шамды күн батқан бойда, екіншісін жарты сағаттан кейін бақылаған еді. Жәндік санына жарықтан басқа да жағдайлар әсер етуі мүмкін болатын.\n\nКелесі аптада балалар бір бақтағы екі бірдей шамды пайдаланды. Оларға әр түсті жарық сүзгісін орнатты. Екі бақылаушы бір мезгілде санақ жүргізді. Келесі кеште сүзгілердің орнын ауыстырды. Кей күндері айырма аз болды, бір күні тіпті сарғыш шамның маңында жәндік көбірек кездесті. Топ алғашқы тақырыпты қолданбады. Мектеп көрмесіне олар бақылау кестесін және келесі тәжірибеде ескерілетін ауа райы туралы сұрақтарын ұсынды.",
+        "ru": "Юные исследователи решили изучить связь между уличным освещением и ночными насекомыми. Они выбрали два фонаря на противоположных концах площади. Один светил белым светом, другой желтоватым. В первый вечер школьники наблюдали за каждым фонарём по десять минут и насчитали больше насекомых возле белого. Один ученик предложил заголовок о том, что насекомые предпочитают белый свет.\n\nАружан напомнила, что фонари стоят в разных условиях. Возле белого росли цветы, а второй находился у мощёной дорожки. К тому же за первым фонарём наблюдали сразу после заката, а за вторым на полчаса позже. На количество насекомых мог влиять не только свет.\n\nНа следующей неделе группа выбрала два одинаковых фонаря в одном саду. На них установили светофильтры разных цветов. Два наблюдателя одновременно начали подсчёт. На следующий вечер фильтры поменяли местами. Иногда разница была небольшой, а однажды у желтоватого фонаря оказалось даже больше насекомых. Группа отказалась от первого заголовка. Для школьной выставки ребята подготовили таблицу наблюдений и список вопросов о погоде, которую они собирались учитывать в следующем опыте.",
+        "en": "Young researchers wanted to study street lighting and insects that fly at night. They selected two lamps at opposite ends of a square. One gave white light and the other yellowish light. On the first evening the students watched each lamp for ten minutes and counted more insects near the white one. One student proposed a headline saying that insects preferred white light.\n\nAruzhan pointed out that the surroundings were different. There were flowers near the white lamp, while the other stood beside a paved path. The group had also watched the first lamp just after sunset and the second half an hour later. More than light could affect insect counts.\n\nThe following week they used two identical lamps in one garden, fitted with different colour filters. Two observers counted simultaneously. The next evening they swapped the filters. On some nights the difference was small, and once more insects appeared by the yellowish light. The group dropped the original headline. For the school exhibition they presented their records and questions about weather conditions to consider in a future experiment."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-10-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-10",
+    "lessonTitle": {
+      "kk": "Түнгі жарық",
+      "ru": "Вечерний свет",
+      "en": "Evening light"
+    },
+    "tags": [
+      "Түнгі жарық",
+      "Вечерний свет",
+      "Evening light"
+    ],
+    "prompt": {
+      "kk": "Екінші тәжірибеде уақыт айырмасы қалай жойылды?",
+      "ru": "Как во втором опыте устранили разницу во времени?",
+      "en": "How was the time difference addressed?"
+    },
+    "options": [
+      {
+        "kk": "Санақты қысқартты",
+        "ru": "Сократили наблюдение",
+        "en": "Shortened observation"
+      },
+      {
+        "kk": "Тек күндіз санады",
+        "ru": "Считали днём",
+        "en": "Counted by day"
+      },
+      {
+        "kk": "Екі бақылаушы қатар санады",
+        "ru": "Два наблюдателя считали одновременно",
+        "en": "Two observers counted simultaneously"
+      },
+      {
+        "kk": "Бір шамды өшірді",
+        "ru": "Выключили фонарь",
+        "en": "Turned one lamp off"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Бір мезгілде санау басталу уақытын теңестірді.",
+      "ru": "Подсчёт начали в один момент.",
+      "en": "Both counts began together."
+    },
+    "context": {
+      "title": {
+        "kk": "Түнгі жарық",
+        "ru": "Вечерний свет",
+        "en": "Evening light"
+      },
+      "body": {
+        "kk": "Жас зерттеушілер қала көшелеріндегі жарық пен түнде ұшатын жәндіктер арасындағы байланысты бақылағысы келді. Олар алаңның екі шетінде орналасқан екі шамды таңдады. Бір шам ақ жарық, екіншісі сарғыш жарық беретін. Оқушылар бірінші кеште әр шамның маңын он минут бойы бақылап, ақ шам тұсында көбірек жәндік санады. Бір оқушы осы нәтижеге сүйеніп, жәндіктер ақ жарықты жақсы көреді деген тақырып ұсынды.\n\nТоптағы Аружан екі шамның айналасы бірдей емес екенін еске салды. Ақ шамның жанында гүлзар бар, ал екінші шам тас төселген жолдың бойында тұр. Оның үстіне бірінші шамды күн батқан бойда, екіншісін жарты сағаттан кейін бақылаған еді. Жәндік санына жарықтан басқа да жағдайлар әсер етуі мүмкін болатын.\n\nКелесі аптада балалар бір бақтағы екі бірдей шамды пайдаланды. Оларға әр түсті жарық сүзгісін орнатты. Екі бақылаушы бір мезгілде санақ жүргізді. Келесі кеште сүзгілердің орнын ауыстырды. Кей күндері айырма аз болды, бір күні тіпті сарғыш шамның маңында жәндік көбірек кездесті. Топ алғашқы тақырыпты қолданбады. Мектеп көрмесіне олар бақылау кестесін және келесі тәжірибеде ескерілетін ауа райы туралы сұрақтарын ұсынды.",
+        "ru": "Юные исследователи решили изучить связь между уличным освещением и ночными насекомыми. Они выбрали два фонаря на противоположных концах площади. Один светил белым светом, другой желтоватым. В первый вечер школьники наблюдали за каждым фонарём по десять минут и насчитали больше насекомых возле белого. Один ученик предложил заголовок о том, что насекомые предпочитают белый свет.\n\nАружан напомнила, что фонари стоят в разных условиях. Возле белого росли цветы, а второй находился у мощёной дорожки. К тому же за первым фонарём наблюдали сразу после заката, а за вторым на полчаса позже. На количество насекомых мог влиять не только свет.\n\nНа следующей неделе группа выбрала два одинаковых фонаря в одном саду. На них установили светофильтры разных цветов. Два наблюдателя одновременно начали подсчёт. На следующий вечер фильтры поменяли местами. Иногда разница была небольшой, а однажды у желтоватого фонаря оказалось даже больше насекомых. Группа отказалась от первого заголовка. Для школьной выставки ребята подготовили таблицу наблюдений и список вопросов о погоде, которую они собирались учитывать в следующем опыте.",
+        "en": "Young researchers wanted to study street lighting and insects that fly at night. They selected two lamps at opposite ends of a square. One gave white light and the other yellowish light. On the first evening the students watched each lamp for ten minutes and counted more insects near the white one. One student proposed a headline saying that insects preferred white light.\n\nAruzhan pointed out that the surroundings were different. There were flowers near the white lamp, while the other stood beside a paved path. The group had also watched the first lamp just after sunset and the second half an hour later. More than light could affect insect counts.\n\nThe following week they used two identical lamps in one garden, fitted with different colour filters. Two observers counted simultaneously. The next evening they swapped the filters. On some nights the difference was small, and once more insects appeared by the yellowish light. The group dropped the original headline. For the school exhibition they presented their records and questions about weather conditions to consider in a future experiment."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-10-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-10",
+    "lessonTitle": {
+      "kk": "Түнгі жарық",
+      "ru": "Вечерний свет",
+      "en": "Evening light"
+    },
+    "tags": [
+      "Түнгі жарық",
+      "Вечерний свет",
+      "Evening light"
+    ],
+    "prompt": {
+      "kk": "Сүзгілерді ауыстырудың мәні неде?",
+      "ru": "Зачем переставляли фильтры?",
+      "en": "Why swap the filters?"
+    },
+    "options": [
+      {
+        "kk": "Жәндіктерді үркіту",
+        "ru": "Отпугнуть насекомых",
+        "en": "Frighten insects"
+      },
+      {
+        "kk": "Тәулікті ұзарту",
+        "ru": "Удлинить день",
+        "en": "Lengthen the day"
+      },
+      {
+        "kk": "Орын мен түс әсерін ажырату",
+        "ru": "Разделить влияние места и цвета",
+        "en": "Separate colour from position"
+      },
+      {
+        "kk": "Шам санын арттыру",
+        "ru": "Увеличить число фонарей",
+        "en": "Add more lamps"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Түстің орны өзгерсе, айырма шам орнымен байланысты ма екенін тексеруге болады.",
+      "ru": "Смена цвета на каждой позиции позволяет проверить влияние места.",
+      "en": "Changing colour at each location tests whether position matters."
+    },
+    "context": {
+      "title": {
+        "kk": "Түнгі жарық",
+        "ru": "Вечерний свет",
+        "en": "Evening light"
+      },
+      "body": {
+        "kk": "Жас зерттеушілер қала көшелеріндегі жарық пен түнде ұшатын жәндіктер арасындағы байланысты бақылағысы келді. Олар алаңның екі шетінде орналасқан екі шамды таңдады. Бір шам ақ жарық, екіншісі сарғыш жарық беретін. Оқушылар бірінші кеште әр шамның маңын он минут бойы бақылап, ақ шам тұсында көбірек жәндік санады. Бір оқушы осы нәтижеге сүйеніп, жәндіктер ақ жарықты жақсы көреді деген тақырып ұсынды.\n\nТоптағы Аружан екі шамның айналасы бірдей емес екенін еске салды. Ақ шамның жанында гүлзар бар, ал екінші шам тас төселген жолдың бойында тұр. Оның үстіне бірінші шамды күн батқан бойда, екіншісін жарты сағаттан кейін бақылаған еді. Жәндік санына жарықтан басқа да жағдайлар әсер етуі мүмкін болатын.\n\nКелесі аптада балалар бір бақтағы екі бірдей шамды пайдаланды. Оларға әр түсті жарық сүзгісін орнатты. Екі бақылаушы бір мезгілде санақ жүргізді. Келесі кеште сүзгілердің орнын ауыстырды. Кей күндері айырма аз болды, бір күні тіпті сарғыш шамның маңында жәндік көбірек кездесті. Топ алғашқы тақырыпты қолданбады. Мектеп көрмесіне олар бақылау кестесін және келесі тәжірибеде ескерілетін ауа райы туралы сұрақтарын ұсынды.",
+        "ru": "Юные исследователи решили изучить связь между уличным освещением и ночными насекомыми. Они выбрали два фонаря на противоположных концах площади. Один светил белым светом, другой желтоватым. В первый вечер школьники наблюдали за каждым фонарём по десять минут и насчитали больше насекомых возле белого. Один ученик предложил заголовок о том, что насекомые предпочитают белый свет.\n\nАружан напомнила, что фонари стоят в разных условиях. Возле белого росли цветы, а второй находился у мощёной дорожки. К тому же за первым фонарём наблюдали сразу после заката, а за вторым на полчаса позже. На количество насекомых мог влиять не только свет.\n\nНа следующей неделе группа выбрала два одинаковых фонаря в одном саду. На них установили светофильтры разных цветов. Два наблюдателя одновременно начали подсчёт. На следующий вечер фильтры поменяли местами. Иногда разница была небольшой, а однажды у желтоватого фонаря оказалось даже больше насекомых. Группа отказалась от первого заголовка. Для школьной выставки ребята подготовили таблицу наблюдений и список вопросов о погоде, которую они собирались учитывать в следующем опыте.",
+        "en": "Young researchers wanted to study street lighting and insects that fly at night. They selected two lamps at opposite ends of a square. One gave white light and the other yellowish light. On the first evening the students watched each lamp for ten minutes and counted more insects near the white one. One student proposed a headline saying that insects preferred white light.\n\nAruzhan pointed out that the surroundings were different. There were flowers near the white lamp, while the other stood beside a paved path. The group had also watched the first lamp just after sunset and the second half an hour later. More than light could affect insect counts.\n\nThe following week they used two identical lamps in one garden, fitted with different colour filters. Two observers counted simultaneously. The next evening they swapped the filters. On some nights the difference was small, and once more insects appeared by the yellowish light. The group dropped the original headline. For the school exhibition they presented their records and questions about weather conditions to consider in a future experiment."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-10-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-10",
+    "lessonTitle": {
+      "kk": "Түнгі жарық",
+      "ru": "Вечерний свет",
+      "en": "Evening light"
+    },
+    "tags": [
+      "Түнгі жарық",
+      "Вечерний свет",
+      "Evening light"
+    ],
+    "prompt": {
+      "kk": "Нәтижеге ең сай тақырыпты таңда.",
+      "ru": "Выбери наиболее обоснованный заголовок.",
+      "en": "Most defensible headline?"
+    },
+    "options": [
+      {
+        "kk": "Ауа райы жалғыз себеп",
+        "ru": "Всё определяет погода",
+        "en": "Weather explains everything"
+      },
+      {
+        "kk": "Шам маңындағы жәндік саны әр кеште әртүрлі болды",
+        "ru": "Число насекомых у фонарей различалось по вечерам",
+        "en": "Counts varied across evenings"
+      },
+      {
+        "kk": "Ақ жарық үнемі басым",
+        "ru": "Белый свет всегда лидирует",
+        "en": "White always wins"
+      },
+      {
+        "kk": "Жәндіктер сарыдан қашады",
+        "ru": "Насекомые избегают жёлтого",
+        "en": "Insects avoid yellow"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Санақ нәтижелері өзгерді, ал ауа райының әсері әлі зерттелмеді.",
+      "ru": "Результаты менялись, роль погоды ещё не изучали.",
+      "en": "Results varied and weather had not been tested."
+    },
+    "context": {
+      "title": {
+        "kk": "Түнгі жарық",
+        "ru": "Вечерний свет",
+        "en": "Evening light"
+      },
+      "body": {
+        "kk": "Жас зерттеушілер қала көшелеріндегі жарық пен түнде ұшатын жәндіктер арасындағы байланысты бақылағысы келді. Олар алаңның екі шетінде орналасқан екі шамды таңдады. Бір шам ақ жарық, екіншісі сарғыш жарық беретін. Оқушылар бірінші кеште әр шамның маңын он минут бойы бақылап, ақ шам тұсында көбірек жәндік санады. Бір оқушы осы нәтижеге сүйеніп, жәндіктер ақ жарықты жақсы көреді деген тақырып ұсынды.\n\nТоптағы Аружан екі шамның айналасы бірдей емес екенін еске салды. Ақ шамның жанында гүлзар бар, ал екінші шам тас төселген жолдың бойында тұр. Оның үстіне бірінші шамды күн батқан бойда, екіншісін жарты сағаттан кейін бақылаған еді. Жәндік санына жарықтан басқа да жағдайлар әсер етуі мүмкін болатын.\n\nКелесі аптада балалар бір бақтағы екі бірдей шамды пайдаланды. Оларға әр түсті жарық сүзгісін орнатты. Екі бақылаушы бір мезгілде санақ жүргізді. Келесі кеште сүзгілердің орнын ауыстырды. Кей күндері айырма аз болды, бір күні тіпті сарғыш шамның маңында жәндік көбірек кездесті. Топ алғашқы тақырыпты қолданбады. Мектеп көрмесіне олар бақылау кестесін және келесі тәжірибеде ескерілетін ауа райы туралы сұрақтарын ұсынды.",
+        "ru": "Юные исследователи решили изучить связь между уличным освещением и ночными насекомыми. Они выбрали два фонаря на противоположных концах площади. Один светил белым светом, другой желтоватым. В первый вечер школьники наблюдали за каждым фонарём по десять минут и насчитали больше насекомых возле белого. Один ученик предложил заголовок о том, что насекомые предпочитают белый свет.\n\nАружан напомнила, что фонари стоят в разных условиях. Возле белого росли цветы, а второй находился у мощёной дорожки. К тому же за первым фонарём наблюдали сразу после заката, а за вторым на полчаса позже. На количество насекомых мог влиять не только свет.\n\nНа следующей неделе группа выбрала два одинаковых фонаря в одном саду. На них установили светофильтры разных цветов. Два наблюдателя одновременно начали подсчёт. На следующий вечер фильтры поменяли местами. Иногда разница была небольшой, а однажды у желтоватого фонаря оказалось даже больше насекомых. Группа отказалась от первого заголовка. Для школьной выставки ребята подготовили таблицу наблюдений и список вопросов о погоде, которую они собирались учитывать в следующем опыте.",
+        "en": "Young researchers wanted to study street lighting and insects that fly at night. They selected two lamps at opposite ends of a square. One gave white light and the other yellowish light. On the first evening the students watched each lamp for ten minutes and counted more insects near the white one. One student proposed a headline saying that insects preferred white light.\n\nAruzhan pointed out that the surroundings were different. There were flowers near the white lamp, while the other stood beside a paved path. The group had also watched the first lamp just after sunset and the second half an hour later. More than light could affect insect counts.\n\nThe following week they used two identical lamps in one garden, fitted with different colour filters. Two observers counted simultaneously. The next evening they swapped the filters. On some nights the difference was small, and once more insects appeared by the yellowish light. The group dropped the original headline. For the school exhibition they presented their records and questions about weather conditions to consider in a future experiment."
+      }
+    }
+  }
+]

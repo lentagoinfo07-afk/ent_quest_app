@@ -1,0 +1,302 @@
+[
+  {
+    "id": "reading-topic-7-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-7",
+    "lessonTitle": {
+      "kk": "Таңғы айырбас · Дыбыстар мұрағаты",
+      "ru": "Утренний обмен · Архив звуков",
+      "en": "Morning exchange · An archive of sounds"
+    },
+    "tags": [
+      "Таңғы айырбас · Дыбыстар мұрағаты",
+      "Утренний обмен · Архив звуков",
+      "Morning exchange · An archive of sounds"
+    ],
+    "prompt": {
+      "kk": "Себет қайда тұрады?",
+      "ru": "Где стоит корзина?",
+      "en": "Where is the basket?"
+    },
+    "options": [
+      {
+        "kk": "Базар қақпасында",
+        "ru": "У ворот рынка",
+        "en": "At the market gate"
+      },
+      {
+        "kk": "Мектеп ауласында",
+        "ru": "Во дворе школы",
+        "en": "In the schoolyard"
+      },
+      {
+        "kk": "Наубайхана терезесінде",
+        "ru": "На подоконнике пекарни",
+        "en": "On the bakery windowsill"
+      },
+      {
+        "kk": "Гүл дүкенінде",
+        "ru": "В цветочном магазине",
+        "en": "In a flower shop"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Бірінші сөйлемде наубайхана аталады.",
+      "ru": "В начале указано окно пекарни.",
+      "en": "The opening locates it at the bakery window."
+    },
+    "context": {
+      "title": {
+        "kk": "Таңғы айырбас",
+        "ru": "Утренний обмен",
+        "en": "Morning exchange"
+      },
+      "body": {
+        "kk": "Ауылдағы наубайхананың терезесінде сенбі сайын кішкентай себет тұрады. Оған кез келген адам өзі өсірген гүлдің тұқымын салып, орнына басқа бір қалташаны ала алады. Әуелде қалташалардың сыртында тек гүлдің аты жазылатын. Бір күні Меруерт өз тұқымының сыртына гүлдің көлеңкеде жақсы өскенін жазып қойды. Келесі аптада басқа адамдар да өз байқағанын жаза бастады. Енді көршілер себет жанында бұрынғыдан ұзақ тұрады. Олар алдымен жазуларды оқиды, содан кейін ғана тұқым таңдайды.",
+        "ru": "Каждую субботу на подоконнике сельской пекарни стоит небольшая корзина. Любой желающий может оставить в ней семена цветов из своего сада и взять взамен другой пакетик. Сначала на пакетиках писали только названия цветов. Однажды Меруерт добавила, что у неё этот цветок хорошо рос в тени. Через неделю другие люди тоже стали записывать свои наблюдения. Теперь соседи задерживаются у корзины дольше прежнего. Они сначала читают заметки и лишь потом выбирают семена.",
+        "en": "Every Saturday a small basket sits on the windowsill of the village bakery. Anyone may leave seeds from their own flowers and take a different packet in exchange. At first the packets carried only flower names. One day Meruert wrote that her flowers had grown well in the shade. The next week others began adding observations of their own. Neighbours now spend longer by the basket. They read the notes before choosing seeds."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-7-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-7",
+    "lessonTitle": {
+      "kk": "Таңғы айырбас · Дыбыстар мұрағаты",
+      "ru": "Утренний обмен · Архив звуков",
+      "en": "Morning exchange · An archive of sounds"
+    },
+    "tags": [
+      "Таңғы айырбас · Дыбыстар мұрағаты",
+      "Утренний обмен · Архив звуков",
+      "Morning exchange · An archive of sounds"
+    ],
+    "prompt": {
+      "kk": "Меруерт қандай мәлімет қосты?",
+      "ru": "Что добавила Меруерт?",
+      "en": "What did Meruert add?"
+    },
+    "options": [
+      {
+        "kk": "Гүл өскен жағдайды",
+        "ru": "Условия роста цветка",
+        "en": "Growing conditions"
+      },
+      {
+        "kk": "Алмасу уақытын",
+        "ru": "Время обмена",
+        "en": "Exchange time"
+      },
+      {
+        "kk": "Тұқымның бағасын",
+        "ru": "Цену семян",
+        "en": "Seed price"
+      },
+      {
+        "kk": "Көршісінің атын",
+        "ru": "Имя соседа",
+        "en": "A neighbour’s name"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Көлеңке туралы жазба гүлге қандай орын қолайлы екенін көрсетеді.",
+      "ru": "Заметка о тени описывает подходящее место для цветка.",
+      "en": "Her note identified shade as a favourable condition."
+    },
+    "context": {
+      "title": {
+        "kk": "Таңғы айырбас",
+        "ru": "Утренний обмен",
+        "en": "Morning exchange"
+      },
+      "body": {
+        "kk": "Ауылдағы наубайхананың терезесінде сенбі сайын кішкентай себет тұрады. Оған кез келген адам өзі өсірген гүлдің тұқымын салып, орнына басқа бір қалташаны ала алады. Әуелде қалташалардың сыртында тек гүлдің аты жазылатын. Бір күні Меруерт өз тұқымының сыртына гүлдің көлеңкеде жақсы өскенін жазып қойды. Келесі аптада басқа адамдар да өз байқағанын жаза бастады. Енді көршілер себет жанында бұрынғыдан ұзақ тұрады. Олар алдымен жазуларды оқиды, содан кейін ғана тұқым таңдайды.",
+        "ru": "Каждую субботу на подоконнике сельской пекарни стоит небольшая корзина. Любой желающий может оставить в ней семена цветов из своего сада и взять взамен другой пакетик. Сначала на пакетиках писали только названия цветов. Однажды Меруерт добавила, что у неё этот цветок хорошо рос в тени. Через неделю другие люди тоже стали записывать свои наблюдения. Теперь соседи задерживаются у корзины дольше прежнего. Они сначала читают заметки и лишь потом выбирают семена.",
+        "en": "Every Saturday a small basket sits on the windowsill of the village bakery. Anyone may leave seeds from their own flowers and take a different packet in exchange. At first the packets carried only flower names. One day Meruert wrote that her flowers had grown well in the shade. The next week others began adding observations of their own. Neighbours now spend longer by the basket. They read the notes before choosing seeds."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-7-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-7",
+    "lessonTitle": {
+      "kk": "Таңғы айырбас · Дыбыстар мұрағаты",
+      "ru": "Утренний обмен · Архив звуков",
+      "en": "Morning exchange · An archive of sounds"
+    },
+    "tags": [
+      "Таңғы айырбас · Дыбыстар мұрағаты",
+      "Утренний обмен · Архив звуков",
+      "Morning exchange · An archive of sounds"
+    ],
+    "prompt": {
+      "kk": "Тыңдаушылар қай дыбысты бірден таныды?",
+      "ru": "Какой звук слушатели сразу узнали?",
+      "en": "Which sound was recognised immediately?"
+    },
+    "options": [
+      {
+        "kk": "Диірменнің",
+        "ru": "Мельницы",
+        "en": "Mill"
+      },
+      {
+        "kk": "Пойыздың",
+        "ru": "Поезда",
+        "en": "Train"
+      },
+      {
+        "kk": "Қақпаның",
+        "ru": "Ворот",
+        "en": "Gate"
+      },
+      {
+        "kk": "Тігін машинасының",
+        "ru": "Швейной машины",
+        "en": "Sewing machine"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Пойызды таныды, ал диірменді қақпамен шатастырды.",
+      "ru": "Поезд узнали, мельницу спутали с воротами.",
+      "en": "Listeners recognised the train but misidentified the mill."
+    },
+    "context": {
+      "title": {
+        "kk": "Дыбыстар мұрағаты",
+        "ru": "Архив звуков",
+        "en": "An archive of sounds"
+      },
+      "body": {
+        "kk": "Мектеп радиосының тілшілері ауылдағы жоғалып бара жатқан дыбыстарды жинауды ұйғарды. Олар ескі диірменнің сықырын, ұстаның балға соққысын және таңғы пойыздың даусын жазып алды. Алғашқы хабарда дыбыстардың арасында ешқандай түсініктеме болған жоқ. Тыңдаушылар пойызды бірден таныды, бірақ диірменді жел тербеткен қақпа деп ойлады. Балалар келесі жолы әр жазбаның алдында сол жерде жұмыс істеген адамның қысқа әңгімесін берді. Диірменші тастың айналу жылдамдығын дыбыстан қалай ажырататынын айтты. Содан кейін бір оқушы атасының үйіндегі ескі тігін машинасын жазып алуды ұсынды. Оның әжесі машинаны өзі жөндейтін екен. Тілшілер енді әр дыбысқа орын мен уақытты ғана емес, оны күнде естіген адамның естелігін де қоса сақтайды. Жинаққа жаңа жазбаларды бүкіл ауыл ұсына алады.",
+        "ru": "Корреспонденты школьного радио решили собрать звуки, которые постепенно исчезают из жизни села. Они записали скрип старой мельницы, удары кузнечного молота и гудок утреннего поезда. В первой передаче между записями не было никаких пояснений. Слушатели сразу узнали поезд, а скрип мельницы приняли за скрип ворот на ветру. Тогда перед каждой записью ребята стали давать короткий рассказ человека, который работал в этом месте. Мельник объяснил, как по звуку определял скорость вращения жернова. После передачи один ученик предложил записать старую швейную машину в доме деда. Его бабушка сама её чинила. Теперь вместе с местом и временем записи корреспонденты сохраняют воспоминания человека, который каждый день слышал этот звук. Предлагать новые записи может всё село.",
+        "en": "The school radio team decided to collect sounds that were gradually disappearing from village life. They recorded the creak of an old mill, the blows of a blacksmith’s hammer and the whistle of the morning train. Their first programme played the recordings without any commentary. Listeners recognised the train immediately but mistook the mill for a gate swinging in the wind. Next time the team introduced each sound with a story from someone who worked there. The miller explained how he judged the speed of the millstone by ear. One student then suggested recording an old sewing machine that his grandmother repaired herself. The archive now keeps personal memories alongside the time and place of each recording. Anyone in the village can suggest new sounds."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-7-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-7",
+    "lessonTitle": {
+      "kk": "Таңғы айырбас · Дыбыстар мұрағаты",
+      "ru": "Утренний обмен · Архив звуков",
+      "en": "Morning exchange · An archive of sounds"
+    },
+    "tags": [
+      "Таңғы айырбас · Дыбыстар мұрағаты",
+      "Утренний обмен · Архив звуков",
+      "Morning exchange · An archive of sounds"
+    ],
+    "prompt": {
+      "kk": "Тігін машинасын жазуды кім ұсынды?",
+      "ru": "Кто предложил записать швейную машину?",
+      "en": "Who suggested recording the sewing machine?"
+    },
+    "options": [
+      {
+        "kk": "Ұста",
+        "ru": "Кузнец",
+        "en": "The blacksmith"
+      },
+      {
+        "kk": "Диірменші",
+        "ru": "Мельник",
+        "en": "The miller"
+      },
+      {
+        "kk": "Әже",
+        "ru": "Бабушка",
+        "en": "The grandmother"
+      },
+      {
+        "kk": "Оқушы",
+        "ru": "Ученик",
+        "en": "A student"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Әжесі машинаны жөндеген, ал ұсынысты оқушы айтқан.",
+      "ru": "Бабушка чинила машину, предложение сделал ученик.",
+      "en": "The grandmother repaired it, the student suggested it."
+    },
+    "context": {
+      "title": {
+        "kk": "Дыбыстар мұрағаты",
+        "ru": "Архив звуков",
+        "en": "An archive of sounds"
+      },
+      "body": {
+        "kk": "Мектеп радиосының тілшілері ауылдағы жоғалып бара жатқан дыбыстарды жинауды ұйғарды. Олар ескі диірменнің сықырын, ұстаның балға соққысын және таңғы пойыздың даусын жазып алды. Алғашқы хабарда дыбыстардың арасында ешқандай түсініктеме болған жоқ. Тыңдаушылар пойызды бірден таныды, бірақ диірменді жел тербеткен қақпа деп ойлады. Балалар келесі жолы әр жазбаның алдында сол жерде жұмыс істеген адамның қысқа әңгімесін берді. Диірменші тастың айналу жылдамдығын дыбыстан қалай ажырататынын айтты. Содан кейін бір оқушы атасының үйіндегі ескі тігін машинасын жазып алуды ұсынды. Оның әжесі машинаны өзі жөндейтін екен. Тілшілер енді әр дыбысқа орын мен уақытты ғана емес, оны күнде естіген адамның естелігін де қоса сақтайды. Жинаққа жаңа жазбаларды бүкіл ауыл ұсына алады.",
+        "ru": "Корреспонденты школьного радио решили собрать звуки, которые постепенно исчезают из жизни села. Они записали скрип старой мельницы, удары кузнечного молота и гудок утреннего поезда. В первой передаче между записями не было никаких пояснений. Слушатели сразу узнали поезд, а скрип мельницы приняли за скрип ворот на ветру. Тогда перед каждой записью ребята стали давать короткий рассказ человека, который работал в этом месте. Мельник объяснил, как по звуку определял скорость вращения жернова. После передачи один ученик предложил записать старую швейную машину в доме деда. Его бабушка сама её чинила. Теперь вместе с местом и временем записи корреспонденты сохраняют воспоминания человека, который каждый день слышал этот звук. Предлагать новые записи может всё село.",
+        "en": "The school radio team decided to collect sounds that were gradually disappearing from village life. They recorded the creak of an old mill, the blows of a blacksmith’s hammer and the whistle of the morning train. Their first programme played the recordings without any commentary. Listeners recognised the train immediately but mistook the mill for a gate swinging in the wind. Next time the team introduced each sound with a story from someone who worked there. The miller explained how he judged the speed of the millstone by ear. One student then suggested recording an old sewing machine that his grandmother repaired herself. The archive now keeps personal memories alongside the time and place of each recording. Anyone in the village can suggest new sounds."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-7-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-7",
+    "lessonTitle": {
+      "kk": "Таңғы айырбас · Дыбыстар мұрағаты",
+      "ru": "Утренний обмен · Архив звуков",
+      "en": "Morning exchange · An archive of sounds"
+    },
+    "tags": [
+      "Таңғы айырбас · Дыбыстар мұрағаты",
+      "Утренний обмен · Архив звуков",
+      "Morning exchange · An archive of sounds"
+    ],
+    "prompt": {
+      "kk": "Диірменші әңгімесінің мәтіндегі қызметі қандай?",
+      "ru": "Какую роль играет рассказ мельника?",
+      "en": "What does the miller’s story illustrate?"
+    },
+    "options": [
+      {
+        "kk": "Пойыздың кестесін түсіндіру",
+        "ru": "Объяснить расписание поездов",
+        "en": "Explaining rail timetables"
+      },
+      {
+        "kk": "Диірменді салу жолын үйрету",
+        "ru": "Научить строить мельницу",
+        "en": "How to build a mill"
+      },
+      {
+        "kk": "Дауыстарды жиілігіне қарай бөлу",
+        "ru": "Распределить звуки по частоте",
+        "en": "Sorting sounds by frequency"
+      },
+      {
+        "kk": "Дыбыстың маманға не білдіретінін ашу",
+        "ru": "Показать, что звук сообщает мастеру",
+        "en": "What sound tells a skilled worker"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Диірменші дыбыстан тастың айналу жылдамдығын білген.",
+      "ru": "По звуку мельник судил о скорости жернова.",
+      "en": "The miller used sound to judge speed."
+    },
+    "context": {
+      "title": {
+        "kk": "Дыбыстар мұрағаты",
+        "ru": "Архив звуков",
+        "en": "An archive of sounds"
+      },
+      "body": {
+        "kk": "Мектеп радиосының тілшілері ауылдағы жоғалып бара жатқан дыбыстарды жинауды ұйғарды. Олар ескі диірменнің сықырын, ұстаның балға соққысын және таңғы пойыздың даусын жазып алды. Алғашқы хабарда дыбыстардың арасында ешқандай түсініктеме болған жоқ. Тыңдаушылар пойызды бірден таныды, бірақ диірменді жел тербеткен қақпа деп ойлады. Балалар келесі жолы әр жазбаның алдында сол жерде жұмыс істеген адамның қысқа әңгімесін берді. Диірменші тастың айналу жылдамдығын дыбыстан қалай ажырататынын айтты. Содан кейін бір оқушы атасының үйіндегі ескі тігін машинасын жазып алуды ұсынды. Оның әжесі машинаны өзі жөндейтін екен. Тілшілер енді әр дыбысқа орын мен уақытты ғана емес, оны күнде естіген адамның естелігін де қоса сақтайды. Жинаққа жаңа жазбаларды бүкіл ауыл ұсына алады.",
+        "ru": "Корреспонденты школьного радио решили собрать звуки, которые постепенно исчезают из жизни села. Они записали скрип старой мельницы, удары кузнечного молота и гудок утреннего поезда. В первой передаче между записями не было никаких пояснений. Слушатели сразу узнали поезд, а скрип мельницы приняли за скрип ворот на ветру. Тогда перед каждой записью ребята стали давать короткий рассказ человека, который работал в этом месте. Мельник объяснил, как по звуку определял скорость вращения жернова. После передачи один ученик предложил записать старую швейную машину в доме деда. Его бабушка сама её чинила. Теперь вместе с местом и временем записи корреспонденты сохраняют воспоминания человека, который каждый день слышал этот звук. Предлагать новые записи может всё село.",
+        "en": "The school radio team decided to collect sounds that were gradually disappearing from village life. They recorded the creak of an old mill, the blows of a blacksmith’s hammer and the whistle of the morning train. Their first programme played the recordings without any commentary. Listeners recognised the train immediately but mistook the mill for a gate swinging in the wind. Next time the team introduced each sound with a story from someone who worked there. The miller explained how he judged the speed of the millstone by ear. One student then suggested recording an old sewing machine that his grandmother repaired herself. The archive now keeps personal memories alongside the time and place of each recording. Anyone in the village can suggest new sounds."
+      }
+    }
+  }
+]

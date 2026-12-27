@@ -118,5 +118,185 @@
       "ru": "Подсказка в тексте: Для участия в ней нужно записаться до пятницы.",
       "en": "Evidence: Participants must register for it before Friday."
     }
+  },
+  {
+    "id": "reading-topic-2-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-2",
+    "lessonTitle": {
+      "kk": "Нақты ақпаратты табу",
+      "ru": "Поиск фактов",
+      "en": "Finding facts"
+    },
+    "tags": [
+      "Нақты ақпаратты табу",
+      "Поиск фактов",
+      "Finding facts"
+    ],
+    "prompt": {
+      "kk": "Кітапты қай күні әкеледі?",
+      "ru": "В какой день привозят книги?",
+      "en": "When are books delivered?"
+    },
+    "options": [
+      {
+        "kk": "Сәрсенбі",
+        "ru": "В среду",
+        "en": "Wednesday"
+      },
+      {
+        "kk": "Дүйсенбі",
+        "ru": "В понедельник",
+        "en": "Monday"
+      },
+      {
+        "kk": "Жұма",
+        "ru": "В пятницу",
+        "en": "Friday"
+      },
+      {
+        "kk": "Жексенбі",
+        "ru": "В воскресенье",
+        "en": "Sunday"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Автобус әр жұмада келеді.",
+      "ru": "Автобус приезжает каждую пятницу.",
+      "en": "The bus visits every Friday."
+    },
+    "context": {
+      "title": {
+        "kk": "Көшпелі кітапхана",
+        "ru": "Библиотека на колёсах",
+        "en": "A mobile library"
+      },
+      "body": {
+        "kk": "Ауылда кітапхана жоқ еді. Енді әр жұмада ауданнан кітап тиелген автобус келеді. Тұрғындар келесі аптаға қажет кітаптарын алдын ала сұрата алады.",
+        "ru": "В селе не было библиотеки. Теперь каждую пятницу из района приезжает автобус с книгами. Жители могут заранее заказать книги на следующую неделю.",
+        "en": "The village had no library. Now a bus brings books from the district every Friday. Residents can request titles for the following week."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-2-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-2",
+    "lessonTitle": {
+      "kk": "Нақты ақпаратты табу",
+      "ru": "Поиск фактов",
+      "en": "Finding facts"
+    },
+    "tags": [
+      "Нақты ақпаратты табу",
+      "Поиск фактов",
+      "Finding facts"
+    ],
+    "prompt": {
+      "kk": "Көрмеге қанша фотосурет қойылды?",
+      "ru": "Сколько фотографий выставили?",
+      "en": "How many photos were displayed?"
+    },
+    "options": [
+      {
+        "kk": "30",
+        "ru": "30",
+        "en": "30"
+      },
+      {
+        "kk": "40",
+        "ru": "40",
+        "en": "40"
+      },
+      {
+        "kk": "13",
+        "ru": "13",
+        "en": "13"
+      },
+      {
+        "kk": "20",
+        "ru": "20",
+        "en": "20"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Бірінші сөйлемде отыз сурет аталған.",
+      "ru": "В первом предложении названы тридцать фотографий.",
+      "en": "The first sentence specifies thirty photos."
+    },
+    "context": {
+      "title": {
+        "kk": "Көрме",
+        "ru": "Выставка",
+        "en": "Exhibition"
+      },
+      "body": {
+        "kk": "Мұражайда отыз фотосурет қойылды. Алдымен келушілер ескі қаланың суреттерін көрді, кейін сол көшелердің бүгінгі көріністерімен танысты. «Маған кешкі көріністер ерекше ұнады», — деді Әлия.",
+        "ru": "В музее выставили тридцать фотографий. Сначала посетители увидели старый город, затем современные виды тех же улиц. «Мне особенно понравились вечерние виды», — сказала Алия.",
+        "en": "The museum displayed thirty photographs. Visitors first saw the old city, then modern views of the same streets. “I especially liked the evening views,” said Aliya."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-2-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-2",
+    "lessonTitle": {
+      "kk": "Нақты ақпаратты табу",
+      "ru": "Поиск фактов",
+      "en": "Finding facts"
+    },
+    "tags": [
+      "Нақты ақпаратты табу",
+      "Поиск фактов",
+      "Finding facts"
+    ],
+    "prompt": {
+      "kk": "Айбек көлге қашан келді?",
+      "ru": "Когда Айбек пришёл к озеру?",
+      "en": "When did Aibek reach the lake?"
+    },
+    "options": [
+      {
+        "kk": "07:00",
+        "ru": "07:00",
+        "en": "07:00"
+      },
+      {
+        "kk": "17:00",
+        "ru": "17:00",
+        "en": "17:00"
+      },
+      {
+        "kk": "06:00",
+        "ru": "06:00",
+        "en": "06:00"
+      },
+      {
+        "kk": "19:00",
+        "ru": "19:00",
+        "en": "19:00"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Таңғы жеті — 07:00.",
+      "ru": "Семь утра — 07:00.",
+      "en": "Seven in the morning is 07:00."
+    },
+    "context": {
+      "title": {
+        "kk": "Құстарды бақылау",
+        "ru": "Наблюдение за птицами",
+        "en": "Watching birds"
+      },
+      "body": {
+        "kk": "Айбек таңғы жетіде көлге келді. Ол құстарды дүрбімен бақылап, содан кейін дәптеріне белгілерін жазды. Үйінде анықтамалықты ашып, жазбаларымен салыстырды.",
+        "ru": "Айбек пришёл к озеру в семь утра. Он наблюдал за птицами в бинокль, затем записал их признаки в блокнот. Дома он открыл справочник и сравнил его со своими записями.",
+        "en": "Aibek reached the lake at seven in the morning. He watched birds through binoculars, then wrote down their features. At home he compared his notes with a field guide."
+      }
+    }
   }
 ]

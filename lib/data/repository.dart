@@ -4,11 +4,23 @@ import 'models.dart';
 
 class LessonRef {
   LessonRef(this.subject, this.lessonNumber, Map<String, dynamic> data)
-    : inline = data['questions'],
+    : levels = data['levels'] ?? '',
+      domains = data['domains'] ?? '',
+      passages = List<int>.from(data['passages'] ?? const []),
+      contextIds = data['questions'] == null
+          ? Set<String>.from(data['contextIds'] ?? const [])
+          : {
+              for (final q in data['questions'])
+                if (q['context'] != null) q['id'] as String,
+            },
+      inline = data['questions'],
       media = data["media"] ?? <String, dynamic>{},
       id = data['id'],
       title = LocalizedText.fromJson(data['title']),
       ids = List<String>.from(data['ids']);
+  final String levels, domains;
+  final List<int> passages;
+  final Set<String> contextIds;
   final List? inline;
   final Map<String, dynamic> media;
   final String subject, id;
@@ -55,12 +67,14 @@ class CourseSection {
 }
 
 class ContentBundle {
-  ContentBundle(this.subjects, this.sections);
+  ContentBundle(this.subjects, this.sections, this.historyCases);
+  final List<LessonRef> historyCases;
+  late final questionSources = [...lessons, ...historyCases];
   final List<SubjectMeta> subjects;
   final List<CourseSection> sections;
   late final lessons = sections.expand((s) => s.lessons).toList();
   late final byQuestion = {
-    for (final l in lessons)
+    for (final l in questionSources)
       for (final id in l.ids) id: l,
   };
   List<CourseSection> forSubject(String subject) =>
@@ -87,10 +101,110 @@ class ContentBundle {
     ].take(count).toList();
   }
 
+  // Keep each five-question passage intact, preferring unattempted sets.
+  List<String> _historyMock(Set<String> seen) {
+    final standalone = [
+      for (final l in lessons.where((l) => l.subject == 'history'))
+        for (final id in l.ids)
+          if (!l.contextIds.contains(id)) id,
+    ];
+    final groups = [...historyCases]..shuffle();
+    int used(LessonRef group) => group.ids.where(seen.contains).length;
+    groups.sort((a, b) => used(a).compareTo(used(b)));
+    final direct = sample(standalone, 10, seen);
+    // A published course can hide the original lessons.
+    if (direct.length < 10) {
+      direct.addAll(
+        sample(
+          subjectIds('history').where((id) => !direct.contains(id)),
+          10 - direct.length,
+          seen,
+        ),
+      );
+    }
+    return [...direct, for (final group in groups.take(2)) ...group.ids];
+  }
+
+  // Select from the entire subject so a mock is not tied to the active lesson.
+  // Prefer new items, then missing domains and skills from different lessons.
+  List<String> _mathMock(Set<String> seen) {
+    final pool = <({String id, String level, String domain, String lesson})>[
+      for (final l in lessons.where((l) => l.subject == 'math'))
+        if (l.ids.length == l.levels.length && l.ids.length == l.domains.length)
+          for (final (i, id) in l.ids.indexed)
+            (id: id, level: l.levels[i], domain: l.domains[i], lesson: l.id),
+    ]..shuffle();
+    final chosen = <String>{}, domains = <String>{}, skills = <String>{};
+    for (final level in 'AAAAABBBCC'.split('')) {
+      final options = pool.where(
+        (q) => q.level == level && !chosen.contains(q.id),
+      );
+      if (options.isEmpty) continue;
+      // Save scarce basic items for future variants when choosing the
+      // fifth basic task after each of the four domains has appeared.
+      final remaining = <String, int>{};
+      if (level == 'A' && domains.length == 4) {
+        for (final q in options.where((q) => !seen.contains(q.id))) {
+          remaining.update(q.domain, (n) => n + 1, ifAbsent: () => 1);
+        }
+      }
+      final next = options.reduce((a, b) {
+        if (seen.contains(a.id) != seen.contains(b.id)) {
+          return seen.contains(a.id) ? b : a;
+        }
+        if (domains.contains(a.domain) != domains.contains(b.domain)) {
+          return domains.contains(a.domain) ? b : a;
+        }
+        final left = remaining[a.domain] ?? 0, right = remaining[b.domain] ?? 0;
+        if (left != right) return left > right ? a : b;
+        return skills.contains(a.lesson) && !skills.contains(b.lesson) ? b : a;
+      });
+      chosen.add(next.id);
+      domains.add(next.domain);
+      skills.add(next.lesson);
+    }
+    if (chosen.length < 10) {
+      chosen.addAll(
+        sample(
+          subjectIds('math').where((id) => !chosen.contains(id)),
+          10 - chosen.length,
+          seen,
+        ),
+      );
+    }
+    return chosen.toList()..shuffle();
+  }
+
+  List<String> _readingMock(Set<String> seen) {
+    final blocks = <int, List<List<String>>>{2: [], 3: [], 5: []};
+    for (final l in lessons.where((l) => l.subject == 'reading')) {
+      var start = 0;
+      for (final count in l.passages) {
+        final end = start + count;
+        blocks[count]!.add(l.ids.sublist(start, end));
+        start = end;
+      }
+    }
+    final result = <String>[];
+    for (final choices in blocks.values) {
+      if (choices.isEmpty) return sample(subjectIds('reading'), 10, seen);
+      choices.shuffle();
+      int attempted(List<String> ids) => ids.where(seen.contains).length;
+      choices.sort((a, b) => attempted(a).compareTo(attempted(b)));
+      result.addAll(choices.first);
+    }
+    return result;
+  }
+
   List<String> mock(Set<String> seen, [Set<String>? selected]) => [
     for (final s in subjects)
       if (selected == null || selected.contains(s.id))
-        ...sample(subjectIds(s.id), s.entPoints, seen),
+        ...switch (s.id) {
+          'history' => _historyMock(seen),
+          'math' => _mathMock(seen),
+          'reading' => _readingMock(seen),
+          _ => sample(subjectIds(s.id), s.entPoints, seen),
+        },
   ];
 }
 
@@ -102,10 +216,30 @@ class ContentRepository {
     return parse(data);
   }
 
-  static ContentBundle parse(Map<String, dynamic> data) {
+  static Future<ContentBundle> parse(Map<String, dynamic> data) async {
+    final cases =
+        jsonDecode(
+              await rootBundle.loadString('assets/data/history_cases.json'),
+            )
+            as List;
     return ContentBundle(
       [for (final s in data['subjects']) SubjectMeta.fromJson(s)],
       [for (final section in data['sections']) CourseSection(section)],
+      [
+        for (final row in cases)
+          LessonRef('history', 0, {
+            'id': row['id'],
+            'title': row['title'],
+            'ids': [for (final q in row['questions']) q['id']],
+            'questions': [
+              for (final q in row['questions'])
+                <String, dynamic>{
+                  ...q as Map<String, dynamic>,
+                  'context': {'title': row['title'], 'body': row['passage']},
+                },
+            ],
+          }),
+      ],
     );
   }
 }

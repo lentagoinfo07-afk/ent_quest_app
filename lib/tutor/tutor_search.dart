@@ -31,7 +31,7 @@ Future<List<_Entry>> _loadEntries(
   String subject,
   String lang,
 ) async {
-  final lessons = controller.content!.lessons.where(
+  final lessons = controller.content!.questionSources.where(
     (l) => l.subject == subject,
   );
   final sections = await Future.wait(

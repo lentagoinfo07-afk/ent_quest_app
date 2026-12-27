@@ -118,5 +118,185 @@
       "ru": "Подсказка в тексте: «По-моему, самая впечатляющая работа — рассвет в горах», — сказал Арман.",
       "en": "Evidence: “I think the mountain sunrise is the most striking work,” said Arman."
     }
+  },
+  {
+    "id": "reading-topic-5-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-5",
+    "lessonTitle": {
+      "kk": "Дерек пен пікір",
+      "ru": "Факт и мнение",
+      "en": "Fact and opinion"
+    },
+    "tags": [
+      "Дерек пен пікір",
+      "Факт и мнение",
+      "Fact and opinion"
+    ],
+    "prompt": {
+      "kk": "Қай сөйлем жеке талғамды білдіреді?",
+      "ru": "Что выражает личное предпочтение?",
+      "en": "Which statement expresses a preference?"
+    },
+    "options": [
+      {
+        "kk": "Отыз сурет қойылды",
+        "ru": "Выставили тридцать снимков",
+        "en": "Thirty photos were displayed"
+      },
+      {
+        "kk": "Көрме мұражайда өтті",
+        "ru": "Выставка прошла в музее",
+        "en": "The museum held the show"
+      },
+      {
+        "kk": "Кешкі көріністер ұнады",
+        "ru": "Понравились вечерние виды",
+        "en": "The evening views appealed to her"
+      },
+      {
+        "kk": "Көшелер екі кезеңде көрсетілді",
+        "ru": "Улицы показаны в две эпохи",
+        "en": "Streets appeared in two periods"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Әлия өз әсерін айтты.",
+      "ru": "Алия поделилась личным впечатлением.",
+      "en": "Aliya shared her personal reaction."
+    },
+    "context": {
+      "title": {
+        "kk": "Көрме",
+        "ru": "Выставка",
+        "en": "Exhibition"
+      },
+      "body": {
+        "kk": "Мұражайда отыз фотосурет қойылды. Алдымен келушілер ескі қаланың суреттерін көрді, кейін сол көшелердің бүгінгі көріністерімен танысты. «Маған кешкі көріністер ерекше ұнады», — деді Әлия.",
+        "ru": "В музее выставили тридцать фотографий. Сначала посетители увидели старый город, затем современные виды тех же улиц. «Мне особенно понравились вечерние виды», — сказала Алия.",
+        "en": "The museum displayed thirty photographs. Visitors first saw the old city, then modern views of the same streets. “I especially liked the evening views,” said Aliya."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-5-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-5",
+    "lessonTitle": {
+      "kk": "Дерек пен пікір",
+      "ru": "Факт и мнение",
+      "en": "Fact and opinion"
+    },
+    "tags": [
+      "Дерек пен пікір",
+      "Факт и мнение",
+      "Fact and opinion"
+    ],
+    "prompt": {
+      "kk": "Қай тұжырымды келушілер журналынан тексеруге болады?",
+      "ru": "Что можно проверить по журналу посещений?",
+      "en": "What can a visitor log verify?"
+    },
+    "options": [
+      {
+        "kk": "Орындықтар ыңғайлы",
+        "ru": "Стулья удобны",
+        "en": "The chairs are comfortable"
+      },
+      {
+        "kk": "Бір айда 80 оқушы келді",
+        "ru": "За месяц пришли 80 учеников",
+        "en": "Eighty students visited in a month"
+      },
+      {
+        "kk": "Кітаптар қызықты",
+        "ru": "Книги интересны",
+        "en": "The books are exciting"
+      },
+      {
+        "kk": "Бөлме ең жайлы",
+        "ru": "Зал самый уютный",
+        "en": "The room is the cosiest"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Журнал келушілер санын көрсетеді.",
+      "ru": "Журнал фиксирует число посетителей.",
+      "en": "The log records visitor counts."
+    },
+    "context": {
+      "title": {
+        "kk": "Тыныш бөлме",
+        "ru": "Тихая комната",
+        "en": "A quiet room"
+      },
+      "body": {
+        "kk": "Мектепте үзіліс кезінде кітап оқуға тыныш орын табу қиын еді. Оқушылар бос кабинетті оқу бөлмесіне айналдырды. Бір айда оған 80 оқушы келді. Дана оны мектептегі ең жайлы орын деп санайды.",
+        "ru": "На переменах в школе было трудно найти тихое место для чтения. Ученики превратили свободный кабинет в читальный зал. За месяц туда пришли 80 учеников. Дана считает его самым уютным местом в школе.",
+        "en": "It was hard to find a quiet place to read during breaks. Students turned an empty classroom into a reading room. In one month 80 students visited. Dana considers it the cosiest place in school."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-5-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-5",
+    "lessonTitle": {
+      "kk": "Дерек пен пікір",
+      "ru": "Факт и мнение",
+      "en": "Fact and opinion"
+    },
+    "tags": [
+      "Дерек пен пікір",
+      "Факт и мнение",
+      "Fact and opinion"
+    ],
+    "prompt": {
+      "kk": "Қай сөз шешімге берілген бағаны білдіреді?",
+      "ru": "Какое слово выражает оценку решения?",
+      "en": "Which word evaluates the decision?"
+    },
+    "options": [
+      {
+        "kk": "Түсте",
+        "ru": "В полдень",
+        "en": "Noon"
+      },
+      {
+        "kk": "Он",
+        "ru": "Десять",
+        "en": "Ten"
+      },
+      {
+        "kk": "Екі",
+        "ru": "Две",
+        "en": "Two"
+      },
+      {
+        "kk": "Тамаша",
+        "ru": "Отличное",
+        "en": "Excellent"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Ермек шешімге өз көзқарасын білдірді.",
+      "ru": "Ермек высказал своё мнение.",
+      "en": "Yermek expressed his opinion."
+    },
+    "context": {
+      "title": {
+        "kk": "Велотұрақ",
+        "ru": "Велопарковка",
+        "en": "Bike parking"
+      },
+      "body": {
+        "kk": "Кітапхана алдына он велосипедке арналған тұрақ орнатылды. Екі апта бойы түске қарай бос орын қалмады. Сондықтан кітапхана тағы бір тұраққа тапсырыс берді. Ермек бұл шешімді тамаша деп бағалады.",
+        "ru": "У библиотеки установили стойку для десяти велосипедов. Две недели подряд к полудню свободных мест не оставалось. Поэтому библиотека заказала ещё одну стойку. Ермек назвал решение отличным.",
+        "en": "A rack for ten bicycles was installed outside the library. For two weeks it was full by noon every day. The library therefore ordered another rack. Yermek called the decision excellent."
+      }
+    }
   }
 ]

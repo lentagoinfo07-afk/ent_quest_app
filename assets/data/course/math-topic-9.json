@@ -94,5 +94,149 @@
       "ru": "2 × 9 ÷ 6 = 3",
       "en": "2 × 9 ÷ 6 = 3"
     }
+  },
+  {
+    "id": "math-topic-9-q3",
+    "subject": "math",
+    "lessonId": "math-topic-9",
+    "lessonTitle": {
+      "kk": "Кері пропорция",
+      "ru": "Обратная пропорция",
+      "en": "Inverse proportion"
+    },
+    "tags": [
+      "Кері пропорция",
+      "Обратная пропорция",
+      "Inverse proportion"
+    ],
+    "prompt": {
+      "kk": "Залды 8 адам 6 сағатта дайындайды. 3 сағатта бітіру үшін сол қарқынмен істейтін тағы неше адам керек?",
+      "ru": "8 человек подготовят зал за 6 часов. Сколько ещё человек с той же производительностью нужно, чтобы уложиться в 3 часа?",
+      "en": "Eight people prepare a hall in six hours. How many additional people at the same rate are needed to finish in three hours?"
+    },
+    "options": [
+      {
+        "kk": "16",
+        "ru": "16",
+        "en": "16"
+      },
+      {
+        "kk": "8",
+        "ru": "8",
+        "en": "8"
+      },
+      {
+        "kk": "4",
+        "ru": "4",
+        "en": "4"
+      },
+      {
+        "kk": "12",
+        "ru": "12",
+        "en": "12"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "8 × 6 ÷ 3 = 16. 16 − 8 = 8",
+      "ru": "8 × 6 ÷ 3 = 16. 16 − 8 = 8",
+      "en": "8 × 6 ÷ 3 = 16. 16 − 8 = 8"
+    }
+  },
+  {
+    "id": "math-topic-9-q4",
+    "subject": "math",
+    "lessonId": "math-topic-9",
+    "lessonTitle": {
+      "kk": "Кері пропорция",
+      "ru": "Обратная пропорция",
+      "en": "Inverse proportion"
+    },
+    "tags": [
+      "Кері пропорция",
+      "Обратная пропорция",
+      "Inverse proportion"
+    ],
+    "prompt": {
+      "kk": "60 км/сағ жылдамдықпен жолға 5 сағат кетеді. 75 км/сағ болса, неше сағат кетеді?",
+      "ru": "При скорости 60 км/ч путь занимает 5 часов. Сколько часов он займёт при 75 км/ч?",
+      "en": "A trip takes 5 hours at 60 km/h. How many hours at 75 km/h?"
+    },
+    "options": [
+      {
+        "kk": "4",
+        "ru": "4",
+        "en": "4"
+      },
+      {
+        "kk": "3",
+        "ru": "3",
+        "en": "3"
+      },
+      {
+        "kk": "4.5",
+        "ru": "4.5",
+        "en": "4.5"
+      },
+      {
+        "kk": "6",
+        "ru": "6",
+        "en": "6"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "60 × 5 ÷ 75 = 4",
+      "ru": "60 × 5 ÷ 75 = 4",
+      "en": "60 × 5 ÷ 75 = 4"
+    }
+  },
+  {
+    "id": "math-topic-9-q5",
+    "subject": "math",
+    "lessonId": "math-topic-9",
+    "lessonTitle": {
+      "kk": "Кері пропорция",
+      "ru": "Обратная пропорция",
+      "en": "Inverse proportion"
+    },
+    "tags": [
+      "Кері пропорция",
+      "Обратная пропорция",
+      "Inverse proportion"
+    ],
+    "prompt": {
+      "kk": "Азық 12 адамға 15 күнге жетеді. Күндік үлес бірдей болса, 20 адамға неше күнге жетеді?",
+      "ru": "Еды хватает 12 людям на 15 дней. На сколько дней её хватит 20 людям при той же норме?",
+      "en": "Food lasts 12 people 15 days. How many days for 20 people at the same daily ration?"
+    },
+    "options": [
+      {
+        "kk": "9",
+        "ru": "9",
+        "en": "9"
+      },
+      {
+        "kk": "25",
+        "ru": "25",
+        "en": "25"
+      },
+      {
+        "kk": "10",
+        "ru": "10",
+        "en": "10"
+      },
+      {
+        "kk": "12",
+        "ru": "12",
+        "en": "12"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "12 × 15 ÷ 20 = 9",
+      "ru": "12 × 15 ÷ 20 = 9",
+      "en": "12 × 15 ÷ 20 = 9"
+    }
   }
 ]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "reading-topic-13-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-13",
+    "lessonTitle": {
+      "kk": "Қардағы белгілер · Қайта оралған ыдыс",
+      "ru": "Знаки на снегу · Возвращённая посуда",
+      "en": "Marks in snow · Returning cups"
+    },
+    "tags": [
+      "Қардағы белгілер · Қайта оралған ыдыс",
+      "Знаки на снегу · Возвращённая посуда",
+      "Marks in snow · Returning cups"
+    ],
+    "prompt": {
+      "kk": "Алғашқы сурет қайда түсірілді?",
+      "ru": "Где сделан первый снимок?",
+      "en": "Where was the first picture taken?"
+    },
+    "options": [
+      {
+        "kk": "Өзен ортасында",
+        "ru": "Посреди реки",
+        "en": "Midstream"
+      },
+      {
+        "kk": "Мектепте",
+        "ru": "В школе",
+        "en": "At school"
+      },
+      {
+        "kk": "Үйдің алдында",
+        "ru": "Перед домом",
+        "en": "Outside home"
+      },
+      {
+        "kk": "Көпірдің басында",
+        "ru": "У начала моста",
+        "en": "At the bridge entrance"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Әли екі ізді көпірдің басында көрді.",
+      "ru": "Два следа были у начала моста.",
+      "en": "The prints were at the bridge entrance."
+    },
+    "context": {
+      "title": {
+        "kk": "Қардағы белгілер",
+        "ru": "Знаки на снегу",
+        "en": "Marks in snow"
+      },
+      "body": {
+        "kk": "Қар жауған түні саябақтағы шағын көпірдің бетіне әртүрлі із түсті. Таңертең Әли көпірдің басындағы екі кішкентай ізді суретке түсірді. Ол үйіне барып, суретін әпкесіне көрсетті. Әпкесі іздің көлемін суреттен анықтау қиын екенін айтты. Келесі күні Әли сызғыш алып келді. Жаңа із тапқан сайын сызғышты оның жанына қойып, екеуін бірге түсірді. Осылайша ол өз дәптеріне жинаған әр күнгі суреттерден іздердің ұзындығын салыстыра алатын болды.",
+        "ru": "После ночного снегопада на маленьком мосту в парке появились разные следы. Утром Али сфотографировал два небольших отпечатка у начала моста. Дома он показал снимок сестре. Она заметила, что по фотографии трудно определить размер следа. На следующий день Али принёс линейку. Находя новый след, он клал рядом линейку и снимал их вместе. Теперь по фотографиям разных дней можно было сравнивать длину отпечатков между собой.",
+        "en": "After a night of snow, tracks appeared on a small bridge in the park. In the morning Ali photographed two little prints at the entrance to the bridge. At home his sister pointed out how difficult it was to judge their size from the picture. The next day Ali brought a ruler. He placed it beside each new print and photographed them together. Now he could compare the lengths of prints recorded on different days."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-13-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-13",
+    "lessonTitle": {
+      "kk": "Қардағы белгілер · Қайта оралған ыдыс",
+      "ru": "Знаки на снегу · Возвращённая посуда",
+      "en": "Marks in snow · Returning cups"
+    },
+    "tags": [
+      "Қардағы белгілер · Қайта оралған ыдыс",
+      "Знаки на снегу · Возвращённая посуда",
+      "Marks in snow · Returning cups"
+    ],
+    "prompt": {
+      "kk": "Сызғышты қолдануға кімнің пікірі түрткі болды?",
+      "ru": "Чьё замечание побудило взять линейку?",
+      "en": "Whose remark prompted the ruler?"
+    },
+    "options": [
+      {
+        "kk": "Күзетшінің",
+        "ru": "Сторожа",
+        "en": "The guard’s"
+      },
+      {
+        "kk": "Мұғалімінің",
+        "ru": "Учителя",
+        "en": "His teacher’s"
+      },
+      {
+        "kk": "Әпкесінің",
+        "ru": "Сестры",
+        "en": "His sister’s"
+      },
+      {
+        "kk": "Досының",
+        "ru": "Друга",
+        "en": "A friend’s"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Әпкесі суретте өлшем белгісі жоқ екенін байқады.",
+      "ru": "Сестра указала на трудность оценки размера.",
+      "en": "His sister pointed out the scale problem."
+    },
+    "context": {
+      "title": {
+        "kk": "Қардағы белгілер",
+        "ru": "Знаки на снегу",
+        "en": "Marks in snow"
+      },
+      "body": {
+        "kk": "Қар жауған түні саябақтағы шағын көпірдің бетіне әртүрлі із түсті. Таңертең Әли көпірдің басындағы екі кішкентай ізді суретке түсірді. Ол үйіне барып, суретін әпкесіне көрсетті. Әпкесі іздің көлемін суреттен анықтау қиын екенін айтты. Келесі күні Әли сызғыш алып келді. Жаңа із тапқан сайын сызғышты оның жанына қойып, екеуін бірге түсірді. Осылайша ол өз дәптеріне жинаған әр күнгі суреттерден іздердің ұзындығын салыстыра алатын болды.",
+        "ru": "После ночного снегопада на маленьком мосту в парке появились разные следы. Утром Али сфотографировал два небольших отпечатка у начала моста. Дома он показал снимок сестре. Она заметила, что по фотографии трудно определить размер следа. На следующий день Али принёс линейку. Находя новый след, он клал рядом линейку и снимал их вместе. Теперь по фотографиям разных дней можно было сравнивать длину отпечатков между собой.",
+        "en": "After a night of snow, tracks appeared on a small bridge in the park. In the morning Ali photographed two little prints at the entrance to the bridge. At home his sister pointed out how difficult it was to judge their size from the picture. The next day Ali brought a ruler. He placed it beside each new print and photographed them together. Now he could compare the lengths of prints recorded on different days."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-13-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-13",
+    "lessonTitle": {
+      "kk": "Қардағы белгілер · Қайта оралған ыдыс",
+      "ru": "Знаки на снегу · Возвращённая посуда",
+      "en": "Marks in snow · Returning cups"
+    },
+    "tags": [
+      "Қардағы белгілер · Қайта оралған ыдыс",
+      "Знаки на снегу · Возвращённая посуда",
+      "Marks in snow · Returning cups"
+    ],
+    "prompt": {
+      "kk": "Кепіл сомасы неше теңге?",
+      "ru": "Какова сумма залога в тенге?",
+      "en": "What is the deposit in tenge?"
+    },
+    "options": [
+      {
+        "kk": "500",
+        "ru": "500",
+        "en": "500"
+      },
+      {
+        "kk": "1000",
+        "ru": "1000",
+        "en": "1000"
+      },
+      {
+        "kk": "700",
+        "ru": "700",
+        "en": "700"
+      },
+      {
+        "kk": "200",
+        "ru": "200",
+        "en": "200"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Мәтінде бес жүз теңге деп көрсетілген.",
+      "ru": "В начале названы пятьсот тенге.",
+      "en": "The first paragraph specifies five hundred tenge."
+    },
+    "context": {
+      "title": {
+        "kk": "Қайта оралған ыдыс",
+        "ru": "Возвращённая посуда",
+        "en": "Returning cups"
+      },
+      "body": {
+        "kk": "Қаладағы шағын дәмхана көп рет қолданылатын стақандарды қарызға беру тәртібін енгізді. Сатып алушы сусынның ақысынан бөлек бес жүз теңге кепіл қалдырады. Стақанды қайтарған күні ақшасын толық алады. Алғашқы айда келушілер ыдысты тек сол дәмханаға қайтара алатын. Жұмысқа бара жатқанда сусын алған адамдар кешке басқа көшеден қайтатындықтан, стақанды бірнеше күн бойы сөмкесінде алып жүретін. Кейбірі үйінде қалдырып кететін.\n\nЕкінші айда жақын маңдағы екі кітап дүкені таза стақандарды қабылдауға келісті. Дүкенге кітап сатып алмай да кіруге болады. Қайтарылған ыдысты дәмхана қызметкері күн сайын кешке жинап әкетеді. Жоба басталғанда стақандардың көбі бір аптада қайтатын еді. Енді келушілердің басым бөлігі оларды екі күн ішінде өткізеді. Кепіл сомасы өзгерген жоқ.",
+        "ru": "Небольшое городское кафе ввело прокат многоразовых стаканов. Помимо стоимости напитка покупатель оставляет залог в пятьсот тенге. Когда он сдаёт стакан, деньги возвращают полностью. В первый месяц посуду принимали только в самом кафе. Люди покупали напиток по пути на работу, а вечером шли домой по другой улице. Поэтому стакан несколько дней лежал в сумке или оставался дома.\n\nНа второй месяц два книжных магазина по соседству согласились принимать чистые стаканы. Заходить в магазин можно и без покупки книги. Каждый вечер сотрудник кафе забирает возвращённую посуду. В начале проекта большинство стаканов возвращалось за неделю. Теперь основная часть посетителей сдаёт их в течение двух дней. Сумма залога осталась прежней.",
+        "en": "A small city café started lending reusable cups. Customers leave a deposit of five hundred tenge in addition to the cost of the drink. They get it all back when they return the cup. During the first month cups could only be returned to the café. People often bought drinks on their way to work but walked home along another street. Cups stayed in their bags for days or were left at home.\n\nIn the second month two nearby bookshops agreed to accept clean cups without requiring a book purchase. A café employee collects them every evening. Most cups initially came back within a week. Now most customers return them within two days. The deposit has not changed."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-13-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-13",
+    "lessonTitle": {
+      "kk": "Қардағы белгілер · Қайта оралған ыдыс",
+      "ru": "Знаки на снегу · Возвращённая посуда",
+      "en": "Marks in snow · Returning cups"
+    },
+    "tags": [
+      "Қардағы белгілер · Қайта оралған ыдыс",
+      "Знаки на снегу · Возвращённая посуда",
+      "Marks in snow · Returning cups"
+    ],
+    "prompt": {
+      "kk": "Дүкендерден стақандарды кім алып кетеді?",
+      "ru": "Кто забирает стаканы из магазинов?",
+      "en": "Who collects cups from the shops?"
+    },
+    "options": [
+      {
+        "kk": "Келуші",
+        "ru": "Посетитель",
+        "en": "Customer"
+      },
+      {
+        "kk": "Кітап сатушы",
+        "ru": "Продавец книг",
+        "en": "Bookseller"
+      },
+      {
+        "kk": "Кітапханашы",
+        "ru": "Библиотекарь",
+        "en": "Librarian"
+      },
+      {
+        "kk": "Дәмхана қызметкері",
+        "ru": "Сотрудник кафе",
+        "en": "A café employee"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Дәмхана қызметкері кешке келеді.",
+      "ru": "За посудой вечером приходит сотрудник кафе.",
+      "en": "The café employee visits each evening."
+    },
+    "context": {
+      "title": {
+        "kk": "Қайта оралған ыдыс",
+        "ru": "Возвращённая посуда",
+        "en": "Returning cups"
+      },
+      "body": {
+        "kk": "Қаладағы шағын дәмхана көп рет қолданылатын стақандарды қарызға беру тәртібін енгізді. Сатып алушы сусынның ақысынан бөлек бес жүз теңге кепіл қалдырады. Стақанды қайтарған күні ақшасын толық алады. Алғашқы айда келушілер ыдысты тек сол дәмханаға қайтара алатын. Жұмысқа бара жатқанда сусын алған адамдар кешке басқа көшеден қайтатындықтан, стақанды бірнеше күн бойы сөмкесінде алып жүретін. Кейбірі үйінде қалдырып кететін.\n\nЕкінші айда жақын маңдағы екі кітап дүкені таза стақандарды қабылдауға келісті. Дүкенге кітап сатып алмай да кіруге болады. Қайтарылған ыдысты дәмхана қызметкері күн сайын кешке жинап әкетеді. Жоба басталғанда стақандардың көбі бір аптада қайтатын еді. Енді келушілердің басым бөлігі оларды екі күн ішінде өткізеді. Кепіл сомасы өзгерген жоқ.",
+        "ru": "Небольшое городское кафе ввело прокат многоразовых стаканов. Помимо стоимости напитка покупатель оставляет залог в пятьсот тенге. Когда он сдаёт стакан, деньги возвращают полностью. В первый месяц посуду принимали только в самом кафе. Люди покупали напиток по пути на работу, а вечером шли домой по другой улице. Поэтому стакан несколько дней лежал в сумке или оставался дома.\n\nНа второй месяц два книжных магазина по соседству согласились принимать чистые стаканы. Заходить в магазин можно и без покупки книги. Каждый вечер сотрудник кафе забирает возвращённую посуду. В начале проекта большинство стаканов возвращалось за неделю. Теперь основная часть посетителей сдаёт их в течение двух дней. Сумма залога осталась прежней.",
+        "en": "A small city café started lending reusable cups. Customers leave a deposit of five hundred tenge in addition to the cost of the drink. They get it all back when they return the cup. During the first month cups could only be returned to the café. People often bought drinks on their way to work but walked home along another street. Cups stayed in their bags for days or were left at home.\n\nIn the second month two nearby bookshops agreed to accept clean cups without requiring a book purchase. A café employee collects them every evening. Most cups initially came back within a week. Now most customers return them within two days. The deposit has not changed."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-13-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-13",
+    "lessonTitle": {
+      "kk": "Қардағы белгілер · Қайта оралған ыдыс",
+      "ru": "Знаки на снегу · Возвращённая посуда",
+      "en": "Marks in snow · Returning cups"
+    },
+    "tags": [
+      "Қардағы белгілер · Қайта оралған ыдыс",
+      "Знаки на снегу · Возвращённая посуда",
+      "Marks in snow · Returning cups"
+    ],
+    "prompt": {
+      "kk": "Ыдыстың жылдам қайтуын қай өзгеріс жақсы түсіндіреді?",
+      "ru": "Что лучше всего объясняет ускорение возврата?",
+      "en": "What best explains faster returns?"
+    },
+    "options": [
+      {
+        "kk": "Кепіл ұлғайды",
+        "ru": "Залог вырос",
+        "en": "Higher deposit"
+      },
+      {
+        "kk": "Кітап алу міндеттелді",
+        "ru": "Покупка стала обязательной",
+        "en": "Required purchase"
+      },
+      {
+        "kk": "Қабылдау орындары көбейді",
+        "ru": "Стало больше пунктов приёма",
+        "en": "More return locations"
+      },
+      {
+        "kk": "Сусын тегін болды",
+        "ru": "Напиток стал бесплатным",
+        "en": "Free drinks"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Кепіл өзгермеді, ал жаңа орындар жолды ыңғайлы етті.",
+      "ru": "Залог прежний, а новые пункты упростили маршрут.",
+      "en": "The deposit stayed fixed while new drop points eased access."
+    },
+    "context": {
+      "title": {
+        "kk": "Қайта оралған ыдыс",
+        "ru": "Возвращённая посуда",
+        "en": "Returning cups"
+      },
+      "body": {
+        "kk": "Қаладағы шағын дәмхана көп рет қолданылатын стақандарды қарызға беру тәртібін енгізді. Сатып алушы сусынның ақысынан бөлек бес жүз теңге кепіл қалдырады. Стақанды қайтарған күні ақшасын толық алады. Алғашқы айда келушілер ыдысты тек сол дәмханаға қайтара алатын. Жұмысқа бара жатқанда сусын алған адамдар кешке басқа көшеден қайтатындықтан, стақанды бірнеше күн бойы сөмкесінде алып жүретін. Кейбірі үйінде қалдырып кететін.\n\nЕкінші айда жақын маңдағы екі кітап дүкені таза стақандарды қабылдауға келісті. Дүкенге кітап сатып алмай да кіруге болады. Қайтарылған ыдысты дәмхана қызметкері күн сайын кешке жинап әкетеді. Жоба басталғанда стақандардың көбі бір аптада қайтатын еді. Енді келушілердің басым бөлігі оларды екі күн ішінде өткізеді. Кепіл сомасы өзгерген жоқ.",
+        "ru": "Небольшое городское кафе ввело прокат многоразовых стаканов. Помимо стоимости напитка покупатель оставляет залог в пятьсот тенге. Когда он сдаёт стакан, деньги возвращают полностью. В первый месяц посуду принимали только в самом кафе. Люди покупали напиток по пути на работу, а вечером шли домой по другой улице. Поэтому стакан несколько дней лежал в сумке или оставался дома.\n\nНа второй месяц два книжных магазина по соседству согласились принимать чистые стаканы. Заходить в магазин можно и без покупки книги. Каждый вечер сотрудник кафе забирает возвращённую посуду. В начале проекта большинство стаканов возвращалось за неделю. Теперь основная часть посетителей сдаёт их в течение двух дней. Сумма залога осталась прежней.",
+        "en": "A small city café started lending reusable cups. Customers leave a deposit of five hundred tenge in addition to the cost of the drink. They get it all back when they return the cup. During the first month cups could only be returned to the café. People often bought drinks on their way to work but walked home along another street. Cups stayed in their bags for days or were left at home.\n\nIn the second month two nearby bookshops agreed to accept clean cups without requiring a book purchase. A café employee collects them every evening. Most cups initially came back within a week. Now most customers return them within two days. The deposit has not changed."
+      }
+    }
+  }
+]

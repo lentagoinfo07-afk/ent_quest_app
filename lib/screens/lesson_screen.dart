@@ -217,6 +217,9 @@ class _LessonScreenState extends State<LessonScreen> {
 
     final q = _questions[_qIndex];
     return LessonRunner(
+      continuesPassage:
+          _qIndex > 0 &&
+          _questions[_qIndex - 1].context?.body.kk == q.context?.body.kk,
       key: ValueKey(q.id),
       controller: c,
       question: q,

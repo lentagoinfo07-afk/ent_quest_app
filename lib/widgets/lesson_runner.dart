@@ -15,6 +15,7 @@ class LessonRunner extends StatefulWidget {
     super.key,
     required this.controller,
     required this.question,
+    this.continuesPassage = false,
     required this.index,
     required this.total,
     required this.selected,
@@ -26,6 +27,7 @@ class LessonRunner extends StatefulWidget {
   });
   final QadamController controller;
   final QuestionItem question;
+  final bool continuesPassage;
   final int index, total;
   final int? selected;
   final bool checked;
@@ -134,7 +136,14 @@ class _LessonRunnerState extends State<LessonRunner> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        if (q.context != null) ...[
+                        if (q.context != null && q.subject == 'reading')
+                          ReadingPassage(
+                            key: ValueKey('passage-${q.id}'),
+                            title: q.context!.title.of(lang),
+                            body: q.context!.body.of(lang),
+                            open: !widget.continuesPassage,
+                          )
+                        else if (q.context != null) ...[
                           const SizedBox(height: 8),
                           Container(
                             padding: const EdgeInsets.all(14),

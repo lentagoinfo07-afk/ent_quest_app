@@ -911,12 +911,8 @@ class _ExamScreenState extends State<_ExamBody> {
             backgroundColor: qc.surface,
             lipColor: qc.borderStrong,
             borderColor: qc.border,
-            onPressed: _index > 0
-                ? () => setState(() => _index -= 1)
-                : null,
-            child: Text(
-              AppCopy.tr(lang, kk: 'Артқа', ru: 'Назад', en: 'Prev'),
-            ),
+            onPressed: _index > 0 ? () => setState(() => _index -= 1) : null,
+            child: Text(AppCopy.tr(lang, kk: 'Артқа', ru: 'Назад', en: 'Prev')),
           ),
         ),
         const SizedBox(width: 10),
@@ -926,7 +922,9 @@ class _ExamScreenState extends State<_ExamBody> {
             padding: controlPadding,
             backgroundColor: qc.accent,
             lipColor: qc.accentLip,
-            onPressed: last ? _confirmSubmit : () => setState(() => _index += 1),
+            onPressed: last
+                ? _confirmSubmit
+                : () => setState(() => _index += 1),
             child: Text(
               last
                   ? tr('Аяқтау', 'Завершить', 'Finish')
@@ -1039,7 +1037,17 @@ class _ExamScreenState extends State<_ExamBody> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                if (q.context != null) ...[
+                if (q.context != null && q.subject == 'reading')
+                  ReadingPassage(
+                    key: ValueKey('passage-${q.id}'),
+                    title: q.context!.title.of(lang),
+                    body: q.context!.body.of(lang),
+                    open:
+                        _index == 0 ||
+                        questions[_index - 1].context?.body.of(lang) !=
+                            q.context!.body.of(lang),
+                  )
+                else if (q.context != null) ...[
                   const SizedBox(height: 10),
                   Container(
                     padding: const EdgeInsets.all(13),
@@ -1048,9 +1056,29 @@ class _ExamScreenState extends State<_ExamBody> {
                       borderRadius: BorderRadius.circular(14),
                       border: Border.all(color: qc.border),
                     ),
-                    child: Text(
-                      q.context!.body.of(lang),
-                      style: const TextStyle(fontSize: 14, height: 1.5),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        if (q.subject == 'history') ...[
+                          Text(
+                            tr(
+                                  'Оқу үлгісі · ',
+                                  'Учебная модель · ',
+                                  'Study model · ',
+                                ) +
+                                q.context!.title.of(lang),
+                            style: TextStyle(
+                              fontWeight: FontWeight.w700,
+                              color: qc.ink,
+                            ),
+                          ),
+                          const SizedBox(height: 8),
+                        ],
+                        Text(
+                          q.context!.body.of(lang),
+                          style: const TextStyle(fontSize: 14, height: 1.5),
+                        ),
+                      ],
                     ),
                   ),
                 ],
@@ -1286,9 +1314,9 @@ class _MockBanner extends StatelessWidget {
           const SizedBox(height: 8),
           Text(
             tr(
-              '1–3 пәнді таңдаңыз. Барыс AI тесттен кейін ашылады.',
-              'Выберите от 1 до 3 предметов. Барыс AI доступен после теста.',
-              'Choose 1–3 subjects. Barys AI is available after the test.',
+              '1–3 пәнді таңдаңыз. Барыс AI тесттен кейін ашылады.\nQadam жаттығуы. ҰТО-ның ресми тесті емес.',
+              'Выберите от 1 до 3 предметов. Барыс AI доступен после теста.\nТренировка Qadam. Неофициальный тест.',
+              'Choose 1–3 subjects. Barys AI is available after the test.\nIndependent Qadam practice, not an official exam.',
             ),
             style: const TextStyle(color: Colors.white70),
           ),

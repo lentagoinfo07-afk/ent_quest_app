@@ -16,7 +16,7 @@ Future<Map<String, dynamic>> loadHistoryBook(
   bool kk,
   bool Function() active,
 ) async {
-  final data = await historyBook(controller.content?.lessons ?? [], kk);
+  final data = await historyBook(controller.content!, kk);
   final counts = <String, int>{};
   for (final topic in data['items'] as List) {
     topic['lessonNumber'] = counts.update(
@@ -95,6 +95,8 @@ void openHistoryTopic(
         (kk ? 'Негізгі ақпарат' : 'Основной материал', description),
       if (description != topic['answer'])
         (topic['question'] as String, topic['answer'] as String),
+      if (topic['caseBody'] != null)
+        (topic['caseTitle'] as String, topic['caseBody'] as String),
     ],
     quiz: flat ? FlatControls(child: test) : test,
     afterNotes: Column(

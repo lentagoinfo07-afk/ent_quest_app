@@ -292,5 +292,365 @@
       "ru": "Истоки государственности и Алаш",
       "en": "Early Statehood & Alash"
     }
+  },
+  {
+    "id": "his-21",
+    "subject": "history",
+    "lessonId": "history-lesson-1",
+    "lessonTitle": {
+      "kk": "Мемлекеттілік бастауы мен Алаш",
+      "ru": "Истоки государственности и Алаш",
+      "en": "Early Statehood & Alash"
+    },
+    "tags": [
+      "Мемлекеттілік бастауы мен Алаш",
+      "Истоки государственности и Алаш",
+      "Early Statehood & Alash"
+    ],
+    "prompt": {
+      "kk": "Түркістанның кесене салынған кездегі атауы қандай?",
+      "ru": "Как назывался Туркестан во время строительства мавзолея?",
+      "en": "What was Turkestan called when the mausoleum was built?"
+    },
+    "options": [
+      {
+        "kk": "Отырар",
+        "ru": "Отрар",
+        "en": "Otrar"
+      },
+      {
+        "kk": "Сығанақ",
+        "ru": "Сыгнак",
+        "en": "Sygnak"
+      },
+      {
+        "kk": "Ясы",
+        "ru": "Ясы",
+        "en": "Yasi"
+      },
+      {
+        "kk": "Тараз",
+        "ru": "Тараз",
+        "en": "Taraz"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Қожа Ахмет Ясауи кесенесі Ясы қаласында (қазіргі Түркістан) Әмір Темірдің бұйрығымен XIV ғасырдың соңында салына бастады. 2003 жылы нысан ЮНЕСКО-ның Бүкіләлемдік мұралар тізіміне енді.",
+      "ru": "Мавзолей Ходжи Ахмеда Ясави был заложен по приказу Амира Тимура в городе Ясы (современный Туркестан) в конце XIV века. В 2003 году памятник включён в список Всемирного наследия ЮНЕСКО.",
+      "en": "Amir Timur ordered the mausoleum built in the city of Yasy (modern-day Turkistan) in the late 14th century. In 2003 it became a UNESCO World Heritage Site."
+    }
+  },
+  {
+    "id": "his-22",
+    "subject": "history",
+    "lessonId": "history-lesson-1",
+    "lessonTitle": {
+      "kk": "Мемлекеттілік бастауы мен Алаш",
+      "ru": "Истоки государственности и Алаш",
+      "en": "Early Statehood & Alash"
+    },
+    "tags": [
+      "Мемлекеттілік бастауы мен Алаш",
+      "Истоки государственности и Алаш",
+      "Early Statehood & Alash"
+    ],
+    "prompt": {
+      "kk": "Ясауи кесенесі ЮНЕСКО тізіміне қай жылы енді?",
+      "ru": "Когда мавзолей Ясави вошёл в список ЮНЕСКО?",
+      "en": "When was the Yasawi mausoleum listed by UNESCO?"
+    },
+    "options": [
+      {
+        "kk": "1997",
+        "ru": "1997",
+        "en": "1997"
+      },
+      {
+        "kk": "2010",
+        "ru": "2010",
+        "en": "2010"
+      },
+      {
+        "kk": "2003",
+        "ru": "2003",
+        "en": "2003"
+      },
+      {
+        "kk": "1991",
+        "ru": "1991",
+        "en": "1991"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Қожа Ахмет Ясауи кесенесі Ясы қаласында (қазіргі Түркістан) Әмір Темірдің бұйрығымен XIV ғасырдың соңында салына бастады. 2003 жылы нысан ЮНЕСКО-ның Бүкіләлемдік мұралар тізіміне енді.",
+      "ru": "Мавзолей Ходжи Ахмеда Ясави был заложен по приказу Амира Тимура в городе Ясы (современный Туркестан) в конце XIV века. В 2003 году памятник включён в список Всемирного наследия ЮНЕСКО.",
+      "en": "Amir Timur ordered the mausoleum built in the city of Yasy (modern-day Turkistan) in the late 14th century. In 2003 it became a UNESCO World Heritage Site."
+    }
+  },
+  {
+    "id": "his-23",
+    "subject": "history",
+    "lessonId": "history-lesson-1",
+    "lessonTitle": {
+      "kk": "Мемлекеттілік бастауы мен Алаш",
+      "ru": "Истоки государственности и Алаш",
+      "en": "Early Statehood & Alash"
+    },
+    "tags": [
+      "Мемлекеттілік бастауы мен Алаш",
+      "Истоки государственности и Алаш",
+      "Early Statehood & Alash"
+    ],
+    "prompt": {
+      "kk": "Керей мен Жәнібек қай өңірге көшті?",
+      "ru": "В какой регион переселились Керей и Жанибек?",
+      "en": "Where did Kerey and Zhanibek migrate?"
+    },
+    "options": [
+      {
+        "kk": "Сарыарқа",
+        "ru": "Сарыарка",
+        "en": "Saryarka"
+      },
+      {
+        "kk": "Торғай",
+        "ru": "Тургай",
+        "en": "Turgai"
+      },
+      {
+        "kk": "Маңғыстау",
+        "ru": "Мангистау",
+        "en": "Mangystau"
+      },
+      {
+        "kk": "Жетісу",
+        "ru": "Жетысу",
+        "en": "Zhetysu"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "XV ғасырдың ортасында Керей мен Жәнібек сұлтандар Әбілқайыр хандығынан бөлініп, Жетісу өңіріне қоныс аударды. Мұхаммед Хайдар Дулатидің «Тарих-и Рашиди» еңбегіне сәйкес, Қазақ хандығы 1465–1466 жылдары құрылды.",
+      "ru": "В середине XV века султаны Керей и Жанибек откочевали от ханства Абулхаира в Жетысу (Семиречье). Согласно труду Мухаммада Хайдара Дулати «Тарих-и Рашиди», Казахское ханство возникло в 1465–1466 годах. Остальные даты относятся к другим правителям: 1428 — государство Абулхаира, 1511 — приход Касым хана, 1680 — правление Тауке хана.",
+      "en": "In the mid-15th century, sultans Kerey and Zhanibek moved away from the Abulkhair Khanate into Zhetysu. According to Muhammad Haidar Dughlat’s Tarikh-i-Rashidi, the Kazakh Khanate was established in 1465–1466. The other years belong to Abulkhair (1428), Kasym Khan (1511), and Tauke Khan (1680)."
+    }
+  },
+  {
+    "id": "his-24",
+    "subject": "history",
+    "lessonId": "history-lesson-1",
+    "lessonTitle": {
+      "kk": "Мемлекеттілік бастауы мен Алаш",
+      "ru": "Истоки государственности и Алаш",
+      "en": "Early Statehood & Alash"
+    },
+    "tags": [
+      "Мемлекеттілік бастауы мен Алаш",
+      "Истоки государственности и Алаш",
+      "Early Statehood & Alash"
+    ],
+    "prompt": {
+      "kk": "Қазақ хандығының құрылған мерзімі туралы «Тарих-и Рашиди» еңбегін кім жазды?",
+      "ru": "Кто написал «Тарих-и Рашиди», где приведена дата основания ханства?",
+      "en": "Who wrote Tarikh-i Rashidi, which dates the founding of the khanate?"
+    },
+    "options": [
+      {
+        "kk": "Мұхаммед Хайдар Дулати",
+        "ru": "Мухаммад Хайдар Дулати",
+        "en": "Muhammad Haydar Dughlat"
+      },
+      {
+        "kk": "Абай Құнанбайұлы",
+        "ru": "Абай Кунанбаев",
+        "en": "Abai Kunanbaiuly"
+      },
+      {
+        "kk": "Ыбырай Алтынсарин",
+        "ru": "Ибрай Алтынсарин",
+        "en": "Ybyrai Altynsarin"
+      },
+      {
+        "kk": "Әлкей Марғұлан",
+        "ru": "Алькей Маргулан",
+        "en": "Alkey Margulan"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "XV ғасырдың ортасында Керей мен Жәнібек сұлтандар Әбілқайыр хандығынан бөлініп, Жетісу өңіріне қоныс аударды. Мұхаммед Хайдар Дулатидің «Тарих-и Рашиди» еңбегіне сәйкес, Қазақ хандығы 1465–1466 жылдары құрылды.",
+      "ru": "В середине XV века султаны Керей и Жанибек откочевали от ханства Абулхаира в Жетысу (Семиречье). Согласно труду Мухаммада Хайдара Дулати «Тарих-и Рашиди», Казахское ханство возникло в 1465–1466 годах. Остальные даты относятся к другим правителям: 1428 — государство Абулхаира, 1511 — приход Касым хана, 1680 — правление Тауке хана.",
+      "en": "In the mid-15th century, sultans Kerey and Zhanibek moved away from the Abulkhair Khanate into Zhetysu. According to Muhammad Haidar Dughlat’s Tarikh-i-Rashidi, the Kazakh Khanate was established in 1465–1466. The other years belong to Abulkhair (1428), Kasym Khan (1511), and Tauke Khan (1680)."
+    }
+  },
+  {
+    "id": "his-26",
+    "subject": "history",
+    "lessonId": "history-lesson-1",
+    "lessonTitle": {
+      "kk": "Мемлекеттілік бастауы мен Алаш",
+      "ru": "Истоки государственности и Алаш",
+      "en": "Early Statehood & Alash"
+    },
+    "tags": [
+      "Мемлекеттілік бастауы мен Алаш",
+      "Истоки государственности и Алаш",
+      "Early Statehood & Alash"
+    ],
+    "prompt": {
+      "kk": "Тәуке хан тұсындағы заңдар жинағы қалай аталды?",
+      "ru": "Как назывался свод законов Тауке-хана?",
+      "en": "What was the legal code under Tauke Khan called?"
+    },
+    "options": [
+      {
+        "kk": "Қасым ханның қасқа жолы",
+        "ru": "Қасым ханның қасқа жолы",
+        "en": "Қасым ханның қасқа жолы"
+      },
+      {
+        "kk": "Жеті жарғы",
+        "ru": "Жеті жарғы",
+        "en": "Жеті жарғы"
+      },
+      {
+        "kk": "Тарих-и Рашиди",
+        "ru": "Тарих-и Рашиди",
+        "en": "Тарих-и Рашиди"
+      },
+      {
+        "kk": "Қара сөздер",
+        "ru": "Қара сөздер",
+        "en": "Қара сөздер"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "«Жеті жарғы» Тәуке хан тұсында Төле би, Қазыбек би және Әйтеке билердің қатысуымен қабылданды. Салыстыру үшін: Қасым хан — «Қасым ханның қасқа жолы», Есім хан — «Есім ханның ескі жолы».",
+      "ru": "Свод «Жеті жарғы» («Семь уложений») был принят при Тауке хане при участии Толе би, Казыбек би и Айтеке би. Для сравнения: у Касым хана — «Қасым ханның қасқа жолы», у Есим хана — «Есім ханның ескі жолы».",
+      "en": "Zheti Zhargy (\"Seven Charters\") was compiled under Tauke Khan together with Tole Bi, Kazybek Bi, and Aiteke Bi. Earlier codes include Kasym Khan’s Bright Path and Esim Khan’s Old Path."
+    }
+  },
+  {
+    "id": "his-37",
+    "subject": "history",
+    "lessonId": "history-lesson-1",
+    "lessonTitle": {
+      "kk": "Мемлекеттілік бастауы мен Алаш",
+      "ru": "Истоки государственности и Алаш",
+      "en": "Early Statehood & Alash"
+    },
+    "tags": [
+      "Мемлекеттілік бастауы мен Алаш",
+      "Истоки государственности и Алаш",
+      "Early Statehood & Alash"
+    ],
+    "prompt": {
+      "kk": "Алаш автономиясы туралы шешімді қай съезд қабылдады?",
+      "ru": "Какой съезд принял решение об автономии Алаш?",
+      "en": "Which congress decided on Alash autonomy?"
+    },
+    "options": [
+      {
+        "kk": "Үшінші жалпықазақ съезі",
+        "ru": "Третий Всеказахский съезд",
+        "en": "Third All-Kazakh Congress"
+      },
+      {
+        "kk": "Төртінші жалпықазақ съезі",
+        "ru": "Четвёртый Всеказахский съезд",
+        "en": "Fourth All-Kazakh Congress"
+      },
+      {
+        "kk": "Екінші жалпықазақ съезі",
+        "ru": "Второй Всеказахский съезд",
+        "en": "Second All-Kazakh Congress"
+      },
+      {
+        "kk": "Бірінші жалпықазақ съезі",
+        "ru": "Первый Всеказахский съезд",
+        "en": "First All-Kazakh Congress"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "1917 жылғы 5–13 желтоқсанда Орынбор қаласында өткен Екінші жалпықазақ съезінде Алаш автономиясын құру туралы шешім қабылданды. Съезд уақытша халықтық үкімет — «Алаш Орда» кеңесін сайлап, оның төрағасы етіп Әлихан Бөкейхановты бекітті. Қозғалыс жетекшілері білім беруді, жер мәселесін және қазақ тіліндегі баспасөзді дамытуға ерекше мән берді.",
+      "ru": "На Втором Всеказахском съезде, прошедшем 5–13 декабря 1917 года в городе Оренбурге, было принято решение о провозглашении автономии Алаш. Съезд избрал временный народный совет — правительство «Алаш Орда», председателем которого стал Алихан Букейханов. Лидеры движения уделяли особое внимание просвещению, земельному вопросу и развитию прессы на казахском языке.",
+      "en": "At the Second All-Kazakh Congress held on December 5–13, 1917 in Orenburg, delegates resolved to proclaim the Alash Autonomy. The congress elected a provisional people’s council — the Alash Orda government — chaired by Alikhan Bokeikhanov. The movement’s leaders emphasized public education, land rights, and publishing in Kazakh."
+    },
+    "context": {
+      "title": {
+        "kk": "Контекст: Алаш автономиясы",
+        "ru": "Контекст: Алашская автономия",
+        "en": "Context: The Alash Autonomy"
+      },
+      "body": {
+        "kk": "1917 жылғы 5–13 желтоқсанда Орынбор қаласында өткен Екінші жалпықазақ съезінде Алаш автономиясын құру туралы шешім қабылданды. Съезд уақытша халықтық үкімет — «Алаш Орда» кеңесін сайлап, оның төрағасы етіп Әлихан Бөкейхановты бекітті. Қозғалыс жетекшілері білім беруді, жер мәселесін және қазақ тіліндегі баспасөзді дамытуға ерекше мән берді.",
+        "ru": "На Втором Всеказахском съезде, прошедшем 5–13 декабря 1917 года в городе Оренбурге, было принято решение о провозглашении автономии Алаш. Съезд избрал временный народный совет — правительство «Алаш Орда», председателем которого стал Алихан Букейханов. Лидеры движения уделяли особое внимание просвещению, земельному вопросу и развитию прессы на казахском языке.",
+        "en": "At the Second All-Kazakh Congress held on December 5–13, 1917 in Orenburg, delegates resolved to proclaim the Alash Autonomy. The congress elected a provisional people’s council — the Alash Orda government — chaired by Alikhan Bokeikhanov. The movement’s leaders emphasized public education, land rights, and publishing in Kazakh."
+      }
+    }
+  },
+  {
+    "id": "his-38",
+    "subject": "history",
+    "lessonId": "history-lesson-1",
+    "lessonTitle": {
+      "kk": "Мемлекеттілік бастауы мен Алаш",
+      "ru": "Истоки государственности и Алаш",
+      "en": "Early Statehood & Alash"
+    },
+    "tags": [
+      "Мемлекеттілік бастауы мен Алаш",
+      "Истоки государственности и Алаш",
+      "Early Statehood & Alash"
+    ],
+    "prompt": {
+      "kk": "Съезд сайлаған уақытша үкімет қалай аталды?",
+      "ru": "Как называлось временное правительство, избранное съездом?",
+      "en": "What was the provisional government elected by the congress called?"
+    },
+    "options": [
+      {
+        "kk": "Невада–Семей",
+        "ru": "Невада–Семей",
+        "en": "Nevada–Semey"
+      },
+      {
+        "kk": "Қазақ хандығы",
+        "ru": "Казахское ханство",
+        "en": "Kazakh Khanate"
+      },
+      {
+        "kk": "Жеті жарғы",
+        "ru": "Жеті жарғы",
+        "en": "Жеті жарғы"
+      },
+      {
+        "kk": "Алаш Орда",
+        "ru": "Алаш Орда",
+        "en": "Alash Orda"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "1917 жылғы 5–13 желтоқсанда Орынбор қаласында өткен Екінші жалпықазақ съезінде Алаш автономиясын құру туралы шешім қабылданды. Съезд уақытша халықтық үкімет — «Алаш Орда» кеңесін сайлап, оның төрағасы етіп Әлихан Бөкейхановты бекітті. Қозғалыс жетекшілері білім беруді, жер мәселесін және қазақ тіліндегі баспасөзді дамытуға ерекше мән берді.",
+      "ru": "На Втором Всеказахском съезде, прошедшем 5–13 декабря 1917 года в городе Оренбурге, было принято решение о провозглашении автономии Алаш. Съезд избрал временный народный совет — правительство «Алаш Орда», председателем которого стал Алихан Букейханов. Лидеры движения уделяли особое внимание просвещению, земельному вопросу и развитию прессы на казахском языке.",
+      "en": "At the Second All-Kazakh Congress held on December 5–13, 1917 in Orenburg, delegates resolved to proclaim the Alash Autonomy. The congress elected a provisional people’s council — the Alash Orda government — chaired by Alikhan Bokeikhanov. The movement’s leaders emphasized public education, land rights, and publishing in Kazakh."
+    },
+    "context": {
+      "title": {
+        "kk": "Контекст: Алаш автономиясы",
+        "ru": "Контекст: Алашская автономия",
+        "en": "Context: The Alash Autonomy"
+      },
+      "body": {
+        "kk": "1917 жылғы 5–13 желтоқсанда Орынбор қаласында өткен Екінші жалпықазақ съезінде Алаш автономиясын құру туралы шешім қабылданды. Съезд уақытша халықтық үкімет — «Алаш Орда» кеңесін сайлап, оның төрағасы етіп Әлихан Бөкейхановты бекітті. Қозғалыс жетекшілері білім беруді, жер мәселесін және қазақ тіліндегі баспасөзді дамытуға ерекше мән берді.",
+        "ru": "На Втором Всеказахском съезде, прошедшем 5–13 декабря 1917 года в городе Оренбурге, было принято решение о провозглашении автономии Алаш. Съезд избрал временный народный совет — правительство «Алаш Орда», председателем которого стал Алихан Букейханов. Лидеры движения уделяли особое внимание просвещению, земельному вопросу и развитию прессы на казахском языке.",
+        "en": "At the Second All-Kazakh Congress held on December 5–13, 1917 in Orenburg, delegates resolved to proclaim the Alash Autonomy. The congress elected a provisional people’s council — the Alash Orda government — chaired by Alikhan Bokeikhanov. The movement’s leaders emphasized public education, land rights, and publishing in Kazakh."
+      }
+    }
   }
 ]

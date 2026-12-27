@@ -66,16 +66,19 @@ void main() {
       }
 
       await answer(false, false);
+      for (var i = 1; i < lesson.questions.length - 1; i++) {
+        await answer(true, false);
+      }
       await answer(true, true);
-      expect(find.text('50%'), findsOneWidget);
+      expect(find.text('80%'), findsOneWidget);
       await tap(find.text('Қателерді қайталау'));
       expect(t.widget<LessonRunner>(find.byType(LessonRunner)).total, 1);
       await answer(true, true);
       expect(find.text('100%'), findsOneWidget);
-      expect(c.completedLessons[lesson.id]!.bestCorrect, 1);
-      expect(c.completedLessons[lesson.id]!.total, 2);
+      expect(c.completedLessons[lesson.id]!.bestCorrect, 4);
+      expect(c.completedLessons[lesson.id]!.total, 5);
       await tap(find.text('Тестті қайта тапсыру'));
-      expect(t.widget<LessonRunner>(find.byType(LessonRunner)).total, 2);
+      expect(t.widget<LessonRunner>(find.byType(LessonRunner)).total, 5);
       await t.pumpWidget(const SizedBox());
     },
   );

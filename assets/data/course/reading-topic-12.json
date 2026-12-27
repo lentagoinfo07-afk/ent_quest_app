@@ -1,0 +1,302 @@
+[
+  {
+    "id": "reading-topic-12-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-12",
+    "lessonTitle": {
+      "kk": "Қала ағаштарының картасы",
+      "ru": "Карта городских деревьев",
+      "en": "Mapping city trees"
+    },
+    "tags": [
+      "Қала ағаштарының картасы",
+      "Карта городских деревьев",
+      "Mapping city trees"
+    ],
+    "prompt": {
+      "kk": "Ағаштың түрін білмегенде не істеді?",
+      "ru": "Что делали, если вид был неизвестен?",
+      "en": "What happened with unknown species?"
+    },
+    "options": [
+      {
+        "kk": "Көшені алып тастады",
+        "ru": "Убирали улицу",
+        "en": "Street removed"
+      },
+      {
+        "kk": "Алма деп жазды",
+        "ru": "Записывали яблоню",
+        "en": "Marked as apple"
+      },
+      {
+        "kk": "Атау ұяшығын бос қалдырды",
+        "ru": "Оставляли поле пустым",
+        "en": "Field left blank"
+      },
+      {
+        "kk": "Нөмірді өшірді",
+        "ru": "Удаляли номер",
+        "en": "Number removed"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Ағаш нөмір алды, тек түрі көрсетілмеді.",
+      "ru": "Номер сохраняли, вид не указывали.",
+      "en": "The number remained while species was blank."
+    },
+    "context": {
+      "title": {
+        "kk": "Қала ағаштарының картасы",
+        "ru": "Карта городских деревьев",
+        "en": "Mapping city trees"
+      },
+      "body": {
+        "kk": "Қаладағы еріктілер көше бойындағы ағаштарды санап, электрондық картаға белгіледі. Әр ағашқа жеке нөмір берілді. Еріктілер ағаштың түрін білмесе, тиісті ұяшықты бос қалдыратын. Ай соңында жоба жетекшісі картада алманың көп, ал теректің аз екенін байқап, қаланың ең жиі кездесетін ағашы алма деген хабарлама дайындады. Хабарлама жарияланбай тұрып, топ деректердің қалай жиналғанын тағы бір рет қарап шықты.\n\nКартаның батыс бөлігінде белгілер өте тығыз орналасқан еді. Бұл ауданда тұратын екі сыныптың оқушылары сабақтан кейін күн сайын жақын көшелерді аралаған. Шығыс ауданда бір ғана топ жұмыс істеп, орталық даңғылды ғана қамтыпты. Сонымен қатар алма ағашы гүлдеп тұрғандықтан, оны тану оңай болған. Басқа ағаштардың біразы картада атаусыз қалды.\n\nТоп хабарламаның тақырыбын өзгертті. Олар картада түрі анықталған ағаштардың арасында алманың әзірге алда тұрғанын жазды. Келесі кезеңде әр ауданнан бірдей ұзындықтағы көшелер таңдалатын болды. Атауы белгісіз ағаштардың суреттерін маманға жіберуді де жоспарлады. Бұрын жиналған мәліметті өшірмеді. Картаға әр көшенің қашан және қай бөлігіне дейін зерттелгенін көрсететін жаңа қабат қосты. Енді оқырман сирек белгіленген көшеде ағаш аз ба, әлде ол толық қаралмаған ба деген сұраққа жауап іздей алады.",
+        "ru": "Городские волонтёры считали деревья вдоль улиц и отмечали их на электронной карте. Каждому дереву присваивали номер. Если участник не знал вид дерева, он оставлял соответствующее поле пустым. В конце месяца руководитель заметил на карте много яблонь и мало тополей. Он подготовил сообщение о том, что яблоня является самым распространённым деревом города. До публикации группа решила ещё раз проверить, как собирали данные.\n\nЗападная часть карты была плотно покрыта отметками. Ученики двух классов из этого района ежедневно обходили соседние улицы после занятий. В восточном районе работала одна группа, успевшая обследовать только центральный проспект. Кроме того, цветущие яблони было легко узнать. Многие другие деревья остались на карте без названий.\n\nВолонтёры изменили заголовок. Они написали, что пока яблоня лидирует среди деревьев на карте, вид которых удалось определить. На следующем этапе решили выбрать в каждом районе улицы одинаковой длины. Фотографии неопознанных деревьев планировали отправить специалисту. Прежние данные сохранили. На карту добавили слой, показывающий дату и границы обследования каждой улицы. Теперь читатель может выяснить, мало ли деревьев на улице с редкими отметками или её ещё не осмотрели полностью.",
+        "en": "City volunteers counted trees along streets and marked each one on a digital map with a unique number. When they could not identify a species they left that field blank. At the end of the month the project leader saw many apple trees and few poplars on the map. He drafted an announcement calling the apple the city’s most common tree. Before publication the team reviewed how the data had been gathered.\n\nThe west side of the map was thick with markers. Students from two classes there had walked nearby streets every day after school. In the east one group had covered only the main avenue. Flowering apple trees were also easy to identify. Many other trees remained unnamed.\n\nThe team revised the headline. Among mapped trees with known species, apple trees were currently in the lead. For the next stage they planned to choose streets of equal length in each district and send photos of unidentified trees to an expert. They kept the original data, adding a layer showing the date and extent of each survey. Readers can now investigate whether a sparsely marked street has few trees or was only partly surveyed."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-12-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-12",
+    "lessonTitle": {
+      "kk": "Қала ағаштарының картасы",
+      "ru": "Карта городских деревьев",
+      "en": "Mapping city trees"
+    },
+    "tags": [
+      "Қала ағаштарының картасы",
+      "Карта городских деревьев",
+      "Mapping city trees"
+    ],
+    "prompt": {
+      "kk": "Батыс жақтағы белгі санына не әсер етті?",
+      "ru": "Что повлияло на число отметок на западе?",
+      "en": "Why were there many western markers?"
+    },
+    "options": [
+      {
+        "kk": "Маманның келуі",
+        "ru": "Приезд эксперта",
+        "en": "Expert visit"
+      },
+      {
+        "kk": "Ағаштарды көшіру",
+        "ru": "Пересадка",
+        "en": "Transplanting"
+      },
+      {
+        "kk": "Күнделікті бақылау",
+        "ru": "Ежедневные обходы",
+        "en": "Daily surveys"
+      },
+      {
+        "kk": "Жаңа көшелер салу",
+        "ru": "Строительство улиц",
+        "en": "New roads"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Екі сынып күн сайын көше аралады.",
+      "ru": "Два класса обследовали улицы ежедневно.",
+      "en": "Two classes walked the streets daily."
+    },
+    "context": {
+      "title": {
+        "kk": "Қала ағаштарының картасы",
+        "ru": "Карта городских деревьев",
+        "en": "Mapping city trees"
+      },
+      "body": {
+        "kk": "Қаладағы еріктілер көше бойындағы ағаштарды санап, электрондық картаға белгіледі. Әр ағашқа жеке нөмір берілді. Еріктілер ағаштың түрін білмесе, тиісті ұяшықты бос қалдыратын. Ай соңында жоба жетекшісі картада алманың көп, ал теректің аз екенін байқап, қаланың ең жиі кездесетін ағашы алма деген хабарлама дайындады. Хабарлама жарияланбай тұрып, топ деректердің қалай жиналғанын тағы бір рет қарап шықты.\n\nКартаның батыс бөлігінде белгілер өте тығыз орналасқан еді. Бұл ауданда тұратын екі сыныптың оқушылары сабақтан кейін күн сайын жақын көшелерді аралаған. Шығыс ауданда бір ғана топ жұмыс істеп, орталық даңғылды ғана қамтыпты. Сонымен қатар алма ағашы гүлдеп тұрғандықтан, оны тану оңай болған. Басқа ағаштардың біразы картада атаусыз қалды.\n\nТоп хабарламаның тақырыбын өзгертті. Олар картада түрі анықталған ағаштардың арасында алманың әзірге алда тұрғанын жазды. Келесі кезеңде әр ауданнан бірдей ұзындықтағы көшелер таңдалатын болды. Атауы белгісіз ағаштардың суреттерін маманға жіберуді де жоспарлады. Бұрын жиналған мәліметті өшірмеді. Картаға әр көшенің қашан және қай бөлігіне дейін зерттелгенін көрсететін жаңа қабат қосты. Енді оқырман сирек белгіленген көшеде ағаш аз ба, әлде ол толық қаралмаған ба деген сұраққа жауап іздей алады.",
+        "ru": "Городские волонтёры считали деревья вдоль улиц и отмечали их на электронной карте. Каждому дереву присваивали номер. Если участник не знал вид дерева, он оставлял соответствующее поле пустым. В конце месяца руководитель заметил на карте много яблонь и мало тополей. Он подготовил сообщение о том, что яблоня является самым распространённым деревом города. До публикации группа решила ещё раз проверить, как собирали данные.\n\nЗападная часть карты была плотно покрыта отметками. Ученики двух классов из этого района ежедневно обходили соседние улицы после занятий. В восточном районе работала одна группа, успевшая обследовать только центральный проспект. Кроме того, цветущие яблони было легко узнать. Многие другие деревья остались на карте без названий.\n\nВолонтёры изменили заголовок. Они написали, что пока яблоня лидирует среди деревьев на карте, вид которых удалось определить. На следующем этапе решили выбрать в каждом районе улицы одинаковой длины. Фотографии неопознанных деревьев планировали отправить специалисту. Прежние данные сохранили. На карту добавили слой, показывающий дату и границы обследования каждой улицы. Теперь читатель может выяснить, мало ли деревьев на улице с редкими отметками или её ещё не осмотрели полностью.",
+        "en": "City volunteers counted trees along streets and marked each one on a digital map with a unique number. When they could not identify a species they left that field blank. At the end of the month the project leader saw many apple trees and few poplars on the map. He drafted an announcement calling the apple the city’s most common tree. Before publication the team reviewed how the data had been gathered.\n\nThe west side of the map was thick with markers. Students from two classes there had walked nearby streets every day after school. In the east one group had covered only the main avenue. Flowering apple trees were also easy to identify. Many other trees remained unnamed.\n\nThe team revised the headline. Among mapped trees with known species, apple trees were currently in the lead. For the next stage they planned to choose streets of equal length in each district and send photos of unidentified trees to an expert. They kept the original data, adding a layer showing the date and extent of each survey. Readers can now investigate whether a sparsely marked street has few trees or was only partly surveyed."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-12-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-12",
+    "lessonTitle": {
+      "kk": "Қала ағаштарының картасы",
+      "ru": "Карта городских деревьев",
+      "en": "Mapping city trees"
+    },
+    "tags": [
+      "Қала ағаштарының картасы",
+      "Карта городских деревьев",
+      "Mapping city trees"
+    ],
+    "prompt": {
+      "kk": "Маманға сурет жіберу қай мәселені шешеді?",
+      "ru": "Для чего нужны фотографии специалисту?",
+      "en": "What will expert review address?"
+    },
+    "options": [
+      {
+        "kk": "Саябақ санын",
+        "ru": "Число парков",
+        "en": "Park count"
+      },
+      {
+        "kk": "Түрді тану қиындығын",
+        "ru": "Определение видов",
+        "en": "Identification gaps"
+      },
+      {
+        "kk": "Көше ұзындығын",
+        "ru": "Длину улиц",
+        "en": "Street length"
+      },
+      {
+        "kk": "Аудан шекарасын",
+        "ru": "Границы районов",
+        "en": "District limits"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Суреттер атаусыз ағаштарды тануға арналған.",
+      "ru": "Снимки нужны для определения неизвестных деревьев.",
+      "en": "Photos help identify unnamed trees."
+    },
+    "context": {
+      "title": {
+        "kk": "Қала ағаштарының картасы",
+        "ru": "Карта городских деревьев",
+        "en": "Mapping city trees"
+      },
+      "body": {
+        "kk": "Қаладағы еріктілер көше бойындағы ағаштарды санап, электрондық картаға белгіледі. Әр ағашқа жеке нөмір берілді. Еріктілер ағаштың түрін білмесе, тиісті ұяшықты бос қалдыратын. Ай соңында жоба жетекшісі картада алманың көп, ал теректің аз екенін байқап, қаланың ең жиі кездесетін ағашы алма деген хабарлама дайындады. Хабарлама жарияланбай тұрып, топ деректердің қалай жиналғанын тағы бір рет қарап шықты.\n\nКартаның батыс бөлігінде белгілер өте тығыз орналасқан еді. Бұл ауданда тұратын екі сыныптың оқушылары сабақтан кейін күн сайын жақын көшелерді аралаған. Шығыс ауданда бір ғана топ жұмыс істеп, орталық даңғылды ғана қамтыпты. Сонымен қатар алма ағашы гүлдеп тұрғандықтан, оны тану оңай болған. Басқа ағаштардың біразы картада атаусыз қалды.\n\nТоп хабарламаның тақырыбын өзгертті. Олар картада түрі анықталған ағаштардың арасында алманың әзірге алда тұрғанын жазды. Келесі кезеңде әр ауданнан бірдей ұзындықтағы көшелер таңдалатын болды. Атауы белгісіз ағаштардың суреттерін маманға жіберуді де жоспарлады. Бұрын жиналған мәліметті өшірмеді. Картаға әр көшенің қашан және қай бөлігіне дейін зерттелгенін көрсететін жаңа қабат қосты. Енді оқырман сирек белгіленген көшеде ағаш аз ба, әлде ол толық қаралмаған ба деген сұраққа жауап іздей алады.",
+        "ru": "Городские волонтёры считали деревья вдоль улиц и отмечали их на электронной карте. Каждому дереву присваивали номер. Если участник не знал вид дерева, он оставлял соответствующее поле пустым. В конце месяца руководитель заметил на карте много яблонь и мало тополей. Он подготовил сообщение о том, что яблоня является самым распространённым деревом города. До публикации группа решила ещё раз проверить, как собирали данные.\n\nЗападная часть карты была плотно покрыта отметками. Ученики двух классов из этого района ежедневно обходили соседние улицы после занятий. В восточном районе работала одна группа, успевшая обследовать только центральный проспект. Кроме того, цветущие яблони было легко узнать. Многие другие деревья остались на карте без названий.\n\nВолонтёры изменили заголовок. Они написали, что пока яблоня лидирует среди деревьев на карте, вид которых удалось определить. На следующем этапе решили выбрать в каждом районе улицы одинаковой длины. Фотографии неопознанных деревьев планировали отправить специалисту. Прежние данные сохранили. На карту добавили слой, показывающий дату и границы обследования каждой улицы. Теперь читатель может выяснить, мало ли деревьев на улице с редкими отметками или её ещё не осмотрели полностью.",
+        "en": "City volunteers counted trees along streets and marked each one on a digital map with a unique number. When they could not identify a species they left that field blank. At the end of the month the project leader saw many apple trees and few poplars on the map. He drafted an announcement calling the apple the city’s most common tree. Before publication the team reviewed how the data had been gathered.\n\nThe west side of the map was thick with markers. Students from two classes there had walked nearby streets every day after school. In the east one group had covered only the main avenue. Flowering apple trees were also easy to identify. Many other trees remained unnamed.\n\nThe team revised the headline. Among mapped trees with known species, apple trees were currently in the lead. For the next stage they planned to choose streets of equal length in each district and send photos of unidentified trees to an expert. They kept the original data, adding a layer showing the date and extent of each survey. Readers can now investigate whether a sparsely marked street has few trees or was only partly surveyed."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-12-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-12",
+    "lessonTitle": {
+      "kk": "Қала ағаштарының картасы",
+      "ru": "Карта городских деревьев",
+      "en": "Mapping city trees"
+    },
+    "tags": [
+      "Қала ағаштарының картасы",
+      "Карта городских деревьев",
+      "Mapping city trees"
+    ],
+    "prompt": {
+      "kk": "Жаңа тақырып неліктен дәлірек?",
+      "ru": "Почему новый заголовок точнее?",
+      "en": "Why is the new headline more precise?"
+    },
+    "options": [
+      {
+        "kk": "Қорытындыны тек танылған ағаштармен шектейді",
+        "ru": "Ограничивает вывод опознанными деревьями",
+        "en": "Limits claim to identified trees"
+      },
+      {
+        "kk": "Барлық көшені қамтиды",
+        "ru": "Охватывает все улицы",
+        "en": "Covers every street"
+      },
+      {
+        "kk": "Терек санын арттырады",
+        "ru": "Увеличивает число тополей",
+        "en": "Adds poplars"
+      },
+      {
+        "kk": "Бос ұяшықтарды өшіреді",
+        "ru": "Удаляет пустые поля",
+        "en": "Deletes blanks"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Жиналған дерек бүкіл қала туралы қорытынды жасауға жетпейді.",
+      "ru": "Данные не позволяют судить обо всём городе.",
+      "en": "The sample cannot represent the whole city."
+    },
+    "context": {
+      "title": {
+        "kk": "Қала ағаштарының картасы",
+        "ru": "Карта городских деревьев",
+        "en": "Mapping city trees"
+      },
+      "body": {
+        "kk": "Қаладағы еріктілер көше бойындағы ағаштарды санап, электрондық картаға белгіледі. Әр ағашқа жеке нөмір берілді. Еріктілер ағаштың түрін білмесе, тиісті ұяшықты бос қалдыратын. Ай соңында жоба жетекшісі картада алманың көп, ал теректің аз екенін байқап, қаланың ең жиі кездесетін ағашы алма деген хабарлама дайындады. Хабарлама жарияланбай тұрып, топ деректердің қалай жиналғанын тағы бір рет қарап шықты.\n\nКартаның батыс бөлігінде белгілер өте тығыз орналасқан еді. Бұл ауданда тұратын екі сыныптың оқушылары сабақтан кейін күн сайын жақын көшелерді аралаған. Шығыс ауданда бір ғана топ жұмыс істеп, орталық даңғылды ғана қамтыпты. Сонымен қатар алма ағашы гүлдеп тұрғандықтан, оны тану оңай болған. Басқа ағаштардың біразы картада атаусыз қалды.\n\nТоп хабарламаның тақырыбын өзгертті. Олар картада түрі анықталған ағаштардың арасында алманың әзірге алда тұрғанын жазды. Келесі кезеңде әр ауданнан бірдей ұзындықтағы көшелер таңдалатын болды. Атауы белгісіз ағаштардың суреттерін маманға жіберуді де жоспарлады. Бұрын жиналған мәліметті өшірмеді. Картаға әр көшенің қашан және қай бөлігіне дейін зерттелгенін көрсететін жаңа қабат қосты. Енді оқырман сирек белгіленген көшеде ағаш аз ба, әлде ол толық қаралмаған ба деген сұраққа жауап іздей алады.",
+        "ru": "Городские волонтёры считали деревья вдоль улиц и отмечали их на электронной карте. Каждому дереву присваивали номер. Если участник не знал вид дерева, он оставлял соответствующее поле пустым. В конце месяца руководитель заметил на карте много яблонь и мало тополей. Он подготовил сообщение о том, что яблоня является самым распространённым деревом города. До публикации группа решила ещё раз проверить, как собирали данные.\n\nЗападная часть карты была плотно покрыта отметками. Ученики двух классов из этого района ежедневно обходили соседние улицы после занятий. В восточном районе работала одна группа, успевшая обследовать только центральный проспект. Кроме того, цветущие яблони было легко узнать. Многие другие деревья остались на карте без названий.\n\nВолонтёры изменили заголовок. Они написали, что пока яблоня лидирует среди деревьев на карте, вид которых удалось определить. На следующем этапе решили выбрать в каждом районе улицы одинаковой длины. Фотографии неопознанных деревьев планировали отправить специалисту. Прежние данные сохранили. На карту добавили слой, показывающий дату и границы обследования каждой улицы. Теперь читатель может выяснить, мало ли деревьев на улице с редкими отметками или её ещё не осмотрели полностью.",
+        "en": "City volunteers counted trees along streets and marked each one on a digital map with a unique number. When they could not identify a species they left that field blank. At the end of the month the project leader saw many apple trees and few poplars on the map. He drafted an announcement calling the apple the city’s most common tree. Before publication the team reviewed how the data had been gathered.\n\nThe west side of the map was thick with markers. Students from two classes there had walked nearby streets every day after school. In the east one group had covered only the main avenue. Flowering apple trees were also easy to identify. Many other trees remained unnamed.\n\nThe team revised the headline. Among mapped trees with known species, apple trees were currently in the lead. For the next stage they planned to choose streets of equal length in each district and send photos of unidentified trees to an expert. They kept the original data, adding a layer showing the date and extent of each survey. Readers can now investigate whether a sparsely marked street has few trees or was only partly surveyed."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-12-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-12",
+    "lessonTitle": {
+      "kk": "Қала ағаштарының картасы",
+      "ru": "Карта городских деревьев",
+      "en": "Mapping city trees"
+    },
+    "tags": [
+      "Қала ағаштарының картасы",
+      "Карта городских деревьев",
+      "Mapping city trees"
+    ],
+    "prompt": {
+      "kk": "Жаңа қабаттың ең маңызды қызметі қандай?",
+      "ru": "Какова главная польза нового слоя?",
+      "en": "Key benefit of the new layer?"
+    },
+    "options": [
+      {
+        "kk": "Зерттелмеген жерді ағашы аз жерден ажырату",
+        "ru": "Отличить неполный обход от нехватки деревьев",
+        "en": "Distinguish poor coverage from few trees"
+      },
+      {
+        "kk": "Жыл сайынғы өсімді өлшеу",
+        "ru": "Измерить годовой прирост",
+        "en": "Measure annual growth"
+      },
+      {
+        "kk": "Барлық ағашты автоматты тану",
+        "ru": "Автоматически распознавать виды",
+        "en": "Identify every tree automatically"
+      },
+      {
+        "kk": "Ағаштың жасын табу",
+        "ru": "Узнать возраст дерева",
+        "en": "Determine tree age"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Қабатта зерттеу шегі мен күні көрсетілген.",
+      "ru": "Слой показывает границы и дату обследования.",
+      "en": "The layer shows survey boundaries and dates."
+    },
+    "context": {
+      "title": {
+        "kk": "Қала ағаштарының картасы",
+        "ru": "Карта городских деревьев",
+        "en": "Mapping city trees"
+      },
+      "body": {
+        "kk": "Қаладағы еріктілер көше бойындағы ағаштарды санап, электрондық картаға белгіледі. Әр ағашқа жеке нөмір берілді. Еріктілер ағаштың түрін білмесе, тиісті ұяшықты бос қалдыратын. Ай соңында жоба жетекшісі картада алманың көп, ал теректің аз екенін байқап, қаланың ең жиі кездесетін ағашы алма деген хабарлама дайындады. Хабарлама жарияланбай тұрып, топ деректердің қалай жиналғанын тағы бір рет қарап шықты.\n\nКартаның батыс бөлігінде белгілер өте тығыз орналасқан еді. Бұл ауданда тұратын екі сыныптың оқушылары сабақтан кейін күн сайын жақын көшелерді аралаған. Шығыс ауданда бір ғана топ жұмыс істеп, орталық даңғылды ғана қамтыпты. Сонымен қатар алма ағашы гүлдеп тұрғандықтан, оны тану оңай болған. Басқа ағаштардың біразы картада атаусыз қалды.\n\nТоп хабарламаның тақырыбын өзгертті. Олар картада түрі анықталған ағаштардың арасында алманың әзірге алда тұрғанын жазды. Келесі кезеңде әр ауданнан бірдей ұзындықтағы көшелер таңдалатын болды. Атауы белгісіз ағаштардың суреттерін маманға жіберуді де жоспарлады. Бұрын жиналған мәліметті өшірмеді. Картаға әр көшенің қашан және қай бөлігіне дейін зерттелгенін көрсететін жаңа қабат қосты. Енді оқырман сирек белгіленген көшеде ағаш аз ба, әлде ол толық қаралмаған ба деген сұраққа жауап іздей алады.",
+        "ru": "Городские волонтёры считали деревья вдоль улиц и отмечали их на электронной карте. Каждому дереву присваивали номер. Если участник не знал вид дерева, он оставлял соответствующее поле пустым. В конце месяца руководитель заметил на карте много яблонь и мало тополей. Он подготовил сообщение о том, что яблоня является самым распространённым деревом города. До публикации группа решила ещё раз проверить, как собирали данные.\n\nЗападная часть карты была плотно покрыта отметками. Ученики двух классов из этого района ежедневно обходили соседние улицы после занятий. В восточном районе работала одна группа, успевшая обследовать только центральный проспект. Кроме того, цветущие яблони было легко узнать. Многие другие деревья остались на карте без названий.\n\nВолонтёры изменили заголовок. Они написали, что пока яблоня лидирует среди деревьев на карте, вид которых удалось определить. На следующем этапе решили выбрать в каждом районе улицы одинаковой длины. Фотографии неопознанных деревьев планировали отправить специалисту. Прежние данные сохранили. На карту добавили слой, показывающий дату и границы обследования каждой улицы. Теперь читатель может выяснить, мало ли деревьев на улице с редкими отметками или её ещё не осмотрели полностью.",
+        "en": "City volunteers counted trees along streets and marked each one on a digital map with a unique number. When they could not identify a species they left that field blank. At the end of the month the project leader saw many apple trees and few poplars on the map. He drafted an announcement calling the apple the city’s most common tree. Before publication the team reviewed how the data had been gathered.\n\nThe west side of the map was thick with markers. Students from two classes there had walked nearby streets every day after school. In the east one group had covered only the main avenue. Flowering apple trees were also easy to identify. Many other trees remained unnamed.\n\nThe team revised the headline. Among mapped trees with known species, apple trees were currently in the lead. For the next stage they planned to choose streets of equal length in each district and send photos of unidentified trees to an expert. They kept the original data, adding a layer showing the date and extent of each survey. Readers can now investigate whether a sparsely marked street has few trees or was only partly surveyed."
+      }
+    }
+  }
+]

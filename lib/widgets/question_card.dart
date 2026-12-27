@@ -65,3 +65,45 @@ class QuestionCard extends StatelessWidget {
     );
   }
 }
+
+class ReadingPassage extends StatelessWidget {
+  const ReadingPassage({
+    super.key,
+    required this.title,
+    required this.body,
+    required this.open,
+  });
+  final String title, body;
+  final bool open;
+
+  @override
+  Widget build(BuildContext context) {
+    final qc = context.qc;
+    final shape = RoundedRectangleBorder(
+      side: BorderSide(color: qc.border),
+      borderRadius: BorderRadius.circular(16),
+    );
+    return ExpansionTile(
+      initiallyExpanded: open,
+      collapsedShape: shape,
+      shape: shape,
+      backgroundColor: qc.surfaceSoft,
+      collapsedBackgroundColor: qc.surfaceSoft,
+      leading: Icon(Icons.menu_book_rounded, color: qc.subjectColor('reading')),
+      iconColor: qc.inkMuted,
+      collapsedIconColor: qc.inkMuted,
+      title: Text(
+        title,
+        style: TextStyle(
+          fontSize: 16,
+          fontWeight: FontWeight.w700,
+          color: qc.ink,
+        ),
+      ),
+      childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+      children: [
+        Text(body, style: TextStyle(fontSize: 16, height: 1.55, color: qc.ink)),
+      ],
+    );
+  }
+}

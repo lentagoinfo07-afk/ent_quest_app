@@ -1,0 +1,302 @@
+[
+  {
+    "id": "reading-topic-14-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-14",
+    "lessonTitle": {
+      "kk": "Бір суреттің екі тарихы",
+      "ru": "Две истории одной фотографии",
+      "en": "One photograph, two stories"
+    },
+    "tags": [
+      "Бір суреттің екі тарихы",
+      "Две истории одной фотографии",
+      "One photograph, two stories"
+    ],
+    "prompt": {
+      "kk": "Ескі суреттің сыртында қандай мәлімет болмады?",
+      "ru": "Чего не было на обороте старого снимка?",
+      "en": "What was missing from the old photograph’s caption?"
+    },
+    "options": [
+      {
+        "kk": "Нақты күн мен жыл",
+        "ru": "Число и год",
+        "en": "Day and year"
+      },
+      {
+        "kk": "Қарындаш жазуы",
+        "ru": "Карандашная надпись",
+        "en": "Pencil writing"
+      },
+      {
+        "kk": "Алғашқы күн туралы белгі",
+        "ru": "Указание на первый день",
+        "en": "First-day reference"
+      },
+      {
+        "kk": "Базар туралы сөз",
+        "ru": "Упоминание рынка",
+        "en": "Reference to the market"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Жазу оқиғаны атайды, мерзімін көрсетпейді.",
+      "ru": "Запись называет событие без даты.",
+      "en": "The note names an event without dating it."
+    },
+    "context": {
+      "title": {
+        "kk": "Бір суреттің екі тарихы",
+        "ru": "Две истории одной фотографии",
+        "en": "One photograph, two stories"
+      },
+      "body": {
+        "kk": "Өлкетану үйірмесіне ескі базардың суреті келіп түсті. Суретті берген кісі оның сыртындағы жазуды атасы қалдырғанын айтты. Қарындашпен «Жаңа базардың алғашқы күні» деп жазылыпты. Күні мен жылы көрсетілмеген. Балалар суретті мектеп көрмесіне қою үшін базардың нақты қай жылы ашылғанын анықтауға кірісті.\n\nОлар жергілікті газеттің мұрағатынан базар ғимаратының салтанатты ашылуы туралы хабар тапты. Хабар жаздың басында жарияланған. Ал суреттегі адамдар қалың пальто киіп алған, шатырдың шетінде қар жатыр. Топтың бір бөлігі фотосуреттің сыртындағы жазу қате деп шешті. Басқалары суретте басқа базар болуы мүмкін деп ойлады. Екі пікірді де тексеру үшін оқушылар сол маңда бұрыннан тұратын адамдармен сөйлесті.\n\nБұрынғы сатушы ғимарат ашылғанға дейін сол алаңда бірнеше ай бойы уақытша сауда қатарлары тұрғанын есіне алды. Газеттегі суретте үлкен кірпіш ғимарат көрінеді, ал үйірмеге келген суретте ағаш сөрелер ғана бар. Оқушылар уақытша сауданың басталуы мен жаңа ғимараттың ашылуы екі бөлек оқиға болуы мүмкін деген қорытындыға келді. Көрмеде олар екі суретті қатар қойып, бірінің астына газет шыққан күнді жазды. Екінші суреттің нақты уақыты әлі анықталмағанын ашық көрсетті. Көрермендерден осы алаңға қатысты өз құжаттарын әкелуді сұрады.",
+        "ru": "В краеведческий кружок передали старую фотографию рынка. Владелец рассказал, что надпись на обороте оставил его дед. Карандашом было написано «Первый день нового рынка». Числа и года не было. Для школьной выставки ребята решили выяснить, когда именно рынок открылся.\n\nВ архиве местной газеты нашлось сообщение о торжественном открытии здания рынка. Заметка вышла в начале лета. Но на старой фотографии люди были в тёплых пальто, а на краю крыши лежал снег. Часть группы решила, что подпись на обороте ошибочна. Другие предположили, что на снимке другой рынок. Чтобы проверить обе версии, школьники поговорили с давними жителями района.\n\nБывший продавец вспомнил, что ещё до открытия здания на площади несколько месяцев стояли временные торговые ряды. На газетной фотографии видно большое кирпичное здание, а на снимке кружка только деревянные прилавки. Школьники предположили, что начало временной торговли и открытие здания могли быть двумя разными событиями. На выставке они разместили фотографии рядом. Под одной указали дату выхода газеты. Под другой прямо отметили, что точная дата съёмки пока неизвестна. Посетителей попросили принести собственные документы об этой площади.",
+        "en": "A local history club received an old photograph of a market. The owner said his grandfather had written the pencil note on the back. It read “First day of the new market” without a date or year. The students wanted an exact opening date for their school exhibition.\n\nIn a local newspaper archive they found a report of the formal opening of the market building. It appeared in early summer. Yet in the old photograph people wore thick coats and snow lay on a roof. Some students thought the note was wrong. Others suggested the picture might show a different market. To check both ideas they interviewed long-time residents.\n\nA former seller recalled temporary stalls on the square for months before the building opened. The newspaper photograph showed a large brick building, while the club’s picture showed only wooden counters. The students suggested that the start of temporary trading and the building’s opening might be separate events. At the exhibition they placed both photographs together. They labelled one with the newspaper publication date and clearly stated that the date of the other photograph remained unknown. Visitors were invited to bring documents about the square."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-14-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-14",
+    "lessonTitle": {
+      "kk": "Бір суреттің екі тарихы",
+      "ru": "Две истории одной фотографии",
+      "en": "One photograph, two stories"
+    },
+    "tags": [
+      "Бір суреттің екі тарихы",
+      "Две истории одной фотографии",
+      "One photograph, two stories"
+    ],
+    "prompt": {
+      "kk": "Неліктен жазғы хабар күмән тудырды?",
+      "ru": "Почему летняя публикация вызвала сомнение?",
+      "en": "What cast doubt on a summer date?"
+    },
+    "options": [
+      {
+        "kk": "Газет атауы өзгерді",
+        "ru": "Газета сменила название",
+        "en": "Renamed newspaper"
+      },
+      {
+        "kk": "Базар жабылды",
+        "ru": "Рынок закрылся",
+        "en": "Market closure"
+      },
+      {
+        "kk": "Сатушы көшіп кетті",
+        "ru": "Продавец переехал",
+        "en": "Seller moved"
+      },
+      {
+        "kk": "Суретте қар мен қалың киім бар",
+        "ru": "На снимке снег и тёплая одежда",
+        "en": "Snow and warm clothing"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Қар мен пальто жаз басындағы ашылуға сәйкес келмегендей көрінді.",
+      "ru": "Пальто и снег плохо согласовывались с началом лета.",
+      "en": "Winter clues appeared inconsistent with early summer."
+    },
+    "context": {
+      "title": {
+        "kk": "Бір суреттің екі тарихы",
+        "ru": "Две истории одной фотографии",
+        "en": "One photograph, two stories"
+      },
+      "body": {
+        "kk": "Өлкетану үйірмесіне ескі базардың суреті келіп түсті. Суретті берген кісі оның сыртындағы жазуды атасы қалдырғанын айтты. Қарындашпен «Жаңа базардың алғашқы күні» деп жазылыпты. Күні мен жылы көрсетілмеген. Балалар суретті мектеп көрмесіне қою үшін базардың нақты қай жылы ашылғанын анықтауға кірісті.\n\nОлар жергілікті газеттің мұрағатынан базар ғимаратының салтанатты ашылуы туралы хабар тапты. Хабар жаздың басында жарияланған. Ал суреттегі адамдар қалың пальто киіп алған, шатырдың шетінде қар жатыр. Топтың бір бөлігі фотосуреттің сыртындағы жазу қате деп шешті. Басқалары суретте басқа базар болуы мүмкін деп ойлады. Екі пікірді де тексеру үшін оқушылар сол маңда бұрыннан тұратын адамдармен сөйлесті.\n\nБұрынғы сатушы ғимарат ашылғанға дейін сол алаңда бірнеше ай бойы уақытша сауда қатарлары тұрғанын есіне алды. Газеттегі суретте үлкен кірпіш ғимарат көрінеді, ал үйірмеге келген суретте ағаш сөрелер ғана бар. Оқушылар уақытша сауданың басталуы мен жаңа ғимараттың ашылуы екі бөлек оқиға болуы мүмкін деген қорытындыға келді. Көрмеде олар екі суретті қатар қойып, бірінің астына газет шыққан күнді жазды. Екінші суреттің нақты уақыты әлі анықталмағанын ашық көрсетті. Көрермендерден осы алаңға қатысты өз құжаттарын әкелуді сұрады.",
+        "ru": "В краеведческий кружок передали старую фотографию рынка. Владелец рассказал, что надпись на обороте оставил его дед. Карандашом было написано «Первый день нового рынка». Числа и года не было. Для школьной выставки ребята решили выяснить, когда именно рынок открылся.\n\nВ архиве местной газеты нашлось сообщение о торжественном открытии здания рынка. Заметка вышла в начале лета. Но на старой фотографии люди были в тёплых пальто, а на краю крыши лежал снег. Часть группы решила, что подпись на обороте ошибочна. Другие предположили, что на снимке другой рынок. Чтобы проверить обе версии, школьники поговорили с давними жителями района.\n\nБывший продавец вспомнил, что ещё до открытия здания на площади несколько месяцев стояли временные торговые ряды. На газетной фотографии видно большое кирпичное здание, а на снимке кружка только деревянные прилавки. Школьники предположили, что начало временной торговли и открытие здания могли быть двумя разными событиями. На выставке они разместили фотографии рядом. Под одной указали дату выхода газеты. Под другой прямо отметили, что точная дата съёмки пока неизвестна. Посетителей попросили принести собственные документы об этой площади.",
+        "en": "A local history club received an old photograph of a market. The owner said his grandfather had written the pencil note on the back. It read “First day of the new market” without a date or year. The students wanted an exact opening date for their school exhibition.\n\nIn a local newspaper archive they found a report of the formal opening of the market building. It appeared in early summer. Yet in the old photograph people wore thick coats and snow lay on a roof. Some students thought the note was wrong. Others suggested the picture might show a different market. To check both ideas they interviewed long-time residents.\n\nA former seller recalled temporary stalls on the square for months before the building opened. The newspaper photograph showed a large brick building, while the club’s picture showed only wooden counters. The students suggested that the start of temporary trading and the building’s opening might be separate events. At the exhibition they placed both photographs together. They labelled one with the newspaper publication date and clearly stated that the date of the other photograph remained unknown. Visitors were invited to bring documents about the square."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-14-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-14",
+    "lessonTitle": {
+      "kk": "Бір суреттің екі тарихы",
+      "ru": "Две истории одной фотографии",
+      "en": "One photograph, two stories"
+    },
+    "tags": [
+      "Бір суреттің екі тарихы",
+      "Две истории одной фотографии",
+      "One photograph, two stories"
+    ],
+    "prompt": {
+      "kk": "Сатушының естелігі қандай мүмкіндік ашты?",
+      "ru": "Какую возможность подсказал продавец?",
+      "en": "What possibility did the seller suggest?"
+    },
+    "options": [
+      {
+        "kk": "Сурет басқа қалада түсірілген",
+        "ru": "Снимок сделан в другом городе",
+        "en": "Another city"
+      },
+      {
+        "kk": "Сауда ғимараттан бұрын басталған",
+        "ru": "Торговля началась до открытия здания",
+        "en": "Trading preceded the building"
+      },
+      {
+        "kk": "Жазуды сатушы жазған",
+        "ru": "Подпись сделал продавец",
+        "en": "Seller wrote the note"
+      },
+      {
+        "kk": "Газет қыс бойы шықпаған",
+        "ru": "Газета не выходила зимой",
+        "en": "No winter newspapers"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Уақытша сөрелер ғимараттан бұрын тұрған.",
+      "ru": "Временные ряды появились раньше здания.",
+      "en": "Temporary stalls predated the building."
+    },
+    "context": {
+      "title": {
+        "kk": "Бір суреттің екі тарихы",
+        "ru": "Две истории одной фотографии",
+        "en": "One photograph, two stories"
+      },
+      "body": {
+        "kk": "Өлкетану үйірмесіне ескі базардың суреті келіп түсті. Суретті берген кісі оның сыртындағы жазуды атасы қалдырғанын айтты. Қарындашпен «Жаңа базардың алғашқы күні» деп жазылыпты. Күні мен жылы көрсетілмеген. Балалар суретті мектеп көрмесіне қою үшін базардың нақты қай жылы ашылғанын анықтауға кірісті.\n\nОлар жергілікті газеттің мұрағатынан базар ғимаратының салтанатты ашылуы туралы хабар тапты. Хабар жаздың басында жарияланған. Ал суреттегі адамдар қалың пальто киіп алған, шатырдың шетінде қар жатыр. Топтың бір бөлігі фотосуреттің сыртындағы жазу қате деп шешті. Басқалары суретте басқа базар болуы мүмкін деп ойлады. Екі пікірді де тексеру үшін оқушылар сол маңда бұрыннан тұратын адамдармен сөйлесті.\n\nБұрынғы сатушы ғимарат ашылғанға дейін сол алаңда бірнеше ай бойы уақытша сауда қатарлары тұрғанын есіне алды. Газеттегі суретте үлкен кірпіш ғимарат көрінеді, ал үйірмеге келген суретте ағаш сөрелер ғана бар. Оқушылар уақытша сауданың басталуы мен жаңа ғимараттың ашылуы екі бөлек оқиға болуы мүмкін деген қорытындыға келді. Көрмеде олар екі суретті қатар қойып, бірінің астына газет шыққан күнді жазды. Екінші суреттің нақты уақыты әлі анықталмағанын ашық көрсетті. Көрермендерден осы алаңға қатысты өз құжаттарын әкелуді сұрады.",
+        "ru": "В краеведческий кружок передали старую фотографию рынка. Владелец рассказал, что надпись на обороте оставил его дед. Карандашом было написано «Первый день нового рынка». Числа и года не было. Для школьной выставки ребята решили выяснить, когда именно рынок открылся.\n\nВ архиве местной газеты нашлось сообщение о торжественном открытии здания рынка. Заметка вышла в начале лета. Но на старой фотографии люди были в тёплых пальто, а на краю крыши лежал снег. Часть группы решила, что подпись на обороте ошибочна. Другие предположили, что на снимке другой рынок. Чтобы проверить обе версии, школьники поговорили с давними жителями района.\n\nБывший продавец вспомнил, что ещё до открытия здания на площади несколько месяцев стояли временные торговые ряды. На газетной фотографии видно большое кирпичное здание, а на снимке кружка только деревянные прилавки. Школьники предположили, что начало временной торговли и открытие здания могли быть двумя разными событиями. На выставке они разместили фотографии рядом. Под одной указали дату выхода газеты. Под другой прямо отметили, что точная дата съёмки пока неизвестна. Посетителей попросили принести собственные документы об этой площади.",
+        "en": "A local history club received an old photograph of a market. The owner said his grandfather had written the pencil note on the back. It read “First day of the new market” without a date or year. The students wanted an exact opening date for their school exhibition.\n\nIn a local newspaper archive they found a report of the formal opening of the market building. It appeared in early summer. Yet in the old photograph people wore thick coats and snow lay on a roof. Some students thought the note was wrong. Others suggested the picture might show a different market. To check both ideas they interviewed long-time residents.\n\nA former seller recalled temporary stalls on the square for months before the building opened. The newspaper photograph showed a large brick building, while the club’s picture showed only wooden counters. The students suggested that the start of temporary trading and the building’s opening might be separate events. At the exhibition they placed both photographs together. They labelled one with the newspaper publication date and clearly stated that the date of the other photograph remained unknown. Visitors were invited to bring documents about the square."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-14-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-14",
+    "lessonTitle": {
+      "kk": "Бір суреттің екі тарихы",
+      "ru": "Две истории одной фотографии",
+      "en": "One photograph, two stories"
+    },
+    "tags": [
+      "Бір суреттің екі тарихы",
+      "Две истории одной фотографии",
+      "One photograph, two stories"
+    ],
+    "prompt": {
+      "kk": "Көрмедегі екі жазу қандай ұстанымды көрсетеді?",
+      "ru": "Какой принцип отражают две подписи на выставке?",
+      "en": "Which principle do the exhibition labels show?"
+    },
+    "options": [
+      {
+        "kk": "Кез келген естелікті дәлел санау",
+        "ru": "Считать любое воспоминание доказательством",
+        "en": "Accept all memories as proof"
+      },
+      {
+        "kk": "Екі суретті бір күнге жатқызу",
+        "ru": "Датировать оба снимка одним днём",
+        "en": "Give both the same date"
+      },
+      {
+        "kk": "Расталған дерек пен болжамды ажырату",
+        "ru": "Различать факт и гипотезу",
+        "en": "Distinguish fact from hypothesis"
+      },
+      {
+        "kk": "Тек газетке сену",
+        "ru": "Верить только газете",
+        "en": "Trust only newspapers"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Газет күні белгілі, екінші суреттің күні белгісіз деп жазылды.",
+      "ru": "Подтверждённую дату отделили от неизвестной.",
+      "en": "They labelled the known date and acknowledged the unknown one."
+    },
+    "context": {
+      "title": {
+        "kk": "Бір суреттің екі тарихы",
+        "ru": "Две истории одной фотографии",
+        "en": "One photograph, two stories"
+      },
+      "body": {
+        "kk": "Өлкетану үйірмесіне ескі базардың суреті келіп түсті. Суретті берген кісі оның сыртындағы жазуды атасы қалдырғанын айтты. Қарындашпен «Жаңа базардың алғашқы күні» деп жазылыпты. Күні мен жылы көрсетілмеген. Балалар суретті мектеп көрмесіне қою үшін базардың нақты қай жылы ашылғанын анықтауға кірісті.\n\nОлар жергілікті газеттің мұрағатынан базар ғимаратының салтанатты ашылуы туралы хабар тапты. Хабар жаздың басында жарияланған. Ал суреттегі адамдар қалың пальто киіп алған, шатырдың шетінде қар жатыр. Топтың бір бөлігі фотосуреттің сыртындағы жазу қате деп шешті. Басқалары суретте басқа базар болуы мүмкін деп ойлады. Екі пікірді де тексеру үшін оқушылар сол маңда бұрыннан тұратын адамдармен сөйлесті.\n\nБұрынғы сатушы ғимарат ашылғанға дейін сол алаңда бірнеше ай бойы уақытша сауда қатарлары тұрғанын есіне алды. Газеттегі суретте үлкен кірпіш ғимарат көрінеді, ал үйірмеге келген суретте ағаш сөрелер ғана бар. Оқушылар уақытша сауданың басталуы мен жаңа ғимараттың ашылуы екі бөлек оқиға болуы мүмкін деген қорытындыға келді. Көрмеде олар екі суретті қатар қойып, бірінің астына газет шыққан күнді жазды. Екінші суреттің нақты уақыты әлі анықталмағанын ашық көрсетті. Көрермендерден осы алаңға қатысты өз құжаттарын әкелуді сұрады.",
+        "ru": "В краеведческий кружок передали старую фотографию рынка. Владелец рассказал, что надпись на обороте оставил его дед. Карандашом было написано «Первый день нового рынка». Числа и года не было. Для школьной выставки ребята решили выяснить, когда именно рынок открылся.\n\nВ архиве местной газеты нашлось сообщение о торжественном открытии здания рынка. Заметка вышла в начале лета. Но на старой фотографии люди были в тёплых пальто, а на краю крыши лежал снег. Часть группы решила, что подпись на обороте ошибочна. Другие предположили, что на снимке другой рынок. Чтобы проверить обе версии, школьники поговорили с давними жителями района.\n\nБывший продавец вспомнил, что ещё до открытия здания на площади несколько месяцев стояли временные торговые ряды. На газетной фотографии видно большое кирпичное здание, а на снимке кружка только деревянные прилавки. Школьники предположили, что начало временной торговли и открытие здания могли быть двумя разными событиями. На выставке они разместили фотографии рядом. Под одной указали дату выхода газеты. Под другой прямо отметили, что точная дата съёмки пока неизвестна. Посетителей попросили принести собственные документы об этой площади.",
+        "en": "A local history club received an old photograph of a market. The owner said his grandfather had written the pencil note on the back. It read “First day of the new market” without a date or year. The students wanted an exact opening date for their school exhibition.\n\nIn a local newspaper archive they found a report of the formal opening of the market building. It appeared in early summer. Yet in the old photograph people wore thick coats and snow lay on a roof. Some students thought the note was wrong. Others suggested the picture might show a different market. To check both ideas they interviewed long-time residents.\n\nA former seller recalled temporary stalls on the square for months before the building opened. The newspaper photograph showed a large brick building, while the club’s picture showed only wooden counters. The students suggested that the start of temporary trading and the building’s opening might be separate events. At the exhibition they placed both photographs together. They labelled one with the newspaper publication date and clearly stated that the date of the other photograph remained unknown. Visitors were invited to bring documents about the square."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-14-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-14",
+    "lessonTitle": {
+      "kk": "Бір суреттің екі тарихы",
+      "ru": "Две истории одной фотографии",
+      "en": "One photograph, two stories"
+    },
+    "tags": [
+      "Бір суреттің екі тарихы",
+      "Две истории одной фотографии",
+      "One photograph, two stories"
+    ],
+    "prompt": {
+      "kk": "Қай құжат ескі суреттің уақытын ең дәл анықтауға көмектесер еді?",
+      "ru": "Что точнее всего поможет датировать старый снимок?",
+      "en": "Which evidence would best date the old photograph?"
+    },
+    "options": [
+      {
+        "kk": "Көрме билеті",
+        "ru": "Билет на выставку",
+        "en": "Exhibition ticket"
+      },
+      {
+        "kk": "Сурет нөмірі мен күні бар фотограф журналы",
+        "ru": "Журнал фотографа с номером и датой снимка",
+        "en": "Photographer’s dated log with image number"
+      },
+      {
+        "kk": "Бүгінгі базар бағалары",
+        "ru": "Сегодняшние цены",
+        "en": "Today’s prices"
+      },
+      {
+        "kk": "Ауданның қазіргі картасы",
+        "ru": "Современная карта района",
+        "en": "Modern district map"
+      }
+    ],
+    "correctIndex": 1,
+    "explanation": {
+      "kk": "Нөмір арқылы дәл сол суретті мерзімі бар жазбамен байланыстыруға болады.",
+      "ru": "Номер связывает конкретный кадр с датированной записью.",
+      "en": "The number links this image to a dated record."
+    },
+    "context": {
+      "title": {
+        "kk": "Бір суреттің екі тарихы",
+        "ru": "Две истории одной фотографии",
+        "en": "One photograph, two stories"
+      },
+      "body": {
+        "kk": "Өлкетану үйірмесіне ескі базардың суреті келіп түсті. Суретті берген кісі оның сыртындағы жазуды атасы қалдырғанын айтты. Қарындашпен «Жаңа базардың алғашқы күні» деп жазылыпты. Күні мен жылы көрсетілмеген. Балалар суретті мектеп көрмесіне қою үшін базардың нақты қай жылы ашылғанын анықтауға кірісті.\n\nОлар жергілікті газеттің мұрағатынан базар ғимаратының салтанатты ашылуы туралы хабар тапты. Хабар жаздың басында жарияланған. Ал суреттегі адамдар қалың пальто киіп алған, шатырдың шетінде қар жатыр. Топтың бір бөлігі фотосуреттің сыртындағы жазу қате деп шешті. Басқалары суретте басқа базар болуы мүмкін деп ойлады. Екі пікірді де тексеру үшін оқушылар сол маңда бұрыннан тұратын адамдармен сөйлесті.\n\nБұрынғы сатушы ғимарат ашылғанға дейін сол алаңда бірнеше ай бойы уақытша сауда қатарлары тұрғанын есіне алды. Газеттегі суретте үлкен кірпіш ғимарат көрінеді, ал үйірмеге келген суретте ағаш сөрелер ғана бар. Оқушылар уақытша сауданың басталуы мен жаңа ғимараттың ашылуы екі бөлек оқиға болуы мүмкін деген қорытындыға келді. Көрмеде олар екі суретті қатар қойып, бірінің астына газет шыққан күнді жазды. Екінші суреттің нақты уақыты әлі анықталмағанын ашық көрсетті. Көрермендерден осы алаңға қатысты өз құжаттарын әкелуді сұрады.",
+        "ru": "В краеведческий кружок передали старую фотографию рынка. Владелец рассказал, что надпись на обороте оставил его дед. Карандашом было написано «Первый день нового рынка». Числа и года не было. Для школьной выставки ребята решили выяснить, когда именно рынок открылся.\n\nВ архиве местной газеты нашлось сообщение о торжественном открытии здания рынка. Заметка вышла в начале лета. Но на старой фотографии люди были в тёплых пальто, а на краю крыши лежал снег. Часть группы решила, что подпись на обороте ошибочна. Другие предположили, что на снимке другой рынок. Чтобы проверить обе версии, школьники поговорили с давними жителями района.\n\nБывший продавец вспомнил, что ещё до открытия здания на площади несколько месяцев стояли временные торговые ряды. На газетной фотографии видно большое кирпичное здание, а на снимке кружка только деревянные прилавки. Школьники предположили, что начало временной торговли и открытие здания могли быть двумя разными событиями. На выставке они разместили фотографии рядом. Под одной указали дату выхода газеты. Под другой прямо отметили, что точная дата съёмки пока неизвестна. Посетителей попросили принести собственные документы об этой площади.",
+        "en": "A local history club received an old photograph of a market. The owner said his grandfather had written the pencil note on the back. It read “First day of the new market” without a date or year. The students wanted an exact opening date for their school exhibition.\n\nIn a local newspaper archive they found a report of the formal opening of the market building. It appeared in early summer. Yet in the old photograph people wore thick coats and snow lay on a roof. Some students thought the note was wrong. Others suggested the picture might show a different market. To check both ideas they interviewed long-time residents.\n\nA former seller recalled temporary stalls on the square for months before the building opened. The newspaper photograph showed a large brick building, while the club’s picture showed only wooden counters. The students suggested that the start of temporary trading and the building’s opening might be separate events. At the exhibition they placed both photographs together. They labelled one with the newspaper publication date and clearly stated that the date of the other photograph remained unknown. Visitors were invited to bring documents about the square."
+      }
+    }
+  }
+]

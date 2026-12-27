@@ -109,7 +109,7 @@ function call(
 Deno.test("Server packages only bilingual course and grade-five material", () => {
   for (const lang of ["kk", "ru"] as const) {
     const inLanguage = corpus.filter((e) => e.lang === lang);
-    assert(inLanguage.length === 174);
+    assert(inLanguage.length === 624);
     for (const row of inLanguage) {
       assert(!prohibited(row.explanation) && !prohibited(row.prompt), row.id);
       const q = {
@@ -164,7 +164,11 @@ Deno.test("Context stays fixed and a summary includes the paragraph's verified r
     contextId: null,
     message: "Медиана",
   }, corpus);
-  assert(math.some((row) => row.id === "math-8"));
+  assert(
+    math.some((row) =>
+      row.id === "math-8" || row.id.startsWith("math-topic-8-q")
+    ),
+  );
 });
 Deno.test("Only first-party evidence is displayed and picked answers are validated", async () => {
   const { request, calls } = call();

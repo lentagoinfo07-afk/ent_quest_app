@@ -1,0 +1,302 @@
+[
+  {
+    "id": "reading-topic-9-q1",
+    "subject": "reading",
+    "lessonId": "reading-topic-9",
+    "lessonTitle": {
+      "kk": "Жөндеу күні · Үнсіз жаттығу",
+      "ru": "День ремонта · Репетиция в тишине",
+      "en": "Repair day · Silent rehearsal"
+    },
+    "tags": [
+      "Жөндеу күні · Үнсіз жаттығу",
+      "День ремонта · Репетиция в тишине",
+      "Repair day · Silent rehearsal"
+    ],
+    "prompt": {
+      "kk": "Кездесу қай күні өтеді?",
+      "ru": "Когда проходит встреча?",
+      "en": "When is the meeting?"
+    },
+    "options": [
+      {
+        "kk": "Әр сенбіде",
+        "ru": "Каждую субботу",
+        "en": "Every Saturday"
+      },
+      {
+        "kk": "Әр жұмада",
+        "ru": "Каждую пятницу",
+        "en": "Every Friday"
+      },
+      {
+        "kk": "Айдың соңғы жексенбісінде",
+        "ru": "В последнее воскресенье месяца",
+        "en": "Last Sunday of the month"
+      },
+      {
+        "kk": "Айдың бірінші күнінде",
+        "ru": "Первого числа",
+        "en": "First day of the month"
+      }
+    ],
+    "correctIndex": 2,
+    "explanation": {
+      "kk": "Күн тәртібі алғашқы сөйлемде берілген.",
+      "ru": "Расписание дано в начале.",
+      "en": "The opening sentence gives the schedule."
+    },
+    "context": {
+      "title": {
+        "kk": "Жөндеу күні",
+        "ru": "День ремонта",
+        "en": "Repair day"
+      },
+      "body": {
+        "kk": "Әр айдың соңғы жексенбісінде көршілер ауладағы шеберханада бас қосады. Кездесуге сынған орындық, дөңгелегі босап қалған сөмке немесе түймесі жоқ киім әкелуге болады. Шеберлер затты өздері жөндеп бермейді. Олар құралды қалай ұстауды көрсетіп, келген адамға жұмысты өзі орындауға мүмкіндік береді. Өткен жолы Әсел үстел шамының тұғырын бекітуді үйренді. Осы жолы ол басқа адамға дәл сол тәсілді көрсетті. Кездесуге қатысу тегін, бірақ қажет бөлшекті әркім өзі әкеледі.",
+        "ru": "В последнее воскресенье каждого месяца соседи собираются в дворовой мастерской. Сюда можно принести сломанный стул, сумку с разболтавшимся колесом или одежду без пуговиц. Мастера показывают, как держать инструмент, а затем дают владельцу вещи выполнить работу самостоятельно. В прошлый раз Асель научилась закреплять основание настольной лампы. На новой встрече она уже сама показала этот приём другому человеку. Участие бесплатное, но необходимые запасные детали каждый приносит с собой.",
+        "en": "On the last Sunday of every month neighbours gather in the courtyard workshop. Visitors bring broken chairs, bags with loose wheels or clothes missing buttons. The experts demonstrate how to hold a tool and let owners do the work themselves. Last time Asel learnt to secure the base of a desk lamp. At the next meeting she showed someone else the same technique. Attendance is free, but everyone brings their own spare parts."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-9-q2",
+    "subject": "reading",
+    "lessonId": "reading-topic-9",
+    "lessonTitle": {
+      "kk": "Жөндеу күні · Үнсіз жаттығу",
+      "ru": "День ремонта · Репетиция в тишине",
+      "en": "Repair day · Silent rehearsal"
+    },
+    "tags": [
+      "Жөндеу күні · Үнсіз жаттығу",
+      "День ремонта · Репетиция в тишине",
+      "Repair day · Silent rehearsal"
+    ],
+    "prompt": {
+      "kk": "Қатысушы өзі не әкеледі?",
+      "ru": "Что приносит сам участник?",
+      "en": "What must a participant supply?"
+    },
+    "options": [
+      {
+        "kk": "Қажетті бөлшекті",
+        "ru": "Запасную деталь",
+        "en": "Spare part"
+      },
+      {
+        "kk": "Оқу құралын",
+        "ru": "Учебник",
+        "en": "Textbook"
+      },
+      {
+        "kk": "Шебер куәлігін",
+        "ru": "Удостоверение мастера",
+        "en": "Expert certificate"
+      },
+      {
+        "kk": "Кіру ақысын",
+        "ru": "Плату за вход",
+        "en": "Entry fee"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Қатысу тегін, ал бөлшекті зат иесі әкеледі.",
+      "ru": "Вход свободный, детали приносит владелец.",
+      "en": "Owners supply parts even though entry is free."
+    },
+    "context": {
+      "title": {
+        "kk": "Жөндеу күні",
+        "ru": "День ремонта",
+        "en": "Repair day"
+      },
+      "body": {
+        "kk": "Әр айдың соңғы жексенбісінде көршілер ауладағы шеберханада бас қосады. Кездесуге сынған орындық, дөңгелегі босап қалған сөмке немесе түймесі жоқ киім әкелуге болады. Шеберлер затты өздері жөндеп бермейді. Олар құралды қалай ұстауды көрсетіп, келген адамға жұмысты өзі орындауға мүмкіндік береді. Өткен жолы Әсел үстел шамының тұғырын бекітуді үйренді. Осы жолы ол басқа адамға дәл сол тәсілді көрсетті. Кездесуге қатысу тегін, бірақ қажет бөлшекті әркім өзі әкеледі.",
+        "ru": "В последнее воскресенье каждого месяца соседи собираются в дворовой мастерской. Сюда можно принести сломанный стул, сумку с разболтавшимся колесом или одежду без пуговиц. Мастера показывают, как держать инструмент, а затем дают владельцу вещи выполнить работу самостоятельно. В прошлый раз Асель научилась закреплять основание настольной лампы. На новой встрече она уже сама показала этот приём другому человеку. Участие бесплатное, но необходимые запасные детали каждый приносит с собой.",
+        "en": "On the last Sunday of every month neighbours gather in the courtyard workshop. Visitors bring broken chairs, bags with loose wheels or clothes missing buttons. The experts demonstrate how to hold a tool and let owners do the work themselves. Last time Asel learnt to secure the base of a desk lamp. At the next meeting she showed someone else the same technique. Attendance is free, but everyone brings their own spare parts."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-9-q3",
+    "subject": "reading",
+    "lessonId": "reading-topic-9",
+    "lessonTitle": {
+      "kk": "Жөндеу күні · Үнсіз жаттығу",
+      "ru": "День ремонта · Репетиция в тишине",
+      "en": "Repair day · Silent rehearsal"
+    },
+    "tags": [
+      "Жөндеу күні · Үнсіз жаттығу",
+      "День ремонта · Репетиция в тишине",
+      "Repair day · Silent rehearsal"
+    ],
+    "prompt": {
+      "kk": "Алғашқы ұсыныс қандай болды?",
+      "ru": "Что преподаватель предложил сначала?",
+      "en": "What was suggested first?"
+    },
+    "options": [
+      {
+        "kk": "Қағазға белгі қою",
+        "ru": "Сделать отметку",
+        "en": "Mark paper"
+      },
+      {
+        "kk": "Қол көтеру",
+        "ru": "Поднять руку",
+        "en": "Raise hands"
+      },
+      {
+        "kk": "Күйді ауыстыру",
+        "ru": "Сменить кюй",
+        "en": "Change the piece"
+      },
+      {
+        "kk": "Баяу ойнау",
+        "ru": "Играть медленнее",
+        "en": "Play slowly"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Баяу тартуды қол көтеру жаттығуынан бұрын сынады.",
+      "ru": "Сначала замедлили темп, позже поднимали руки.",
+      "en": "Slowing down preceded the hand exercise."
+    },
+    "context": {
+      "title": {
+        "kk": "Үнсіз жаттығу",
+        "ru": "Репетиция в тишине",
+        "en": "Silent rehearsal"
+      },
+      "body": {
+        "kk": "Домбыра үйірмесі мерекеге жаңа күй дайындады. Әр оқушы өз партиясын үйде жақсы орындағанымен, бәрі қосылғанда күйдің ортасында ырғақ бұзылып кететін. Мұғалім алғашқыда шығарманы баяу тартуды ұсынды. Бұл тәсіл біршама көмектесті, бірақ әдеттегі жылдамдыққа оралғанда қиындық қайта байқалды. Келесі дайындықта мұғалім балалардан домбыраны қаптан шығармай тұра тұруды өтінді. Ол әр топқа өз әуені басталатын тұста қол көтеруді тапсырды. Сонда екі топтың бір мезгілде бастауға тиіс екенін әртүрлі түсінгені анықталды. Оқушылар қағазға ортақ белгі қойды. Кейін сол тұсты аспаппен бірнеше рет қайталады. Соңғы дайындықта мұғалім ешқандай белгі берген жоқ. Оқушылар бірін-бірі тыңдап, күйді қажетті жылдамдықта бірге аяқтады. Енді олар жаңа шығарманы үйренгенде алдымен әр топтың қай жерден қосылатынын талқылайды.",
+        "ru": "Кружок домбры готовил к празднику новый кюй. Дома каждый ученик хорошо исполнял свою партию, но во время общей игры в середине произведения сбивался ритм. Сначала преподаватель предложил играть медленнее. Это немного помогло, однако при возвращении к обычному темпу трудность возникла снова. На следующей репетиции учитель попросил ребят пока не доставать домбры из чехлов. Каждая группа должна была поднять руку в момент своего вступления. Оказалось, что две группы по-разному понимают, когда им нужно начинать вместе. Ученики поставили общую отметку на бумаге и несколько раз сыграли этот отрывок на инструментах. На последней репетиции учитель уже не подавал сигналов. Ребята слушали друг друга и закончили кюй вместе в нужном темпе. Теперь перед разучиванием новой пьесы они обсуждают места вступления каждой группы.",
+        "en": "A dombra club was preparing a new instrumental piece for a celebration. At home each student played their part well, yet together they lost the rhythm halfway through. The teacher first suggested playing slowly. This helped a little, but the problem returned at normal speed. At the next rehearsal the teacher asked everyone to leave their instruments in their cases. Each group raised a hand when it expected to come in. Two groups that should have started together raised their hands at different times. The students made a shared mark on paper and played the passage several times. At the final rehearsal they listened to each other and finished together at normal speed without signals. They now discuss each group’s entrance before learning a piece."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-9-q4",
+    "subject": "reading",
+    "lessonId": "reading-topic-9",
+    "lessonTitle": {
+      "kk": "Жөндеу күні · Үнсіз жаттығу",
+      "ru": "День ремонта · Репетиция в тишине",
+      "en": "Repair day · Silent rehearsal"
+    },
+    "tags": [
+      "Жөндеу күні · Үнсіз жаттығу",
+      "День ремонта · Репетиция в тишине",
+      "Repair day · Silent rehearsal"
+    ],
+    "prompt": {
+      "kk": "Аспапсыз жаттығуда оқушылар не істеді?",
+      "ru": "Что делали на репетиции без инструментов?",
+      "en": "What did students do without instruments?"
+    },
+    "options": [
+      {
+        "kk": "Сахнаға шықты",
+        "ru": "Вышли на сцену",
+        "en": "Went on stage"
+      },
+      {
+        "kk": "Жеке ән айтты",
+        "ru": "Пели соло",
+        "en": "Sang solos"
+      },
+      {
+        "kk": "Әуенді жазды",
+        "ru": "Записали мелодию",
+        "en": "Recorded a tune"
+      },
+      {
+        "kk": "Қосылатын кезде қол көтерді",
+        "ru": "Поднимали руку при вступлении",
+        "en": "Raised hands at entrances"
+      }
+    ],
+    "correctIndex": 3,
+    "explanation": {
+      "kk": "Қол қимылы әр топтың бастау сәтін көрсетті.",
+      "ru": "Жест показывал момент вступления.",
+      "en": "Each gesture indicated an entrance."
+    },
+    "context": {
+      "title": {
+        "kk": "Үнсіз жаттығу",
+        "ru": "Репетиция в тишине",
+        "en": "Silent rehearsal"
+      },
+      "body": {
+        "kk": "Домбыра үйірмесі мерекеге жаңа күй дайындады. Әр оқушы өз партиясын үйде жақсы орындағанымен, бәрі қосылғанда күйдің ортасында ырғақ бұзылып кететін. Мұғалім алғашқыда шығарманы баяу тартуды ұсынды. Бұл тәсіл біршама көмектесті, бірақ әдеттегі жылдамдыққа оралғанда қиындық қайта байқалды. Келесі дайындықта мұғалім балалардан домбыраны қаптан шығармай тұра тұруды өтінді. Ол әр топқа өз әуені басталатын тұста қол көтеруді тапсырды. Сонда екі топтың бір мезгілде бастауға тиіс екенін әртүрлі түсінгені анықталды. Оқушылар қағазға ортақ белгі қойды. Кейін сол тұсты аспаппен бірнеше рет қайталады. Соңғы дайындықта мұғалім ешқандай белгі берген жоқ. Оқушылар бірін-бірі тыңдап, күйді қажетті жылдамдықта бірге аяқтады. Енді олар жаңа шығарманы үйренгенде алдымен әр топтың қай жерден қосылатынын талқылайды.",
+        "ru": "Кружок домбры готовил к празднику новый кюй. Дома каждый ученик хорошо исполнял свою партию, но во время общей игры в середине произведения сбивался ритм. Сначала преподаватель предложил играть медленнее. Это немного помогло, однако при возвращении к обычному темпу трудность возникла снова. На следующей репетиции учитель попросил ребят пока не доставать домбры из чехлов. Каждая группа должна была поднять руку в момент своего вступления. Оказалось, что две группы по-разному понимают, когда им нужно начинать вместе. Ученики поставили общую отметку на бумаге и несколько раз сыграли этот отрывок на инструментах. На последней репетиции учитель уже не подавал сигналов. Ребята слушали друг друга и закончили кюй вместе в нужном темпе. Теперь перед разучиванием новой пьесы они обсуждают места вступления каждой группы.",
+        "en": "A dombra club was preparing a new instrumental piece for a celebration. At home each student played their part well, yet together they lost the rhythm halfway through. The teacher first suggested playing slowly. This helped a little, but the problem returned at normal speed. At the next rehearsal the teacher asked everyone to leave their instruments in their cases. Each group raised a hand when it expected to come in. Two groups that should have started together raised their hands at different times. The students made a shared mark on paper and played the passage several times. At the final rehearsal they listened to each other and finished together at normal speed without signals. They now discuss each group’s entrance before learning a piece."
+      }
+    }
+  },
+  {
+    "id": "reading-topic-9-q5",
+    "subject": "reading",
+    "lessonId": "reading-topic-9",
+    "lessonTitle": {
+      "kk": "Жөндеу күні · Үнсіз жаттығу",
+      "ru": "День ремонта · Репетиция в тишине",
+      "en": "Repair day · Silent rehearsal"
+    },
+    "tags": [
+      "Жөндеу күні · Үнсіз жаттығу",
+      "День ремонта · Репетиция в тишине",
+      "Repair day · Silent rehearsal"
+    ],
+    "prompt": {
+      "kk": "Неліктен баяу ойнау жеткіліксіз болды?",
+      "ru": "Почему замедления оказалось недостаточно?",
+      "en": "Why was slowing down insufficient?"
+    },
+    "options": [
+      {
+        "kk": "Топтар бастау сәтін әртүрлі түсінді",
+        "ru": "Группы расходились во времени вступления",
+        "en": "Groups disagreed on entrances"
+      },
+      {
+        "kk": "Аспаптар жетпеді",
+        "ru": "Не хватало инструментов",
+        "en": "Too few instruments"
+      },
+      {
+        "kk": "Күй аяқталмаған еді",
+        "ru": "Кюй не был дописан",
+        "en": "Piece unfinished"
+      },
+      {
+        "kk": "Үйде дайындалмады",
+        "ru": "Дома не репетировали",
+        "en": "No home practice"
+      }
+    ],
+    "correctIndex": 0,
+    "explanation": {
+      "kk": "Қалыпты жылдамдықта мәселе қайталанып, қол көтеру оның себебін ашты.",
+      "ru": "При обычном темпе сбой вернулся, а жесты выявили причину.",
+      "en": "The problem returned at speed and gestures revealed why."
+    },
+    "context": {
+      "title": {
+        "kk": "Үнсіз жаттығу",
+        "ru": "Репетиция в тишине",
+        "en": "Silent rehearsal"
+      },
+      "body": {
+        "kk": "Домбыра үйірмесі мерекеге жаңа күй дайындады. Әр оқушы өз партиясын үйде жақсы орындағанымен, бәрі қосылғанда күйдің ортасында ырғақ бұзылып кететін. Мұғалім алғашқыда шығарманы баяу тартуды ұсынды. Бұл тәсіл біршама көмектесті, бірақ әдеттегі жылдамдыққа оралғанда қиындық қайта байқалды. Келесі дайындықта мұғалім балалардан домбыраны қаптан шығармай тұра тұруды өтінді. Ол әр топқа өз әуені басталатын тұста қол көтеруді тапсырды. Сонда екі топтың бір мезгілде бастауға тиіс екенін әртүрлі түсінгені анықталды. Оқушылар қағазға ортақ белгі қойды. Кейін сол тұсты аспаппен бірнеше рет қайталады. Соңғы дайындықта мұғалім ешқандай белгі берген жоқ. Оқушылар бірін-бірі тыңдап, күйді қажетті жылдамдықта бірге аяқтады. Енді олар жаңа шығарманы үйренгенде алдымен әр топтың қай жерден қосылатынын талқылайды.",
+        "ru": "Кружок домбры готовил к празднику новый кюй. Дома каждый ученик хорошо исполнял свою партию, но во время общей игры в середине произведения сбивался ритм. Сначала преподаватель предложил играть медленнее. Это немного помогло, однако при возвращении к обычному темпу трудность возникла снова. На следующей репетиции учитель попросил ребят пока не доставать домбры из чехлов. Каждая группа должна была поднять руку в момент своего вступления. Оказалось, что две группы по-разному понимают, когда им нужно начинать вместе. Ученики поставили общую отметку на бумаге и несколько раз сыграли этот отрывок на инструментах. На последней репетиции учитель уже не подавал сигналов. Ребята слушали друг друга и закончили кюй вместе в нужном темпе. Теперь перед разучиванием новой пьесы они обсуждают места вступления каждой группы.",
+        "en": "A dombra club was preparing a new instrumental piece for a celebration. At home each student played their part well, yet together they lost the rhythm halfway through. The teacher first suggested playing slowly. This helped a little, but the problem returned at normal speed. At the next rehearsal the teacher asked everyone to leave their instruments in their cases. Each group raised a hand when it expected to come in. Two groups that should have started together raised their hands at different times. The students made a shared mark on paper and played the passage several times. At the final rehearsal they listened to each other and finished together at normal speed without signals. They now discuss each group’s entrance before learning a piece."
+      }
+    }
+  }
+]

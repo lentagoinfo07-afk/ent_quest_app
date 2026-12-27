@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'package:ent_quest_app/data/models.dart';
 import 'package:ent_quest_app/widgets/question_card.dart';
 import 'package:ent_quest_app/screens/exam_screen.dart';
@@ -32,8 +33,14 @@ Future<QadamController> _mountExam(
   // Load the real files before starting the timed practice in fake time.
   final data = <String, ByteData>{};
   await t.runAsync(() async {
+    // Compact the same JSON so Flutter decodes it without a background
+    // isolate while the widget test runs on a fake clock.
+    const book = 'assets/data/history5_kk.json';
+    const codec = StringCodec();
+    data[book] = codec.encodeMessage(
+      jsonEncode(jsonDecode(await rootBundle.loadString(book, cache: false))),
+    )!;
     for (final path in [
-      'assets/data/history5_kk.json',
       for (final ref in controller.content!.lessons)
         'assets/data/course/${ref.id}.json',
     ]) {
