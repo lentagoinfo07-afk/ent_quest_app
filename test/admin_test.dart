@@ -149,7 +149,7 @@ void main() {
       expect(find.text('Демо-профиль'), findsOneWidget);
       expect(find.text('Данияр Нурланов'), findsWidgets);
       expect(find.text('Астана'), findsWidgets);
-      expect(find.text('Класс'), findsNothing);
+      expect(find.text('Класс'), findsOneWidget);
       expect(find.text('10'), findsNothing);
       expect(tester.takeException(), isNull);
     });

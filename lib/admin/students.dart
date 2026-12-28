@@ -131,6 +131,11 @@ void _profile(BuildContext context, Json s, bool demo) {
                 _value(s['city']),
               ),
               (
+                Icons.school_outlined,
+                context.tr('Класс', 'Сынып'),
+                _value(s['grade']),
+              ),
+              (
                 Icons.task_alt,
                 context.tr('Пройдено уроков', 'Аяқталған сабақтар'),
                 '${s["completed"] ?? 0}',

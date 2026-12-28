@@ -298,6 +298,7 @@ class _SessionState extends State<_Session> with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed && ready) {
+      unawaited(c.refreshMotivation());
       unawaited(c.refreshCatalog());
     }
   }
@@ -309,6 +310,7 @@ class _SessionState extends State<_Session> with WidgetsBindingObserver {
     text: c.supabase.currentUser?.userMetadata?['full_name'] as String?,
   );
   final phone = TextEditingController(), city = TextEditingController();
+  String grade = '';
   bool loading = true, ready = false, failed = false;
   @override
   void initState() {
@@ -366,6 +368,7 @@ class _SessionState extends State<_Session> with WidgetsBindingObserver {
               'full_name': name.text.trim(),
               'contact_phone': phone.text.replaceAll(RegExp(r'[^+0-9]'), ''),
               'city': city.text.trim(),
+              'grade': grade,
             },
           ),
         );
@@ -520,6 +523,28 @@ class _SessionState extends State<_Session> with WidgetsBindingObserver {
                           : k
                           ? 'Қаланы таңдаңыз'
                           : 'Выберите город',
+                    ),
+                    _label(k ? 'Сынып' : 'Класс'),
+                    DropdownButtonFormField<String>(
+                      initialValue: grade,
+                      isExpanded: true,
+                      style: _inputStyle,
+                      decoration: _decoration(
+                        Icons.school_outlined,
+                        k ? 'Сыныпты таңдаңыз' : 'Выберите класс',
+                      ),
+                      items: [
+                        DropdownMenuItem(
+                          value: '',
+                          child: Text(k ? 'Көрсетпеу' : 'Не указывать'),
+                        ),
+                        for (var i = 1; i <= 11; i++)
+                          DropdownMenuItem(
+                            value: '$i',
+                            child: Text(k ? '$i-сынып' : '$i класс'),
+                          ),
+                      ],
+                      onChanged: (value) => grade = value ?? '',
                     ),
                     const SizedBox(height: 22),
                     FilledButton(

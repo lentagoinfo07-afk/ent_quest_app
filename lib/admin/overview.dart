@@ -18,7 +18,7 @@ Future<void> editNotice(
     builder: (ctx) => AlertDialog(
       backgroundColor: panel,
       title: Text(
-        context.tr('Объявление на главной', 'Басты беттегі хабарландыру'),
+        context.tr('Общее уведомление', 'Жалпы хабарлама'),
         style: heading,
       ),
       content: SizedBox(
@@ -31,6 +31,11 @@ Future<void> editNotice(
             minLines: 4,
             maxLines: 7,
             decoration: InputDecoration(
+              helperText: context.tr(
+                'Сообщение будет доступно всем, включая гостей.',
+                'Хабарламаны барлығы, соның ішінде қонақтар да көреді.',
+              ),
+              helperMaxLines: 3,
               hintText: context.tr(
                 'Что сообщить пользователям?',
                 'Қолданушыларға не хабарлаймыз?',

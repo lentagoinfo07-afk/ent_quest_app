@@ -55,8 +55,8 @@ void main() {
       });
       await t.pump();
       expect(find.text('Личные данные'), findsOneWidget);
-      expect(find.text('Класс'), findsNothing);
-      expect(find.byType(DropdownButtonFormField<int>), findsNothing);
+      expect(find.text('Класс'), findsOneWidget);
+      expect(find.byType(DropdownButtonFormField<String>), findsOneWidget);
       await t.ensureVisible(find.text('Алматы'));
       await t.tap(find.text('Алматы'));
       await t.pump(const Duration(milliseconds: 400));

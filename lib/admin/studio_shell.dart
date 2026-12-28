@@ -25,13 +25,14 @@ class StudioShell extends StatefulWidget {
     this.subject,
     this.onSubject,
     this.onNotice,
+    this.onMotivation,
   });
   final int tab, drafts;
   final bool showHeader;
   final String? subject;
   final ValueChanged<String>? onSubject;
   final ValueChanged<int> select;
-  final VoidCallback? reload, signOut, onNotice;
+  final VoidCallback? reload, signOut, onNotice, onMotivation;
   final Widget body;
   static List<(String, IconData)> pages(BuildContext context) => [
     (context.tr('Обзор', 'Шолу'), Icons.grid_view_rounded),
@@ -39,6 +40,10 @@ class StudioShell extends StatefulWidget {
     (context.tr('Пользователи', 'Қолданушылар'), Icons.people_outline_rounded),
     (context.tr('Черновики', 'Жобалар'), Icons.edit_note_rounded),
     (context.tr('Аналитика', 'Талдау'), Icons.bar_chart_rounded),
+    (
+      context.tr('Уведомления', 'Хабарламалар'),
+      Icons.notifications_none_rounded,
+    ),
   ];
   @override
   State<StudioShell> createState() => _Shell();
@@ -55,6 +60,8 @@ class _Shell extends State<StudioShell> {
         Icons.notifications_none_rounded,
         widget.onNotice!,
       ),
+    if (widget.onMotivation != null)
+      ('Мотивация', Icons.format_quote_rounded, widget.onMotivation!),
     if (widget.onSubject != null)
       for (final p in [
         (
@@ -256,7 +263,10 @@ class _Shell extends State<StudioShell> {
               children: [
                 group(context.tr('ГЛАВНОЕ', 'НЕГІЗГІ')),
                 nav(0),
-                if (widget.onNotice != null) nav(5),
+                nav(5),
+                if (widget.onNotice != null) nav(6),
+                if (widget.onMotivation != null)
+                  nav(widget.onNotice == null ? 6 : 7),
                 nav(4),
                 group(context.tr('МАТЕРИАЛЫ', 'МАТЕРИАЛДАР')),
                 nav(1),
@@ -398,10 +408,16 @@ class _Shell extends State<StudioShell> {
             ),
           if (wide) const Spacer(),
           const StudioLanguageButton(),
+          if (!wide && widget.onMotivation != null)
+            IconButton(
+              onPressed: widget.onMotivation,
+              tooltip: 'Мотивация',
+              icon: const Icon(Icons.format_quote_rounded, color: ink),
+            ),
           if (widget.onNotice != null)
             IconButton(
-              onPressed: widget.onNotice,
-              tooltip: context.tr('Объявления', 'Хабарландырулар'),
+              onPressed: () => widget.select(5),
+              tooltip: context.tr('Уведомления', 'Хабарламалар'),
               icon: const Icon(
                 Icons.notifications_none_rounded,
                 color: ink,
@@ -469,6 +485,8 @@ class _Shell extends State<StudioShell> {
               ? null
               : NavigationBar(
                   height: 66,
+                  labelBehavior:
+                      NavigationDestinationLabelBehavior.onlyShowSelected,
                   indicatorColor: selectedTone,
                   backgroundColor: panel,
                   selectedIndex: widget.tab,
@@ -483,6 +501,7 @@ class _Shell extends State<StudioShell> {
                           context.tr('Люди', 'Адамдар'),
                           context.tr('Записи', 'Жобалар'),
                           context.tr('Данные', 'Деректер'),
+                          context.tr('Почта', 'Хаттар'),
                         ][i],
                       ),
                   ],

@@ -78,6 +78,12 @@ class SupabaseService {
     await Supabase.instance.client.auth.signOut();
   }
 
+  Future<void> changeGrade(String grade) async {
+    await Supabase.instance.client.auth.updateUser(
+      UserAttributes(data: {'grade': grade}),
+    );
+  }
+
   Future<Map<String, dynamic>?> pullProgress() async {
     final user = currentUser;
     if (!isConfigured || user == null) return null;

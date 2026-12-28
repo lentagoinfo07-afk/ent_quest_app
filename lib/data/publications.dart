@@ -110,6 +110,6 @@ class Publications {
 
   static Future<List<Json>> students() async {
     if (local) return [];
-    return List<Json>.from(await db.rpc('qadam_students'));
+    return List<Json>.from(await db.rpc('qadam_student_grades'));
   }
 }

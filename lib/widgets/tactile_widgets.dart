@@ -253,8 +253,10 @@ class QadamTopBar extends StatelessWidget {
     required this.streak,
     required this.xp,
     required this.hearts,
+    this.trailing,
   });
 
+  final Widget? trailing;
   final String lang;
   final int streak;
   final int xp;
@@ -383,6 +385,7 @@ class QadamTopBar extends StatelessWidget {
               ),
             ),
           ),
+          ?trailing,
         ],
       ),
     );

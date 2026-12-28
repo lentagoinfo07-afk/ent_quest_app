@@ -329,6 +329,13 @@ class _LessonEditorState extends State<LessonEditor> {
                   copy['title'][lang],
                   style: Theme.of(ctx).textTheme.titleLarge,
                 ),
+                if (widget.id.startsWith('course-'))
+                  Text(
+                    context.tr(
+                      'При первой публикации название урока увидят все в уведомлениях.',
+                      'Алғаш жариялағанда сабақтың атауы барлығына хабарлама болып келеді.',
+                    ),
+                  ),
                 if (passage)
                   Text(
                     context.tr(

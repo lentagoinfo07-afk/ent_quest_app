@@ -1,4 +1,6 @@
 import '../widgets/motion.dart';
+import '../widgets/notification_bell.dart';
+import '../widgets/motivation_card.dart';
 import 'history5_screen.dart';
 import 'package:flutter/material.dart';
 import '../data/i18n.dart';
@@ -148,7 +150,13 @@ class _HomeScreenState extends State<HomeScreen> {
     );
     return Column(
       children: [
-        QadamTopBar(lang: c.lang, streak: c.streak, xp: c.xp, hearts: c.hearts),
+        QadamTopBar(
+          lang: c.lang,
+          streak: c.streak,
+          xp: c.xp,
+          hearts: c.hearts,
+          trailing: NotificationBell(controller: c),
+        ),
         Expanded(
           child: ListView(
             padding: const EdgeInsets.fromLTRB(14, 12, 14, 24),
@@ -375,6 +383,12 @@ class _HomeScreenState extends State<HomeScreen> {
                     ],
                   ),
                 ),
+              ),
+              const SizedBox(height: 12),
+              MotivationCard(
+                text: c.motivation.text(lang),
+                color: color,
+                lang: lang,
               ),
               const SizedBox(height: 12),
               TactileButton(

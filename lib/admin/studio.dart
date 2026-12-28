@@ -1,4 +1,5 @@
 import 'studio_language.dart';
+import 'campaigns.dart';
 import 'workspace.dart';
 import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -12,6 +13,8 @@ import 'overview.dart';
 import 'catalog.dart';
 import 'students.dart';
 import 'studio_shell.dart';
+import '../data/motivation.dart';
+import 'motivation_editor.dart';
 
 class Studio extends StatefulWidget {
   const Studio({super.key, this.signOut});
@@ -111,6 +114,35 @@ class _StudioState extends State<Studio> {
 
   void toast(String text) =>
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
+  Future<void> editMotivation() async {
+    if (busy) return;
+    setState(() => busy = true);
+    try {
+      final value = await Motivation.read();
+      if (!mounted) return;
+      final saved = await showDialog<bool>(
+        context: context,
+        barrierDismissible: false,
+        builder: (_) =>
+            MotivationEditor(value: value, save: (next) => next.publish()),
+      );
+      if (saved == true && mounted) {
+        toast(context.tr('Опубликовано', 'Жарияланды'));
+      }
+    } catch (_) {
+      if (mounted) {
+        toast(
+          context.tr(
+            'Не удалось загрузить мотивацию',
+            'Мотивация мәтіні жүктелмеді',
+          ),
+        );
+      }
+    } finally {
+      if (mounted) setState(() => busy = false);
+    }
+  }
+
   Future<void> publish(String id, Json body) async {
     if (busy) return;
     setState(() => busy = true);
@@ -316,6 +348,7 @@ class _StudioState extends State<Studio> {
       tab = 1;
       subject = id;
     }),
+    onMotivation: error == null && !loading ? editMotivation : null,
     onNotice: busy || error != null
         ? null
         : () => editNotice(
@@ -371,6 +404,7 @@ class _StudioState extends State<Studio> {
                 }),
                 announce: (text) => publish('notice', {'text': text}),
               ),
+              5 => const Campaigns(),
               1 => Catalog(
                 key: ValueKey(subject),
                 base: base,

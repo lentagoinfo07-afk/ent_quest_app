@@ -21,6 +21,58 @@ interface Config {
   apiKey: string;
 }
 type Fetch = (url: string, init: RequestInit) => Promise<Response>;
+
+// Per worker, not a project-wide quota. Queued calls keep their original deadline.
+class ModelQueue {
+  private available = 8;
+  private waiting = new Set<() => void>();
+  private pending = new Map<string, Promise<unknown>>();
+
+  private async acquire(signal: AbortSignal) {
+    signal.throwIfAborted();
+    if (this.available > 0) {
+      this.available--;
+      return;
+    }
+    await new Promise<void>((resolve, reject) => {
+      const abort = () => {
+        this.waiting.delete(start);
+        reject(signal.reason);
+      };
+      const start = () => {
+        signal.removeEventListener("abort", abort);
+        resolve();
+      };
+      this.waiting.add(start);
+      signal.addEventListener("abort", abort, { once: true });
+    });
+  }
+
+  private async execute<T>(signal: AbortSignal, work: () => Promise<T>) {
+    await this.acquire(signal);
+    try {
+      signal.throwIfAborted();
+      return await work();
+    } finally {
+      const next = this.waiting.values().next().value;
+      if (next) {
+        this.waiting.delete(next);
+        next();
+      } else {
+        this.available++;
+      }
+    }
+  }
+
+  run<T>(signal: AbortSignal, work: () => Promise<T>, lessonKey?: string): Promise<T> {
+    if (!lessonKey) return this.execute(signal, work);
+    const shared = this.pending.get(lessonKey);
+    if (shared) return shared as Promise<T>;
+    const job = this.execute(signal, work).finally(() => this.pending.delete(lessonKey));
+    this.pending.set(lessonKey, job);
+    return job;
+  }
+}
 const cors = {
   "access-control-allow-origin": "*",
   "access-control-allow-methods": "POST, OPTIONS",
@@ -57,6 +109,7 @@ export function createHandler(
   rows: Evidence[],
   send: Fetch = fetch,
 ) {
+  const queue = new ModelQueue();
   return async (req: Request): Promise<Response> => {
     if (req.method === "OPTIONS") {
       return new Response(null, { headers: cors, status: 204 });
@@ -113,9 +166,9 @@ export function createHandler(
       if (!general && !matches.length) return json(blocked(q, "missing"));
       const denied = await gate("reserve");
       if (denied) return denied;
-      const infer = (payload: Parameters<typeof generate>[0]) => {
+      const infer = (payload: Parameters<typeof generate>[0], lessonKey?: string) => {
         stage = "gemini";
-        return generate(payload, config.apiKey, signal, send);
+        return queue.run(signal, () => generate(payload, config.apiKey, signal, send), lessonKey);
       };
       if (general) {
         const answer = await infer(generalRequest(q, config.model));
@@ -145,7 +198,11 @@ export function createHandler(
         const related = relatedFacts(row, rows);
         const prompt = explanationRequest(row, config.model, related, q.action);
         for (let attempt = 0; attempt < 2; attempt++) {
-          const result = await infer(prompt);
+          // Only server-owned lesson material is shared while generation is in flight.
+          const lessonKey = !q.message && !q.picked && q.action !== "mistake"
+            ? JSON.stringify([config.model, row.lang, row.subject, row.id, q.action, attempt])
+            : undefined;
+          const result = await infer(prompt, lessonKey);
           const locked = await gate("check");
           if (locked) return locked;
           const answer = explainLesson(q, row, related, result?.text);

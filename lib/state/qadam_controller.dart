@@ -1,4 +1,5 @@
 import '../data/publications.dart';
+import '../data/motivation.dart';
 import 'dart:async';
 import 'dart:convert';
 import 'package:flutter/material.dart';
@@ -38,6 +39,14 @@ class QadamController extends ChangeNotifier {
     _markTodayActive();
     answeredToday += count;
     dailyAnswers[lastActiveDate!] = answeredToday;
+  }
+
+  String? examDate;
+  String? restoredAt;
+  void setExamDate(DateTime? value) {
+    examDate = value?.toIso8601String().split('T').first;
+    _persist();
+    notifyListeners();
   }
 
   String? lastActiveDate;
@@ -81,6 +90,44 @@ class QadamController extends ChangeNotifier {
 
   Json historyMedia = {};
   String notice = '';
+  Motivation motivation = Motivation.initial;
+  bool _loadingMotivation = false;
+  Future<void> refreshMotivation({bool initial = false}) async {
+    if (_disposed ||
+        _loadingMotivation ||
+        (Publications.local && !Publications.demo)) {
+      return;
+    }
+    _loadingMotivation = true;
+    void show(Motivation value) {
+      if (_disposed ||
+          (motivation.kk == value.kk &&
+              motivation.ru == value.ru &&
+              motivation.en == value.en)) {
+        return;
+      }
+      motivation = value;
+      if (ready) notifyListeners();
+    }
+
+    try {
+      if (initial && !Publications.local) {
+        try {
+          show(await Motivation.read(cached: true));
+        } catch (_) {
+          /* Ignore a stale cache. */
+        }
+      }
+      final value = await Motivation.read();
+      show(value);
+      if (!Publications.local) await value.cache();
+    } catch (_) {
+      // Keep the previous message if the network is unavailable.
+    } finally {
+      _loadingMotivation = false;
+    }
+  }
+
   int catalogRevision = 0;
   String _snapshot = '{}';
   bool refreshing = false;
@@ -124,6 +171,7 @@ class QadamController extends ChangeNotifier {
   }
 
   Future<void> init() async {
+    unawaited(refreshMotivation(initial: true));
     final owner = _owner;
     content = await ContentRepository.load();
     if (_disposed || owner != supabase.currentUser?.id) return;
@@ -269,6 +317,7 @@ class QadamController extends ChangeNotifier {
 
   void setTab(int index) {
     _hapticClick();
+    if (index == 0) unawaited(refreshMotivation());
     tabIndex = index;
     notifyListeners();
   }
@@ -411,6 +460,7 @@ class QadamController extends ChangeNotifier {
 
   void restoreHearts() {
     _hapticClick();
+    if (hearts < maxHearts) restoredAt = DateTime.now().toIso8601String();
     hearts = maxHearts;
     _persist();
     notifyListeners();
@@ -425,6 +475,8 @@ class QadamController extends ChangeNotifier {
     lastActiveDate = null;
     activeDates = [];
     dailyAnswers.clear();
+    restoredAt = null;
+    examDate = null;
     completedLessons = {};
     selectedSections.clear();
     seen.clear();
@@ -446,6 +498,8 @@ class QadamController extends ChangeNotifier {
     'history5': studiedHistory5.toList(),
     'seen': seen.toList(),
     'dailyAnswers': dailyAnswers,
+    'examDate': examDate,
+    'restoredAt': restoredAt,
   };
 
   Map<String, dynamic> _toLocalMap() => {
@@ -466,6 +520,8 @@ class QadamController extends ChangeNotifier {
   };
 
   void _restoreLearningState(Map<String, dynamic> data) {
+    examDate = data['examDate'] as String?;
+    restoredAt = data['restoredAt'] as String?;
     onboardingDone = data['onboardingDone'] as bool? ?? false;
     if (content!.subjects.any((s) => s.id == data['activeSubject'])) {
       activeSubject = data['activeSubject'];

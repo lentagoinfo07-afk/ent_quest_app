@@ -283,6 +283,62 @@ Deno.test("General questions use no course data and keep auth, quota and exam ga
   }
 });
 
+Deno.test("100 concurrent lesson requests share work, not identity, exam locks or private chat", async () => {
+  let calls = 0, checks = 0, reserves = 0, active = 0, peak = 0;
+  const text = "Тәуелсіздік дегеніміз — елдің өз болашағын өзі шешуі. 1991 жылы Қазақстанның тәуелсіздігі заңмен бекітілді.";
+  const handler = createHandler(config, corpus, async (url, init) => {
+    const id = new Headers(init.headers).get("authorization");
+    if (url.endsWith("/user")) return Response.json({ id });
+    if (url.endsWith("reserve")) {
+      reserves++;
+      return Response.json("ok");
+    }
+    if (url.endsWith("check")) {
+      checks++;
+      return Response.json(id === "Bearer u0" ? "locked" : "ok");
+    }
+    calls++;
+    peak = Math.max(peak, ++active);
+    await new Promise((resolve) => setTimeout(resolve, 12));
+    active--;
+    const input = JSON.parse(String(init.body)).contents[0].parts[0].text;
+    const answer = input.startsWith("private") ? input : text;
+    return Response.json({ candidates: [{ finishReason: "STOP", content: {
+      parts: [{ text: JSON.stringify({ text: answer }) }],
+    } }] });
+  });
+  const ask = async (i: number, q: unknown) => (await handler(new Request("https://example.invalid", {
+    method: "POST", headers: { Authorization: "Bearer u" + i }, body: JSON.stringify(q),
+  }))).json();
+  const lesson = { ...base, message: "", contextId: "practice-history-1-12-q1" };
+  const results = await Promise.all(Array.from({ length: 100 }, (_, i) => ask(i, lesson)));
+  assert(results[0].blocked && results.slice(1).every((r) => r.text === text));
+  assert(calls === 1 && reserves === 100 && checks === 100, "duplicate lesson calls: " + calls);
+  await ask(1, lesson);
+  const privateReplies = await Promise.all(Array.from({ length: 100 }, (_, i) =>
+    ask(i + 1, { action: "general", lang: "kk", subject: "history", message: "private" + i })));
+  assert(privateReplies.every((r, i) => r.text === "private" + i));
+  assert(Number(calls) === 102 && peak <= 8);
+});
+
+Deno.test("Respect short provider retry windows and stop on sustained throttling", async () => {
+  for (const seconds of ["1", "120"]) {
+    const started = Date.now();
+    let calls = 0;
+    try {
+      await generate({ model: config.model, input: "test", instructions: "test", max_output_tokens: 50 },
+        config.apiKey, AbortSignal.timeout(5000), async () => {
+          calls++;
+          return new Response(null, { status: 429, headers: { "retry-after": seconds } });
+        });
+      throw Error("Quota refusal expected");
+    } catch (e) {
+      assert(e instanceof GeminiRateLimit);
+      assert(seconds === "1" ? calls === 2 && Date.now() - started >= 1000 : calls === 1);
+    }
+  }
+});
+
 Deno.test("Retry a transient Gemini failure once, never a quota refusal", async () => {
   for (const status of [503, 429, 0]) {
     let calls = 0;

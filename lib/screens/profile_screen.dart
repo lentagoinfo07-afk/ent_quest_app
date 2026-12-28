@@ -140,6 +140,14 @@ class ProfileScreen extends StatelessWidget {
     final languages = {'kk': 'Қазақша', 'ru': 'Русский', 'en': 'English'};
     final goalTitle = tr('Күндік мақсат', 'Цель на день', 'Daily goal');
     final languageTitle = tr('Тіл', 'Язык', 'Language');
+    final gradeTitle = tr('Сынып', 'Класс', 'Grade');
+    final grade =
+        c.supabase.currentUser?.userMetadata?['grade']?.toString() ?? '';
+    final grades = {
+      '': tr('Көрсетпеу', 'Не указывать', 'Not specified'),
+      for (var i = 1; i <= 11; i++)
+        '$i': tr('$i-сынып', '$i класс', 'Grade $i'),
+    };
     final badges = achievements.where((a) => a.$3).length;
     final hints = [
       tr(
@@ -241,9 +249,6 @@ class ProfileScreen extends StatelessWidget {
         color: qc.surface,
         borderRadius: BorderRadius.circular(18),
         border: Border.all(color: qc.border, width: 1.5),
-        boxShadow: [
-          BoxShadow(color: qc.borderStrong, offset: const Offset(0, 3)),
-        ],
       ),
       child: Material(type: MaterialType.transparency, child: child),
     );
@@ -292,9 +297,6 @@ class ProfileScreen extends StatelessWidget {
                 decoration: BoxDecoration(
                   color: const Color(0xff147566),
                   borderRadius: BorderRadius.circular(22),
-                  boxShadow: const [
-                    BoxShadow(color: Color(0xff095044), offset: Offset(0, 5)),
-                  ],
                 ),
                 child: Column(
                   children: [
@@ -403,6 +405,7 @@ class ProfileScreen extends StatelessWidget {
               ),
               const SizedBox(height: 18),
               TactileButton(
+                lipHeight: 0,
                 height: 82,
                 padding: const EdgeInsets.symmetric(horizontal: 14),
                 backgroundColor: qc.surface,
@@ -478,6 +481,7 @@ class ProfileScreen extends StatelessWidget {
                     if (i > 0) const SizedBox(width: 7),
                     Expanded(
                       child: TactileButton(
+                        lipHeight: 0,
                         height: 105,
                         radius: 15,
                         padding: const EdgeInsets.symmetric(horizontal: 3),
@@ -595,6 +599,39 @@ class ProfileScreen extends StatelessWidget {
                       ),
                     ),
                     divider,
+                    if (isSignedIn) ...[
+                      row(
+                        Icons.school_outlined,
+                        qc.math,
+                        qc.mathSoft,
+                        gradeTitle,
+                        () => choose(gradeTitle, grades, grade, (next) async {
+                          if (next == grade) return;
+                          try {
+                            await c.supabase.changeGrade(next);
+                          } catch (_) {
+                            if (context.mounted) {
+                              ScaffoldMessenger.of(context).showSnackBar(
+                                SnackBar(
+                                  content: Text(
+                                    tr(
+                                      'Сынып сақталмады',
+                                      'Не удалось сохранить класс',
+                                      'Could not save grade',
+                                    ),
+                                  ),
+                                ),
+                              );
+                            }
+                          }
+                        }),
+                        trailing: Text(
+                          grades[grade] ?? grades['']!,
+                          style: TextStyle(color: qc.inkMuted),
+                        ),
+                      ),
+                      divider,
+                    ],
                     row(
                       Icons.dark_mode_rounded,
                       qc.reading,
