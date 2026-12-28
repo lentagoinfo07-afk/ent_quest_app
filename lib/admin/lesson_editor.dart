@@ -1,3 +1,5 @@
+import 'question_csv.dart';
+import 'csv_stub.dart' if (dart.library.js_interop) 'csv_web.dart';
 import 'studio_language.dart';
 import 'dart:convert';
 import 'studio_shell.dart';
@@ -37,6 +39,43 @@ class _LessonEditorState extends State<LessonEditor> {
         );
       }
     });
+  }
+
+  Future<void> importCsv() async {
+    final language = lang;
+    final kk = context.studioLang == 'kk';
+    try {
+      final source = await pickCsv();
+      if (source == null || !mounted) return;
+      final items = parseQuestions(
+        source,
+        widget.id,
+        widget.subject,
+        language,
+        kk: kk,
+      );
+      final n = items.length;
+      setState(() => questions.addAll(items));
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(
+            context.tr('Добавлено вопросов — $n', '$n сұрақ қосылды'),
+          ),
+        ),
+      );
+      jump(items.first['id']);
+    } catch (e) {
+      if (!mounted) return;
+      final message = e is FormatException && e.source == null
+          ? e.message
+          : context.tr(
+              'Проверьте формат CSV и кодировку UTF-8',
+              'CSV пішімі мен UTF-8 кодтауын тексеріңіз',
+            );
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text(message)));
+    }
   }
 
   void add() {
@@ -633,6 +672,38 @@ class _LessonEditorState extends State<LessonEditor> {
                                   ),
                                 ),
                             ],
+                          ),
+                        ),
+                        Wrap(
+                          spacing: 12,
+                          runSpacing: 8,
+                          children: [
+                            OutlinedButton.icon(
+                              onPressed: importCsv,
+                              icon: const Icon(Icons.upload_file),
+                              label: Text(
+                                '${context.tr('Добавить из CSV', 'CSV арқылы қосу')} (${lang.toUpperCase()})',
+                              ),
+                            ),
+                            TextButton.icon(
+                              onPressed: () => downloadCsv(
+                                csvTemplate(widget.subject == 'reading'),
+                              ),
+                              icon: const Icon(Icons.download),
+                              label: Text(
+                                context.tr('Скачать шаблон', 'Үлгіні жүктеу'),
+                              ),
+                            ),
+                          ],
+                        ),
+                        Padding(
+                          padding: const EdgeInsets.symmetric(vertical: 12),
+                          child: Text(
+                            context.tr(
+                              'CSV в UTF-8. В столбце correct укажите A, B, C или D.',
+                              'CSV файлын UTF-8 форматында сақтаңыз. correct бағанына A, B, C немесе D жазыңыз.',
+                            ),
+                            style: caption,
                           ),
                         ),
                         for (final (i, q) in questions.indexed)

@@ -218,7 +218,6 @@ void main() {
       action: TutorAction.explain,
       question: question,
       message: question,
-      freeChat: true,
     );
     final answer = await send();
     expect(answer.online, true);

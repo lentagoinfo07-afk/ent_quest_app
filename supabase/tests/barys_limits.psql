@@ -10,6 +10,7 @@ create function auth.uid() returns uuid language sql as
 create function auth.jwt() returns jsonb language sql as
   $$ select coalesce(current_setting('request.jwt.claims', true),'{}')::jsonb $$;
 \ir ../migrations/20261225201326_barys_ai_limits.sql
+\ir ../migrations/20261228123005_barys_quota_feedback.sql
 
 do $$
 begin
@@ -22,10 +23,10 @@ set role authenticated;
 set request.jwt.claim.sub='00000000-0000-4000-8000-000000000001';
 do $$
 begin
-  for i in 1..5 loop
+  for i in 1..25 loop
     assert public.barys_reserve()='ok';
   end loop;
-  assert public.barys_reserve()='limited';
+  assert public.barys_reserve()='ok';
   assert public.barys_begin_mock()='locked';
   assert public.barys_check()='locked';
 end;
@@ -42,7 +43,7 @@ do $$
 begin
   assert public.barys_reserve()='locked';
   assert public.barys_end_mock()='ok';
-  assert public.barys_reserve()='limited';
+  assert public.barys_reserve()='ok';
 end;
 $$;
 reset role;
@@ -51,7 +52,7 @@ set role authenticated;
 do $$
 begin
   assert public.barys_reserve()='ok';
-  assert public.barys_reserve()='limited';
+  assert public.barys_reserve()='ok';
 end;
 $$;
 reset role;

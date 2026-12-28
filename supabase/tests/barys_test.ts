@@ -1,4 +1,5 @@
 import { createHandler } from "../functions/barys-ai/handler.ts";
+import { generate, GeminiRateLimit } from "../functions/barys-ai/gemini.ts";
 import {
   candidates,
   type Evidence,
@@ -32,6 +33,7 @@ function call(
     key?: () => string;
     anonymous?: boolean;
     quota?: string;
+    providerLimit?: boolean;
     lock?: boolean;
     selection?: unknown;
     safe?: boolean;
@@ -64,12 +66,22 @@ function call(
           headers.get("x-goog-api-key") === "provider-fixture" && !headers.has("authorization"),
       );
       const body = JSON.parse(String(init.body));
+      if (options.providerLimit) return Promise.resolve(new Response(null, { status: 429 }));
       const cfg = body.generationConfig;
       const props = cfg.responseJsonSchema.properties;
       assert(body.systemInstruction.parts[0].text && cfg.responseMimeType === "application/json");
       assert(cfg.maxOutputTokens <= (props.text ? 900 : 250) && !String(init.body).includes("mock-id"));
       if (props.text) {
-        assert(body.contents[0].parts[0].text === "Python деген не?");
+        const input = body.contents[0].parts[0].text;
+        if (input !== "Python деген не?") {
+          const lesson = JSON.parse(input);
+          if (lesson.question) {
+            assert(lesson.topic === "XIX ғасыр тұлғалары" && lesson.question === "19 ғасыр тұлғалары км сонда");
+          } else {
+            assert(lesson.prompt && lesson.explanation && !lesson.options && !lesson.source);
+            assert(body.systemInstruction.parts[0].text.includes("beginner"));
+          }
+        }
         assert(!body.tools && !body.previous_response_id);
       }
       if (props.hint || props.safe) {
@@ -222,6 +234,37 @@ Deno.test("No user, oversized request, unrelated topic or prompt injection reach
   }
   assert(!calls.some((c) => c.includes("googleapis.com")));
 });
+Deno.test("Explain teaches the selected topic without echoing the quiz and rechecks the exam lock", async () => {
+  const q = { ...base, message: "", contextId: "practice-history-1-12-q1" };
+  const text = "Тәуелсіздік дегеніміз — елдің өз болашағын өзі шешуі. 1991 жылғы 16 желтоқсанда Қазақстанның тәуелсіздігі заңмен бекітілді.";
+  const response = await call({ selection: { text } }).request(q);
+  const result = await response.json();
+  assert(result.text === text && result.contextId === q.contextId && result.source.includes("Тәуелсіздік"));
+  const locked = await call({ selection: { text }, lock: true }).request(q);
+  assert((await locked.json()).blocked);
+  for (const invalid of [text.replace("1991", "1998"), text + " https://fake.invalid", "Дұрыс жауап — " + text]) {
+    const fallback = await call({ selection: { text: invalid } }).request(q);
+    const answer = await fallback.json();
+    assert(fallback.status === 503 && !answer.text);
+  }
+});
+
+Deno.test("History does not add months to year-only data", async () => {
+  const q = { ...base, message: "", contextId: "practice-history-5-5-q1" };
+  const text = "Шоқан Уәлиханов 1835 жылы дүниеге келді. Ол қазақтың белгілі зерттеушісі болды.";
+  assert((await call({ selection: { text } }).request(q)).ok);
+  const invented = text.replace("1835 жылы", "1835 жылғы қараша айында");
+  assert((await call({ selection: { text: invented } }).request(q)).status === 503);
+});
+
+Deno.test("Topic follow-ups tolerate typos and keep the selected topic", async () => {
+  const q = { action: "general", message: "19 ғасыр тұлғалары км сонда", topic: "XIX ғасыр тұлғалары", lang: "kk", subject: "history" };
+  const text = "Шоқан Уәлиханов — ғалым әрі саяхатшы.";
+  const reply = await call({ selection: { text } }).request(q);
+  assert((await reply.json()).text === text);
+  assert(!validQuery({ ...q, topic: "a".repeat(251) }));
+});
+
 Deno.test("General questions use no course data and keep auth, quota and exam gates", async () => {
   const query = { action: "general", message: "Python деген не?", lang: "kk", subject: "history" };
   assert(validQuery(query));
@@ -240,7 +283,37 @@ Deno.test("General questions use no course data and keep auth, quota and exam ga
   }
 });
 
+Deno.test("Retry a transient Gemini failure once, never a quota refusal", async () => {
+  for (const status of [503, 429, 0]) {
+    let calls = 0;
+    try {
+      const reply = await generate({
+        model: config.model, input: "hello", instructions: "test", max_output_tokens: 50,
+      }, config.apiKey, AbortSignal.timeout(5000), async () => {
+        if (++calls === 1) {
+          if (status === 0) throw new DOMException("timeout", "TimeoutError");
+          return new Response(null, { status });
+        }
+        return Response.json({ candidates: [{ finishReason: "STOP", content: {
+          parts: [{ text: JSON.stringify({ text: "ok" }) }],
+        } }] });
+      });
+      assert(reply.text === "ok" && status !== 429 && calls === 2);
+    } catch (err) {
+      assert(err instanceof GeminiRateLimit && status === 429 && calls === 1);
+    }
+  }
+});
+
 Deno.test("Quota and mock lock apply before generation, lock is rechecked after", async () => {
+  const throttled = await call({ providerLimit: true }).request(base);
+  assert(throttled.status === 429 && (await throttled.json()).error === "provider_quota");
+  for (const quota of ["daily_limit", "minute_limit"]) {
+    const { request, calls } = call({ quota });
+    const res = await request(base);
+    assert(res.status === 429 && (await res.json()).error === quota);
+    assert(calls.length === 2);
+  }
   for (const quota of ["limited", "locked"]) {
     const { request, calls } = call({ quota });
     const response = await request(base);

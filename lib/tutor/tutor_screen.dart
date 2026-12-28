@@ -111,6 +111,7 @@ class _ChatState extends State<_Chat> {
   String? topicLabel;
   String? pending;
   String? error;
+  VoidCallback? retry;
   bool get kk => lang == 'kk';
   bool get busy => pending != null;
   bool get contextual => widget.screen.initialContext != null;
@@ -207,6 +208,7 @@ class _ChatState extends State<_Chat> {
     setState(() {
       pending = question;
       error = null;
+      retry = null;
     });
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (mounted && busy) revealEnd();
@@ -220,7 +222,7 @@ class _ChatState extends State<_Chat> {
         action: action,
         question: question,
         message: text,
-        freeChat: !contextual && focusId == null,
+        topic: topicLabel,
         contextId: focusId,
         picked: picked,
         variation: variation,
@@ -232,6 +234,32 @@ class _ChatState extends State<_Chat> {
         topicLabel = topicName(turn) ?? topicLabel;
       }
       await history.add(owner, turn);
+    } on TutorUnavailable catch (e) {
+      if (!valid) return;
+      error = switch (e.reason) {
+        'daily_limit' =>
+          kk
+              ? 'Бүгінгі сұрау лимиті таусылды. Лимит Астана уақытымен сағат 05:00-де жаңарады.'
+              : 'Дневной лимит исчерпан. Он обновится в 05:00 по времени Астаны.',
+        'minute_limit' =>
+          kk
+              ? 'Бір минутта тым көп сұрау жібердің. Бір минуттан кейін қайталап көр.'
+              : 'Слишком много запросов. Повтори через минуту.',
+        'quota' => kk ? 'Сұрау лимитіне жеттің.' : 'Лимит запросов исчерпан.',
+        'auth' => kk ? 'Аккаунтыңа қайта кір.' : 'Войди в аккаунт заново.',
+        _ =>
+          kk
+              ? 'Барыс қазір жауап бере алмады.'
+              : 'Барыс сейчас не смог ответить.',
+      };
+      if (message != null && input.text.isEmpty) input.text = text;
+      if (e.reason == 'daily_limit' || e.reason == 'auth') return;
+      retry = () => send(
+        action,
+        message: message == null ? null : input.text,
+        picked: picked,
+        round: round,
+      );
     } catch (_) {
       if (!valid) return;
       error = kk
@@ -450,15 +478,27 @@ class _ChatState extends State<_Chat> {
                           ),
                         if (busy) ...[
                           _QuestionBubble(text: pending!),
-                          const Align(
+                          Align(
                             alignment: Alignment.centerLeft,
                             child: Padding(
-                              padding: EdgeInsets.symmetric(vertical: 12),
-                              child: SizedBox.square(
-                                dimension: 20,
-                                child: CircularProgressIndicator(
-                                  strokeWidth: 2,
-                                ),
+                              padding: const EdgeInsets.symmetric(vertical: 12),
+                              child: Row(
+                                children: [
+                                  const SizedBox.square(
+                                    dimension: 20,
+                                    child: CircularProgressIndicator(
+                                      strokeWidth: 2,
+                                    ),
+                                  ),
+                                  const SizedBox(width: 12),
+                                  Expanded(
+                                    child: Text(
+                                      kk
+                                          ? 'Барыс жауап дайындап жатыр…'
+                                          : 'Барыс готовит ответ…',
+                                    ),
+                                  ),
+                                ],
                               ),
                             ),
                           ),
@@ -470,7 +510,18 @@ class _ChatState extends State<_Chat> {
           if (error != null)
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 14),
-              child: Text(error!, style: TextStyle(color: qc.danger)),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Text(error!, style: TextStyle(color: qc.danger)),
+                  ),
+                  if (retry != null)
+                    TextButton(
+                      onPressed: ready ? retry : null,
+                      child: Text(kk ? 'Қайталау' : 'Повторить'),
+                    ),
+                ],
+              ),
             ),
           if (!empty && !keyboard)
             _Actions(kk: kk, onTap: ready ? quickAction : null, inline: true),

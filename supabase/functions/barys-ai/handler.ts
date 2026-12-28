@@ -1,12 +1,15 @@
-import { generate } from "./gemini.ts";
+import { GeminiRateLimit, generate } from "./gemini.ts";
 import { hintRequest, safeHint } from "./hint.ts";
 import {
   blocked,
   candidates,
   type Evidence,
+  explainLesson,
+  explanationRequest,
   generalRequest,
   modelRequest,
   prohibited,
+  relatedFacts,
   render,
   validQuery,
 } from "./tutor.ts";
@@ -74,8 +77,10 @@ export function createHandler(
       apikey: config.publishableKey,
       "content-type": "application/json",
     };
-    const signal = AbortSignal.timeout(12000);
+    const signal = AbortSignal.timeout(45000);
+    let stage = "auth";
     const gate = async (action: "reserve" | "check") => {
+      stage = action;
       const r = await send(
         config.supabaseUrl + "/rest/v1/rpc/barys_" + action,
         { method: "POST", headers, body: "{}", signal },
@@ -83,6 +88,9 @@ export function createHandler(
       if (!r.ok) throw Error("gate");
       const status = await r.json();
       if (status === "locked") return json(blocked(q, "locked"));
+      if (status === "daily_limit" || status === "minute_limit") {
+        return json({ error: status }, 429);
+      }
       if (status === "limited") return json({ error: "quota" }, 429);
       if (status !== "ok") throw Error("gate");
     };
@@ -105,8 +113,10 @@ export function createHandler(
       if (!general && !matches.length) return json(blocked(q, "missing"));
       const denied = await gate("reserve");
       if (denied) return denied;
-      const infer = (payload: Parameters<typeof generate>[0]) =>
-        generate(payload, config.apiKey, signal, send);
+      const infer = (payload: Parameters<typeof generate>[0]) => {
+        stage = "gemini";
+        return generate(payload, config.apiKey, signal, send);
+      };
       if (general) {
         const answer = await infer(generalRequest(q, config.model));
         const locked = await gate("check");
@@ -128,12 +138,32 @@ export function createHandler(
         return (await gate("check")) ??
           json({ hint: candidate, contextId: row.id, blocked: false });
       }
+      if (q.contextId && (q.message.trim() === "" || q.action === "explain") &&
+        /^(?:түсіндір(?:ші)?|объясни(?: тему)?)?[.!?]*$/iu.test(q.message.trim())) {
+        const row = matches.find((e) => e.id === q.contextId);
+        if (!row) return json(blocked(q, "missing"));
+        const related = relatedFacts(row, rows);
+        const prompt = explanationRequest(row, config.model, related, q.action);
+        for (let attempt = 0; attempt < 2; attempt++) {
+          const result = await infer(prompt);
+          const locked = await gate("check");
+          if (locked) return locked;
+          const answer = explainLesson(q, row, related, result?.text);
+          if (answer) return json(answer);
+          prompt.instructions += " Rewrite in three simple sentences without dates, links or quiz wording. Focus on meaning.";
+        }
+        return json({ error: "unavailable" }, 503);
+      }
       const selection = await infer(modelRequest(q, matches, config.model));
       if (!selection) return json(blocked(q, "refuse"));
       // A mock may have started on a second device during inference.
       const locked = await gate("check");
       return locked ?? json(render(q, matches, selection));
-    } catch {
+    } catch (error) {
+      if (error instanceof GeminiRateLimit) {
+        return json({ error: "provider_quota" }, 429);
+      }
+      console.error("barys unavailable", stage, signal.aborted ? "timeout" : "failed");
       return json({ error: "temporarily unavailable" }, 503);
     }
   };

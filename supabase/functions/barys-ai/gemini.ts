@@ -1,4 +1,6 @@
 type Fetch = (url: string, init: RequestInit) => Promise<Response>;
+export class GeminiRateLimit extends Error {}
+class TemporaryFailure extends Error {}
 interface Prompt {
   model: string;
   instructions: string;
@@ -11,6 +13,20 @@ export async function generate(
   prompt: Prompt, apiKey: string, signal: AbortSignal, send: Fetch = fetch,
 ) {
   if (!apiKey || !/^gemini-[a-z0-9.-]+$/.test(prompt.model)) throw Error("configuration");
+  // Keep both attempts within the caller's original deadline.
+  const first = AbortSignal.timeout(15000);
+  try {
+    return await attempt(prompt, apiKey, AbortSignal.any([signal, first]), send);
+  } catch (error) {
+    if (signal.aborted || error instanceof GeminiRateLimit ||
+      !(first.aborted || error instanceof TemporaryFailure ||
+        (error instanceof DOMException && error.name === "TimeoutError"))) throw error;
+    console.warn("barys: retrying transient model request");
+    return await attempt(prompt, apiKey, signal, send);
+  }
+}
+
+async function attempt(prompt: Prompt, apiKey: string, signal: AbortSignal, send: Fetch) {
   const response = await send(
     "https://generativelanguage.googleapis.com/v1beta/models/" + prompt.model + ":generateContent",
     {
@@ -28,7 +44,15 @@ export async function generate(
       }),
       signal,
     },
-  );
+  ).catch((error) => {
+    if (error instanceof TypeError) throw new TemporaryFailure();
+    throw error;
+  });
+  if (response.status === 429) throw new GeminiRateLimit();
+  if ([500, 502, 503, 504].includes(response.status)) {
+    await response.body?.cancel();
+    throw new TemporaryFailure();
+  }
   if (!response.ok) throw Error("provider");
   const candidate = (await response.json())?.candidates?.[0];
   if (candidate?.finishReason !== "STOP" || !Array.isArray(candidate.content?.parts)) {

@@ -18,7 +18,7 @@ class SupabaseService {
     if (!tutorAvailable) return null;
     final result = await Supabase.instance.client.functions
         .invoke('barys-ai', body: request)
-        .timeout(const Duration(seconds: 14));
+        .timeout(const Duration(seconds: 60));
     return result.status == 200 && result.data is Map<String, dynamic>
         ? result.data as Map<String, dynamic>
         : null;

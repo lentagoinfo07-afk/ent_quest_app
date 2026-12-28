@@ -11,7 +11,22 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-Future<QadamController> _setup(WidgetTester t) async {
+class _TutorApi extends SupabaseService {
+  bool fail = false;
+  @override
+  Future<Map<String, dynamic>?> askBarys(Map<String, dynamic> request) async =>
+      fail
+      ? null
+      : {
+          'blocked': false,
+          'general': request['action'] == 'general',
+          'contextId': request['contextId'],
+          'text': 'Gemini',
+          'source': 'Qadam · § 1',
+        };
+}
+
+Future<QadamController> _setup(WidgetTester t, {_TutorApi? api}) async {
   t.view.devicePixelRatio = 1;
   t.view.physicalSize = const Size(400, 888);
   addTearDown(t.view.resetDevicePixelRatio);
@@ -20,7 +35,7 @@ Future<QadamController> _setup(WidgetTester t) async {
   // Each test uses its own fake clock and binary messenger. Do not reuse
   // futures from the previous widget test's asset bundle.
   rootBundle.clear();
-  final c = QadamController(supabase: SupabaseService());
+  final c = QadamController(supabase: api ?? _TutorApi());
   addTearDown(c.dispose);
   final files = <String, ByteData>{};
   await t.runAsync(() async {
@@ -122,67 +137,68 @@ void main() {
     },
   );
 
-  testWidgets('Offline chat explains its limits and checks a math answer', (
-    t,
-  ) async {
-    final c = await _setup(t);
-    await t.pumpWidget(QadamApp(controller: c));
-    await t.pump();
-    await _tap(
-      t,
-      find.ancestor(of: find.text('AI'), matching: find.byType(InkWell)),
-    );
-    expect(c.tabIndex, 2);
-    expect(find.byType(TutorScreen), findsOneWidget);
+  testWidgets(
+    'Online chat answers general questions and checks a math answer',
+    (t) async {
+      final c = await _setup(t);
+      await t.pumpWidget(QadamApp(controller: c));
+      await t.pump();
+      await _tap(
+        t,
+        find.ancestor(of: find.text('AI'), matching: find.byType(InkWell)),
+      );
+      expect(c.tabIndex, 2);
+      expect(find.byType(TutorScreen), findsOneWidget);
 
-    await t.enterText(find.byType(TextField), 'Напиши код игры');
-    await _tap(t, find.byTooltip('Жіберу'));
-    expect(c.tutorHistory.turns(c.tutorOwner).single.reply.blocked, isTrue);
-    expect(
-      t.widget<SelectableText>(find.byType(SelectableText)).data,
-      contains('Бұл сұраққа жауап беру үшін онлайн чат қажет'),
-    );
+      await t.enterText(find.byType(TextField), 'Напиши код игры');
+      await _tap(t, find.byTooltip('Жіберу'));
+      expect(c.tutorHistory.turns(c.tutorOwner).single.reply.text, 'Gemini');
+      expect(
+        t.widget<SelectableText>(find.byType(SelectableText)).data,
+        'Gemini',
+      );
 
-    await _tap(t, find.byIcon(Icons.calculate_rounded));
-    await _tap(t, find.text('Мені тексер'));
-    final turn = c.tutorHistory.turns(c.tutorOwner).last;
-    expect(turn.subject, 'math');
-    final quiz = turn.reply.quiz!;
-    expect(find.text(quiz.prompt), findsOneWidget);
-    await _tap(t, find.text(quiz.options[quiz.correctIndex]));
-    expect(turn.selected, quiz.correctIndex);
-    expect(find.text('Дұрыс!'), findsOneWidget);
-    expect(find.text(quiz.explanation), findsOneWidget);
-    final ids = {turn.reply.contextId};
-    final lesson = c.content!.byQuestion[turn.reply.contextId]!;
-    final count = lesson.ids.take(3).length;
-    expect(count, greaterThanOrEqualTo(2));
-    expect(quiz.round!.ids, hasLength(count));
-    expect(lesson.ids, containsAll(quiz.round!.ids));
-    for (var i = 1; i < count; i++) {
-      await _tap(t, find.widgetWithText(TextButton, 'Келесі сұрақ'));
-      final next = c.tutorHistory.turns(c.tutorOwner).last;
-      expect(next.subject, 'math');
-      expect(ids.add(next.reply.contextId), isTrue);
-      final item = next.reply.quiz!;
-      expect(item.round!.index, i);
-      final choice =
-          (item.correctIndex + (i == 1 ? 1 : 0)) % item.options.length;
-      await _tap(t, find.text(item.options[choice]).last);
-    }
-    expect(find.text('Нәтиже · ${count - 1} / $count'), findsOneWidget);
-    expect(find.widgetWithText(TextButton, 'Келесі сұрақ'), findsNothing);
-    expect(c.answeredToday, 0);
+      await _tap(t, find.byIcon(Icons.calculate_rounded));
+      await _tap(t, find.text('Мені тексер'));
+      final turn = c.tutorHistory.turns(c.tutorOwner).last;
+      expect(turn.subject, 'math');
+      final quiz = turn.reply.quiz!;
+      expect(find.text(quiz.prompt), findsOneWidget);
+      await _tap(t, find.text(quiz.options[quiz.correctIndex]));
+      expect(turn.selected, quiz.correctIndex);
+      expect(find.text('Дұрыс!'), findsOneWidget);
+      expect(find.text(quiz.explanation), findsOneWidget);
+      final ids = {turn.reply.contextId};
+      final lesson = c.content!.byQuestion[turn.reply.contextId]!;
+      final count = lesson.ids.take(3).length;
+      expect(count, greaterThanOrEqualTo(2));
+      expect(quiz.round!.ids, hasLength(count));
+      expect(lesson.ids, containsAll(quiz.round!.ids));
+      for (var i = 1; i < count; i++) {
+        await _tap(t, find.widgetWithText(TextButton, 'Келесі сұрақ'));
+        final next = c.tutorHistory.turns(c.tutorOwner).last;
+        expect(next.subject, 'math');
+        expect(ids.add(next.reply.contextId), isTrue);
+        final item = next.reply.quiz!;
+        expect(item.round!.index, i);
+        final choice =
+            (item.correctIndex + (i == 1 ? 1 : 0)) % item.options.length;
+        await _tap(t, find.text(item.options[choice]).last);
+      }
+      expect(find.text('Нәтиже · ${count - 1} / $count'), findsOneWidget);
+      expect(find.widgetWithText(TextButton, 'Келесі сұрақ'), findsNothing);
+      expect(c.answeredToday, 0);
 
-    c.setMockExamActive(true);
-    await t.pump();
-    expect(find.text('Сынама ҰБТ жүріп жатыр'), findsOneWidget);
-    expect(find.byType(TextField), findsNothing);
-    expect(find.text(quiz.explanation), findsNothing);
-    await _tap(t, find.text('Тестке оралу'));
-    expect(c.tabIndex, 1);
-    await t.pumpWidget(const SizedBox());
-  });
+      c.setMockExamActive(true);
+      await t.pump();
+      expect(find.text('Сынама ҰБТ жүріп жатыр'), findsOneWidget);
+      expect(find.byType(TextField), findsNothing);
+      expect(find.text(quiz.explanation), findsNothing);
+      await _tap(t, find.text('Тестке оралу'));
+      expect(c.tabIndex, 1);
+      await t.pumpWidget(const SizedBox());
+    },
+  );
 
   testWidgets(
     'Paragraph button respects the lock and opens matching material',
@@ -226,13 +242,17 @@ void main() {
     },
   );
   testWidgets('Topic picker opens before the first explanation', (t) async {
-    final c = await _setup(t);
+    final api = _TutorApi()..fail = true;
+    final c = await _setup(t, api: api);
     c.tabIndex = 2;
     await t.pumpWidget(QadamApp(controller: c));
     await t.pump();
     await _tap(t, find.text('Түсіндір'));
     expect(c.tutorHistory.turns(c.tutorOwner), isEmpty);
     await _tap(t, find.byType(ListTile).first);
+    expect(c.tutorHistory.turns(c.tutorOwner), isEmpty);
+    api.fail = false;
+    await _tap(t, find.text('Қайталау'));
     final reply = c.tutorHistory.turns(c.tutorOwner).single.reply;
     expect(
       t.widget<SelectableText>(find.byType(SelectableText)).data,
