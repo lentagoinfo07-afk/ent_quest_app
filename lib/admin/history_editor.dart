@@ -1,3 +1,4 @@
+import 'studio_language.dart';
 import 'package:flutter/material.dart';
 import 'workspace.dart';
 import 'studio_shell.dart';
@@ -68,7 +69,7 @@ Future<void> editHistory(
   final choice = await showModalBottomSheet<(Json, String)>(
     context: context,
     showDragHandle: true,
-    backgroundColor: Colors.white,
+    backgroundColor: panel,
     constraints: const BoxConstraints(maxWidth: 800),
     useSafeArea: true,
     isScrollControlled: true,
@@ -79,17 +80,23 @@ Future<void> editHistory(
           heightFactor: .88,
           child: Column(
             children: [
-              const Text(
-                'Темы по истории Казахстана',
+              Text(
+                context.tr(
+                  'Темы по истории Казахстана',
+                  'Қазақстан тарихы тақырыптары',
+                ),
                 style: heading,
                 textAlign: TextAlign.center,
               ),
               Padding(
                 padding: const EdgeInsets.all(14),
                 child: TextField(
-                  decoration: const InputDecoration(
+                  decoration: InputDecoration(
                     prefixIcon: Icon(Icons.search),
-                    hintText: 'Название темы или главы',
+                    hintText: context.tr(
+                      'Название темы или главы',
+                      'Тақырып немесе тарау атауы',
+                    ),
                   ),
                   onChanged: (s) =>
                       update(() => query = s.trim().toLowerCase()),
@@ -109,14 +116,27 @@ Future<void> editHistory(
                           leading: const BadgeIcon(Icons.auto_stories_outlined),
                           backgroundColor: soft,
                           iconColor: pine,
-                          title: Text(t['title'], style: strong),
-                          subtitle: Text(t['chapter']),
+                          title: Text(
+                            context.tr(t['title'], kaz[t['number']]['title']),
+                            style: strong,
+                          ),
+                          subtitle: Text(
+                            context.tr(
+                              t['chapter'],
+                              kaz[t['number']]['chapter'],
+                            ),
+                          ),
                           children: [
                             ListTile(
                               leading: const Icon(Icons.menu_book),
-                              title: const Text('Урок и тест'),
-                              subtitle: const Text(
-                                'Название, видео, конспект и вопросы',
+                              title: Text(
+                                context.tr('Урок и тест', 'Сабақ пен тест'),
+                              ),
+                              subtitle: Text(
+                                context.tr(
+                                  'Название, видео, конспект и вопросы',
+                                  'Атауы, видео, конспект және сұрақтар',
+                                ),
                               ),
                               onTap: () => Navigator.pop(ctx, (t, 'lesson')),
                             ),
@@ -125,18 +145,34 @@ Future<void> editHistory(
                             ))
                               ListTile(
                                 leading: const Icon(Icons.quiz_outlined),
-                                title: const Text('Задания по тексту · ҰБТ'),
-                                subtitle: const Text(
-                                  'Общий текст и пять вопросов',
+                                title: Text(
+                                  context.tr(
+                                    'Задания по тексту · ҰБТ',
+                                    'Мәтін бойынша тапсырмалар · ҰБТ',
+                                  ),
+                                ),
+                                subtitle: Text(
+                                  context.tr(
+                                    'Общий текст и пять вопросов',
+                                    'Ортақ мәтін мен бес сұрақ',
+                                  ),
                                 ),
                                 onTap: () => Navigator.pop(ctx, (t, 'case')),
                               ),
                             if (practice.containsKey(t['number']))
                               ListTile(
                                 leading: const Icon(Icons.compare_arrows),
-                                title: const Text('Дополнительная практика'),
-                                subtitle: const Text(
-                                  'Сопоставление сведений из текста',
+                                title: Text(
+                                  context.tr(
+                                    'Дополнительная практика',
+                                    'Қосымша жаттығу',
+                                  ),
+                                ),
+                                subtitle: Text(
+                                  context.tr(
+                                    'Сопоставление сведений из текста',
+                                    'Мәтіндегі мәліметтерді салыстыру',
+                                  ),
                                 ),
                                 onTap: () =>
                                     Navigator.pop(ctx, (t, 'practice')),
@@ -152,7 +188,11 @@ Future<void> editHistory(
                             kaz[t['number']]['chapter'],
                           ].join(' ').toLowerCase().contains(query),
                         ))
-                      const Center(child: Text('Темы не найдены')),
+                      Center(
+                        child: Text(
+                          context.tr('Темы не найдены', 'Тақырыптар табылмады'),
+                        ),
+                      ),
                   ],
                 ),
               ),

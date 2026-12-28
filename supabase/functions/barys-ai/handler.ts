@@ -1,3 +1,4 @@
+import { generate } from "./gemini.ts";
 import { hintRequest, safeHint } from "./hint.ts";
 import {
   blocked,
@@ -104,29 +105,8 @@ export function createHandler(
       if (!general && !matches.length) return json(blocked(q, "missing"));
       const denied = await gate("reserve");
       if (denied) return denied;
-      const infer = async (payload: unknown) => {
-        const response = await send("https://api.openai.com/v1/responses", {
-          method: "POST",
-          headers: {
-            authorization: "Bearer " + config.apiKey,
-            "content-type": "application/json",
-          },
-          body: JSON.stringify(payload),
-          signal,
-        });
-        if (!response.ok) throw Error("provider");
-        const result = await response.json();
-        if (result?.status !== "completed" || !Array.isArray(result.output)) {
-          throw Error("provider");
-        }
-        const content = result.output.flatMap((
-          m: { type: string; content?: unknown[] },
-        ) => m.type === "message" ? m.content ?? [] : []);
-        if (content.length !== 1 || content[0]?.type !== "output_text") {
-          return null;
-        }
-        return JSON.parse(content[0].text);
-      };
+      const infer = (payload: Parameters<typeof generate>[0]) =>
+        generate(payload, config.apiKey, signal, send);
       if (general) {
         const answer = await infer(generalRequest(q, config.model));
         const locked = await gate("check");

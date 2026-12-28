@@ -438,20 +438,24 @@ class QadamController extends ChangeNotifier {
     notifyListeners();
   }
 
-  Map<String, dynamic> _toLocalMap() => {
+  Map<String, dynamic> _learningState() => {
     'onboardingDone': onboardingDone,
     'activeSubject': activeSubject,
     'sections': selectedSections,
     'history5Answers': history5Answers,
     'history5': studiedHistory5.toList(),
     'seen': seen.toList(),
+    'dailyAnswers': dailyAnswers,
+  };
+
+  Map<String, dynamic> _toLocalMap() => {
+    ..._learningState(),
     'lang': lang,
     'theme': themeMode == ThemeMode.dark ? 'dark' : 'light',
     'sound': soundEnabled,
     'dailyGoal': dailyGoal,
     'xp': xp,
     'hearts': hearts,
-    'dailyAnswers': dailyAnswers,
     'answeredToday': answeredToday,
     'lastActiveDate': lastActiveDate,
     'activeDates': activeDates,
@@ -461,22 +465,35 @@ class QadamController extends ChangeNotifier {
     'lastExamResult': lastExamResult?.toJson(),
   };
 
+  void _restoreLearningState(Map<String, dynamic> data) {
+    onboardingDone = data['onboardingDone'] as bool? ?? false;
+    if (content!.subjects.any((s) => s.id == data['activeSubject'])) {
+      activeSubject = data['activeSubject'];
+    }
+    selectedSections
+      ..clear()
+      ..addAll(Map<String, String>.from(data['sections'] ?? {}));
+    history5Answers
+      ..clear()
+      ..addAll(Map<String, bool>.from(data['history5Answers'] ?? {}));
+    studiedHistory5
+      ..clear()
+      ..addAll(List<String>.from(data['history5'] ?? []));
+    seen
+      ..clear()
+      ..addAll(List<String>.from(data['seen'] ?? []));
+    dailyAnswers
+      ..clear()
+      ..addAll(Map<String, int>.from(data['dailyAnswers'] ?? {}));
+  }
+
   Future<void> _loadLocal() async {
     final prefs = await SharedPreferences.getInstance();
     final raw = prefs.getString(_storageKey);
     if (raw == null || raw.isEmpty) return;
     try {
       final data = jsonDecode(raw) as Map<String, dynamic>;
-      onboardingDone = data['onboardingDone'] as bool? ?? false;
-      if (content!.subjects.any((s) => s.id == data['activeSubject'])) {
-        activeSubject = data['activeSubject'];
-      }
-      selectedSections.addAll(Map<String, String>.from(data['sections'] ?? {}));
-      history5Answers.addAll(
-        Map<String, bool>.from(data["history5Answers"] ?? {}),
-      );
-      studiedHistory5.addAll(List<String>.from(data['history5'] ?? []));
-      seen.addAll(List<String>.from(data['seen'] ?? []));
+      _restoreLearningState(data);
       lang = data['lang'] as String? ?? 'ru';
       themeMode = data['theme'] == 'dark' ? ThemeMode.dark : ThemeMode.light;
       soundEnabled = data['sound'] as bool? ?? true;
@@ -485,7 +502,7 @@ class QadamController extends ChangeNotifier {
       hearts = (data['hearts'] as num?)?.toInt() ?? maxHearts;
       answeredToday = (data['answeredToday'] as num?)?.toInt() ?? 0;
       lastActiveDate = data['lastActiveDate'] as String?;
-      dailyAnswers.addAll(Map<String, int>.from(data['dailyAnswers'] ?? {}));
+
       if (lastActiveDate != null) dailyAnswers[lastActiveDate!] = answeredToday;
       if (lastActiveDate != null && lastActiveDate != _todayIso()) {
         answeredToday = 0;
@@ -517,6 +534,7 @@ class QadamController extends ChangeNotifier {
       unawaited(
         supabase
             .pushProgress({
+              'learning_state': _learningState(),
               'display_name': supabase.userDisplayName,
               'lang': lang,
               'theme': themeMode == ThemeMode.dark ? 'dark' : 'light',
@@ -542,6 +560,7 @@ class QadamController extends ChangeNotifier {
   Future<void> _syncFromCloud() async {
     try {
       final remote = await supabase.pullProgress();
+      if (_disposed || _owner != supabase.currentUser?.id) return;
       if (remote == null) {
         // Seed cloud from guest progress on first sign-in!
         await _persist();
@@ -549,6 +568,10 @@ class QadamController extends ChangeNotifier {
       }
       final remoteXp = (remote['xp'] as num?)?.toInt() ?? 0;
       if (remoteXp >= xp) {
+        final state = remote['learning_state'];
+        if (state is Map<String, dynamic> && state.isNotEmpty) {
+          _restoreLearningState(state);
+        }
         xp = remoteXp;
         lang = remote['lang'] as String? ?? lang;
         themeMode = remote['theme'] == 'dark'

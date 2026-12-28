@@ -1,3 +1,4 @@
+import 'studio_language.dart';
 import 'dart:convert';
 import 'studio_shell.dart';
 import 'workspace.dart';
@@ -71,7 +72,10 @@ class _LessonEditorState extends State<LessonEditor> {
       key: ValueKey((map, key)),
       initialValue: map[key] ?? '',
       minLines: lines,
-      maxLines: lines == 1 && !label.startsWith('Ответ') ? 1 : null,
+      maxLines:
+          lines == 1 && !label.startsWith('Ответ') && !label.endsWith('-жауап')
+          ? 1
+          : null,
       decoration: InputDecoration(
         labelText: label,
         border: const OutlineInputBorder(),
@@ -83,12 +87,15 @@ class _LessonEditorState extends State<LessonEditor> {
         if (required &&
             v.isEmpty &&
             !map.values.any((v) => v is String && v.trim().isNotEmpty)) {
-          return 'Заполните поле';
+          return context.tr('Заполните поле', 'Өрісті толтырыңыз');
         }
         if (url && v.isNotEmpty) {
           final uri = Uri.tryParse(v);
           if (uri == null || uri.scheme != 'https' || uri.host.isEmpty) {
-            return 'Нужен HTTPS-адрес видео';
+            return context.tr(
+              'Нужен HTTPS-адрес видео',
+              'Видеоны HTTPS сілтемесімен қосыңыз',
+            );
           }
         }
         return null;
@@ -133,7 +140,7 @@ class _LessonEditorState extends State<LessonEditor> {
       context,
     ).showSnackBar(SnackBar(content: Text(text)));
     if (questions.isEmpty) {
-      fail('Добавьте вопрос к уроку');
+      fail(context.tr('Добавьте вопрос к уроку', 'Сабаққа сұрақ қосыңыз'));
       return;
     }
     final Json copy = jsonDecode(jsonEncode(d));
@@ -152,7 +159,12 @@ class _LessonEditorState extends State<LessonEditor> {
     if (passage) {
       translate(copy['passage']);
       if (copy['passage']['ru'] == '') {
-        fail('Добавьте текст для заданий');
+        fail(
+          context.tr(
+            'Добавьте текст для заданий',
+            'Тапсырмаларға мәтін қосыңыз',
+          ),
+        );
         return;
       }
     }
@@ -163,7 +175,12 @@ class _LessonEditorState extends State<LessonEditor> {
     }
     if (widget.subject == 'reading') {
       if (readingGroup != 0 && rows.length != 5) {
-        fail('Для блока ҰБТ нужно ровно пять вопросов');
+        fail(
+          context.tr(
+            'Для блока ҰБТ нужно ровно пять вопросов',
+            'ҰБТ бөлігінде дәл бес сұрақ болуы керек',
+          ),
+        );
         return;
       }
       for (final (i, q) in rows.indexed) {
@@ -171,7 +188,12 @@ class _LessonEditorState extends State<LessonEditor> {
         final text = q['context'];
         if (text == null) {
           if (readingGroup != 0) {
-            fail('Добавьте текст для чтения');
+            fail(
+              context.tr(
+                'Добавьте текст для чтения',
+                'Оқуға арналған мәтін қосыңыз',
+              ),
+            );
             return;
           }
           continue;
@@ -179,14 +201,19 @@ class _LessonEditorState extends State<LessonEditor> {
         translate(text['title']);
         translate(text['body']);
         if (text['body']['ru'] == '') {
-          fail('Заполните текст для чтения');
+          fail(
+            context.tr(
+              'Заполните текст для чтения',
+              'Оқуға арналған мәтінді толтырыңыз',
+            ),
+          );
           return;
         }
       }
     }
     translate(copy['title']);
     if (copy['title']['ru'] == '') {
-      fail('Добавьте название урока');
+      fail(context.tr('Добавьте название урока', 'Сабақ атауын енгізіңіз'));
       return;
     }
     final Map media = copy['media'];
@@ -195,13 +222,23 @@ class _LessonEditorState extends State<LessonEditor> {
       if (url != '' &&
           (Uri.tryParse(url)?.scheme != 'https' ||
               Uri.parse(url).host.isEmpty)) {
-        fail('Проверьте ссылку во всех переводах');
+        fail(
+          context.tr(
+            'Проверьте ссылку во всех переводах',
+            'Барлық аудармадағы сілтемені тексеріңіз',
+          ),
+        );
         return;
       }
     }
     if (widget.id.startsWith('course-') &&
         !media.values.any((m) => (m['description'] ?? '') != '')) {
-      fail('Добавьте конспект нового урока');
+      fail(
+        context.tr(
+          'Добавьте конспект нового урока',
+          'Жаңа сабаққа конспект қосыңыз',
+        ),
+      );
       return;
     }
     final fallback = media.values
@@ -229,7 +266,12 @@ class _LessonEditorState extends State<LessonEditor> {
         if (options.contains('') ||
             options.toSet().length != options.length ||
             q['prompt'][l] == '') {
-          fail('Проверьте вопрос и варианты ответа во всех переводах');
+          fail(
+            context.tr(
+              'Проверьте вопрос и варианты ответа во всех переводах',
+              'Барлық аудармадағы сұрақ пен жауап нұсқаларын тексеріңіз',
+            ),
+          );
           return;
         }
       }
@@ -237,7 +279,7 @@ class _LessonEditorState extends State<LessonEditor> {
     final ok = await showDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
-        title: const Text('Проверка публикации'),
+        title: Text(context.tr('Проверка публикации', 'Жарияланымды тексеру')),
         content: SizedBox(
           width: 540,
           child: SingleChildScrollView(
@@ -249,8 +291,19 @@ class _LessonEditorState extends State<LessonEditor> {
                   style: Theme.of(ctx).textTheme.titleLarge,
                 ),
                 if (passage)
-                  const Text('Изменения появятся в уроке и пробном ҰБТ.'),
-                if (topic) const Text('Эти вопросы относятся только к уроку.'),
+                  Text(
+                    context.tr(
+                      'Изменения появятся в уроке и пробном ҰБТ.',
+                      'Өзгерістер сабақта және сынақ ҰБТ-да көрінеді.',
+                    ),
+                  ),
+                if (topic)
+                  Text(
+                    context.tr(
+                      'Эти вопросы относятся только к уроку.',
+                      'Бұл сұрақтар тек сабаққа қатысты.',
+                    ),
+                  ),
                 if ((media[lang]?['video'] ?? '') != '')
                   SelectableText(media[lang]['video']),
                 Text(
@@ -284,11 +337,11 @@ class _LessonEditorState extends State<LessonEditor> {
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(ctx),
-            child: const Text('К правкам'),
+            child: Text(context.tr('К правкам', 'Өңдеуге оралу')),
           ),
           FilledButton(
             onPressed: () => Navigator.pop(ctx, true),
-            child: const Text('Опубликовать'),
+            child: Text(context.tr('Опубликовать', 'Жариялау')),
           ),
         ],
       ),
@@ -302,11 +355,11 @@ class _LessonEditorState extends State<LessonEditor> {
     final wide = MediaQuery.sizeOf(context).width >= 720;
     final subjectName = switch (widget.subject) {
       'math' => 'Математика',
-      'reading' => 'Чтение',
-      _ => 'История',
+      'reading' => context.tr('Чтение', 'Оқу'),
+      _ => context.tr('История', 'Тарих'),
     };
     return Scaffold(
-      backgroundColor: const Color(0xfff5f7f5),
+      backgroundColor: baseColor,
       appBar: AppBar(
         centerTitle: false,
         backgroundColor: ink,
@@ -317,9 +370,12 @@ class _LessonEditorState extends State<LessonEditor> {
           fit: BoxFit.scaleDown,
           child: Text(
             passage
-                ? 'Задания ҰБТ'
+                ? context.tr('Задания ҰБТ', 'ҰБТ тапсырмалары')
                 : wide
-                ? '$subjectName  /  Редактор урока'
+                ? context.tr(
+                    '$subjectName  /  Редактор урока',
+                    '$subjectName  /  Сабақты өңдеу',
+                  )
                 : subjectName,
             style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
           ),
@@ -330,12 +386,15 @@ class _LessonEditorState extends State<LessonEditor> {
               onPressed: () =>
                   Navigator.pop<Json>(context, {...d, '_draft': true}),
               icon: const Icon(Icons.save_outlined),
-              label: const Text('В черновики'),
+              label: Text(context.tr('В черновики', 'Жобаға сақтау')),
               style: TextButton.styleFrom(foregroundColor: Colors.white),
             )
           else
             IconButton(
-              tooltip: 'Сохранить черновик на устройстве',
+              tooltip: context.tr(
+                'Сохранить черновик на устройстве',
+                'Жобаны құрылғыда сақтау',
+              ),
               icon: const Icon(Icons.save_outlined),
               onPressed: () =>
                   Navigator.pop<Json>(context, {...d, '_draft': true}),
@@ -346,11 +405,11 @@ class _LessonEditorState extends State<LessonEditor> {
               onPressed: publish,
               style: FilledButton.styleFrom(
                 backgroundColor: lime,
-                foregroundColor: ink,
+                foregroundColor: baseColor,
                 minimumSize: const Size(44, 38),
                 padding: const EdgeInsets.symmetric(horizontal: 14),
               ),
-              child: const Text('Проверить'),
+              child: Text(context.tr('Проверить', 'Тексеру')),
             ),
           ),
         ],
@@ -358,7 +417,7 @@ class _LessonEditorState extends State<LessonEditor> {
       body: Column(
         children: [
           Material(
-            color: Colors.white,
+            color: panel,
             child: Center(
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 840),
@@ -380,13 +439,17 @@ class _LessonEditorState extends State<LessonEditor> {
                                 Icons.article_outlined,
                                 size: 18,
                               ),
-                              label: Text(passage ? 'Текст' : 'Материал'),
+                              label: Text(
+                                passage
+                                    ? context.tr('Текст', 'Мәтін')
+                                    : 'Материал',
+                              ),
                             ),
                           ),
                         ),
                       ),
                       PopupMenuButton<String>(
-                        tooltip: 'Перейти к вопросу',
+                        tooltip: context.tr('Перейти к вопросу', 'Сұраққа өту'),
                         enabled: questions.isNotEmpty,
                         onSelected: jump,
                         itemBuilder: (_) => [
@@ -405,7 +468,10 @@ class _LessonEditorState extends State<LessonEditor> {
                           child: Row(
                             children: [
                               Text(
-                                'Вопросы · ${questions.length}',
+                                context.tr(
+                                  'Вопросы · ${questions.length}',
+                                  'Сұрақтар · ${questions.length}',
+                                ),
                                 style: strong,
                               ),
                               const Icon(Icons.expand_more, color: pine),
@@ -415,7 +481,7 @@ class _LessonEditorState extends State<LessonEditor> {
                       ),
                       if (!passage)
                         IconButton(
-                          tooltip: 'Добавить вопрос',
+                          tooltip: context.tr('Добавить вопрос', 'Сұрақ қосу'),
                           onPressed: add,
                           icon: const Icon(
                             Icons.add_circle_outline,
@@ -450,8 +516,14 @@ class _LessonEditorState extends State<LessonEditor> {
                                   Expanded(
                                     child: Text(
                                       passage
-                                          ? 'Текст для заданий'
-                                          : 'Материалы урока',
+                                          ? context.tr(
+                                              'Текст для заданий',
+                                              'Тапсырма мәтіні',
+                                            )
+                                          : context.tr(
+                                              'Материалы урока',
+                                              'Сабақ материалдары',
+                                            ),
                                       style: heading,
                                     ),
                                   ),
@@ -485,22 +557,25 @@ class _LessonEditorState extends State<LessonEditor> {
                                 onSelectionChanged: (v) =>
                                     setState(() => lang = v.first),
                               ),
-                              const Padding(
+                              Padding(
                                 padding: EdgeInsets.symmetric(vertical: 16),
                                 child: Text(
-                                  'Если перевод отсутствует, ученики увидят заполненную версию.',
+                                  context.tr(
+                                    'Если перевод отсутствует, пользователи увидят заполненную версию.',
+                                    'Аудармасы болмаса, қолданушылар толтырылған нұсқаны көреді.',
+                                  ),
                                   style: caption,
                                 ),
                               ),
                               field(
-                                'Название',
+                                context.tr('Название', 'Атауы'),
                                 d['title'],
                                 lang,
                                 required: true,
                               ),
                               if (passage)
                                 field(
-                                  'Общий текст',
+                                  context.tr('Общий текст', 'Ортақ мәтін'),
                                   d['passage'],
                                   lang,
                                   lines: 5,
@@ -508,7 +583,10 @@ class _LessonEditorState extends State<LessonEditor> {
                                 )
                               else ...[
                                 field(
-                                  'Ссылка на видео · HTTPS',
+                                  context.tr(
+                                    'Ссылка на видео · HTTPS',
+                                    'Видео сілтемесі · HTTPS',
+                                  ),
                                   media,
                                   'video',
                                   url: true,
@@ -522,12 +600,21 @@ class _LessonEditorState extends State<LessonEditor> {
                               ],
                               if (widget.subject == 'reading')
                                 selectValue(
-                                  'Формат заданий',
+                                  context.tr(
+                                    'Формат заданий',
+                                    'Тапсырма форматы',
+                                  ),
                                   readingGroup.toString(),
-                                  const {
-                                    '0': 'Тренировка',
-                                    '2': 'ҰБТ · два текста (2 + 3)',
-                                    '5': 'ҰБТ · один текст (5)',
+                                  {
+                                    '0': context.tr('Тренировка', 'Жаттығу'),
+                                    '2': context.tr(
+                                      'ҰБТ · два текста (2 + 3)',
+                                      'ҰБТ · екі мәтін (2 + 3)',
+                                    ),
+                                    '5': context.tr(
+                                      'ҰБТ · один текст (5)',
+                                      'ҰБТ · бір мәтін (5)',
+                                    ),
                                   },
                                   (v) => d['passages'] = v == '2'
                                       ? [2, 3]
@@ -536,10 +623,13 @@ class _LessonEditorState extends State<LessonEditor> {
                                       : [],
                                 ),
                               if (readingGroup != 0)
-                                const Padding(
+                                Padding(
                                   padding: EdgeInsets.only(bottom: 14),
                                   child: Text(
-                                    'При публикации текст первого вопроса заменит текст всего блока. В формате 2 + 3 второй блок начинается с вопроса 3.',
+                                    context.tr(
+                                      'При публикации текст первого вопроса заменит текст всего блока. В формате 2 + 3 второй блок начинается с вопроса 3.',
+                                      'Жариялағанда бірінші сұрақтың мәтіні бүкіл блокқа қолданылады. 2 + 3 форматында екінші блок 3-сұрақтан басталады.',
+                                    ),
                                   ),
                                 ),
                             ],
@@ -551,7 +641,7 @@ class _LessonEditorState extends State<LessonEditor> {
                             padding: const EdgeInsets.all(15),
                             margin: const EdgeInsets.only(bottom: 16),
                             decoration: BoxDecoration(
-                              color: Colors.white,
+                              color: panel,
                               border: Border.all(color: line),
                               borderRadius: BorderRadius.circular(20),
                             ),
@@ -562,7 +652,10 @@ class _LessonEditorState extends State<LessonEditor> {
                                   children: [
                                     Expanded(
                                       child: Text(
-                                        'Вопрос ${i + 1}',
+                                        context.tr(
+                                          'Вопрос ${i + 1}',
+                                          '${i + 1}-сұрақ',
+                                        ),
                                         style: const TextStyle(
                                           fontWeight: FontWeight.bold,
                                           fontSize: 18,
@@ -571,7 +664,10 @@ class _LessonEditorState extends State<LessonEditor> {
                                     ),
                                     if (!passage)
                                       IconButton(
-                                        tooltip: 'Дублировать вопрос',
+                                        tooltip: context.tr(
+                                          'Дублировать вопрос',
+                                          'Сұрақты көшіру',
+                                        ),
                                         icon: const Icon(Icons.copy_outlined),
                                         onPressed: () => setState(() {
                                           final Json clone = jsonDecode(
@@ -585,7 +681,10 @@ class _LessonEditorState extends State<LessonEditor> {
                                       ),
                                     if (!passage)
                                       IconButton(
-                                        tooltip: 'Убрать вопрос',
+                                        tooltip: context.tr(
+                                          'Убрать вопрос',
+                                          'Сұрақты алып тастау',
+                                        ),
                                         onPressed: () => setState(
                                           () => questions.removeAt(i),
                                         ),
@@ -596,51 +695,84 @@ class _LessonEditorState extends State<LessonEditor> {
                                 const SizedBox(height: 8),
                                 if (widget.subject == 'math') ...[
                                   selectValue(
-                                    'Сложность ҰБТ',
+                                    context.tr(
+                                      'Сложность ҰБТ',
+                                      'ҰБТ күрделілігі',
+                                    ),
                                     q['_level'] ?? 'A',
-                                    const {
-                                      'A': 'A · Базовый',
-                                      'B': 'B · Средний',
-                                      'C': 'C · Высокий',
+                                    {
+                                      'A': context.tr(
+                                        'A · Базовый',
+                                        'A · Базалық',
+                                      ),
+                                      'B': context.tr(
+                                        'B · Средний',
+                                        'B · Орташа',
+                                      ),
+                                      'C': context.tr(
+                                        'C · Высокий',
+                                        'C · Жоғары',
+                                      ),
                                     },
                                     (v) => q['_level'] = v,
                                   ),
                                   selectValue(
-                                    'Раздел ҰБТ',
+                                    context.tr('Раздел ҰБТ', 'ҰБТ бөлімі'),
                                     q['_domain'] ?? '1',
-                                    const {
-                                      '1': 'Числовые рассуждения',
-                                      '2': 'Данные и вероятность',
-                                      '3': 'Изменения и зависимости',
-                                      '4': 'Пространство и форма',
+                                    {
+                                      '1': context.tr(
+                                        'Числовые рассуждения',
+                                        'Сандық пайымдау',
+                                      ),
+                                      '2': context.tr(
+                                        'Данные и вероятность',
+                                        'Деректер мен ықтималдық',
+                                      ),
+                                      '3': context.tr(
+                                        'Изменения и зависимости',
+                                        'Өзгерістер мен тәуелділіктер',
+                                      ),
+                                      '4': context.tr(
+                                        'Пространство и форма',
+                                        'Кеңістік пен пішін',
+                                      ),
                                     },
                                     (v) => q['_domain'] = v,
                                   ),
                                 ],
                                 if (q['context'] != null && startsText(i)) ...[
                                   field(
-                                    'Заголовок текста',
+                                    context.tr(
+                                      'Заголовок текста',
+                                      'Мәтін тақырыбы',
+                                    ),
                                     q['context']['title'],
                                     lang,
                                   ),
                                   field(
-                                    'Текст для чтения',
+                                    context.tr(
+                                      'Текст для чтения',
+                                      'Оқуға арналған мәтін',
+                                    ),
                                     q['context']['body'],
                                     lang,
                                     lines: 4,
                                   ),
                                 ],
                                 field(
-                                  'Задание',
+                                  context.tr('Задание', 'Тапсырма'),
                                   q['prompt'],
                                   lang,
                                   lines: 2,
                                   required: true,
                                 ),
-                                const Padding(
+                                Padding(
                                   padding: EdgeInsets.only(bottom: 12),
                                   child: Text(
-                                    'Отметьте правильный ответ слева',
+                                    context.tr(
+                                      'Отметьте правильный ответ слева',
+                                      'Сол жақтан дұрыс жауапты белгілеңіз',
+                                    ),
                                     style: caption,
                                   ),
                                 ),
@@ -654,8 +786,10 @@ class _LessonEditorState extends State<LessonEditor> {
                                           right: 6,
                                         ),
                                         child: IconButton(
-                                          tooltip:
-                                              'Правильный ответ · ${j + 1}',
+                                          tooltip: context.tr(
+                                            'Правильный ответ · ${j + 1}',
+                                            'Дұрыс жауап · ${j + 1}',
+                                          ),
                                           onPressed: () => setState(
                                             () => q['correctIndex'] = j,
                                           ),
@@ -671,7 +805,10 @@ class _LessonEditorState extends State<LessonEditor> {
                                       ),
                                       Expanded(
                                         child: field(
-                                          'Ответ ${j + 1}',
+                                          context.tr(
+                                            'Ответ ${j + 1}',
+                                            '${j + 1}-жауап',
+                                          ),
                                           q['options'][j],
                                           lang,
                                           required: true,
@@ -681,7 +818,7 @@ class _LessonEditorState extends State<LessonEditor> {
                                     ],
                                   ),
                                 field(
-                                  'Объяснение',
+                                  context.tr('Объяснение', 'Түсіндірме'),
                                   q['explanation'],
                                   lang,
                                   lines: 2,
@@ -693,12 +830,19 @@ class _LessonEditorState extends State<LessonEditor> {
                           OutlinedButton.icon(
                             onPressed: add,
                             icon: const Icon(Icons.add),
-                            label: const Text('Добавить вопрос'),
+                            label: Text(
+                              context.tr('Добавить вопрос', 'Сұрақ қосу'),
+                            ),
                           ),
                         const SizedBox(height: 14),
                         FilledButton(
                           onPressed: publish,
-                          child: const Text('Проверить перед публикацией'),
+                          child: Text(
+                            context.tr(
+                              'Проверить перед публикацией',
+                              'Жариялау алдында тексеру',
+                            ),
+                          ),
                         ),
                         const SizedBox(height: 26),
                       ],

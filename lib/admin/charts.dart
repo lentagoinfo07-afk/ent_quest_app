@@ -1,3 +1,4 @@
+import 'studio_language.dart';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import '../data/repository.dart';
@@ -13,12 +14,12 @@ typedef SubjectStats = ({
   Color color,
   IconData icon,
 });
-List<SubjectStats> subjectStats(ContentBundle data) => [
+List<SubjectStats> subjectStats(ContentBundle data, {String lang = 'ru'}) => [
   for (final s in data.subjects)
     (
       id: s.id,
-      title: s.title.ru,
-      short: s.shortTitle.ru,
+      title: s.title.of(lang),
+      short: s.shortTitle.of(lang),
       count:
           data.subjectIds(s.id).length +
           (s.id == 'history'
@@ -26,9 +27,9 @@ List<SubjectStats> subjectStats(ContentBundle data) => [
               : 0),
       lessons: data.lessons.where((l) => l.subject == s.id).length,
       color: switch (s.id) {
-        'history' => const Color(0xff16826a),
-        'math' => const Color(0xff7c72dc),
-        _ => const Color(0xfff5ac50),
+        'history' => const Color(0xff414bff),
+        'math' => const Color(0xff8790ff),
+        _ => const Color(0xffffa578),
       },
       icon: switch (s.id) {
         'history' => Icons.account_balance_rounded,
@@ -51,9 +52,9 @@ class Surface extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Container(
     decoration: BoxDecoration(
-      borderRadius: BorderRadius.circular(18),
+      borderRadius: BorderRadius.circular(22),
       border: Border.all(color: line),
-      color: Colors.white,
+      color: panel,
       boxShadow: const [
         BoxShadow(
           blurRadius: 8,
@@ -93,7 +94,9 @@ class _SectionsChartState extends State<SectionsChart> {
   Widget build(BuildContext context) {
     final sections = widget.catalog.forSubject(subject);
     final counts = sections.map((s) => s.ids.length).toList();
-    if (counts.isEmpty) return const Surface(child: Text('Нет уроков'));
+    if (counts.isEmpty) {
+      return Surface(child: Text(context.tr('Нет уроков', 'Сабақ жоқ')));
+    }
     final peak = counts.reduce(math.max);
     final step = math.max(1, (peak / 4).ceil());
     final i = active != null && active! < counts.length
@@ -107,12 +110,18 @@ class _SectionsChartState extends State<SectionsChart> {
         children: [
           Row(
             children: [
-              const Expanded(
-                child: Text('Вопросы по разделам', style: chartTitle),
+              Expanded(
+                child: Text(
+                  context.tr(
+                    'Вопросы по разделам',
+                    'Бөлімдер бойынша сұрақтар',
+                  ),
+                  style: chartTitle,
+                ),
               ),
               const SizedBox(width: 6),
               PopupMenuButton<String>(
-                tooltip: 'Выбрать предмет',
+                tooltip: context.tr('Выбрать предмет', 'Пән таңдау'),
                 initialValue: subject,
                 onSelected: (s) => setState(() {
                   subject = s;
@@ -152,7 +161,10 @@ class _SectionsChartState extends State<SectionsChart> {
           ),
           const SizedBox(height: 6),
           Text(
-            'В уроках · ${number(counts.reduce((a, b) => a + b))}',
+            context.tr(
+              'В уроках · ${number(counts.reduce((a, b) => a + b))}',
+              'Сабақтарда · ${number(counts.reduce((a, b) => a + b))}',
+            ),
             style: const TextStyle(fontSize: 13, color: muted),
           ),
           const SizedBox(height: 17),
@@ -189,7 +201,7 @@ class _SectionsChartState extends State<SectionsChart> {
                               child: Divider(
                                 height: 1,
                                 thickness: 1,
-                                color: Color(0xffedf1ee),
+                                color: Color(0xffe4e7ef),
                               ),
                             ),
                           ],
@@ -204,7 +216,10 @@ class _SectionsChartState extends State<SectionsChart> {
                           for (final (j, n) in counts.indexed)
                             Expanded(
                               child: Semantics(
-                                label: '${sections[j].title.ru}, вопросов $n',
+                                label: context.tr(
+                                  '${sections[j].title.ru}, вопросов $n',
+                                  '${sections[j].title.kk}, $n сұрақ',
+                                ),
                                 selected: i == j,
                                 button: true,
                                 child: MouseRegion(
@@ -234,8 +249,8 @@ class _SectionsChartState extends State<SectionsChart> {
                                                   ? color
                                                   : Color.lerp(
                                                       color,
-                                                      Colors.white,
-                                                      .62,
+                                                      panel,
+                                                      .55,
                                                     ),
                                               borderRadius:
                                                   const BorderRadius.vertical(
@@ -283,7 +298,7 @@ class _SectionsChartState extends State<SectionsChart> {
               const SizedBox(width: 8),
               Expanded(
                 child: Text(
-                  '${i + 1}. ${sections[i].title.ru}',
+                  '${i + 1}. ${sections[i].title.of(context.studioLang)}',
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
@@ -335,11 +350,14 @@ class _DistributionState extends State<Distribution> {
             spacing: 4,
             crossAxisAlignment: WrapCrossAlignment.center,
             children: [
-              const Text('По предметам', style: chartTitle),
+              Text(
+                context.tr('По предметам', 'Пәндер бойынша'),
+                style: chartTitle,
+              ),
               Container(
                 padding: const EdgeInsets.all(3),
                 decoration: BoxDecoration(
-                  color: const Color(0xfff0f3f1),
+                  color: baseColor,
                   borderRadius: BorderRadius.circular(10),
                 ),
                 child: Row(
@@ -350,7 +368,7 @@ class _DistributionState extends State<Distribution> {
                         selected: option == lessons,
                         child: Material(
                           color: option == lessons
-                              ? Colors.white
+                              ? selectedTone
                               : Colors.transparent,
                           elevation: option == lessons ? 1 : 0,
                           shadowColor: Colors.black26,
@@ -364,7 +382,9 @@ class _DistributionState extends State<Distribution> {
                                 horizontal: 9,
                               ),
                               child: Text(
-                                option ? 'Уроки' : 'Вопросы',
+                                option
+                                    ? context.tr('Уроки', 'Сабақтар')
+                                    : context.tr('Вопросы', 'Сұрақтар'),
                                 style: TextStyle(
                                   fontSize: 12,
                                   fontWeight: FontWeight.w500,
@@ -400,7 +420,9 @@ class _DistributionState extends State<Distribution> {
                         ),
                       ),
                       Text(
-                        lessons ? 'уроков' : 'вопросов',
+                        lessons
+                            ? context.tr('уроков', 'сабақ')
+                            : context.tr('вопросов', 'сұрақ'),
                         style: const TextStyle(fontSize: 12, color: muted),
                       ),
                     ],

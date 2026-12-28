@@ -1,7 +1,8 @@
+import 'studio_language.dart';
 import 'package:flutter/material.dart';
 import 'studio_shell.dart';
 
-const soft = Color(0xffe7f4ed);
+const soft = selectedTone;
 const caption = TextStyle(fontSize: 13, color: muted);
 const strong = TextStyle(fontSize: 15, color: ink, fontWeight: FontWeight.w600);
 IconData subjectIcon(String id) => switch (id) {
@@ -53,7 +54,7 @@ class _FinderState extends State<Finder> {
       suffixIcon: input.text.isEmpty
           ? null
           : IconButton(
-              tooltip: 'Очистить поиск',
+              tooltip: context.tr('Очистить поиск', 'Іздеуді тазарту'),
               icon: const Icon(Icons.close, size: 18),
               onPressed: () {
                 input.clear();
@@ -108,9 +109,9 @@ class Strip extends StatelessWidget {
             if (i > 0) SizedBox(width: mini ? 6 : 12),
             Expanded(
               child: Material(
-                color: i == selected ? ink : Colors.white,
+                color: i == selected ? pine : panel,
                 shape: RoundedRectangleBorder(
-                  side: BorderSide(color: i == selected ? ink : line),
+                  side: BorderSide(color: i == selected ? pine : line),
                   borderRadius: BorderRadius.circular(16),
                 ),
                 clipBehavior: Clip.antiAlias,
@@ -124,7 +125,7 @@ class Strip extends StatelessWidget {
                         if (!mini) ...[
                           BadgeIcon(
                             e.$2,
-                            color: i == selected ? lime : pine,
+                            color: i == selected ? panel : pine,
                             bg: i == selected ? Colors.white12 : soft,
                           ),
                           const SizedBox(width: 10),
@@ -152,7 +153,7 @@ class Strip extends StatelessWidget {
                           style: TextStyle(
                             fontSize: mini ? 16 : 20,
                             fontWeight: FontWeight.bold,
-                            color: i == selected ? lime : pine,
+                            color: i == selected ? panel : pine,
                           ),
                         ),
                       ],

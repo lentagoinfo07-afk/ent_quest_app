@@ -24,24 +24,24 @@ alter table public.user_progress enable row level security;
 
 create policy "Users can read own progress"
   on public.user_progress
-  for select
-  using (auth.uid() = user_id);
+  for select to authenticated
+  using ((select auth.uid()) = user_id);
 
 create policy "Users can insert own progress"
   on public.user_progress
-  for insert
-  with check (auth.uid() = user_id);
+  for insert to authenticated
+  with check ((select auth.uid()) = user_id);
 
 create policy "Users can update own progress"
   on public.user_progress
-  for update
-  using (auth.uid() = user_id)
-  with check (auth.uid() = user_id);
+  for update to authenticated
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
 
 create policy "Users can delete own progress"
   on public.user_progress
-  for delete
-  using (auth.uid() = user_id);
+  for delete to authenticated
+  using ((select auth.uid()) = user_id);
 
 -- Optional RPC to allow authenticated users to delete their own account cleanly.
 -- Review security carefully before exposing in production.
@@ -49,7 +49,7 @@ create or replace function public.delete_my_account()
 returns void
 language plpgsql
 security definer
-set search_path = public
+set search_path = ''
 as $$
 begin
   if auth.uid() is null then
@@ -60,5 +60,9 @@ begin
 end;
 $$;
 
-revoke all on function public.delete_my_account() from public;
+revoke all on function public.delete_my_account() from public, anon;
 grant execute on function public.delete_my_account() to authenticated;
+
+
+revoke all on public.user_progress from public, anon, authenticated;
+grant select, insert, update, delete on public.user_progress to authenticated;

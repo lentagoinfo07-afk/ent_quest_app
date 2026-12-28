@@ -132,7 +132,7 @@ class ProfileScreen extends StatelessWidget {
         AppCopy.tr(lang, kk: kk, ru: ru, en: en);
     final guest = tr('Қонақ', 'Гость', 'Guest');
     final name = isSignedIn
-        ? c.supabase.userDisplayName ?? tr('Оқушы', 'Ученик', 'Student')
+        ? c.supabase.userDisplayName ?? tr('Қолданушы', 'Пользователь', 'User')
         : guest;
     final goal = c.dailyGoal;
     final today = c.answeredToday;

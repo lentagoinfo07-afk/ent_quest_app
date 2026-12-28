@@ -1,3 +1,4 @@
+import { generate } from "../barys-ai/gemini.ts";
 import {sourceFor} from './sources.js';
 import {validRequest,tutor} from './policy.js';
 
@@ -6,17 +7,9 @@ const reply=(status:number,answer:string|null=null)=>Response.json({answer},{sta
 const env=(key:string)=>Deno.env.get(key)??'';
 
 async function model(instructions:string,data:unknown) {
-  const r=await fetch('https://api.openai.com/v1/responses',{
-    method:'POST',signal:AbortSignal.timeout(7500),
-    headers:{Authorization:'Bearer '+env('OPENAI_API_KEY'),'Content-Type':'application/json'},
-    body:JSON.stringify({model:env('BARYS_MODEL')||'gpt-4.1-mini',store:false,
-      instructions,input:JSON.stringify(data),max_output_tokens:650,text:{format:{type:'json_object'}}})
-  });
-  if(!r.ok) throw Error('provider');
-  const json=await r.json();
-  if(json.status!=='completed') throw Error('incomplete');
-  const message=json.output.find((item:{type:string})=>item.type==='message');
-  return JSON.parse(message.content[0].text);
+  return generate({model:env('BARYS_MODEL')||'gemini-3.1-flash-lite',
+    instructions,input:JSON.stringify(data),max_output_tokens:650},
+    env('GEMINI_API_KEY').trim(),AbortSignal.timeout(7500));
 }
 
 Deno.serve(async req=>{
@@ -33,7 +26,7 @@ Deno.serve(async req=>{
     const {topic,lang,question}=await req.json();
     const source=sourceFor(topic,lang);
     if(!source||!validRequest(question))return reply(400);
-    if(!env('OPENAI_API_KEY'))return reply(503);
+    if(!env('GEMINI_API_KEY').trim())return reply(503);
     const key=env('SUPABASE_SERVICE_ROLE_KEY');
     const quota=await fetch(url+'/rest/v1/rpc/barys_reserve',{
       method:'POST',headers:{apikey:key,Authorization:'Bearer '+key,'Content-Type':'application/json'},

@@ -48,7 +48,7 @@ export function validQuery(q: unknown): q is Query {
     typeof v.message === "string" && v.message.length <= 1000 &&
     (v.contextId == null ||
       (typeof v.contextId === "string" && v.contextId.length <= 80 &&
-        /^(?:practice-(?:history-(?:[1-9]|1[01])|(?:math|reading)-[1-5])-\d{1,2}-q[1-5]|(?:math|reading)-topic-\d+-q\d+|(?:his|math|read)-\d+|h5:\d+(?:–\d+)?(?::\d+)?)$/u
+        /^(?:practice-(?:history-(?:[1-9]|1[01]|time[0-6]|concept[0-4]|source(?:0|12|24|36))|math-[1-6]|reading-(?:[1-9]|1[0-2]))-\d{1,2}-q(?:[1-9]|1[0-2])|(?:math|reading)-topic-\d+-q\d+|(?:his|math|read)-\d+|h5:\d+(?:–\d+)?(?::\d+)?)$/u
           .test(
             v.contextId,
           ))) &&
@@ -132,7 +132,7 @@ export function generalRequest(q: Query, model: string) {
     store: false,
     max_output_tokens: 900,
     instructions: [
-      "You are Barys, a friendly assistant for school students in Kazakhstan.",
+      "You are Barys, a friendly learning assistant for adults in Kazakhstan.",
       "Answer general questions on any topic, including science, languages, everyday life and programming.",
       "Give clear, age-appropriate explanations with examples. Use plain text.",
       "Do not ask for private details. Decline dangerous instructions and help with cheating on live exams.",

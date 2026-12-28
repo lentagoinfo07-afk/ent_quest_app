@@ -1,3 +1,4 @@
+import 'package:ent_quest_app/admin/studio_language.dart';
 import 'package:ent_quest_app/admin/catalog.dart';
 import 'package:ent_quest_app/admin/students.dart';
 import 'package:ent_quest_app/admin/charts.dart';
@@ -148,7 +149,8 @@ void main() {
       expect(find.text('Демо-профиль'), findsOneWidget);
       expect(find.text('Данияр Нурланов'), findsWidgets);
       expect(find.text('Астана'), findsWidgets);
-      expect(find.text('10'), findsWidgets);
+      expect(find.text('Класс'), findsNothing);
+      expect(find.text('10'), findsNothing);
       expect(tester.takeException(), isNull);
     });
   }
@@ -215,6 +217,12 @@ void main() {
           ),
         ),
       );
+      await tester.tap(find.text('14 дней'));
+      await tester.pumpAndSettle();
+      expect(find.text('За 14 дн.'), findsOneWidget);
+      await tester.tap(find.text('Регистрации'));
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
       final ring = find.byType(Distribution);
       expect(
         find.descendant(
@@ -227,6 +235,7 @@ void main() {
         find.descendant(of: ring, matching: find.text(number(2000))),
         findsOneWidget,
       );
+      await tester.ensureVisible(ring);
       await tester.tap(find.descendant(of: ring, matching: find.text('Уроки')));
       await tester.pumpAndSettle();
       expect(
@@ -236,6 +245,7 @@ void main() {
         ),
         findsOneWidget,
       );
+      await tester.ensureVisible(find.byTooltip('Выбрать предмет'));
       await tester.tap(find.byTooltip('Выбрать предмет'));
       await tester.pumpAndSettle();
       await tester.tap(
@@ -254,8 +264,10 @@ void main() {
             .value,
         .5,
       );
+      await tester.ensureVisible(find.text('К списку'));
       await tester.tap(find.text('К списку'));
       expect(visited, isTrue);
+      await tester.ensureVisible(find.text('Объявление'));
       await tester.tap(find.text('Объявление'));
       await tester.pumpAndSettle();
       await tester.enterText(find.byType(TextField), '  Новый урок  ');
@@ -266,7 +278,7 @@ void main() {
     },
   );
 
-  for (final width in [360.0, 1280.0]) {
+  for (final width in [360.0, 980.0, 1280.0]) {
     testWidgets('Studio opens math from overview at $width', (tester) async {
       tester.view.devicePixelRatio = 1;
       tester.view.physicalSize = Size(width, 800);
@@ -274,13 +286,15 @@ void main() {
       final message = TextEditingController();
       addTearDown(message.dispose);
       String? selected;
-      Widget shell(Widget body) => MaterialApp(
-        home: StudioShell(
-          tab: selected == null ? 0 : 1,
-          select: (_) {},
-          reload: () {},
-          signOut: null,
-          body: body,
+      Widget shell(Widget body) => StudioLanguage(
+        child: MaterialApp(
+          home: StudioShell(
+            tab: selected == null ? 0 : 1,
+            select: (_) {},
+            reload: () {},
+            signOut: null,
+            body: body,
+          ),
         ),
       );
       await tester.pumpWidget(
@@ -289,11 +303,28 @@ void main() {
             catalog: course,
             students: const [],
             message: message,
+            create: () => selected = 'create',
             open: (s) => selected = s,
             announce: (_) {},
           ),
         ),
       );
+
+      await tester.tap(find.byType(StudioLanguageButton));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Қазақша'));
+      await tester.pumpAndSettle();
+      expect(find.text('Қош келдіңіз!'), findsOneWidget);
+      expect(find.text('Сабақ құру'), findsOneWidget);
+      expect(find.text('7 күн'), findsOneWidget);
+      await tester.tap(find.byType(StudioLanguageButton));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Русский'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Создать урок'));
+      await tester.pumpAndSettle();
+      expect(selected, 'create');
+      selected = null;
       final math = find.byIcon(Icons.calculate_rounded);
       await tester.ensureVisible(math);
       await tester.tap(math);

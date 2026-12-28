@@ -1,3 +1,4 @@
+import 'studio_language.dart';
 import 'workspace.dart';
 import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -21,7 +22,7 @@ class Studio extends StatefulWidget {
 
 class _StudioState extends State<Studio> {
   bool busy = true, loading = true;
-  String? error;
+  (String, String)? error;
   final message = TextEditingController();
   int tab = 0;
   late ContentBundle base, catalog;
@@ -33,12 +34,20 @@ class _StudioState extends State<Studio> {
       if (mounted) setState(() => drafts = next);
       return true;
     } catch (_) {
-      if (mounted) toast('Не удалось сохранить черновики на устройстве');
+      if (mounted) {
+        toast(
+          context.tr(
+            'Не удалось сохранить черновики на устройстве',
+            'Жобаларды құрылғыға сақтау мүмкін болмады',
+          ),
+        );
+      }
       return false;
     }
   }
 
   List<Json> students = [];
+  List<Json>? activity;
   String? subject;
   String draftSearch = '';
   @override
@@ -60,7 +69,10 @@ class _StudioState extends State<Studio> {
     });
     try {
       if (!await Publications.authorized()) {
-        error = 'Доступ только для редакторов';
+        error = (
+          'Доступ только для редакторов',
+          'Тек редакторларға рұқсат берілген',
+        );
         return;
       }
       final owner = Publications.local
@@ -76,11 +88,22 @@ class _StudioState extends State<Studio> {
       students = Publications.local && Publications.demo
           ? demoStudents
           : await Publications.students();
+      if (!Publications.local) {
+        try {
+          activity = List<Json>.from(
+            await Publications.db.rpc('qadam_activity'),
+          );
+        } catch (_) {
+          activity = null;
+        }
+      }
       if (!mounted) return;
       message.text = entries['notice']?['text'] ?? '';
     } catch (_) {
-      error =
-          'Кабинет недоступен. Проверьте подключение, права редактора и миграцию Supabase.';
+      error = (
+        'Кабинет недоступен. Проверьте подключение, права редактора и миграцию Supabase.',
+        'Кабинет қолжетімсіз. Байланысты, редактор құқығын және Supabase баптауларын тексеріңіз.',
+      );
     } finally {
       if (mounted) setState(() => busy = loading = false);
     }
@@ -102,14 +125,24 @@ class _StudioState extends State<Studio> {
           body['questions'] != null) {
         await saveDrafts({...drafts}..remove(id));
       }
-      if (mounted) toast('Опубликовано');
+      if (mounted) toast(context.tr('Опубликовано', 'Жарияланды'));
     } on FormatException {
       if (mounted) {
-        toast('Оставьте хотя бы один урок и тест по каждому предмету.');
+        toast(
+          context.tr(
+            'Оставьте хотя бы один урок и тест по каждому предмету.',
+            'Әр пәнде кемінде бір сабақ пен тест қалдырыңыз.',
+          ),
+        );
       }
     } catch (_) {
       if (mounted) {
-        toast('Изменения не опубликованы. Проверьте связь и доступ.');
+        toast(
+          context.tr(
+            'Изменения не опубликованы. Проверьте связь и доступ.',
+            'Өзгерістер жарияланбады. Байланыс пен рұқсатты тексеріңіз.',
+          ),
+        );
       }
     } finally {
       if (mounted) setState(() => busy = false);
@@ -161,18 +194,23 @@ class _StudioState extends State<Studio> {
       final resume = await showDialog<bool>(
         context: context,
         builder: (ctx) => AlertDialog(
-          title: const Text('Есть черновик'),
-          content: const Text(
-            'Открыть сохранённые изменения на этом устройстве?',
+          title: Text(context.tr('Есть черновик', 'Сақталған жоба бар')),
+          content: Text(
+            context.tr(
+              'Открыть сохранённые изменения на этом устройстве?',
+              'Осы құрылғыда сақталған өзгерістерді ашасыз ба?',
+            ),
           ),
           actions: [
             TextButton(
               onPressed: () => Navigator.pop(ctx, false),
-              child: const Text('Открыть опубликованное'),
+              child: Text(
+                context.tr('Открыть опубликованное', 'Жарияланғанын ашу'),
+              ),
             ),
             FilledButton(
               onPressed: () => Navigator.pop(ctx, true),
-              child: const Text('Продолжить'),
+              child: Text(context.tr('Продолжить', 'Жалғастыру')),
             ),
           ],
         ),
@@ -200,7 +238,12 @@ class _StudioState extends State<Studio> {
     if (!onlySave) {
       await publish(id, result);
     } else if (stored) {
-      toast('Черновик сохранён на устройстве');
+      toast(
+        context.tr(
+          'Черновик сохранён на устройстве',
+          'Жоба құрылғыда сақталды',
+        ),
+      );
     }
   }
 
@@ -208,16 +251,18 @@ class _StudioState extends State<Studio> {
     final yes = await showDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
-        title: const Text('Снять с публикации?'),
-        content: Text(lesson.title.ru),
+        title: Text(
+          context.tr('Снять с публикации?', 'Жариялаудан алу керек пе?'),
+        ),
+        content: Text(lesson.title.of(context.studioLang)),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(ctx),
-            child: const Text('Отмена'),
+            child: Text(context.tr('Отмена', 'Бас тарту')),
           ),
           FilledButton(
             onPressed: () => Navigator.pop(ctx, true),
-            child: const Text('Скрыть'),
+            child: Text(context.tr('Скрыть', 'Жасыру')),
           ),
         ],
       ),
@@ -226,7 +271,7 @@ class _StudioState extends State<Studio> {
     await publish(lesson.id, {
       'section': s.id,
       'hidden': true,
-      'title': {'ru': lesson.title.ru},
+      'title': {'ru': lesson.title.ru, 'kk': lesson.title.kk},
       'restore': entries[lesson.id],
     });
   }
@@ -240,7 +285,12 @@ class _StudioState extends State<Studio> {
         .firstOrNull;
     final saved = entry.value['restore'];
     if (saved == null && original == null) {
-      toast('Исходный урок не найден. Обновите каталог.');
+      toast(
+        context.tr(
+          'Исходный урок не найден. Обновите каталог.',
+          'Бастапқы сабақ табылмады. Каталогты жаңартыңыз.',
+        ),
+      );
       return;
     }
     final body =
@@ -261,6 +311,19 @@ class _StudioState extends State<Studio> {
   @override
   Widget build(BuildContext context) => StudioShell(
     tab: tab,
+    subject: subject,
+    onSubject: (id) => setState(() {
+      tab = 1;
+      subject = id;
+    }),
+    onNotice: busy || error != null
+        ? null
+        : () => editNotice(
+            context,
+            message,
+            entries['notice']?['text'] ?? '',
+            (text) => publish('notice', {'text': text}),
+          ),
     drafts: drafts.length,
     showHeader: error != null,
     select: (i) => setState(() {
@@ -276,13 +339,26 @@ class _StudioState extends State<Studio> {
         ? Center(
             child: Padding(
               padding: const EdgeInsets.all(24),
-              child: Text(error!, textAlign: TextAlign.center),
+              child: Text(
+                context.tr(error!.$1, error!.$2),
+                textAlign: TextAlign.center,
+              ),
             ),
           )
         : AbsorbPointer(
             absorbing: busy,
             child: switch (tab) {
-              0 => Overview(
+              0 || 4 => Overview(
+                create: () => createStudioLesson(context, base, editor),
+                rows: activity,
+                drafts: drafts.length,
+                key: ValueKey(tab),
+                details: tab == 4,
+                onDrafts: () => setState(() {
+                  draftSearch = "";
+                  tab = 3;
+                }),
+                analytics: () => setState(() => tab = 4),
                 refresh: busy ? null : load,
                 viewStudents: () => setState(() => tab = 2),
                 published: entries["notice"]?["text"] ?? "",
@@ -296,6 +372,7 @@ class _StudioState extends State<Studio> {
                 announce: (text) => publish('notice', {'text': text}),
               ),
               1 => Catalog(
+                key: ValueKey(subject),
                 base: base,
                 catalog: catalog,
                 entries: entries,
@@ -315,24 +392,35 @@ class _StudioState extends State<Studio> {
                   if (drafts.isEmpty)
                     EmptyPanel(
                       Icons.edit_note_rounded,
-                      'Нет черновиков',
-                      'В редакторе урока нажмите «В черновики». Сохранённые материалы видны только вам на этом устройстве.',
+                      context.tr('Нет черновиков', 'Жобалар жоқ'),
+                      context.tr(
+                        'В редакторе урока нажмите «В черновики». Сохранённые материалы видны только вам на этом устройстве.',
+                        'Сабақты өңдеу кезінде «Жобаға сақтау» батырмасын басыңыз. Сақталған материалдар осы құрылғыда тек сізге көрінеді.',
+                      ),
                       action: FilledButton.icon(
                         onPressed: () => setState(() => tab = 1),
                         icon: const Icon(Icons.menu_book_outlined),
-                        label: const Text('Открыть каталог'),
+                        label: Text(
+                          context.tr('Открыть каталог', 'Каталогты ашу'),
+                        ),
                       ),
                     )
                   else ...[
-                    const Padding(
+                    Padding(
                       padding: EdgeInsets.only(bottom: 16),
                       child: Text(
-                        'Черновики хранятся на этом устройстве. Ученики их не видят.',
+                        context.tr(
+                          'Черновики хранятся на этом устройстве. Они видны только вам.',
+                          'Жобалар осы құрылғыда сақталады. Оларды тек сіз көресіз.',
+                        ),
                         style: caption,
                       ),
                     ),
                     Finder(
-                      'Поиск по названию урока',
+                      context.tr(
+                        'Поиск по названию урока',
+                        'Сабақ атауы бойынша іздеу',
+                      ),
                       (v) => setState(() => draftSearch = v),
                     ),
                     const SizedBox(height: 16),
@@ -342,10 +430,13 @@ class _StudioState extends State<Studio> {
                           .toLowerCase()
                           .contains(draftSearch),
                     ))
-                      const EmptyPanel(
+                      EmptyPanel(
                         Icons.search_off,
-                        'Ничего не найдено',
-                        'Попробуйте другое название.',
+                        context.tr('Ничего не найдено', 'Ештеңе табылмады'),
+                        context.tr(
+                          'Попробуйте другое название.',
+                          'Басқа атауды енгізіңіз.',
+                        ),
                       ),
                   ],
                   for (final e in drafts.entries.toList().reversed)
@@ -362,16 +453,21 @@ class _StudioState extends State<Studio> {
                             subtitleTextStyle: caption,
                             title: Text(
                               [
-                                        for (final l in ['ru', 'kk', 'en'])
+                                        for (final l in [
+                                          context.studioLang,
+                                          'ru',
+                                          'kk',
+                                          'en',
+                                        ])
                                           e.value['data']['title'][l],
                                       ]
                                       .whereType<String>()
                                       .where((s) => s.isNotEmpty)
                                       .firstOrNull ??
-                                  'Без названия',
+                                  context.tr('Без названия', 'Атаусыз'),
                             ),
                             subtitle: Text(
-                              "${base.subjects.firstWhere((s) => s.id == e.value['subject']).title.ru} · Вопросов — ${e.value['data']['questions'].length}",
+                              "${base.subjects.firstWhere((s) => s.id == e.value['subject']).title.of(context.studioLang)} · ${context.tr('Вопросов', 'Сұрақтар')} — ${e.value['data']['questions'].length}",
                             ),
                             onTap: () => editDraft(
                               e.key,
@@ -380,25 +476,40 @@ class _StudioState extends State<Studio> {
                             ),
                             trailing: IconButton(
                               color: muted,
-                              tooltip: 'Удалить черновик',
+                              tooltip: context.tr(
+                                'Удалить черновик',
+                                'Жобаны жою',
+                              ),
                               icon: const Icon(Icons.delete_outline),
                               onPressed: () async {
                                 final yes = await showDialog<bool>(
                                   context: context,
                                   builder: (ctx) => AlertDialog(
-                                    title: const Text('Удалить черновик?'),
-                                    content: const Text(
-                                      'Опубликованные материалы останутся без изменений.',
+                                    title: Text(
+                                      context.tr(
+                                        'Удалить черновик?',
+                                        'Жобаны жоясыз ба?',
+                                      ),
+                                    ),
+                                    content: Text(
+                                      context.tr(
+                                        'Опубликованные материалы останутся без изменений.',
+                                        'Жарияланған материалдар өзгеріссіз қалады.',
+                                      ),
                                     ),
                                     actions: [
                                       TextButton(
                                         onPressed: () => Navigator.pop(ctx),
-                                        child: const Text('Отмена'),
+                                        child: Text(
+                                          context.tr('Отмена', 'Бас тарту'),
+                                        ),
                                       ),
                                       FilledButton(
                                         onPressed: () =>
                                             Navigator.pop(ctx, true),
-                                        child: const Text('Удалить'),
+                                        child: Text(
+                                          context.tr('Удалить', 'Жою'),
+                                        ),
                                       ),
                                     ],
                                   ),

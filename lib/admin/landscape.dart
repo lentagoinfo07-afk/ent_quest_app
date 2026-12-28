@@ -1,3 +1,4 @@
+import 'studio_language.dart';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'studio_shell.dart';
@@ -80,13 +81,13 @@ class CourseBanner extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Row(
+                  Row(
                     children: [
                       Icon(Icons.layers_outlined, color: lime, size: 18),
                       SizedBox(width: 8),
                       Flexible(
                         child: Text(
-                          'Материалы курса',
+                          context.tr('Материалы курса', 'Курс материалдары'),
                           style: TextStyle(
                             fontSize: 15,
                             fontWeight: FontWeight.w500,
@@ -103,9 +104,9 @@ class CourseBanner extends StatelessWidget {
                     child: Row(
                       children: [
                         for (final (i, v) in [
-                          (questions, 'Вопросы'),
-                          (lessons, 'Уроки'),
-                          (sections, 'Разделы'),
+                          (questions, context.tr('Вопросы', 'Сұрақтар')),
+                          (lessons, context.tr('Уроки', 'Сабақтар')),
+                          (sections, context.tr('Разделы', 'Бөлімдер')),
                         ].indexed) ...[
                           if (i > 0)
                             Container(

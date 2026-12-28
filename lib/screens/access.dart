@@ -62,7 +62,7 @@ class _AccessState extends State<Access> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Text(
-                    kk ? 'ҰБТ-ға бірге дайындалайық' : 'Готовимся к ЕНТ вместе',
+                    kk ? 'Qadam-ға қош келдіңіз' : 'Добро пожаловать в Qadam',
                     style: const TextStyle(
                       fontSize: 26,
                       fontWeight: FontWeight.w800,
@@ -309,7 +309,6 @@ class _SessionState extends State<_Session> with WidgetsBindingObserver {
     text: c.supabase.currentUser?.userMetadata?['full_name'] as String?,
   );
   final phone = TextEditingController(), city = TextEditingController();
-  int grade = 11;
   bool loading = true, ready = false, failed = false;
   @override
   void initState() {
@@ -367,7 +366,6 @@ class _SessionState extends State<_Session> with WidgetsBindingObserver {
               'full_name': name.text.trim(),
               'contact_phone': phone.text.replaceAll(RegExp(r'[^+0-9]'), ''),
               'city': city.text.trim(),
-              'grade': grade,
             },
           ),
         );
@@ -522,26 +520,6 @@ class _SessionState extends State<_Session> with WidgetsBindingObserver {
                           : k
                           ? 'Қаланы таңдаңыз'
                           : 'Выберите город',
-                    ),
-                    _label(k ? 'Сынып' : 'Класс'),
-                    DropdownButtonFormField<int>(
-                      initialValue: grade,
-                      isExpanded: true,
-                      style: _inputStyle,
-                      icon: const Icon(
-                        Icons.expand_more_rounded,
-                        color: Color(0xff337465),
-                      ),
-                      borderRadius: BorderRadius.circular(16),
-                      decoration: _decoration(Icons.school_outlined, ''),
-                      items: [
-                        for (int i = 1; i <= 12; i++)
-                          DropdownMenuItem(
-                            value: i,
-                            child: Text(k ? '$i-сынып' : '$i класс'),
-                          ),
-                      ],
-                      onChanged: (i) => grade = i!,
                     ),
                     const SizedBox(height: 22),
                     FilledButton(
@@ -703,7 +681,7 @@ class _ProfileBanner extends StatelessWidget {
                     child: SizedBox(
                       width: wide ? 285 : 160,
                       child: Text(
-                        kk ? 'Оқушы туралы' : 'Анкета ученика',
+                        kk ? 'Жеке деректер' : 'Личные данные',
                         style: TextStyle(
                           fontSize: wide ? 46 : 29,
                           height: 1.04,

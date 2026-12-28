@@ -1,3 +1,4 @@
+import 'studio_language.dart';
 import 'package:flutter/material.dart';
 import '../data/publications.dart';
 import 'studio_shell.dart';
@@ -9,42 +10,36 @@ const demoStudents = <Json>[
     'name': 'Айдана Серікқызы Омарова',
     'phone': '+70000000001',
     'city': 'Алматы',
-    'grade': '11',
     'completed': 24,
   },
   {
     'name': 'Данияр Нурланов',
     'phone': '+70000000002',
     'city': 'Астана',
-    'grade': '10',
     'completed': 8,
   },
   {
     'name': 'Мадина Әлиева',
     'phone': '+70000000003',
     'city': 'Шымкент',
-    'grade': '11',
     'completed': 0,
   },
   {
     'name': 'Ерасыл Беков',
     'phone': '+70000000004',
     'city': 'Атырау',
-    'grade': '9',
     'completed': 3,
   },
   {
     'name': 'Аружан Сейітова',
     'phone': '+70000000005',
     'city': 'Қарағанды',
-    'grade': '10',
     'completed': 0,
   },
 ];
 
-String _value(dynamic v) => v == null || v.toString().trim().isEmpty
-    ? 'Не указано'
-    : v.toString().trim();
+String _value(dynamic v) =>
+    v == null || v.toString().trim().isEmpty ? '—' : v.toString().trim();
 String _phone(Json s) {
   final v = _value(s['phone']);
   final d = v.replaceAll(RegExp(r'\D'), '');
@@ -64,7 +59,6 @@ bool _matches(Json s, String query) {
   final text = [
     s['name'],
     s['city'],
-    s['grade'],
     s['phone'],
   ].whereType<Object>().join(' ').toLowerCase();
   return query.split(RegExp(r'\s+')).every(text.contains);
@@ -90,7 +84,7 @@ void _profile(BuildContext context, Json s, bool demo) {
     context: context,
     useSafeArea: true,
     isScrollControlled: true,
-    backgroundColor: Colors.white,
+    backgroundColor: panel,
     showDragHandle: true,
     constraints: const BoxConstraints(maxWidth: 520),
     builder: (ctx) => SingleChildScrollView(
@@ -107,12 +101,17 @@ void _profile(BuildContext context, Json s, bool demo) {
                 const SizedBox(width: 12),
                 Expanded(
                   child: Text(
-                    demo ? 'Демо-профиль' : 'Профиль ученика',
+                    demo
+                        ? context.tr('Демо-профиль', 'Демо профиль')
+                        : context.tr(
+                            'Профиль пользователя',
+                            'Қолданушы профилі',
+                          ),
                     style: heading,
                   ),
                 ),
                 IconButton(
-                  tooltip: 'Закрыть',
+                  tooltip: context.tr('Закрыть', 'Жабу'),
                   onPressed: () => Navigator.pop(ctx),
                   icon: const Icon(Icons.close),
                 ),
@@ -120,11 +119,22 @@ void _profile(BuildContext context, Json s, bool demo) {
             ),
             const SizedBox(height: 14),
             for (final item in [
-              (Icons.person_outline, 'ФИО', _value(s['name'])),
+              (
+                Icons.person_outline,
+                context.tr('ФИО', 'Аты-жөні'),
+                _value(s['name']),
+              ),
               (Icons.phone_outlined, 'Телефон', _phone(s)),
-              (Icons.location_on_outlined, 'Город', _value(s['city'])),
-              (Icons.school_outlined, 'Класс', _value(s['grade'])),
-              (Icons.task_alt, 'Пройдено уроков', '${s["completed"] ?? 0}'),
+              (
+                Icons.location_on_outlined,
+                context.tr('Город', 'Қала'),
+                _value(s['city']),
+              ),
+              (
+                Icons.task_alt,
+                context.tr('Пройдено уроков', 'Аяқталған сабақтар'),
+                '${s["completed"] ?? 0}',
+              ),
             ]) ...[
               const Divider(height: 1, color: line),
               Padding(
@@ -147,7 +157,13 @@ void _profile(BuildContext context, Json s, bool demo) {
               ),
             ],
             if (demo)
-              const Text('Имя, телефон и прогресс вымышлены.', style: caption),
+              Text(
+                context.tr(
+                  'Имя, телефон и прогресс вымышлены.',
+                  'Аты-жөні, телефоны мен үлгерімі ойдан алынған.',
+                ),
+                style: caption,
+              ),
           ],
         ),
       ),
@@ -196,10 +212,18 @@ class _StudentsState extends State<Students> {
               children: [
                 Strip(
                   [
-                    ('Все', Icons.group_outlined, all.length),
-                    ('Начали', Icons.play_circle_outline, started),
                     (
-                      'Не начали',
+                      context.tr('Все', 'Барлығы'),
+                      Icons.group_outlined,
+                      all.length,
+                    ),
+                    (
+                      context.tr('Начали', 'Бастағандар'),
+                      Icons.play_circle_outline,
+                      started,
+                    ),
+                    (
+                      context.tr('Не начали', 'Бастамағандар'),
                       Icons.hourglass_empty_rounded,
                       all.length - started,
                     ),
@@ -208,29 +232,42 @@ class _StudentsState extends State<Students> {
                   (i) => setState(() => filter = i),
                 ),
                 if (widget.demo)
-                  const Padding(
+                  Padding(
                     padding: EdgeInsets.only(top: 14),
                     child: Text(
-                      'Демо · Все анкеты и номера вымышлены.',
+                      context.tr(
+                        'Демо · Все анкеты и номера вымышлены.',
+                        'Демо · Профильдер мен телефон нөмірлері ойдан алынған.',
+                      ),
                       style: caption,
                     ),
                   ),
                 const SizedBox(height: 14),
                 Finder(
-                  'ФИО, телефон, город или класс',
+                  context.tr(
+                    'ФИО, телефон или город',
+                    'Аты-жөні, телефоны немесе қаласы',
+                  ),
                   (s) => setState(() => query = s),
                 ),
                 Row(
                   children: [
                     Expanded(
                       child: Text(
-                        'Найдено · ${matches.length}',
+                        context.tr(
+                          'Найдено · ${matches.length}',
+                          'Табылды · ${matches.length}',
+                        ),
                         style: caption,
                       ),
                     ),
                     TextButton.icon(
                       icon: const Icon(Icons.sort, size: 18),
-                      label: Text(byLessons ? 'По прогрессу' : 'По имени'),
+                      label: Text(
+                        byLessons
+                            ? context.tr('По прогрессу', 'Үлгерімі бойынша')
+                            : context.tr('По имени', 'Аты бойынша'),
+                      ),
                       onPressed: () => setState(() => byLessons = !byLessons),
                     ),
                   ],
@@ -238,29 +275,52 @@ class _StudentsState extends State<Students> {
                 if (matches.isEmpty)
                   EmptyPanel(
                     Icons.people_outline,
-                    all.isEmpty ? 'Пока нет пользователей' : 'Совпадений нет',
                     all.isEmpty
-                        ? 'Здесь появятся ученики, заполнившие анкету.'
-                        : 'Измените запрос или фильтр.',
+                        ? context.tr(
+                            'Пока нет пользователей',
+                            'Қолданушылар әзірге жоқ',
+                          )
+                        : context.tr('Совпадений нет', 'Сәйкестік жоқ'),
+                    all.isEmpty
+                        ? context.tr(
+                            'Здесь появятся пользователи, заполнившие профиль.',
+                            'Профилін толтырған қолданушылар осы жерде көрінеді.',
+                          )
+                        : context.tr(
+                            'Измените запрос или фильтр.',
+                            'Сұрауды немесе сүзгіні өзгертіңіз.',
+                          ),
                   )
                 else if (wide)
-                  const Padding(
+                  Padding(
                     padding: EdgeInsets.fromLTRB(18, 6, 18, 12),
                     child: Row(
                       children: [
-                        Expanded(flex: 5, child: Text('ФИО', style: caption)),
+                        Expanded(
+                          flex: 5,
+                          child: Text(
+                            context.tr('ФИО', 'Аты-жөні'),
+                            style: caption,
+                          ),
+                        ),
                         Expanded(
                           flex: 3,
                           child: Text('Телефон', style: caption),
                         ),
-                        Expanded(flex: 2, child: Text('Город', style: caption)),
-                        SizedBox(
-                          width: 72,
-                          child: Text('Класс', style: caption),
+                        Expanded(
+                          flex: 2,
+                          child: Text(
+                            context.tr('Город', 'Қала'),
+                            style: caption,
+                          ),
                         ),
+
                         SizedBox(
                           width: 90,
-                          child: Text('Пройдено', style: caption),
+                          child: Text(
+                            context.tr('Пройдено', 'Аяқталды'),
+                            style: caption,
+                          ),
                         ),
                         SizedBox(width: 22),
                       ],
@@ -278,7 +338,7 @@ class _StudentsState extends State<Students> {
               return Padding(
                 padding: const EdgeInsets.only(bottom: 8),
                 child: Material(
-                  color: Colors.white,
+                  color: panel,
                   shape: RoundedRectangleBorder(
                     side: const BorderSide(color: line),
                     borderRadius: BorderRadius.circular(16),
@@ -315,7 +375,7 @@ class _StudentsState extends State<Students> {
                                           ),
                                           const SizedBox(height: 3),
                                           Text(
-                                            "${_value(s['city'])} · ${s['grade'] ?? '—'} кл. · Уроков $count",
+                                            "${_value(s['city'])} · ${context.tr("Уроков", "Сабақтар")} $count",
                                             style: caption,
                                           ),
                                         ],
@@ -344,13 +404,7 @@ class _StudentsState extends State<Students> {
                                 child: Text(_value(s['city']), style: caption),
                               ),
                             ),
-                            SizedBox(
-                              width: 72,
-                              child: Text(
-                                '${s["grade"] ?? "—"}',
-                                style: strong,
-                              ),
-                            ),
+
                             SizedBox(
                               width: 90,
                               child: Row(

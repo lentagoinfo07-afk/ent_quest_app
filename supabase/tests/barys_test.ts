@@ -24,11 +24,12 @@ const config = {
   supabaseUrl: "https://example.invalid",
   publishableKey: "fixture",
   apiKey: "provider-fixture",
-  model: "fixture-model",
+  model: "gemini-fixture",
 };
 function call(
   options: {
     auth?: boolean;
+    key?: () => string;
     anonymous?: boolean;
     quota?: string;
     lock?: boolean;
@@ -37,7 +38,7 @@ function call(
   } = {},
 ) {
   const calls: string[] = [];
-  const handler = createHandler(config, corpus, (url, init) => {
+  const handler = createHandler({ ...config, get apiKey() { return options.key ? options.key() : config.apiKey; } }, corpus, (url, init) => {
     calls.push(url);
     const headers = new Headers(init.headers);
     let result: unknown;
@@ -59,20 +60,20 @@ function call(
         : "ok";
     } else {
       assert(
-        url === "https://api.openai.com/v1/responses" &&
-          headers.get("authorization") === "Bearer provider-fixture",
+        url === "https://generativelanguage.googleapis.com/v1beta/models/gemini-fixture:generateContent" &&
+          headers.get("x-goog-api-key") === "provider-fixture" && !headers.has("authorization"),
       );
       const body = JSON.parse(String(init.body));
-      assert(
-        !body.store && body.max_output_tokens <= (body.text.format.name === "general_answer" ? 900 : 250) &&
-          body.text.format.strict && !String(init.body).includes("mock-id"),
-      );
-      if (body.text.format.name === "general_answer") {
-        assert(body.input === "Python деген не?");
+      const cfg = body.generationConfig;
+      const props = cfg.responseJsonSchema.properties;
+      assert(body.systemInstruction.parts[0].text && cfg.responseMimeType === "application/json");
+      assert(cfg.maxOutputTokens <= (props.text ? 900 : 250) && !String(init.body).includes("mock-id"));
+      if (props.text) {
+        assert(body.contents[0].parts[0].text === "Python деген не?");
         assert(!body.tools && !body.previous_response_id);
       }
-      if (body.text.format.name.endsWith("hint")) {
-        const input = JSON.parse(body.input);
+      if (props.hint || props.safe) {
+        const input = JSON.parse(body.contents[0].parts[0].text);
         assert(
           Object.keys(input).every((k) =>
             ["lang", "subject", "prompt", "passage", "candidate"].includes(k)
@@ -83,17 +84,13 @@ function call(
         );
       }
       result = {
-        status: "completed",
-        output: [{
-          type: "message",
-          content: [{
-            type: "output_text",
+        candidates: [{ finishReason: "STOP", content: { parts: [{
             text: JSON.stringify(
-              body.text.format.name === "review_hint"
+              props.safe
                 ? { safe: options.safe }
                 : options.selection ?? { selection: "his-1", aid: "term" },
             ),
-          }],
+          }] },
         }],
       };
     }
@@ -113,7 +110,7 @@ function call(
 Deno.test("Server packages only bilingual course and grade-five material", () => {
   for (const lang of ["kk", "ru"] as const) {
     const inLanguage = corpus.filter((e) => e.lang === lang);
-    assert(inLanguage.length === 2050);
+    assert(inLanguage.length === 4136);
     for (const row of inLanguage) {
       assert(!prohibited(row.explanation) && !prohibited(row.prompt), row.id);
       const q = {
@@ -223,7 +220,7 @@ Deno.test("No user, oversized request, unrelated topic or prompt injection reach
     const res = await request({ ...base, message });
     assert((await res.json()).blocked, message);
   }
-  assert(!calls.some((c) => c.includes("openai.com")));
+  assert(!calls.some((c) => c.includes("googleapis.com")));
 });
 Deno.test("General questions use no course data and keep auth, quota and exam gates", async () => {
   const query = { action: "general", message: "Python деген не?", lang: "kk", subject: "history" };
@@ -319,4 +316,16 @@ Deno.test("Hints require verified question IDs, safe generation, review and a fi
         .json();
     assert(result.blocked && !result.hint && calls.length === 3);
   }
+});
+
+Deno.test("Barys activates on secret insertion and stops on removal without restart", async () => {
+  let key = "";
+  const { request, calls } = call({ key: () => key, selection: { text: "Python — бағдарламалау тілі." } });
+  const query = { action: "general", message: "Python деген не?", lang: "kk", subject: "history" };
+  assert((await request(query)).status === 503 && calls.length === 0);
+  key = "provider-fixture";
+  assert((await (await request(query)).json()).general === true);
+  key = "";
+  assert((await request(query)).status === 503);
+  assert(calls.filter(url => url.includes("googleapis.com")).length === 1);
 });

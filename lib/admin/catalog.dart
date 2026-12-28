@@ -1,8 +1,63 @@
+import 'studio_language.dart';
 import 'workspace.dart';
 import 'package:flutter/material.dart';
 import '../data/publications.dart';
 import '../data/repository.dart';
 import 'studio_shell.dart';
+
+Future<void> createStudioLesson(
+  BuildContext context,
+  ContentBundle base,
+  void Function(CourseSection, [LessonRef?]) edit, {
+  String? subject,
+}) async {
+  final sections = subject == null ? base.sections : base.forSubject(subject);
+  final choice = await showModalBottomSheet<CourseSection>(
+    context: context,
+    showDragHandle: true,
+    useSafeArea: true,
+    isScrollControlled: true,
+    backgroundColor: panel,
+    builder: (ctx) => FractionallySizedBox(
+      heightFactor: .76,
+      child: Column(
+        children: [
+          Text(
+            context.tr(
+              'В какой раздел добавить урок?',
+              'Сабақты қай бөлімге қосамыз?',
+            ),
+            style: heading,
+            textAlign: TextAlign.center,
+          ),
+          const SizedBox(height: 14),
+          Expanded(
+            child: ListView(
+              children: [
+                for (final (i, s) in sections.indexed)
+                  ListTile(
+                    leading: Text('${i + 1}'.padLeft(2, '0'), style: caption),
+                    subtitle: subject == null
+                        ? Text(
+                            base.subjects
+                                .firstWhere((m) => m.id == s.subject)
+                                .title
+                                .of(context.studioLang),
+                          )
+                        : null,
+                    title: Text(s.title.of(context.studioLang), style: strong),
+                    trailing: const Icon(Icons.add_rounded, color: pine),
+                    onTap: () => Navigator.pop(ctx, s),
+                  ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    ),
+  );
+  if (context.mounted && choice != null) edit(choice);
+}
 
 class Catalog extends StatefulWidget {
   const Catalog({
@@ -33,43 +88,6 @@ class _CatalogState extends State<Catalog> {
   bool match(String title) => title.toLowerCase().contains(query);
   int filter = 0;
   final folded = <String>{};
-  Future<void> create() async {
-    final sections = widget.base.forSubject(subject).toList();
-    final choice = await showModalBottomSheet<CourseSection>(
-      context: context,
-      showDragHandle: true,
-      useSafeArea: true,
-      isScrollControlled: true,
-      backgroundColor: Colors.white,
-      builder: (ctx) => FractionallySizedBox(
-        heightFactor: .76,
-        child: Column(
-          children: [
-            const Text(
-              'В какой раздел добавить урок?',
-              style: heading,
-              textAlign: TextAlign.center,
-            ),
-            const SizedBox(height: 14),
-            Expanded(
-              child: ListView(
-                children: [
-                  for (final (i, s) in sections.indexed)
-                    ListTile(
-                      leading: Text('${i + 1}'.padLeft(2, '0'), style: caption),
-                      title: Text(s.title.ru, style: strong),
-                      trailing: const Icon(Icons.add_rounded, color: pine),
-                      onTap: () => Navigator.pop(ctx, s),
-                    ),
-                ],
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-    if (mounted && choice != null) widget.edit(choice);
-  }
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(
@@ -80,7 +98,12 @@ class _CatalogState extends State<Catalog> {
         for (final s in widget.catalog.forSubject(subject)) s.id: s.lessons,
       };
       final panels = <Widget>[];
-      const filters = ['Все уроки', 'С видео', 'Без видео', 'Скрытые'];
+      final filters = [
+        context.tr('Все уроки', 'Барлық сабақ'),
+        context.tr('С видео', 'Видеосы бар'),
+        context.tr('Без видео', 'Видеосыз'),
+        context.tr('Скрытые', 'Жасырылған'),
+      ];
       bool video(LessonRef l) => l.media.values.any(
         (m) => (m['video'] ?? '').toString().trim().isNotEmpty,
       );
@@ -144,7 +167,10 @@ class _CatalogState extends State<Catalog> {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
                                 Text(
-                                  'РАЗДЕЛ ${(index + 1).toString().padLeft(2, "0")}',
+                                  context.tr(
+                                    'РАЗДЕЛ ${(index + 1).toString().padLeft(2, "0")}',
+                                    'БӨЛІМ ${(index + 1).toString().padLeft(2, "0")}',
+                                  ),
                                   style: caption.copyWith(
                                     fontSize: 11,
                                     letterSpacing: 1.2,
@@ -153,7 +179,7 @@ class _CatalogState extends State<Catalog> {
                                   ),
                                 ),
                                 Text(
-                                  section.title.ru,
+                                  section.title.of(context.studioLang),
                                   style: heading.copyWith(
                                     fontSize: narrow ? 16 : 18,
                                   ),
@@ -166,7 +192,7 @@ class _CatalogState extends State<Catalog> {
                     ),
                   ),
                   IconButton.filledTonal(
-                    tooltip: 'Добавить урок',
+                    tooltip: context.tr('Добавить урок', 'Сабақ қосу'),
                     style: IconButton.styleFrom(
                       backgroundColor: soft,
                       foregroundColor: pine,
@@ -203,10 +229,16 @@ class _CatalogState extends State<Catalog> {
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Text(l.title.ru, style: strong),
+                                Text(
+                                  l.title.of(context.studioLang),
+                                  style: strong,
+                                ),
                                 if (narrow)
                                   Text(
-                                    'Вопросов · ${l.ids.length}   •   ${video(l) ? "С видео" : "Без видео"}',
+                                    context.tr(
+                                      'Вопросов · ${l.ids.length}   •   ${video(l) ? "С видео" : "Без видео"}',
+                                      'Сұрақтар · ${l.ids.length}   •   ${video(l) ? "Видеосы бар" : "Видеосыз"}',
+                                    ),
                                     style: caption,
                                   ),
                               ],
@@ -216,7 +248,10 @@ class _CatalogState extends State<Catalog> {
                             SizedBox(
                               width: 118,
                               child: Text(
-                                'Вопросов · ${l.ids.length}',
+                                context.tr(
+                                  'Вопросов · ${l.ids.length}',
+                                  'Сұрақтар · ${l.ids.length}',
+                                ),
                                 style: caption,
                               ),
                             ),
@@ -233,7 +268,9 @@ class _CatalogState extends State<Catalog> {
                                   ),
                                   const SizedBox(width: 6),
                                   Text(
-                                    video(l) ? 'С видео' : 'Без видео',
+                                    video(l)
+                                        ? context.tr('С видео', 'Видеосы бар')
+                                        : context.tr('Без видео', 'Видеосыз'),
                                     style: caption,
                                   ),
                                 ],
@@ -241,7 +278,10 @@ class _CatalogState extends State<Catalog> {
                             ),
                           ],
                           IconButton(
-                            tooltip: 'Редактировать урок',
+                            tooltip: context.tr(
+                              'Редактировать урок',
+                              'Сабақты өңдеу',
+                            ),
                             icon: const Icon(
                               Icons.edit_outlined,
                               size: 19,
@@ -250,7 +290,10 @@ class _CatalogState extends State<Catalog> {
                             onPressed: () => widget.edit(section, l),
                           ),
                           IconButton(
-                            tooltip: 'Скрыть урок',
+                            tooltip: context.tr(
+                              'Скрыть урок',
+                              'Сабақты жасыру',
+                            ),
                             icon: const Icon(
                               Icons.visibility_off_outlined,
                               size: 18,
@@ -266,11 +309,14 @@ class _CatalogState extends State<Catalog> {
                 for (final e in hidden)
                   ListTile(
                     contentPadding: EdgeInsets.zero,
-                    title: Text(e.value['title']['ru']),
-                    subtitle: const Text('Скрыт'),
+                    title: Text(
+                      e.value['title'][context.studioLang] ??
+                          e.value['title']['ru'],
+                    ),
+                    subtitle: Text(context.tr('Скрыт', 'Жасырылған')),
                     trailing: TextButton(
                       onPressed: () => widget.restore(section, e),
-                      child: const Text('Вернуть'),
+                      child: Text(context.tr('Вернуть', 'Қайтару')),
                     ),
                   ),
               ],
@@ -279,12 +325,17 @@ class _CatalogState extends State<Catalog> {
         );
       }
       final add = FilledButton.icon(
-        onPressed: create,
+        onPressed: () => createStudioLesson(
+          context,
+          widget.base,
+          widget.edit,
+          subject: subject,
+        ),
         icon: const Icon(Icons.add, size: 20),
-        label: const Text('Новый урок'),
+        label: Text(context.tr('Новый урок', 'Жаңа сабақ')),
       );
       final menu = PopupMenuButton<int>(
-        tooltip: 'Фильтр уроков',
+        tooltip: context.tr('Фильтр уроков', 'Сабақ сүзгісі'),
         initialValue: filter,
         onSelected: (n) => setState(() => filter = n),
         itemBuilder: (_) => [
@@ -294,7 +345,7 @@ class _CatalogState extends State<Catalog> {
         child: Container(
           padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
           decoration: BoxDecoration(
-            color: filter == 0 ? Colors.white : soft,
+            color: filter == 0 ? panel : soft,
             border: Border.all(color: line),
             borderRadius: BorderRadius.circular(12),
           ),
@@ -309,7 +360,7 @@ class _CatalogState extends State<Catalog> {
         ),
       );
       final search = Finder(
-        'Найти раздел или урок',
+        context.tr('Найти раздел или урок', 'Бөлім немесе сабақ іздеу'),
         (s) => setState(() => query = s),
         key: ValueKey(subject),
       );
@@ -319,7 +370,7 @@ class _CatalogState extends State<Catalog> {
             [
               for (final s in subjects)
                 (
-                  s.shortTitle.ru,
+                  s.shortTitle.of(context.studioLang),
                   subjectIcon(s.id),
                   widget.catalog
                       .forSubject(s.id)
@@ -364,14 +415,20 @@ class _CatalogState extends State<Catalog> {
                       child: ListTile(
                         leading: const BadgeIcon(
                           Icons.video_library_outlined,
-                          bg: Colors.white,
+                          bg: panel,
                         ),
-                        title: const Text(
-                          'Темы по истории Казахстана',
+                        title: Text(
+                          context.tr(
+                            'Темы по истории Казахстана',
+                            'Қазақстан тарихы тақырыптары',
+                          ),
                           style: strong,
                         ),
-                        subtitle: const Text(
-                          'Видео, конспекты, тесты и задания ҰБТ',
+                        subtitle: Text(
+                          context.tr(
+                            'Видео, конспекты, тесты и задания ҰБТ',
+                            'Видео, конспект, тест және ҰБТ тапсырмалары',
+                          ),
                           style: caption,
                         ),
                         trailing: const Icon(
@@ -383,10 +440,13 @@ class _CatalogState extends State<Catalog> {
                     ),
                   ),
                 if (panels.isEmpty)
-                  const EmptyPanel(
+                  EmptyPanel(
                     Icons.search_off_rounded,
-                    'Уроки не найдены',
-                    'Выберите другой фильтр или измените запрос.',
+                    context.tr('Уроки не найдены', 'Сабақтар табылмады'),
+                    context.tr(
+                      'Выберите другой фильтр или измените запрос.',
+                      'Басқа сүзгі таңдаңыз немесе сұрауды өзгертіңіз.',
+                    ),
                   ),
                 ...panels,
               ],

@@ -54,7 +54,9 @@ void main() {
         await Future<void>.delayed(const Duration(milliseconds: 400));
       });
       await t.pump();
-      expect(find.text('Анкета ученика'), findsOneWidget);
+      expect(find.text('Личные данные'), findsOneWidget);
+      expect(find.text('Класс'), findsNothing);
+      expect(find.byType(DropdownButtonFormField<int>), findsNothing);
       await t.ensureVisible(find.text('Алматы'));
       await t.tap(find.text('Алматы'));
       await t.pump(const Duration(milliseconds: 400));

@@ -1,9 +1,78 @@
+import 'studio_language.dart';
 import 'package:flutter/material.dart';
 import '../data/repository.dart';
 import '../data/publications.dart';
 import 'studio_shell.dart';
 import 'charts.dart';
+import 'activity.dart';
 import 'landscape.dart';
+
+Future<void> editNotice(
+  BuildContext context,
+  TextEditingController message,
+  String published,
+  ValueChanged<String> announce,
+) async {
+  final result = await showDialog<String>(
+    context: context,
+    builder: (ctx) => AlertDialog(
+      backgroundColor: panel,
+      title: Text(
+        context.tr('Объявление на главной', 'Басты беттегі хабарландыру'),
+        style: heading,
+      ),
+      content: SizedBox(
+        width: 440,
+        child: SingleChildScrollView(
+          child: TextField(
+            autofocus: true,
+            controller: message,
+            maxLength: 300,
+            minLines: 4,
+            maxLines: 7,
+            decoration: InputDecoration(
+              hintText: context.tr(
+                'Что сообщить пользователям?',
+                'Қолданушыларға не хабарлаймыз?',
+              ),
+              border: OutlineInputBorder(),
+            ),
+          ),
+        ),
+      ),
+      actions: [
+        if (published.isNotEmpty)
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, ''),
+            child: Text(
+              context.tr('Снять с публикации', 'Жариялаудан алу'),
+              style: TextStyle(color: Colors.red),
+            ),
+          ),
+        TextButton(
+          onPressed: () => Navigator.pop(ctx),
+          child: Text(context.tr('Отмена', 'Бас тарту')),
+        ),
+        ValueListenableBuilder(
+          valueListenable: message,
+          builder: (context, value, _) => FilledButton(
+            onPressed: value.text.trim().isEmpty
+                ? null
+                : () => Navigator.pop(ctx, value.text.trim()),
+            child: Text(context.tr('Опубликовать', 'Жариялау')),
+          ),
+        ),
+      ],
+    ),
+  );
+  if (!context.mounted) return;
+  if (result == null) {
+    message.text = published;
+    return;
+  }
+  message.text = result;
+  announce(result);
+}
 
 class Overview extends StatelessWidget {
   const Overview({
@@ -13,7 +82,13 @@ class Overview extends StatelessWidget {
     required this.message,
     required this.open,
     required this.announce,
+    this.create,
     this.refresh,
+    this.analytics,
+    this.onDrafts,
+    this.rows,
+    this.drafts = 0,
+    this.details = false,
     this.viewStudents,
     this.published = '',
   });
@@ -21,69 +96,17 @@ class Overview extends StatelessWidget {
   final List<Json> students;
   final TextEditingController message;
   final ValueChanged<String> open, announce;
-  final VoidCallback? refresh, viewStudents;
+  final VoidCallback? create, refresh, viewStudents;
   final String published;
-
-  Future<void> editNotice(BuildContext context) async {
-    final result = await showDialog<String>(
-      context: context,
-      builder: (ctx) => AlertDialog(
-        backgroundColor: Colors.white,
-        title: const Text('Объявление на главной', style: heading),
-        content: SizedBox(
-          width: 440,
-          child: SingleChildScrollView(
-            child: TextField(
-              autofocus: true,
-              controller: message,
-              maxLength: 300,
-              minLines: 4,
-              maxLines: 7,
-              decoration: const InputDecoration(
-                hintText: 'Что сообщить ученикам?',
-                border: OutlineInputBorder(),
-              ),
-            ),
-          ),
-        ),
-        actions: [
-          if (published.isNotEmpty)
-            TextButton(
-              onPressed: () => Navigator.pop(ctx, ''),
-              child: const Text(
-                'Снять с публикации',
-                style: TextStyle(color: Colors.red),
-              ),
-            ),
-          TextButton(
-            onPressed: () => Navigator.pop(ctx),
-            child: const Text('Отмена'),
-          ),
-          ValueListenableBuilder(
-            valueListenable: message,
-            builder: (context, value, _) => FilledButton(
-              onPressed: value.text.trim().isEmpty
-                  ? null
-                  : () => Navigator.pop(ctx, value.text.trim()),
-              child: const Text('Опубликовать'),
-            ),
-          ),
-        ],
-      ),
-    );
-    if (!context.mounted) return;
-    if (result == null) {
-      message.text = published;
-      return;
-    }
-    message.text = result;
-    announce(result);
-  }
+  final VoidCallback? analytics, onDrafts;
+  final int drafts;
+  final bool details;
+  final List<Json>? rows;
 
   @override
   Widget build(BuildContext context) {
-    final subjects = subjectStats(catalog);
-    final wide = MediaQuery.sizeOf(context).width >= 900;
+    final subjects = subjectStats(catalog, lang: context.studioLang);
+
     final started = students.where((s) => (s['completed'] ?? 0) > 0).length;
     final completed = students.fold<int>(
       0,
@@ -93,7 +116,7 @@ class Overview extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          const Text('Предметы', style: chartTitle),
+          Text(context.tr('Предметы', 'Пәндер'), style: chartTitle),
           const SizedBox(height: 10),
           for (final (i, s) in subjects.indexed) ...[
             if (i > 0) const Divider(height: 1, color: line),
@@ -132,7 +155,10 @@ class Overview extends StatelessWidget {
                           ),
                           const SizedBox(height: 3),
                           Text(
-                            'Уроки · ${number(s.lessons)}     Вопросы · ${number(s.count)}',
+                            context.tr(
+                              'Уроки · ${number(s.lessons)}     Вопросы · ${number(s.count)}',
+                              'Сабақтар · ${number(s.lessons)}     Сұрақтар · ${number(s.count)}',
+                            ),
                             style: const TextStyle(color: muted, fontSize: 12),
                           ),
                         ],
@@ -157,17 +183,22 @@ class Overview extends StatelessWidget {
         children: [
           Row(
             children: [
-              const Expanded(child: Text('Ученики', style: chartTitle)),
+              Expanded(
+                child: Text(
+                  context.tr('Пользователи', 'Қолданушылар'),
+                  style: chartTitle,
+                ),
+              ),
               if (viewStudents != null)
                 InkWell(
                   onTap: viewStudents,
                   borderRadius: BorderRadius.circular(8),
-                  child: const Padding(
+                  child: Padding(
                     padding: EdgeInsets.all(4),
                     child: Row(
                       children: [
                         Text(
-                          'К списку',
+                          context.tr('К списку', 'Тізімге өту'),
                           style: TextStyle(
                             fontSize: 13,
                             color: pine,
@@ -200,9 +231,9 @@ class Overview extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 10),
-              const Expanded(
+              Expanded(
                 child: Text(
-                  'Всего учеников',
+                  context.tr('Пользователей', 'Қолданушылар'),
                   style: TextStyle(color: muted, fontSize: 13),
                 ),
               ),
@@ -218,8 +249,8 @@ class Overview extends StatelessWidget {
           ),
           const SizedBox(height: 12),
           for (final pair in [
-            ('Начали курс', started),
-            ('Пройдено уроков', completed),
+            (context.tr('Начали курс', 'Курсты бастағандар'), started),
+            (context.tr('Пройдено уроков', 'Аяқталған сабақтар'), completed),
           ])
             Padding(
               padding: const EdgeInsets.only(bottom: 8),
@@ -242,8 +273,11 @@ class Overview extends StatelessWidget {
               ),
             ),
           if (Publications.local)
-            const Text(
-              'Демо · Анкеты и прогресс вымышлены.',
+            Text(
+              context.tr(
+                'Демо · Анкеты и прогресс вымышлены.',
+                'Демо · Профильдер мен үлгерім ойдан алынған.',
+              ),
               style: TextStyle(fontSize: 12, color: muted),
             ),
         ],
@@ -270,66 +304,30 @@ class Overview extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Row(
-                children: [
-                  Expanded(
-                    child: Text(
-                      'Обзор',
-                      style: TextStyle(
-                        color: ink,
-                        fontSize: wide ? 32 : 25,
-                        letterSpacing: -1,
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                  ),
-                  if (wide) ...[
-                    IconButton.outlined(
-                      onPressed: refresh,
-                      tooltip: 'Обновить',
-                      icon: const Icon(Icons.refresh_rounded, size: 20),
-                      style: IconButton.styleFrom(
-                        foregroundColor: ink,
-                        backgroundColor: Colors.white,
-                        side: const BorderSide(color: line),
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(12),
-                        ),
-                      ),
-                    ),
-                    const SizedBox(width: 10),
-                  ],
-                  FilledButton.icon(
-                    onPressed: () => editNotice(context),
-                    icon: const Icon(Icons.campaign_outlined, size: 19),
-                    label: const Text('Объявление'),
-                    style: FilledButton.styleFrom(
-                      minimumSize: const Size(0, 42),
-                      padding: const EdgeInsets.symmetric(horizontal: 15),
-                      backgroundColor: pine,
-                      shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(12),
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-              if (!wide && Publications.local)
-                const Text(
-                  'Демо · Изменения только в этом браузере',
-                  style: TextStyle(fontSize: 12, color: muted),
+              if (!details) ...[
+                ActivityBoard(
+                  students: students,
+                  create: create,
+                  rows: rows,
+                  users: students.length,
+                  lessons: catalog.lessons.length,
+                  subjects: subjects,
+                  announce: () =>
+                      editNotice(context, message, published, announce),
+                  refresh: refresh,
+                  analytics: analytics,
+                  onDrafts: onDrafts,
+                  open: open,
+                  people: viewStudents,
+                  drafts: drafts,
                 ),
-              gap,
-              CourseBanner(
-                questions: subjects.fold(0, (n, s) => n + s.count),
-                lessons: catalog.lessons.length,
-                sections: catalog.sections.length,
-              ),
-              gap,
+                gap,
+              ],
               if (published.isNotEmpty) ...[
                 Surface(
                   child: InkWell(
-                    onTap: () => editNotice(context),
+                    onTap: () =>
+                        editNotice(context, message, published, announce),
                     child: Row(
                       children: [
                         const Icon(Icons.campaign_outlined, color: pine),

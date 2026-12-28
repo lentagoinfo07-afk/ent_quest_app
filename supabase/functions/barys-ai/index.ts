@@ -10,6 +10,6 @@ const publishableKey =
 Deno.serve(createHandler({
   supabaseUrl: env("SUPABASE_URL"),
   publishableKey,
-  apiKey: env("OPENAI_API_KEY"),
-  model: env("BARYS_MODEL") || "gpt-5.4-mini",
+  get apiKey() { return env("GEMINI_API_KEY").trim(); },
+  model: env("BARYS_MODEL") || "gemini-3.1-flash-lite",
 }, materials as Evidence[]));
