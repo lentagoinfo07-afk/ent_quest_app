@@ -5,21 +5,27 @@ TALPYN — Қазақстан тарихы, математикалық сауа�
 Бұл нұсқаулық MacBook-та iPhone-ға арналған жинақты дайындаудан бастап
 TestFlight арқылы тексеріп, App Store-ға жіберуге дейінгі жолды қамтиды.
 
-**Алғашқы жинақта** [MacBook-ты дайындаудан](#mac) бастаңыз.
-**iOS жобасы бұрын бапталған болса**, [IPA жинауға](#next) өтіңіз.
-**IPA дайын болса**, [TestFlight пен App Store қадамдарын](#store) ашыңыз.
+<a id="ios"></a>
+
+## MacBook-та iOS нұсқасын қалай іске қосамын?
+
+| Мақсат | Не керек | Қайдан бастау керек |
+| --- | --- | --- |
+| Экрандарды симуляторда көру | Xcode, Flutter, Git, CocoaPods. Supabase кілті мен ақылы Apple аккаунты қажет емес | [1. Орнату](#mac) → [2. Жобаны алу](#clone) → [3. Демо](#demo) |
+| Өз iPhone-ымда Google арқылы кіру | USB, Apple аккаунты, Xcode-та қолтаңба, TALPYN жобасының ашық Supabase кілті | [1–2. Жобаны дайындау](#mac) → [Құрылғыны қосу](#device) → [Кілт пен қайту сілтемесі](#cloud) |
+| TestFlight немесе App Store үшін жинау | Apple Developer Program командасы, тіркелген Bundle ID, App Store Connect рұқсаты, жұмыс істейтін кіру әдістері | [4. Apple баптаулары](#signing) → [5. Supabase](#cloud) → [6. Тексеру](#checks) → [7. IPA](#next) → [8. Жүктеу](#store) |
 
 > [!IMPORTANT]
-> Нұсқаулық жазылғанда `main` тармағында `ios/` қалтасы болған жоқ.
-> Оны Mac-та бір рет жасап, баптауларын Git-ке сақтаңыз.
-> Supabase жобасының аты **TALPYN**. Қолданбаның кейбір экрандарында
-> **Qadam** атауы әлі бар. Дүкенге жіберер алдында [релиз тізімін](#checks) тексеріңіз.
+> **2026 жылғы 29 желтоқсандағы тексеріс.** `main` тармағындағы `092d2ab` нұсқасында `ios/` жоқ.
+> Оны төмендегі пәрменмен бір рет жасаңыз. `qadam.cloud.json` GitHub-тан келмейді, оны әр Mac-та бөлек дайындаңыз.
+> TALPYN Supabase жобасында Google қосулы, **Apple арқылы кіру өшірулі** болды.
+> Қолданбаны дүкенге жіберер алдында [Apple провайдерін баптап](#providers), Apple ID арқылы кіруді iPhone-да тексеріңіз.
 
 | Не керек | Осы жобадағы мән |
 | --- | --- |
 | Репозиторий | [lentagoinfo07-afk/ent_quest_app](https://github.com/lentagoinfo07-afk/ent_quest_app) · `main` |
 | Оқушы қолданбасы | [lib/main.dart](lib/main.dart) |
-| Веб-админ панель | [Studio нұсқаулығы](lib/admin/README.md) · iOS жинағынан бөлек іске қосылады |
+| Веб-админ панель | [TALPYN Studio](https://talpyn-studio.vercel.app) · [Studio нұсқаулығы](lib/admin/README.md). iOS жинағына редактор құқығы қажет емес |
 | Жұмыс істеп тұрған сервер | [Supabase • TALPYN](https://supabase.com/dashboard/project/mqmsjescozroodjzdghi) |
 | Flutter / Dart | Жобада қолданылған нұсқалар — Flutter `3.44.7` stable, Dart `3.12.2`. [pubspec.lock](pubspec.lock) талаптары Flutter ≥ 3.44.0, Dart ≥ 3.12.2 және < 4.0.0 |
 | Бастапқы нұсқа | [pubspec.yaml](pubspec.yaml) ішіндегі `1.0.0+1` — дүкен нұсқасы `1.0.0`, жинақ нөмірі `1` |
@@ -28,7 +34,7 @@ TestFlight арқылы тексеріп, App Store-ға жіберуге дей
 
 ## 1. MacBook-ты дайындау
 
-1. Mac App Store-дан [Xcode](https://apps.apple.com/app/xcode/id497799835) орнатыңыз. Бір рет ашып, қосымша компоненттерін орнатыңыз. Apple 2026 жылғы 28 сәуірден бері кемінде Xcode 26 мен iOS 26 SDK талап етеді. Жіберетін күні [Apple талаптарын](https://developer.apple.com/support/upcoming-requirements/) қайта тексеріңіз.
+1. **Apple мәзірі → About This Mac** ішінен macOS нұсқасын қараңыз. [Apple үйлесімділік кестесінен](https://developer.apple.com/support/xcode/) сәйкес келетін [Xcode](https://apps.apple.com/app/xcode/id497799835) таңдаңыз. Мысалы, Xcode 26.3 macOS Sequoia 15.6 мен Tahoe 26.x аралығында жұмыс істейді. Бір рет ашып, қосымша компоненттерін орнатыңыз. App Store Connect үшін кемінде Xcode 26 мен iOS 26 SDK қажет. Жіберетін күні [Apple талаптарын](https://developer.apple.com/news/upcoming-requirements/) қайта тексеріңіз.
 2. [Flutter SDK](https://docs.flutter.dev/install/manual) орнатып, `flutter/bin` жолын `PATH` айнымалысына қосыңыз. [SDK архивінен](https://docs.flutter.dev/install/archive) жобаға сәйкес нұсқаны алуға болады. Терминалды қайта ашыңыз.
 3. [CocoaPods](https://guides.cocoapods.org/using/getting-started.html) орнатыңыз. Егер Homebrew бұрыннан бар болса, `brew install cocoapods` пәрменін қолдануға болады.
 4. TestFlight және App Store үшін [Apple Developer Program](https://developer.apple.com/programs/) мүшелігі, командаға қолжетімділік және [App Store Connect](https://appstoreconnect.apple.com/) ішінде жинақ жүктеуге рұқсат қажет. Симулятордағы алғашқы тексеруге ақылы мүшелік қажет емес.
@@ -42,6 +48,7 @@ sudo xcodebuild -license
 xcodebuild -downloadPlatform iOS
 xcodebuild -version
 xcrun --sdk iphoneos --show-sdk-version
+git --version
 flutter --version
 flutter config --enable-ios
 pod --version
@@ -50,6 +57,8 @@ flutter doctor -v
 
 `flutter doctor` нәтижесінде Flutter және Xcode бөлімдеріндегі қателерді түзетіңіз.
 iOS жинағына Android SDK қажет емес. [Flutter-дің iOS ортасын баптау нұсқаулығы](https://docs.flutter.dev/platform-integration/ios/setup).
+
+<a id="clone"></a>
 
 ## 2. GitHub-тан жүктеу және iOS жобасын жасау
 
@@ -66,42 +75,82 @@ git log -1 --oneline
 
 Бұрын жүктеп қойған болсаңыз, жергілікті өзгерістеріңізді сақтап, жоба түбінде `git switch main` және `git pull --ff-only origin main` орындаңыз. Бұдан кейінгі пәрмендерді `pubspec.yaml` тұрған қалтада орындаңыз.
 
-**Тек `ios/` жоқ кезде** iOS файлдарын жасаңыз. `kz.talpyn` — мысал ретінде берілген префикс. Соңғы Bundle ID-ді 4-қадамда өз Apple командаңызға сай таңдаңыз. Dart пакетінің аты `ent_quest_app` болып қалады.
+**Алғаш рет жасағанда** төмендегі блокты тұтас орындаңыз. Ол `ios/` бар болса, генерацияны өткізіп жібереді. Flutter 3.44.7 нұсқасында `flutter create` тіпті `--no-pub` берілгенде де `pubspec.lock` файлын өзгертеді. Сондықтан блок алдымен сақталмаған өзгерістерді тексеріп, генерациядан кейін тек осы файлды Git-тегі күйіне қайтарады.
 
 ```bash
-if [ ! -d ios ]; then
-  flutter create --platforms=ios --org kz.talpyn --project-name ent_quest_app --no-pub .
-fi
-flutter pub get --enforce-lockfile
-git status --short
-git diff --stat
-ls ios/Runner.xcworkspace ios/Runner/Info.plist
+(
+  set -e
+  git rev-parse --show-toplevel
+  test -f pubspec.yaml
+  if [ ! -d ios ]; then
+    if [ -n "$(git status --porcelain)" ]; then
+      echo "Алдымен git status арқылы жергілікті өзгерістерді қарап, сақтаңыз."
+      exit 1
+    fi
+    flutter create --platforms=android,ios,web --org kz.qadam \
+      --project-name ent_quest_app --no-pub .
+    git restore --worktree -- pubspec.lock
+  fi
+  ls -d ios/Runner.xcworkspace ios/Runner/Info.plist
+  flutter pub get --enforce-lockfile
+  git status --short
+)
 ```
+
+**Күтілетін нәтиже** — `Got dependencies!`, ал алғашқы генерациядан кейін Git-те `ios/` және `.metadata` көрінеді. `android,ios,web` тізімі бұрынғы платформаларды `.metadata` ішінде сақтайды. `kz.qadam` жобаға бұрыннан берілген Android префиксіне сәйкес келеді. Осы қадамда Android пен вебке арналған жинақ жасалмайды.
 
 Егер `ios/` бар да, `Runner.xcworkspace` жоқ болса, алдымен Git-тегі iOS файлдарын тексеріңіз. Дайын баптаулардың үстінен `--overwrite` қолданбаңыз.
 
+<a id="demo"></a>
+
 ## 3. Алғашқы іске қосу
 
-Симуляторда интерфейсті Supabase-ке кірмей тексеруге болады.
+[Симуляторды ашып](https://docs.flutter.dev/platform-integration/ios/setup), iPhone моделін іске қосыңыз. Xcode 26 үшін `Simulator`, Xcode 27 үшін `DeviceHub` қолданылады.
 
 ```bash
-open -a Simulator
+open -a Simulator || open -a DeviceHub
+```
+
+Виртуалды iPhone жүктелгеннен кейін Terminal-да орындаңыз.
+
+```bash
 flutter devices
 flutter run -t lib/main.dart --dart-define=QADAM_DEMO=true
 ```
 
-Құрылғылар тізімінен iPhone симуляторын таңдаңыз. Қажет болса, `flutter run` пәрменіне `-d` және `flutter devices` көрсеткен құрылғы ID-ін қосыңыз. Кіру экранында **Демо нұсқаны ашу** батырмасын басыңыз. Тоқтату үшін Terminal-да `q` басыңыз.
+Құрылғылар тізімінен iPhone симуляторын таңдаңыз. Қажет болса, `flutter run` пәрменіне `-d` және `flutter devices` көрсеткен құрылғы ID-ін қосыңыз. Алғашқы экран орысша ашылса, **Открыть демоверсию → Продолжить** басыңыз. Қазақша жолы — **Демо нұсқаны ашу → Жалғастыру**. Интерфейсте әзірге **Qadam** атауы көрінуі мүмкін. Тоқтату үшін Terminal-да `q` басыңыз.
 
 Демо батырмасы Supabase параметрлері берілмегенде ғана көрінеді. Демо режимінде нақты OAuth, сервердегі прогресс пен хабарламалар тексерілмейді. Релизге `QADAM_DEMO=true` қоспаңыз.
 
+<a id="device"></a>
+
+### Өз iPhone-ыма орнату
+
+1. iPhone-ды USB арқылы қосыңыз. Телефоннан **Trust** таңдаңыз. Қажет болса, **Settings → Privacy & Security → Developer Mode** қосып, телефонды қайта жүктеңіз.
+2. Terminal-да `open ios/Runner.xcworkspace` орындаңыз. Xcode → **Settings → Accounts** бөлімінде Apple аккаунтыңызды қосыңыз.
+3. **Runner → TARGETS → Runner → Signing & Capabilities** ішінде **Automatically manage signing** қосып, **Team** таңдаңыз. **Bundle Identifier** осы командаға тиесілі бірегей мән болсын. Жеке сынақ үшін [Personal Team](https://developer.apple.com/help/account/basics/about-your-developer-account) қолжетімді, оның қолтаңбасын мезгіл-мезгіл жаңарту қажет.
+4. `flutter devices` тізімінде нақты iPhone көрінсе, жоғарыдағы демо пәрменін қайталап, осы жолы телефонды таңдаңыз. Нақты Google аккаунтымен кіру үшін [5-бөлімді](#cloud) орындаңыз.
+
+<a id="signing"></a>
+
 ## 4. Apple, Xcode және қолтаңба
+
+TestFlight пен App Store үшін Apple Developer Program командасын пайдаланыңыз. Үш түрлі мәнді ажыратыңыз.
+
+| Мән | Қайда қолданылады |
+| --- | --- |
+| `kz.qadam.entQuestApp` | 2-бөлімдегі Flutter үлгісі жасаған бастапқы Bundle ID. Apple-да тіркелгенін тексеріңіз |
+| `kz.talpyn.app` | Жаңа Bundle ID мысалы. Өз командаңыздың нақты ID-і Xcode, Apple Developer және App Store Connect ішінде бірдей болуы керек |
+| `kz.qadam.app` | Қолданбаға қайтаратын URL схемасы. Bundle ID өзгерсе де бұл мәнді сақтаңыз |
 
 1. [Apple Developer → Identifiers](https://developer.apple.com/account/resources/identifiers/list) ішінде бұрын тіркелген App ID барын тексеріңіз. Жаңа қолданба болса, **+ → App IDs → App → Explicit** арқылы бірегей Bundle ID тіркеңіз. Мысалы, `kz.talpyn.app`. Оның бос екенін және сіздің командаға тиесілі екенін тексеріңіз. **Sign in with Apple** мүмкіндігін қосыңыз.
 2. [App Store Connect → Apps](https://appstoreconnect.apple.com/apps) ішінде бұрыннан бар қолданбаны ашыңыз немесе [**+ → New App**](https://developer.apple.com/help/app-store-connect/create-an-app-record/add-a-new-app/) таңдаңыз. Платформаға iOS, атауына TALPYN, негізгі тілге дүкенге дайындаған тілді, Bundle ID-ге алдыңғы мәнді таңдаңыз. SKU үшін бірегей ішкі код қолданыңыз, мысалы `talpyn-ios-001`. Бұрын жарияланған қолданбаға жаңарту жіберсеңіз, сол жазба мен Bundle ID-ді сақтаңыз.
 3. Xcode → **Settings → Accounts** бөлімінен Apple аккаунтыңызды қосыңыз. Жоба түбінде `open ios/Runner.xcworkspace` орындаңыз. Xcode-да сол жақтағы **Runner → TARGETS → Runner → Signing & Capabilities** бөлімін ашыңыз.
 4. **Automatically manage signing** қосып, дұрыс **Team** таңдаңыз. **Bundle Identifier** мәнін Apple-да тіркелген мәнмен Debug, Profile және Release үшін сәйкестендіріңіз. **+ Capability → Sign in with Apple** қосыңыз. Signing бөлімінде қате қалмауы керек.
-5. **General → Minimum Deployments** ішіндегі iOS нұсқасы Flutter мен барлық плагин талабын қанағаттандырсын. Осы тәуелділіктер үшін iOS 13.0-ден төмен қоймаңыз. Үлгі жоғарырақ нұсқа ұсынса, оны төмендетпеңіз. iOS SDK нұсқасы мен пайдаланушыға қажет ең төменгі iOS нұсқасы бөлек бапталады.
+5. **General → Minimum Deployments** ішінде Xcode, Flutter және плагиндер қолдайтын ең төменгі iOS нұсқасын таңдаңыз. Flutter 3.44.7 үлгісі `13.0` қояды. Мысалы, [Xcode 26.3 кестесінде](https://developer.apple.com/support/xcode/) қолдау `15.0` нұсқасынан басталады. Осы Xcode нұсқасында Runner үшін кемінде `15.0` таңдаңыз. `ios/Podfile` ішінде `platform :ios` көрсетілсе, оны да сәйкестендіріңіз. Құрастыруға арналған SDK нұсқасы мен телефондағы ең төменгі iOS нұсқасы бөлек бапталады.
 6. **General → Display Name** және `ios/Runner/Info.plist` ішіндегі `CFBundleDisplayName` мәнін `TALPYN` етіңіз. **Runner → Assets.xcassets → AppIcon** ішінде Flutter үлгісінің белгішесін ауыстырыңыз. 1024×1024 px, мөлдірлігі жоқ белгіше дайындап, Xcode көрсеткен ұяшықтарды толтырыңыз. Іске қосылу экранын да тексеріңіз.
+
+<a id="cloud"></a>
 
 ## 5. Supabase және Google / Apple арқылы кіру
 
@@ -122,10 +171,16 @@ flutter run -t lib/main.dart --dart-define=QADAM_DEMO=true
 
 Өріс атауы кодта `SUPABASE_ANON_KEY` деп сақталған. [SupabaseService](lib/services/supabase_service.dart) оны `publishableKey` ретінде оқиды. Екі Supabase мәні болмаса, қалыпты жинақтағы кіру батырмалары белсенді болмайды.
 
+Осы мобильді нұсқада Google мен Apple арқылы кіру браузердегі Supabase OAuth арқылы өтеді. Mac-тағы JSON файлына бір ғана **Publishable key** керек. `GoogleService-Info.plist`, Firebase сервер кілті және Studio редакторының UID-і қажет емес. `QADAM_APPLE_ENABLED` тек веб-панельге қатысты.
+
 > [!WARNING]
 > `--dart-define` арқылы берілген мәндер қолданба жинағына кіреді. `service_role`, `sb_secret_...`, база құпиясөзі, Gemini кілті, Apple `.p8`, OAuth client secret немесе сертификаттың жеке кілтін мұнда да, Git-ке де салмаңыз.
 
+<a id="providers"></a>
+
 ### Кіруден кейін iPhone-ға қайту
+
+[Supabase → Authentication → Sign In / Providers](https://supabase.com/dashboard/project/mqmsjescozroodjzdghi/auth/providers) бетінен **Google** мен **Apple** күйін тексеріңіз. Қолданбада екі батырманың да белсенді болуы тек Supabase URL мен кілт берілгенін білдіреді. [App Review 4.8](https://developer.apple.com/app-store/review/guidelines/#login-services) талабын ескеріп, екі кіру жолын да релизге дейін сынаңыз.
 
 [Кіру коды](lib/services/supabase_service.dart) браузердегі Supabase OAuth ағынын қолданады. Екі бағытты бөлек баптаңыз.
 
@@ -157,11 +212,13 @@ URL схемасы — **`kz.qadam.app`**. Ол Bundle ID-ден бөлек. Б�
 
 ```bash
 plutil -lint ios/Runner/Info.plist
+plutil -lint qadam.cloud.json
 git check-ignore qadam.cloud.json
+flutter devices
 flutter run -t lib/main.dart --dart-define-from-file=qadam.cloud.json
 ```
 
-Нақты iPhone-ды USB арқылы қосып, компьютерге сенім беріңіз. Қажет болса, iPhone-да **Settings → Privacy & Security → Developer Mode** қосып, қайта жүктеңіз. `flutter devices` арқылы iPhone көрінетінін тексеріңіз. Google және Apple арқылы бөлек кіріп, браузер қолданбаға қайтаратынына көз жеткізіңіз.
+`git check-ignore` командасы `qadam.cloud.json` деп шығаруы керек. [iPhone-ды қосып](#device), құрылғылар тізімінен таңдаңыз. Кірген соң браузерден қолданбаға оралып, профиль немесе сабақтар ашылуы керек. Серверде жарияланған бейнесабақты ойнатып, бір тест тапсырыңыз. Қолданбаны қайта ашқанда прогрестің сақталғанын тексеріңіз.
 
 ### Алғашқы iOS баптауларын командаға сақтау
 
@@ -206,18 +263,21 @@ git pull --ff-only origin main
 flutter pub get --enforce-lockfile
 flutter analyze
 flutter test
+flutter test test/study_flow_test.dart --dart-define=QADAM_DEMO=true
 plutil -lint ios/Runner/Info.plist
+plutil -lint qadam.cloud.json
 ```
 
-Қателерді түзетіп, [тексеру тізімінен](#checks) өтіңіз. Қосымшаға қолтаңба қойылған релизді жасаңыз. Мысалдағы `1.0.0` дүкен нұсқасына сәйкес келсін. `1` нөмірі жүктелген болса, келесі бос нөмірге ауыстырыңыз.
+Қателерді түзетіп, [тексеру тізімінен](#checks) өтіңіз. `qadam.cloud.json` ішінде үлгідегі мәтіннің орнына нақты Publishable key жазылғанын және `QADAM_DEMO` мәні `false` екенін тексеріңіз. Жинақты **Terminal-дан** жасаңыз. Осылайша `--dart-define-from-file` арқылы Supabase баптаулары архивке кіреді.
+
+Мысалдағы `1.0.0` дүкен нұсқасына сәйкес келсін. `1` нөмірі жүктелген болса, келесі бос нөмірге ауыстырыңыз.
 
 ```bash
 flutter build ipa --release \
   --target=lib/main.dart \
   --dart-define-from-file=qadam.cloud.json \
   --build-name=1.0.0 \
-  --build-number=1
-open build/ios/ipa
+  --build-number=1 && open build/ios/ipa
 ```
 
 Нәтиже — `build/ios/ipa/*.ipa` және `build/ios/archive/*.xcarchive`. Әр жаңа жүктемеде жинақ нөмірін өсіріңіз. Нұсқаны `pubspec.yaml` арқылы басқарсаңыз, екі `--build-...` параметрін алып тастаңыз. Қолтаңбасыз `--no-codesign` жинағы App Store-ға жүктелмейді. [Flutter iOS релиз нұсқаулығы](https://docs.flutter.dev/deployment/ios).
@@ -235,6 +295,8 @@ open build/ios/ipa
 
 | Белгісі | Не тексеру керек |
 | --- | --- |
+| `Unable to satisfy pubspec.yaml using pubspec.lock` | `git diff -- pubspec.lock` арқылы өзгерісті тексеріңіз. Егер файлды тек `flutter create` өзгерткеніне және өз түзетулеріңіз жоқ екеніне сенімді болсаңыз, `git restore --worktree -- pubspec.lock` орындап, `flutter pub get --enforce-lockfile` қайталаңыз. |
+| Симулятор ғана көрінеді | USB кабелін, iPhone-дағы **Trust** пен **Developer Mode** күйін және Xcode-та құрылғының дайын екенін тексеріңіз. `flutter devices` пәрменін қайталаңыз. |
 | `Repository not found` | Дұрыс GitHub аккаунтымен репозиторийді браузерде ашып көріңіз. Жеке репозиторий үшін GitHub CLI арқылы `gh auth login`, кейін `gh auth setup-git` орындауға болады. |
 | `No such module` немесе Pods қатесі | Жоба түбінде `flutter pub get` орындаңыз. `ios/Podfile` бар болса, `(cd ios && pod install --repo-update)` орындап, `Runner.xcworkspace` ашыңыз. |
 | `No profiles for ...` | Xcode-дағы Team, Bundle ID, Automatically manage signing және Apple Developer рұқсаттарын салыстырыңыз. |
